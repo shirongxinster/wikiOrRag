@@ -1,0 +1,520 @@
+{
+  "http_calls_2_asks": [
+    [
+      "HEAD",
+      "/"
+    ],
+    [
+      "POST",
+      "/api/show"
+    ],
+    [
+      "POST",
+      "/v1/systemone"
+    ]
+  ],
+  "runs": [
+    {
+      "size": 1,
+      "seconds": 3.335614399999031,
+      "predictions": {
+        "E1932": "policy-self-identity",
+        "E1962": "policy-spouse-identity",
+        "E1972": null,
+        "E1997": "policy-repayment-repeat-proof",
+        "E1998": "policy-repayment-repeat-proof",
+        "E2119": null,
+        "E2120": "policy-agent-family",
+        "E2121": "policy-agent-other",
+        "E2137": "construction-major-proof",
+        "E2155": "policy-agent-unit",
+        "E2156": "policy-agent-unit",
+        "E2171": "policy-spouse-identity",
+        "E2235": "repayment-annual-repeat",
+        "E2239": "policy-repayment-settlement",
+        "E2305": "policy-repayment-settlement",
+        "E2381": "construction-eligibility"
+      }
+    },
+    {
+      "size": 4,
+      "seconds": 2.4919079999963287,
+      "predictions": {
+        "E1932": "policy-self-identity",
+        "E1962": "policy-spouse-identity",
+        "E1972": "policy-repayment-repeat-proof",
+        "E1997": "policy-repayment-repeat-proof",
+        "E1998": "policy-repayment-repeat-proof",
+        "E2119": "construction-eligibility",
+        "E2120": "policy-agent-family",
+        "E2121": "policy-agent-other",
+        "E2137": "policy-self-identity",
+        "E2155": "policy-agent-unit",
+        "E2156": "policy-agent-unit",
+        "E2171": "policy-spouse-identity",
+        "E2235": "repayment-annual-repeat",
+        "E2239": "policy-repayment-settlement",
+        "E2305": "policy-repayment-settlement",
+        "E2381": "construction-eligibility"
+      }
+    },
+    {
+      "size": 8,
+      "seconds": 2.2775219999894034,
+      "predictions": {
+        "E1932": "policy-self-identity",
+        "E1962": "policy-spouse-identity",
+        "E1972": "policy-repayment-repeat-proof",
+        "E1997": "policy-repayment-repeat-proof",
+        "E1998": "policy-repayment-repeat-proof",
+        "E2119": "construction-eligibility",
+        "E2120": "policy-agent-family",
+        "E2121": "policy-agent-other",
+        "E2137": "policy-self-identity",
+        "E2155": "policy-agent-unit",
+        "E2156": "policy-agent-unit",
+        "E2171": "policy-spouse-identity",
+        "E2235": "repayment-annual-repeat",
+        "E2239": "policy-repayment-settlement",
+        "E2305": "policy-repayment-settlement",
+        "E2381": "construction-eligibility"
+      }
+    },
+    {
+      "size": 8,
+      "seconds": 2.32194549999258,
+      "predictions": {
+        "E1932": "policy-self-identity",
+        "E1962": "policy-spouse-identity",
+        "E1972": "policy-repayment-repeat-proof",
+        "E1997": "policy-repayment-repeat-proof",
+        "E1998": "policy-repayment-repeat-proof",
+        "E2119": "construction-eligibility",
+        "E2120": "policy-agent-family",
+        "E2121": "policy-agent-other",
+        "E2137": "policy-self-identity",
+        "E2155": "policy-agent-unit",
+        "E2156": "policy-agent-unit",
+        "E2171": "policy-spouse-identity",
+        "E2235": "repayment-annual-repeat",
+        "E2239": "policy-repayment-settlement",
+        "E2305": "policy-repayment-settlement",
+        "E2381": "construction-eligibility"
+      }
+    },
+    {
+      "size": 4,
+      "seconds": 2.499754500007839,
+      "predictions": {
+        "E1932": "policy-self-identity",
+        "E1962": "policy-spouse-identity",
+        "E1972": "policy-repayment-repeat-proof",
+        "E1997": "policy-repayment-repeat-proof",
+        "E1998": "policy-repayment-repeat-proof",
+        "E2119": "construction-eligibility",
+        "E2120": "policy-agent-family",
+        "E2121": "policy-agent-other",
+        "E2137": "policy-self-identity",
+        "E2155": "policy-agent-unit",
+        "E2156": "policy-agent-unit",
+        "E2171": "policy-spouse-identity",
+        "E2235": "repayment-annual-repeat",
+        "E2239": "policy-repayment-settlement",
+        "E2305": "policy-repayment-settlement",
+        "E2381": "construction-eligibility"
+      }
+    },
+    {
+      "size": 1,
+      "seconds": 4.463119399995776,
+      "predictions": {
+        "E1932": "policy-self-identity",
+        "E1962": "policy-spouse-identity",
+        "E1972": null,
+        "E1997": "policy-repayment-repeat-proof",
+        "E1998": "policy-repayment-repeat-proof",
+        "E2119": null,
+        "E2120": "policy-agent-family",
+        "E2121": "policy-agent-other",
+        "E2137": "construction-major-proof",
+        "E2155": "policy-agent-unit",
+        "E2156": "policy-agent-unit",
+        "E2171": "policy-spouse-identity",
+        "E2235": "repayment-annual-repeat",
+        "E2239": "policy-repayment-settlement",
+        "E2305": "policy-repayment-settlement",
+        "E2381": "construction-eligibility"
+      }
+    },
+    {
+      "size": 1,
+      "seconds": 3.3453605999966385,
+      "predictions": {
+        "E1932": "policy-self-identity",
+        "E1962": "policy-spouse-identity",
+        "E1972": null,
+        "E1997": "policy-repayment-repeat-proof",
+        "E1998": "policy-repayment-repeat-proof",
+        "E2119": null,
+        "E2120": "policy-agent-family",
+        "E2121": "policy-agent-other",
+        "E2137": "construction-major-proof",
+        "E2155": "policy-agent-unit",
+        "E2156": "policy-agent-unit",
+        "E2171": "policy-spouse-identity",
+        "E2235": "repayment-annual-repeat",
+        "E2239": "policy-repayment-settlement",
+        "E2305": "policy-repayment-settlement",
+        "E2381": "construction-eligibility"
+      }
+    },
+    {
+      "size": 4,
+      "seconds": 2.5018551999964984,
+      "predictions": {
+        "E1932": "policy-self-identity",
+        "E1962": "policy-spouse-identity",
+        "E1972": "policy-repayment-repeat-proof",
+        "E1997": "policy-repayment-repeat-proof",
+        "E1998": "policy-repayment-repeat-proof",
+        "E2119": "construction-eligibility",
+        "E2120": "policy-agent-family",
+        "E2121": "policy-agent-other",
+        "E2137": "policy-self-identity",
+        "E2155": "policy-agent-unit",
+        "E2156": "policy-agent-unit",
+        "E2171": "policy-spouse-identity",
+        "E2235": "repayment-annual-repeat",
+        "E2239": "policy-repayment-settlement",
+        "E2305": "policy-repayment-settlement",
+        "E2381": "construction-eligibility"
+      }
+    },
+    {
+      "size": 8,
+      "seconds": 2.3380722000001697,
+      "predictions": {
+        "E1932": "policy-self-identity",
+        "E1962": "policy-spouse-identity",
+        "E1972": "policy-repayment-repeat-proof",
+        "E1997": "policy-repayment-repeat-proof",
+        "E1998": "policy-repayment-repeat-proof",
+        "E2119": "construction-eligibility",
+        "E2120": "policy-agent-family",
+        "E2121": "policy-agent-other",
+        "E2137": "policy-self-identity",
+        "E2155": "policy-agent-unit",
+        "E2156": "policy-agent-unit",
+        "E2171": "policy-spouse-identity",
+        "E2235": "repayment-annual-repeat",
+        "E2239": "policy-repayment-settlement",
+        "E2305": "policy-repayment-settlement",
+        "E2381": "construction-eligibility"
+      }
+    }
+  ],
+  "cases": [
+    {
+      "id": "E1932",
+      "row": 1932,
+      "question": "个人申请翻建自住住房提取住房公积金，需要提供哪些身份证件材料？",
+      "item": "construction",
+      "expected_intent": "policy-self-identity",
+      "kind": "政策答复",
+      "patterns": [
+        "本人.*身份证件"
+      ],
+      "evidence": "第二十一条",
+      "expected": "翻建本人申请的身份证件",
+      "actual_rules": [
+        "policy-self-identity"
+      ],
+      "intent_supported": true,
+      "intent_ok": true
+    },
+    {
+      "id": "E1962",
+      "row": 1962,
+      "question": "使用配偶名义申请大修自住住房提取住房公积金，需要提供哪些材料？",
+      "item": "construction",
+      "expected_intent": "policy-spouse-identity",
+      "kind": "政策答复",
+      "patterns": [
+        "配偶",
+        "结婚证"
+      ],
+      "evidence": "第二十一条",
+      "expected": "使用配偶的材料，提供双方身份证件和结婚证",
+      "actual_rules": [
+        "policy-spouse-identity"
+      ],
+      "intent_supported": true,
+      "intent_ok": true
+    },
+    {
+      "id": "E1972",
+      "row": 1972,
+      "question": "偿还异地商业性购房贷款本息首次提取公积金，主借款人需要准备哪些材料？",
+      "item": "repayment",
+      "expected_intent": null,
+      "kind": "政策答复",
+      "patterns": [
+        "借款合同",
+        "征信",
+        "还贷"
+      ],
+      "evidence": "第二十五条",
+      "expected": "异地首次还贷提取业务材料，当前事项内无专门选项",
+      "actual_rules": [],
+      "intent_supported": false,
+      "intent_ok": true
+    },
+    {
+      "id": "E1997",
+      "row": 1997,
+      "question": "再次申请同一套住房的非长春市公积金贷款本息提取，是否需要重新提交购房和贷款合同？",
+      "item": "repayment",
+      "expected_intent": "policy-repayment-repeat-proof",
+      "kind": "政策答复",
+      "patterns": [
+        "借款合同",
+        "首次",
+        "不再|免"
+      ],
+      "evidence": "可不再提供借款合同",
+      "expected": "同一住房、首次已经提交相关材料后可免交",
+      "actual_rules": [
+        "policy-repayment-repeat-proof"
+      ],
+      "intent_supported": true,
+      "intent_ok": true
+    },
+    {
+      "id": "E1998",
+      "row": 1998,
+      "question": "再次申请提取公积金偿还同一套住房贷款，可以免交哪些材料？",
+      "item": "repayment",
+      "expected_intent": "policy-repayment-repeat-proof",
+      "kind": "政策答复",
+      "patterns": [
+        "借款合同",
+        "首次",
+        "不再|免"
+      ],
+      "evidence": "可不再提供借款合同",
+      "expected": "同一住房、首次已经提交相关材料后可免交",
+      "actual_rules": [
+        "policy-repayment-repeat-proof"
+      ],
+      "intent_supported": true,
+      "intent_ok": true
+    },
+    {
+      "id": "E2119",
+      "row": 2119,
+      "question": "大修自有住房提取住房公积金的线上申请受理后多久能办结？",
+      "item": "construction",
+      "expected_intent": null,
+      "kind": "政策答复",
+      "patterns": [
+        "3\\s*个工作日|三个工作日"
+      ],
+      "evidence": "工作日",
+      "expected": "问受理后办理时限，当前事项内无专门选项",
+      "actual_rules": [],
+      "intent_supported": false,
+      "intent_ok": true
+    },
+    {
+      "id": "E2120",
+      "row": 2120,
+      "question": "大修自有住房提取公积金，委托父母或子女代办需要提供哪些证明材料？",
+      "item": "construction",
+      "expected_intent": "policy-agent-family",
+      "kind": "政策答复",
+      "patterns": [
+        "户口簿|亲属关系",
+        "身份证件"
+      ],
+      "evidence": "第二十一条",
+      "expected": "区分父母子女代办，提供关系材料",
+      "actual_rules": [
+        "policy-agent-family"
+      ],
+      "intent_supported": true,
+      "intent_ok": true
+    },
+    {
+      "id": "E2121",
+      "row": 2121,
+      "question": "大修自有住房提取公积金，委托非配偶、非亲属、非单位经办人代办需要提供什么材料？",
+      "item": "construction",
+      "expected_intent": "policy-agent-other",
+      "kind": "政策答复",
+      "patterns": [
+        "公证",
+        "授权委托书"
+      ],
+      "evidence": "第二十一条",
+      "expected": "非配偶非近亲属非经办人的代办材料",
+      "actual_rules": [
+        "policy-agent-other"
+      ],
+      "intent_supported": true,
+      "intent_ok": true
+    },
+    {
+      "id": "E2137",
+      "row": 2137,
+      "question": "如何线上申请大修自有住房提取住房公积金？",
+      "item": "construction",
+      "expected_intent": null,
+      "kind": "政策答复",
+      "patterns": [
+        "线上|网上"
+      ],
+      "evidence": "线上",
+      "expected": "问线上办理渠道，当前事项内无专门选项",
+      "actual_rules": [
+        "construction-major-proof"
+      ],
+      "intent_supported": false,
+      "intent_ok": false
+    },
+    {
+      "id": "E2155",
+      "row": 2155,
+      "question": "委托单位经办人代办大修自住住房提取公积金，需要提供哪些材料？",
+      "item": "construction",
+      "expected_intent": "policy-agent-unit",
+      "kind": "政策答复",
+      "patterns": [
+        "单位经办人",
+        "承诺书"
+      ],
+      "evidence": "第二十一条",
+      "expected": "单位经办人代办材料",
+      "actual_rules": [
+        "policy-agent-unit"
+      ],
+      "intent_supported": true,
+      "intent_ok": true
+    },
+    {
+      "id": "E2156",
+      "row": 2156,
+      "question": "委托单位经办人代办翻建自住住房提取公积金，需要提供哪些材料？",
+      "item": "construction",
+      "expected_intent": "policy-agent-unit",
+      "kind": "政策答复",
+      "patterns": [
+        "单位经办人",
+        "承诺书"
+      ],
+      "evidence": "第二十一条",
+      "expected": "翻建时单位经办人代办材料",
+      "actual_rules": [
+        "policy-agent-unit"
+      ],
+      "intent_supported": true,
+      "intent_ok": true
+    },
+    {
+      "id": "E2171",
+      "row": 2171,
+      "question": "完全丧失劳动能力并与单位终止劳动关系提取住房公积金，使用配偶材料办理需要提供哪些身份证件？",
+      "item": "disability",
+      "expected_intent": "policy-spouse-identity",
+      "kind": "政策答复",
+      "patterns": [
+        "身份证件",
+        "结婚证"
+      ],
+      "evidence": "第二十一条",
+      "expected": "使用配偶材料，并非由配偶代办",
+      "actual_rules": [
+        "policy-spouse-identity"
+      ],
+      "intent_supported": true,
+      "intent_ok": true
+    },
+    {
+      "id": "E2235",
+      "row": 2235,
+      "question": "提前结清贷款后申请公积金提取，上次还贷提取不满12个月怎么办？",
+      "item": "repayment",
+      "expected_intent": null,
+      "kind": "政策答复",
+      "patterns": [
+        "扣除",
+        "多提"
+      ],
+      "evidence": "第十三条",
+      "expected": "提前结清时扣除按年多提金额，当前事项内无专门选项",
+      "actual_rules": [
+        "repayment-annual-repeat"
+      ],
+      "intent_supported": false,
+      "intent_ok": false
+    },
+    {
+      "id": "E2239",
+      "row": 2239,
+      "question": "提前结清非长春市住房公积金贷款后申请提取，是否需要与同一套住房的还贷提取间隔12个月？",
+      "item": "repayment",
+      "expected_intent": "policy-repayment-settlement",
+      "kind": "政策答复",
+      "patterns": [
+        "不受",
+        "间隔12个月"
+      ],
+      "evidence": "不受两次提取时间间隔",
+      "expected": "非本市贷款提前结清免同一住房间隔",
+      "actual_rules": [
+        "policy-repayment-settlement",
+        "policy-repayment-settlement-guide"
+      ],
+      "intent_supported": true,
+      "intent_ok": true
+    },
+    {
+      "id": "E2305",
+      "row": 2305,
+      "question": "申请提前结清非长春市住房公积金贷款后提取，需要提供哪些材料？",
+      "item": "repayment",
+      "expected_intent": null,
+      "kind": "政策答复",
+      "patterns": [
+        "提前还款",
+        "结清证明"
+      ],
+      "evidence": "贷款结清证明",
+      "expected": "提前结清提取的专项材料，当前事项内无专门选项",
+      "actual_rules": [
+        "policy-repayment-settlement",
+        "policy-repayment-settlement-guide"
+      ],
+      "intent_supported": false,
+      "intent_ok": false
+    },
+    {
+      "id": "E2381",
+      "row": 2381,
+      "question": "翻建自有产权自住住房，申请提取住房公积金的时限是多久？",
+      "item": "construction",
+      "expected_intent": "construction-eligibility",
+      "kind": "政策答复",
+      "patterns": [
+        "24\\s*个月",
+        "一次"
+      ],
+      "evidence": "第十二条",
+      "expected": "翻建提取资格之日起24个月内一次性申请",
+      "actual_rules": [
+        "construction-eligibility"
+      ],
+      "intent_supported": true,
+      "intent_ok": true
+    }
+  ]
+}

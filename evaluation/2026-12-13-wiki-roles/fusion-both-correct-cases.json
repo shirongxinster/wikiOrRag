@@ -1,0 +1,68 @@
+{
+  "R03": {
+    "replay": "rag-advantage-run/R03.json",
+    "case_id": null,
+    "wiki": "wiki",
+    "category": "both-baselines-control"
+  },
+  "R04": {
+    "replay": "rag-advantage-run/R04.json",
+    "case_id": null,
+    "wiki": "wiki",
+    "category": "both-baselines-control"
+  },
+  "R07": {
+    "replay": "rag-advantage-run/R07.json",
+    "case_id": null,
+    "wiki": "wiki",
+    "category": "both-baselines-control"
+  },
+  "R08": {
+    "replay": "rag-advantage-run/R08.json",
+    "case_id": null,
+    "wiki": "wiki",
+    "category": "both-baselines-control"
+  },
+  "R09": {
+    "replay": "rag-advantage-run/R09.json",
+    "case_id": null,
+    "wiki": "wiki",
+    "category": "both-baselines-control"
+  },
+  "R10": {
+    "replay": "rag-advantage-run/R10.json",
+    "case_id": null,
+    "wiki": "wiki",
+    "category": "both-baselines-control"
+  },
+  "R11": {
+    "replay": "rag-advantage-run/R11.json",
+    "case_id": null,
+    "wiki": "wiki",
+    "category": "both-baselines-control"
+  },
+  "R12": {
+    "replay": "rag-advantage-run/R12.json",
+    "case_id": null,
+    "wiki": "wiki",
+    "category": "both-baselines-control"
+  },
+  "C05": {
+    "replay": "run/C05.json",
+    "case_id": null,
+    "wiki": "wiki",
+    "category": "both-baselines-control"
+  },
+  "C06": {
+    "replay": "confirmed/C06.json",
+    "case_id": null,
+    "wiki": "wiki",
+    "category": "both-baselines-control"
+  },
+  "C08": {
+    "replay": "run/C08.json",
+    "case_id": null,
+    "wiki": "wiki",
+    "category": "both-baselines-control"
+  }
+}

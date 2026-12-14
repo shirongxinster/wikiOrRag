@@ -1,0 +1,16 @@
+{
+  "answer": "无效。证件到期的视为无效证件；办理偿还商业银行住房贷款提取应提供有效的身份材料。",
+  "citations": [
+    1,
+    3
+  ],
+  "generation_s": [
+    60.3251,
+    7.6724
+  ],
+  "api_attempts": 2,
+  "wall_s": 72.3224,
+  "errors": [
+    "The read operation timed out"
+  ]
+}

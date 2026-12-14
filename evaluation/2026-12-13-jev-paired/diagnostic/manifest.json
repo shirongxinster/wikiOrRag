@@ -1,0 +1,29 @@
+{
+  "cases": "c84ac3dead6fc1e15dd0ce80ca2db44859f9ec22b881e797c3a2bfe7f78d41e7",
+  "routes": [
+    "baseline",
+    "protected",
+    "reranked"
+  ],
+  "model": "deepseek-v4.1-flash",
+  "embedding": "qwen3-embedding:8b-2k",
+  "jev": "typesafe/jev-1.13",
+  "judge": "依据题面、参考答案和归档条款对匿名回答独立评分。允许等价表达及准确的补充。pass 表示完整正确，partial 表示核心正确但有实质漏答或缺少影响结论的限定，fail 表示核心错误、可答时拒答、或给出误导办理的条件。题面或参考答案存在歧义、过时或与原文冲突时，说明问题并给出 review。归档条款只在具备相应口径时使用。两份原文范围有差异时按题面限定核对。引用编号不参与评分。输出 JSON 对象，键是匿名回答编号，值有 grade 和 reason 两个字符串字段。",
+  "effort": "low",
+  "files": {
+    "knowledge/attributes.json": "5e45f60229ee110c0c870e3653ea556c41799a57dbeba9879c91dfc91daf1a19",
+    "knowledge/clauses.json": "218bf4e89c0b00fd75fa33257574a95584405076b6cc874a264e627fcf2d5a2d",
+    "knowledge/coverage.json": "667792fc57cb124d0cdc0aa698151b0a831ed3cacba4e34dc14926c665ba13ef",
+    "knowledge/documents.json": "e4ff9a4b0d231c101129137cec4898d5ada845b4ec6664564fb46d64812d7816",
+    "knowledge/item_vectors.json": "f07281d56b0ab6768b62675aa1d7e748f07fca9918a5215e466dbeaf0a6a8213",
+    "knowledge/items.json": "4802b16bbabb019df746ba86c5a59b49b931f628f21592014cb5fc39e2da82fb",
+    "knowledge/relations.json": "c9bd78688d151abdc7d00f4032e48410bc41b5acf7266e4b3ba831c9f693400d",
+    "knowledge/rules.json": "45c7a9c26833fc7b8e548adc2122e645d72eb1fa1777e9aeaeb0fc0a73761e4b",
+    "scripts/evaluate_jev_accuracy.py": "3e1e8b228f6bb897ae52c37d5eab89f5da209061bc76199245d326ced6335355",
+    "scripts/evaluate_final_answers.py": "7a2ebad033e77c9dac67953e5c1eb33f585dac88a8a4c7a04bf4c9a660ef04b1",
+    "scripts/evaluate_traditional_rag.py": "d61ad9e05aa6761a8064b4b6c166754fc3721587a9e6909859ace654f69617e6",
+    "scripts/compare_jev_evidence.py": "882353fb289e416fe2bf97d48a536629d065694e5485565f28df39329fa237c1",
+    "scripts/evaluate_traditional_jev.py": "53e20e49dfb525ceb59ebdc49e56c394e11265ee4822fe0923afc5fdba11a381",
+    "decisionrag/jev.py": "29d08a1c7d280aa8997b1b6cfd037087a41ea401071884a3149825f4a45a2cf4"
+  }
+}

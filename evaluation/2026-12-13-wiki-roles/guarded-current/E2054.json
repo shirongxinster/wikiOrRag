@@ -1,0 +1,673 @@
+{
+  "case": {
+    "question": "单位申请调整住房公积金缴存比例需要提交哪些材料？",
+    "as_of": "2026-12-13",
+    "gold": "需提交《住房公积金缴存比例变更审批表》和经办人身份证。"
+  },
+  "decision": {
+    "choices": {
+      "raw_1": "keep",
+      "raw_2": "keep"
+    },
+    "evidence": [
+      {
+        "编号": 1,
+        "text": "单位缴存比例调整 · 一、单位缴存比例提高或降低的申请材料\n一、单位缴存比例提高或降低的申请材料\n按长春市住房公积金管理中心的《比例变更》办事指南，单位经办人提交本人身份证和加盖单位公章的《单位住房公积金缴存比例变更审批表》，审批表准备两份，由缴存单位建户机构审批。",
+        "事项": [
+          "contribution-ratio"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "contribution-ratio",
+            "line": 22
+          }
+        ],
+        "条款ID": [
+          "cl-eb7e876e0791a5e22006"
+        ],
+        "段落": "wiki:98"
+      },
+      {
+        "编号": 2,
+        "text": "材料与办理\n按长春市住房公积金管理中心《比例变更》指南，单位经办人持身份证，提交加盖单位公章的《单位住房公积金缴存比例变更审批表》一式两份，由单位建户机构审批。可通过网上办事大厅办理，也可到单位建户机构办理。材料齐全的即时办结。",
+        "事项": [
+          "contribution-ratio"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "contribution-ratio",
+            "line": 12
+          }
+        ],
+        "依据条款ID": [
+          "cl-136a6c8b7a155516179a",
+          "cl-eb7e876e0791a5e22006"
+        ],
+        "段落": "wiki:97"
+      },
+      {
+        "编号": 3,
+        "text": "单位缴存比例调整 · 二、办理渠道与时限\n二、办理渠道与时限\n该指南列明单位可通过网上办事大厅办理，也可到缴存单位建户机构现场办理。材料齐全的即时办结。",
+        "事项": [
+          "contribution-ratio"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "contribution-ratio",
+            "line": 32
+          }
+        ],
+        "条款ID": [
+          "cl-136a6c8b7a155516179a"
+        ],
+        "段落": "wiki:99"
+      },
+      {
+        "编号": 4,
+        "text": "材料与办理\n柜台办理时，职工本人持身份证和两份《住房公积金异地转移接续申请表》。转入单位经办人代办时，按归集流程提交《集中办理住房公积金异地转移接续申请委托书》、两份《住房公积金异地转移接续申请表》、职工身份证复印件和经办人身份证。",
+        "事项": [
+          "transfer-in"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "transfer-in",
+            "line": 12
+          }
+        ],
+        "依据条款ID": [
+          "cl-dc5f9e8e4d910b370317",
+          "cl-e20305948731c4be9d09"
+        ],
+        "段落": "wiki:407"
+      },
+      {
+        "编号": 5,
+        "text": "政策答复\n由单位经办人代办时，提供申请人和单位经办人的身份证件，以及加盖单位公章及法人代表章的《缴存单位集中代办职工住房公积金提取业务承诺书》。",
+        "事项": [
+          "construction",
+          "departure",
+          "disability",
+          "purchase",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "construction",
+            "line": 210
+          },
+          {
+            "item_id": "departure",
+            "line": 161
+          },
+          {
+            "item_id": "disability",
+            "line": 160
+          },
+          {
+            "item_id": "purchase",
+            "line": 298
+          },
+          {
+            "item_id": "retirement",
+            "line": 126
+          }
+        ],
+        "依据条款ID": [
+          "cl-59e0d0e9f41153dd4c5a"
+        ],
+        "段落": "wiki:77"
+      },
+      {
+        "编号": 6,
+        "text": "政策答复\n单位代办时，提供申请人及单位经办人的身份证件、加盖单位公章及法人代表章的《缴存单位集中代办职工住房公积金提取业务承诺书》，并提供完全丧失劳动能力鉴定结论及单位出具的终止劳动关系材料。",
+        "事项": [
+          "disability"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "disability",
+            "line": 152
+          }
+        ],
+        "依据条款ID": [
+          "cl-1bf8abba7d1cc6fd059d",
+          "cl-38e634462e2dd5f24804",
+          "cl-59e0d0e9f41153dd4c5a",
+          "cl-d976f6dbbb71d954d038"
+        ],
+        "段落": "wiki:114"
+      },
+      {
+        "编号": 7,
+        "text": "异地转入柜台材料 · 二、转入单位经办人代办的柜台材料\n二、转入单位经办人代办的柜台材料\n转入单位的住房公积金经办人代办异地转入时，按该流程携带《集中办理住房公积金异地转移接续申请委托书》、两份《住房公积金异地转移接续申请表》、职工身份证复印件及经办人身份证。",
+        "事项": [
+          "transfer-in"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "transfer-in",
+            "line": 39
+          }
+        ],
+        "条款ID": [
+          "cl-e20305948731c4be9d09"
+        ],
+        "段落": "wiki:410"
+      },
+      {
+        "编号": 8,
+        "text": "住房公积金新建商品房个人住房贷款业务指南 · ★贷款额度、比例、期限及利率：\n家庭名下当地唯一住房的，可申请将贷款利率调整为首套住房公积金贷款利率。",
+        "事项": [
+          "loan"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "loan",
+            "line": 807
+          }
+        ],
+        "条款ID": [
+          "cl-0e031c55a7031158b084"
+        ],
+        "段落": "wiki:226"
+      },
+      {
+        "编号": 9,
+        "text": "办理结果\n其他人员（含单位经办人）带职工身份证正反面复印件一份、代办人身份证及职工所在单位介绍信。 可到长春市住房公积金管理中心任一下属分中心（分理处）申请缴存使用证明及缴存明细。",
+        "事项": [
+          "certificate"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "certificate",
+            "line": 50
+          }
+        ],
+        "依据条款ID": [
+          "cl-3579cf71f2b8a7953112",
+          "cl-6762ffea7ca7744f8715",
+          "cl-e9d4dca021bfd96b4ace"
+        ],
+        "段落": "wiki:63"
+      },
+      {
+        "编号": 10,
+        "text": "政策答复\n申请材料不完整或不正确的，管理中心应给予必要的业务指导，明确告知职工需要补正的全部材料。职工补正材料的时间不计入受理时限。已有材料无法作出审批结论、需要向相关部门调查核实的，可以延长审核时限，调查核实时间不计入受理时限。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 172
+          },
+          {
+            "item_id": "construction",
+            "line": 363
+          },
+          {
+            "item_id": "departure",
+            "line": 290
+          },
+          {
+            "item_id": "disability",
+            "line": 289
+          },
+          {
+            "item_id": "elevator",
+            "line": 236
+          },
+          {
+            "item_id": "emergency",
+            "line": 310
+          },
+          {
+            "item_id": "emigration",
+            "line": 258
+          },
+          {
+            "item_id": "flexible",
+            "line": 154
+          },
+          {
+            "item_id": "inheritance",
+            "line": 224
+          },
+          {
+            "item_id": "purchase",
+            "line": 443
+          },
+          {
+            "item_id": "renovation",
+            "line": 273
+          },
+          {
+            "item_id": "rent",
+            "line": 435
+          },
+          {
+            "item_id": "repayment",
+            "line": 549
+          },
+          {
+            "item_id": "retirement",
+            "line": 268
+          }
+        ],
+        "依据条款ID": [
+          "cl-01e93a52d2c7e337d3c1"
+        ],
+        "段落": "wiki:14"
+      },
+      {
+        "text": "长春市住房公积金提取管理办法 · 第二十一条\n第二十一条 职工申请提取住房公积金，应按下列要求提供身份证件材料：\n（一）提取申请人提取本人住房公积金账户余额的，应提供本人身份证件材料。\n（二）提取申请人使用配偶（父母、子女）材料提取住房公积金账户余额的，应提供提取申请人及配偶（父母、子女）身份证件材料、结婚证（居民户口簿或亲属关系材料）。\n（三）提取申请人为监护人的，应提供监护人的身份证件材料、监护人证明材料。\n（四）受托代办的，应提供提取申请人和代办人的身份证件材料；受托人为配偶的还应提供结婚证，受托人为父母子女的还应提供户口簿或亲属关系材料，受托人为单位经办人的还应提供加盖单位公章及法人代表章的《缴存单位集中代办职工住房公积金提取业务承诺书》，受托人为他人的还应提供经公证的授权委托书。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 340
+          },
+          {
+            "item_id": "construction",
+            "line": 560
+          },
+          {
+            "item_id": "departure",
+            "line": 515
+          },
+          {
+            "item_id": "disability",
+            "line": 460
+          },
+          {
+            "item_id": "elevator",
+            "line": 423
+          },
+          {
+            "item_id": "emergency",
+            "line": 484
+          },
+          {
+            "item_id": "emigration",
+            "line": 436
+          },
+          {
+            "item_id": "flexible",
+            "line": 323
+          },
+          {
+            "item_id": "inheritance",
+            "line": 557
+          },
+          {
+            "item_id": "purchase",
+            "line": 703
+          },
+          {
+            "item_id": "renovation",
+            "line": 502
+          },
+          {
+            "item_id": "rent",
+            "line": 636
+          },
+          {
+            "item_id": "repayment",
+            "line": 802
+          },
+          {
+            "item_id": "retirement",
+            "line": 443
+          }
+        ],
+        "条款ID": [
+          "cl-59e0d0e9f41153dd4c5a"
+        ],
+        "段落": "wiki:33",
+        "编号": 11,
+        "依据关联候选": [
+          5,
+          6
+        ]
+      },
+      {
+        "text": "长春市住房公积金提取管理办法 · 第二十二条\n第二十二条 职工应当提供本人名下储蓄卡作为提取资金收款账户。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 351
+          },
+          {
+            "item_id": "construction",
+            "line": 571
+          },
+          {
+            "item_id": "departure",
+            "line": 526
+          },
+          {
+            "item_id": "disability",
+            "line": 471
+          },
+          {
+            "item_id": "elevator",
+            "line": 434
+          },
+          {
+            "item_id": "emergency",
+            "line": 495
+          },
+          {
+            "item_id": "emigration",
+            "line": 447
+          },
+          {
+            "item_id": "flexible",
+            "line": 334
+          },
+          {
+            "item_id": "purchase",
+            "line": 714
+          },
+          {
+            "item_id": "renovation",
+            "line": 513
+          },
+          {
+            "item_id": "rent",
+            "line": 647
+          },
+          {
+            "item_id": "repayment",
+            "line": 813
+          },
+          {
+            "item_id": "retirement",
+            "line": 454
+          }
+        ],
+        "条款ID": [
+          "cl-38e634462e2dd5f24804"
+        ],
+        "段落": "wiki:34",
+        "编号": 12,
+        "依据关联候选": [
+          6
+        ]
+      },
+      {
+        "text": "住房公积金提取业务指南 · 三、提取业务材料：职工提取住房公积金应满足提取条件，并按规定提供提取材料，提取材料应为原件。提取材料分为基本材料、婚姻或户籍证明材料、业务证明材料。其中，各项提\n三、提取业务材料：职工提取住房公积金应满足提取条件，并按规定提供提取材料，提取材料应为原件。提取材料分为基本材料、婚姻或户籍证明材料、业务证明材料。其中，各项提取情形均须提供基本材料；涉及配偶提取或以职工家庭（指职工及其配偶）为单位提取时，应提供婚姻证明材料；涉及异地（指长春市区及榆树、农安、德惠、九台、双阳、公主岭以外地区，且为本人或配偶户籍地）住房时，应提供户籍证明材料。\n（一）基本材料（必须提供）\n1、申请人本人办理提取业务应提供：\n①身份材料：应为申请人本人身份证，包括二代居民身份证、临时居民身份证；申请人为港澳台或外籍职工的，应为港澳居民来往内地通行证、台湾居民来往大陆通行证、外国人永久居留证等。证件到期的视为无效证件。\n②储蓄卡：应为申请人本人名下储蓄卡（工商银行、建设银行），提取金额大于一万元时须为Ⅰ类账户。\n2、委托代办提取业务，受托人除提供申请人本人身份材料和储蓄卡外，还应提供以下材料：\n①受托人为配偶的，提供受托人身份证、结婚证；\n②受托人为同一户籍父母、子女的，提供受托人身份证、户口簿；\n③受托人为他人的，提供受托人身份证、经公证的由申请人本人签署的授权委托书；\n④受托人为单位经办人的，提供单位经办人身",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 358
+          },
+          {
+            "item_id": "construction",
+            "line": 578
+          },
+          {
+            "item_id": "departure",
+            "line": 533
+          },
+          {
+            "item_id": "disability",
+            "line": 478
+          },
+          {
+            "item_id": "elevator",
+            "line": 441
+          },
+          {
+            "item_id": "emergency",
+            "line": 502
+          },
+          {
+            "item_id": "emigration",
+            "line": 454
+          },
+          {
+            "item_id": "flexible",
+            "line": 341
+          },
+          {
+            "item_id": "inheritance",
+            "line": 568
+          },
+          {
+            "item_id": "purchase",
+            "line": 721
+          },
+          {
+            "item_id": "renovation",
+            "line": 457
+          },
+          {
+            "item_id": "rent",
+            "line": 654
+          },
+          {
+            "item_id": "repayment",
+            "line": 820
+          },
+          {
+            "item_id": "retirement",
+            "line": 461
+          }
+        ],
+        "条款ID": [
+          "cl-d976f6dbbb71d954d038"
+        ],
+        "段落": "wiki:35",
+        "编号": 13,
+        "依据关联候选": [
+          6
+        ]
+      },
+      {
+        "text": "住房公积金提取业务指南 · 三、提取业务材料：职工提取住房公积金应满足提取条件，并按规定提供提取材料，提取材料应为原件。提取材料分为基本材料、婚姻或户籍证明材料、业务证明材料。其中，各项提\n经公证的由申请人本人签署的授权委托书；\n④受托人为单位经办人的，提供单位经办人身份证、加盖单位公章及法人代表章的《缴存单位集中代办职工住房公积金提取业务承诺书》。\n（二）婚姻证明材料（涉及配偶提取或以职工家庭为单位提取时提供）、户籍证明材料（涉及异地住房时提供）\n1、婚姻证明材料：包括结婚证；离婚证、生效的法院判决书或民事调解书；申请人签署的无配偶声明。\n2、户籍证明材料：包括职工或其配偶的户口簿、集体户口。其中，集体户口职工应提供常住人口登记表或集体户口的首页及本人页。\n（三）业务证明材料（必须提供，特殊情况除外）职工应根据不同的提取业务办理规定，提供必要的业务证明材料。（具体材料参考见下表）\n注：翻建住房是指将旧房屋拆除，重建新房；大修住房是指加固或修缮治理房屋安全性鉴定为C级或D级的房屋。\n长春市住房公积金管理中心客服热线：0431-12329\n下载表格：《缴存单位集中代办职工住房公积金提取业务承诺书》\n下载地址：长春市住房公积金管理中心官方网站（网址：http://www.cczfgjj.gov.cn/）网站首页-网上服务-表格下载-提取）",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 358
+          },
+          {
+            "item_id": "construction",
+            "line": 578
+          },
+          {
+            "item_id": "departure",
+            "line": 533
+          },
+          {
+            "item_id": "disability",
+            "line": 478
+          },
+          {
+            "item_id": "elevator",
+            "line": 441
+          },
+          {
+            "item_id": "emergency",
+            "line": 502
+          },
+          {
+            "item_id": "emigration",
+            "line": 454
+          },
+          {
+            "item_id": "flexible",
+            "line": 341
+          },
+          {
+            "item_id": "inheritance",
+            "line": 568
+          },
+          {
+            "item_id": "purchase",
+            "line": 721
+          },
+          {
+            "item_id": "renovation",
+            "line": 457
+          },
+          {
+            "item_id": "rent",
+            "line": 654
+          },
+          {
+            "item_id": "repayment",
+            "line": 820
+          },
+          {
+            "item_id": "retirement",
+            "line": 461
+          }
+        ],
+        "条款ID": [
+          "cl-d976f6dbbb71d954d038"
+        ],
+        "段落": "wiki:36",
+        "编号": 14,
+        "依据关联候选": [
+          6
+        ]
+      }
+    ]
+  },
+  "answers": {
+    "wiki": {
+      "answer": "单位申请调整住房公积金缴存比例应提交：单位经办人本人身份证，以及加盖单位公章的《单位住房公积金缴存比例变更审批表》一式两份，由缴存单位建户机构审批。",
+      "citations": [
+        1,
+        2
+      ]
+    },
+    "wiki_links": {
+      "answer": "单位申请调整住房公积金缴存比例应提交：单位经办人本人身份证，以及加盖单位公章的《单位住房公积金缴存比例变更审批表》一式两份，由缴存单位建户机构审批。",
+      "citations": [
+        1,
+        2
+      ]
+    },
+    "wiki_hybrid": {
+      "answer": "单位申请调整住房公积金缴存比例，需提交：单位经办人本人身份证，以及加盖单位公章的《单位住房公积金缴存比例变更审批表》一式两份。材料齐全的即时办结。",
+      "citations": [
+        1,
+        2
+      ]
+    },
+    "traditional": {
+      "answer": "证据中直接对应“单位缴存比例调整”的材料清单仅列明“增补材料”为：单位经办人本人身份证，以及加盖单位公章的《单位住房公积金缴存比例变更审批表》，审批表准备两份。上述材料适用于单位缴存比例提高或降低的申请情形（缴存单位经办人办理）。另据同一指南，单位可通过网上办事大厅或到缴存单位建户机构现场办理，材料齐全的即时办结。",
+      "citations": [
+        1,
+        2
+      ]
+    },
+    "guarded": {
+      "answer": "单位申请调整住房公积金缴存比例应提交：单位经办人本人身份证，以及加盖单位公章的《单位住房公积金缴存比例变更审批表》一式两份，由缴存单位建户机构审批。",
+      "citations": [
+        1,
+        2
+      ]
+    }
+  },
+  "guarded_call": null,
+  "grades": {
+    "wiki": {
+      "grade": "pass",
+      "reason": "准确列出了经办人身份证和加盖公章的比例变更审批表（一式两份），核心材料完整，与参考答案一致；补充的审批机构信息不构成错误。"
+    },
+    "wiki_links": {
+      "grade": "pass",
+      "reason": "准确列出了经办人身份证和加盖公章的比例变更审批表（一式两份），核心材料完整，与参考答案一致；补充的审批机构信息不构成错误。"
+    },
+    "wiki_hybrid": {
+      "grade": "pass",
+      "reason": "材料齐全且准确，包含身份证和加盖公章的比例变更审批表两份，并附即时办结说明，与参考答案等价。"
+    },
+    "traditional": {
+      "grade": "pass",
+      "reason": "材料清单核心正确：经办人身份证、加盖公章的《单位住房公积金缴存比例变更审批表》两份，并说明适用提高或降低情形及办理渠道，内容准确。"
+    },
+    "guarded": {
+      "grade": "pass",
+      "reason": "准确列出了经办人身份证和加盖公章的比例变更审批表（一式两份），核心材料完整，与参考答案一致；补充的审批机构信息不构成错误。"
+    }
+  }
+}

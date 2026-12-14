@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cases-02 四路判分表</title>
+<style>
+  :root { color-scheme: light; font-family: "DM Sans", "Microsoft YaHei UI", sans-serif; color: #172337; background: #f4f7fa; }
+  body { margin: 0; }
+  main { max-width: 1050px; margin: auto; padding: clamp(16px, 4vw, 48px); }
+  h1 { font-size: clamp(24px, 4vw, 34px); margin: 0 0 18px; }
+  .filters { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+  .filters label { display: flex; align-items: center; gap: 6px; }
+  .filters span, small { color: #455974; }
+  .table-frame { overflow: auto; max-height: 74vh; background: #fff; border: 1px solid #dce5ee; border-radius: 12px; }
+  table { width: 100%; border-spacing: 0; text-align: center; min-width: 580px; }
+  th, td { padding: 9px 12px; border-bottom: 1px solid #e6edf4; }
+  thead th { background: #eef3f8; position: sticky; top: 0; z-index: 1; }
+  small { display: block; margin-top: 4px; font-weight: normal; }
+  tbody th { width: 90px; font-variant-numeric: tabular-nums; }
+  td { width: 22%; }
+  button { font: inherit; cursor: pointer; }
+  .grade { width: 100%; min-height: 34px; padding: 5px 8px; border: 1px solid transparent; border-radius: 7px; white-space: nowrap; }
+  .grade:hover { border-color: currentColor; }
+  .pass { background: #ddf4e4; color: #205b38; }
+  .partial { background: #fff1bf; color: #715014; }
+  .fail { background: #fbdedf; color: #942e36; }
+  .unrated { background: #ebeff3; color: #475569; }
+  dialog { box-sizing: border-box; width: min(740px, 92vw); padding: 24px; border: 1px solid #dce5ee; border-radius: 12px; color: inherit; }
+  dialog::backdrop { background: #162238a8; }
+  dialog header { display: flex; align-items: start; justify-content: space-between; gap: 16px; }
+  h2 { font-size: 21px; margin: 0; }
+  dialog button { border: 1px solid #dce5ee; background: #f4f7fa; border-radius: 6px; padding: 6px 12px; }
+  dl { margin-bottom: 0; }
+  dt { font-weight: bold; margin-top: 15px; }
+  dd { margin: 5px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.6; }
+</style>
+<main>
+  <h1 id="page-title">四路判分表</h1>
+  <div class="filters">
+    <label><input id="misses" type="checkbox">只看有扣分的题</label>
+    <span id="visible-count" aria-live="polite"></span>
+  </div>
+  <div class="table-frame">
+    <table>
+      <thead><tr><th scope="col">题号</th><th scope="col">政策原文 Wiki<small>1/1 · 100%</small></th><th scope="col">结构化知识 Wiki<small>1/1 · 100%</small></th><th scope="col">传统 RAG<small>1/1 · 100%</small></th><th scope="col">传统 RAG + Jev<small>1/1 · 100%</small></th></tr></thead>
+      <tbody><tr data-result="correct"><th scope="row">0010</th><td><button type="button" class="grade pass" data-cell="0010-source_wiki" aria-label="第 0010 题，政策原文 Wiki，通过">通过</button></td><td><button type="button" class="grade pass" data-cell="0010-knowledge_wiki" aria-label="第 0010 题，结构化知识 Wiki，通过">通过</button></td><td><button type="button" class="grade pass" data-cell="0010-traditional" aria-label="第 0010 题，传统 RAG，通过">通过</button></td><td><button type="button" class="grade pass" data-cell="0010-traditional_jev" aria-label="第 0010 题，传统 RAG + Jev，通过">通过</button></td></tr></tbody>
+    </table>
+  </div>
+</main>
+<dialog id="detail" aria-labelledby="detail-title">
+  <header><h2 id="detail-title"></h2><form method="dialog"><button type="submit" autofocus>关闭</button></form></header>
+  <dl>
+    <dt>题目</dt><dd id="question"></dd>
+    <dt>政策参考日</dt><dd id="date"></dd>
+    <dt>标准答案</dt><dd id="gold"></dd>
+    <dt>该路线答复</dt><dd id="answer"></dd>
+  </dl>
+</dialog>
+<script id="cell-data" type="application/json">{"0010-source_wiki": {"number": "0010", "route": "政策原文 Wiki", "verdict": "通过", "question": "分中心缴存的职工家庭（非多子女）每年定额提取限额是多少万元？", "gold": "2.4", "answer": "分中心缴存的非多子女职工家庭，租住商品房定额提取限额为每年2.4万元。自2025年5月7日起，长春市区缴存的普通家庭按2.4万元执行；公主岭、九台、双阳、榆树、农安、德惠及铁路电力分中心下辖各分理处缴存的普通家庭为1.8万元。旧表中的1.5万元、1.2万元不作为现行额度。", "date": "2026-12-10"}, "0010-knowledge_wiki": {"number": "0010", "route": "结构化知识 Wiki", "verdict": "通过", "question": "分中心缴存的职工家庭（非多子女）每年定额提取限额是多少万元？", "gold": "2.4", "answer": "分中心缴存的非多子女职工家庭，每年定额提取限额为2.4万元。该额度适用于自2025年5月7日起长春市中心体系按长住金管规字〔2025〕5号执行的商品房租房定额提取；分理处缴存的普通家庭为1.8万元，不适用于本问题中的“分中心缴存”。", "date": "2026-12-10"}, "0010-traditional": {"number": "0010", "route": "传统 RAG", "verdict": "通过", "question": "分中心缴存的职工家庭（非多子女）每年定额提取限额是多少万元？", "gold": "2.4", "answer": "按现行口径（自2025年5月7日起，截至2026年12月10日仍适用），分中心缴存的非多子女职工家庭租住商品房定额提取限额为每年2.4万元。上述“分中心”不含分理处口径；分理处缴存为每年1.8万元，铁路电力分中心下辖各分理处亦按每年1.8万元执行；省直分中心独立执行，普通家庭为每年2.4万元。", "date": "2026-12-10"}, "0010-traditional_jev": {"number": "0010", "route": "传统 RAG + Jev", "verdict": "通过", "question": "分中心缴存的职工家庭（非多子女）每年定额提取限额是多少万元？", "gold": "2.4", "answer": "分中心缴存的非多子女职工家庭，租住商品房定额提取的每年限额为2.4万元。", "date": "2026-12-10"}}</script>
+<script>
+  const cells = JSON.parse(document.querySelector("#cell-data").textContent);
+  const dialog = document.querySelector("#detail");
+  const filter = document.querySelector("#misses");
+  const rows = Array.from(document.querySelectorAll("tbody tr"));
+  document.querySelector("#page-title").textContent = document.title;
+  document.querySelector("table").addEventListener("click", event => {
+    const button = event.target.closest("button[data-cell]");
+    if (!button) return;
+    const cell = cells[button.dataset.cell];
+    document.querySelector("#detail-title").textContent = `第 ${cell.number} 题 · ${cell.route} · ${cell.verdict}`;
+    for (const field of ["question", "date", "gold", "answer"]) {
+      document.getElementById(field).textContent = cell[field];
+    }
+    dialog.showModal();
+  });
+  function updateRows() {
+    for (const row of rows) row.hidden = filter.checked && row.dataset.result === "correct";
+    document.querySelector("#visible-count").textContent = `显示 ${rows.filter(row => !row.hidden).length} / ${rows.length} 题`;
+  }
+  filter.addEventListener("change", updateRows);
+  updateRows();
+</script>
+</html>

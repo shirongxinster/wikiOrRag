@@ -1,0 +1,831 @@
+{
+  "day": "2026-12-10",
+  "audit_model": "qwen3.5:9b-q4_K_M",
+  "jev_model": "typesafe/jev-1.13",
+  "items": {
+    "departure": "离职提取",
+    "renovation": "装修提取",
+    "purchase": "购房提取",
+    "construction": "建造、翻建、大修提取",
+    "rent": "租房提取",
+    "repayment": "偿还住房贷款提取",
+    "retirement": "离休退休提取",
+    "disability": "完全丧失劳动能力提取",
+    "emigration": "出境定居提取",
+    "assistance": "低保提取",
+    "emergency": "突发事件困难提取",
+    "inheritance": "死亡继承提取",
+    "elevator": "既有住宅加装电梯提取",
+    "flexible": "灵活就业人员销户提取",
+    "loan": "个人住房贷款",
+    "certificate": "异地贷款缴存证明"
+  },
+  "rule_ids": [
+    "departure-eligibility",
+    "departure-outcome",
+    "departure-proof",
+    "departure-interval",
+    "departure-priority",
+    "renovation-eligibility",
+    "renovation-cap",
+    "renovation-frequency",
+    "renovation-material-gap",
+    "extraction-restriction",
+    "extraction-interval",
+    "renovation-interval-review",
+    "extraction-materials",
+    "extraction-handling",
+    "construction-basis",
+    "disability-basis",
+    "emigration-basis",
+    "assistance-basis",
+    "emergency-basis",
+    "inheritance-basis",
+    "elevator-basis",
+    "flexible-basis",
+    "loan-basis",
+    "certificate-basis",
+    "retirement-eligibility",
+    "retirement-outcome",
+    "retirement-proof",
+    "retirement-interval",
+    "rent-eligibility",
+    "rent-cycle",
+    "rent-market-withdrawal-frequency",
+    "rent-public",
+    "rent-market-sources",
+    "rent-policy-transition",
+    "rent-market-conflict",
+    "rent-fixed-urban-standard",
+    "rent-fixed-urban-multi",
+    "rent-fixed-other-standard",
+    "rent-fixed-other-multi",
+    "rent-contribution",
+    "rent-actual-market",
+    "rent-special-group",
+    "rent-filing",
+    "new-items-loan-priority",
+    "purchase-eligible",
+    "repayment-eligible",
+    "purchase-local-review",
+    "repayment-local-review",
+    "housing-interval",
+    "purchase-valid-trade",
+    "purchase-second-wait",
+    "purchase-timing-review",
+    "purchase-downpayment",
+    "purchase-new",
+    "purchase-second",
+    "purchase-auction",
+    "purchase-public",
+    "purchase-resettlement",
+    "purchase-affordable",
+    "housing-balance",
+    "repayment-repeat-property",
+    "repayment-annual-start",
+    "repayment-annual-repeat",
+    "repayment-annual",
+    "repayment-event-once",
+    "repayment-event-date",
+    "repayment-early-part",
+    "repayment-contract-materials",
+    "repayment-early-materials",
+    "repayment-settlement-materials",
+    "repayment-settlement",
+    "repayment-municipal-cash",
+    "repayment-offset",
+    "repayment-agreement",
+    "housing-loan-priority",
+    "disability-eligibility",
+    "disability-outcome",
+    "disability-proof",
+    "disability-proof-current",
+    "disability-guide",
+    "disability-priority",
+    "emigration-eligibility",
+    "emigration-outcome",
+    "emigration-sealing-conflict",
+    "assistance-eligibility",
+    "inheritance-eligibility",
+    "inheritance-proof",
+    "inheritance-other",
+    "inheritance-standard",
+    "inheritance-relative",
+    "flexible-eligibility",
+    "construction-eligibility",
+    "construction-major",
+    "construction-outcome",
+    "construction-build-proof",
+    "construction-rebuild-proof",
+    "construction-major-proof",
+    "elevator-eligibility",
+    "elevator-outcome",
+    "emergency-eligibility",
+    "emergency-home",
+    "emergency-aid-eligible",
+    "emergency-other",
+    "emergency-rent",
+    "emergency-relief",
+    "emergency-overlap",
+    "emergency-verification",
+    "certificate-eligibility",
+    "certificate-self",
+    "certificate-spouse",
+    "certificate-agent",
+    "loan-basic",
+    "loan-deposit",
+    "loan-credit",
+    "loan-history",
+    "loan-term",
+    "loan-home-age",
+    "loan-updated",
+    "loan-old",
+    "loan-new",
+    "loan-resale",
+    "loan-early",
+    "other-extraction-loan-priority",
+    "emigration-passport-conflict",
+    "loan-early-active",
+    "loan-early-overdue",
+    "loan-early-payment",
+    "policy-departure-materials",
+    "policy-disability-agent",
+    "policy-emigration",
+    "policy-emigration-guide",
+    "policy-repayment-first-cap",
+    "policy-repayment-settlement",
+    "policy-repayment-settlement-guide",
+    "policy-agent-unit",
+    "policy-agent-family",
+    "policy-agent-spouse",
+    "policy-agent-other",
+    "policy-construction-grade",
+    "policy-loan-new-minimum",
+    "policy-rent-multi-calculation",
+    "policy-self-identity",
+    "policy-spouse-identity",
+    "extraction-parent-child-materials",
+    "policy-agent-identity",
+    "policy-repayment-before-offset",
+    "policy-repayment-repeat-cap",
+    "policy-repayment-repeat-proof",
+    "loan-credit-policy-arrears",
+    "loan-early-shortened-rate",
+    "loan-early-payment-order",
+    "loan-rate-reset",
+    "loan-green-home-cap",
+    "loan-graduate-cap",
+    "loan-combination",
+    "loan-mortgage-demolition-notice",
+    "loan-mortgage-demolition-compensation",
+    "repayment-first-definition",
+    "repayment-network-material-waiver",
+    "repayment-affordable-home-proof",
+    "repayment-cumulative-interest-cap",
+    "repayment-mortgage-proof",
+    "repayment-bank-card-faq",
+    "inheritance-unclaimed-balance",
+    "inheritance-death-evidence",
+    "elevator-repeat-project-proof",
+    "extraction-authority",
+    "extraction-violation-reporting",
+    "extraction-fraud-sanctions",
+    "extraction-credit-restoration",
+    "extraction-railway-scope",
+    "loan-new-home-credit-guide",
+    "loan-new-home-documents",
+    "loan-new-home-process",
+    "retirement-guide-contact",
+    "rent-private-documents",
+    "rent-private-guide-contact",
+    "loan-regulation-scope",
+    "loan-amount-assessment",
+    "loan-collateral-value",
+    "loan-repayment-income-limit",
+    "loan-employer-supplement-payment",
+    "loan-repayment-methods",
+    "loan-guarantee-options",
+    "loan-combination-collateral-priority",
+    "loan-developer-project-review",
+    "loan-application-property-stage",
+    "loan-application-review",
+    "loan-contract-and-registration",
+    "loan-fund-disbursement",
+    "loan-overdue-treatment",
+    "loan-statement-and-settlement-proof",
+    "loan-settlement-release",
+    "loan-borrower-contact-change",
+    "loan-borrower-change-conditions",
+    "loan-borrower-change-documents",
+    "loan-borrower-change-effective",
+    "loan-post-disbursement-risk",
+    "loan-record-keeping",
+    "loan-regulation-effective-date",
+    "purchase-new-home-title-deed-guide",
+    "purchase-distressed-housing-documents",
+    "construction-rebuild-documents-guide",
+    "construction-major-repair-documents-guide",
+    "repayment-existing-home-documents-guide",
+    "repayment-2024-guide-documents",
+    "repayment-guide-contact",
+    "extraction-investigation-deadline",
+    "extraction-counter-location",
+    "extraction-guide-review-deadline",
+    "extraction-approval-deadline",
+    "extraction-guide-approval-deadline",
+    "extraction-loan-priority-policy",
+    "extraction-historical-service-location",
+    "out-of-area-home-extraction-guide",
+    "joint-purchase-extraction",
+    "purchase-refusal-policy",
+    "spouse-shared-extraction",
+    "purchase-new-guide-details",
+    "purchase-resale-guide-details",
+    "purchase-public-guide-details",
+    "purchase-resettlement-guide-details",
+    "purchase-affordable-guide-details",
+    "purchase-statutory-timing-amount",
+    "extraction-channels-policy",
+    "extraction-app-channel",
+    "extraction-fund-transfer",
+    "extraction-undertaking-verification",
+    "extraction-interval-policy",
+    "extraction-eligible-events",
+    "extraction-rounded-balance-policy",
+    "extraction-identity-policy",
+    "extraction-guide-identity-policy",
+    "repayment-commercial-guide-amount",
+    "repayment-local-cash-guide",
+    "repayment-statutory-annual-deduction",
+    "loan-age-adjustment-policy",
+    "loan-second-use-children-cap",
+    "loan-guide-applicant-eligibility",
+    "loan-agent-evidence",
+    "loan-rate-notice-policy",
+    "loan-original-term-policy",
+    "rent-guide-fixed-amount",
+    "rent-public-guide-material",
+    "extraction-notice-2025",
+    "extraction-notice-2026",
+    "extraction-definitions",
+    "emigration-source-details",
+    "inheritance-guide-eligibility",
+    "repayment-out-of-area-guide",
+    "repayment-statutory-ownership-materials"
+  ],
+  "clauses": {
+    "cl-c6670bdb007475a6d72c": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第四条"
+    },
+    "cl-53295dd4f92cf7399b27": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第十七条"
+    },
+    "cl-9910f3307885ad6fe72c": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第三十条"
+    },
+    "cl-cea0bfd847262d2ed1d9": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第六条"
+    },
+    "cl-e3b4c0e44fda9f5f5146": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第五条"
+    },
+    "cl-b500abea3d086125616e": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第九条"
+    },
+    "cl-e15db15a5d5be1ebee52": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-2026-3_关于调整住房公积金使用政策的通知_2026-10-12.html",
+      "heading": "施行与衔接"
+    },
+    "cl-59e0d0e9f41153dd4c5a": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第二十一条"
+    },
+    "cl-38e634462e2dd5f24804": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第二十二条"
+    },
+    "cl-d976f6dbbb71d954d038": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "三、提取业务材料：职工提取住房公积金应满足提取条件，并按规定提供提取材料，提取材料应为原件。提取材料分为基本材料、婚姻或户籍证明材料、业务证明材料。其中，各项提"
+    },
+    "cl-53b511448dbaaa740ab5": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第三十五条"
+    },
+    "cl-a7943d454f67bcc68e9c": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第三十六条"
+    },
+    "cl-9b3a7b98971fb2a59571": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第三十七条"
+    },
+    "cl-567ebcae7be387785336": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第三十八条"
+    },
+    "cl-b7be5814618885eaeb7c": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金A"
+    },
+    "cl-01e93a52d2c7e337d3c1": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "二、办理时限：管理中心各分支机构自受理提取申请之日起3个工作日内，根据不同情形做出以下处理："
+    },
+    "cl-4a4b0f6b252ce341a97e": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第二条"
+    },
+    "cl-099b15a64650203b45fb": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第三条"
+    },
+    "cl-fa1126bbec7f50b932a9": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第三十九条"
+    },
+    "cl-95c7ada77bdb3c807f1a": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第四十条"
+    },
+    "cl-d6433f242bbfa8098656": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第四十一条"
+    },
+    "cl-c441d982eee09b3019aa": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第四十四条"
+    },
+    "cl-67badea708ba83e12467": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第三十四条"
+    },
+    "cl-ab5aecd8530f70a035d2": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第二十条"
+    },
+    "cl-40a04aa4ea86bf203df7": {
+      "source": "raw/gold_sources/公积金/GJJ-008_关于优化调整部分住房公积金使用政策的通知_2025-05-06.html",
+      "heading": "施行与衔接"
+    },
+    "cl-afcaac2f877e0690e7d7": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第四十二条"
+    },
+    "cl-79df7719f9ba17b76bf1": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-2026-3_关于调整住房公积金使用政策的通知_2026-10-12.html",
+      "heading": "一、支持提取住房公积金装修自住住房"
+    },
+    "cl-6289977df9505d52fc46": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-7540b62f8ffbc907b5d1": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第七条"
+    },
+    "cl-84bf3ec666681a6cbc5f": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第八条"
+    },
+    "cl-34f825b12da52c50898e": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第二十三条"
+    },
+    "cl-576a9b3b8134a370c771": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第十条"
+    },
+    "cl-b34a48a34080b53b0fb0": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第十一条"
+    },
+    "cl-6e73d9f258db8e1dd509": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-79c548a1b652703e6c64": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-1e3c10132cad8cfb20c1": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-ad9825e4ee5491fb4403": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-d1f45a2a7d882fc21537": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-e90aab339a5b90dca1dd": {
+      "source": "raw/gold_sources/公积金/GJJ-008_关于优化调整部分住房公积金使用政策的通知_2025-05-06.html",
+      "heading": "2．调整阶段性新房首付款提取政策购房地范围。职工申请提取住房公积金余额支付新建商品住房购房首付款的，购房地范围由长春市行政区域内（铁路电力缴存职工应在缴存地或工"
+    },
+    "cl-d79b82de0dea4eca41d2": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-3b41cf42b4d350d0b52c": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-3e531a6ad6b05a148cb9": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-3170d8cde3c58ce8d37b": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第十二条"
+    },
+    "cl-70e3e6fefe2602d9ac92": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第二十四条"
+    },
+    "cl-1a8651df8bdefe4840d4": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-6ca9c22caa699258b2b1": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-45f0a6cacfba0bb7f352": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-4ee97465664259d400a6": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第十四条"
+    },
+    "cl-54f06c282a5196f3ac62": {
+      "source": "raw/gold_sources/公积金/GJJ-008_关于优化调整部分住房公积金使用政策的通知_2025-05-06.html",
+      "heading": "3．调整无房职工租住商品房年度提取额度："
+    },
+    "cl-3c116c8134dbb3bec062": {
+      "source": "raw/gold_sources/公积金/GJJ-007_无房职工租住商品房提取住房公积金_2025-05-06.html",
+      "heading": "一、申请条件"
+    },
+    "cl-ea118cd319c75c6f6ab7": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第二十六条"
+    },
+    "cl-85b8b623f49c90b5b174": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-119705db661bdbc08e86": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-7de68d26d36d140bad5a": {
+      "source": "raw/gold_sources/公积金/GJJ-007_无房职工租住商品房提取住房公积金_2025-05-06.html",
+      "heading": "二、办理材料"
+    },
+    "cl-09f53b3e6dd3c008d410": {
+      "source": "raw/gold_sources/公积金/GJJ-007_无房职工租住商品房提取住房公积金_2025-05-06.html",
+      "heading": "三、设定依据"
+    },
+    "cl-7a632f9ea888d4597539": {
+      "source": "raw/gold_sources/公积金/GJJ-007_无房职工租住商品房提取住房公积金_2025-05-06.html",
+      "heading": "四、办理流程及办理时间、地点"
+    },
+    "cl-239937049985a04f35c4": {
+      "source": "raw/gold_sources/公积金/GJJ-007_无房职工租住商品房提取住房公积金_2025-05-06.html",
+      "heading": "五、联系电话"
+    },
+    "cl-6b312eb78537a5eb8a91": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第二十五条"
+    },
+    "cl-c4201c4a14b7b4786dd5": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-55009154231d1607465e": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第十三条"
+    },
+    "cl-f3d2a0a0d698047af4f3": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-3bc4fd455fc3a3fd40d0": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-0cfe483dfe541a4e12e7": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-539ca388b935205c6d83": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-966261346054dc7986c6": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-005_偿还商业银行个人住房贷款本息提取指南_2024-05-17.html",
+      "heading": "一、申请条件"
+    },
+    "cl-fea8de5e7a5e56a4e121": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-009_偿还商业银行住房贷款提取材料常见问题_2026-07-30.html",
+      "heading": "正文"
+    },
+    "cl-b75bbc9db0c5deebe19b": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-8094dfe5a274b4d0250b": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-aa53f20773c44f0bea5d": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-005_偿还商业银行个人住房贷款本息提取指南_2024-05-17.html",
+      "heading": "二、办理材料"
+    },
+    "cl-f9fbdd2b5a04358960d1": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-005_偿还商业银行个人住房贷款本息提取指南_2024-05-17.html",
+      "heading": "四、办理流程及办理时间、地点"
+    },
+    "cl-3772c42592c2e3047fac": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-005_偿还商业银行个人住房贷款本息提取指南_2024-05-17.html",
+      "heading": "五、联系电话"
+    },
+    "cl-d3f33aec95e9f95de48d": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第十六条"
+    },
+    "cl-797a517fb71a4aff07cd": {
+      "source": "raw/gold_sources/公积金/GJJ-006_离休退休提取住房公积金_2025-03-17.html",
+      "heading": "一、申请条件"
+    },
+    "cl-f37e88db126ce776bfe9": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第二十八条"
+    },
+    "cl-f4e2eb174af69018a662": {
+      "source": "raw/gold_sources/公积金/GJJ-006_离休退休提取住房公积金_2025-03-17.html",
+      "heading": "二、办理材料"
+    },
+    "cl-97268b414c7f17175aa2": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-06cdb20c392c5329f76d": {
+      "source": "raw/gold_sources/公积金/GJJ-006_离休退休提取住房公积金_2025-03-17.html",
+      "heading": "三、设定依据"
+    },
+    "cl-175f3047b328d2cfb7f3": {
+      "source": "raw/gold_sources/公积金/GJJ-006_离休退休提取住房公积金_2025-03-17.html",
+      "heading": "四、办理流程及办理时间、地点"
+    },
+    "cl-d47ac8cd899ae88a9d5a": {
+      "source": "raw/gold_sources/公积金/GJJ-006_离休退休提取住房公积金_2025-03-17.html",
+      "heading": "五、联系电话"
+    },
+    "cl-1bf8abba7d1cc6fd059d": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第二十九条"
+    },
+    "cl-6a8561adf73a8c6c152e": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-fc53d6327400444247b9": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第三十一条"
+    },
+    "cl-44526d940057b3b171d4": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-b6f16092198ef9ba6c13": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第十八条"
+    },
+    "cl-a443797feedd240ba840": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第三十二条"
+    },
+    "cl-a986ff8c69df592f7a35": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第十九条"
+    },
+    "cl-0e932b4ba835cddfe709": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第三十三条"
+    },
+    "cl-e4c19a573cf6daedb1ed": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-242eb45cb3b45021e052": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第十五条"
+    },
+    "cl-ad6e88d15afdf3102b58": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第二十七条"
+    },
+    "cl-27df38e736cbe7732bde": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+      "heading": "表格行"
+    },
+    "cl-84dadd3c7a4c88b565f2": {
+      "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+      "heading": "第四十三条"
+    },
+    "cl-b51b3346cf44e0e7d2b3": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第三条"
+    },
+    "cl-84a883146054b8db9dda": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第十一条"
+    },
+    "cl-c1a6e7552e35859ddfcf": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第十八条"
+    },
+    "cl-8893e17e9b0ac36cc0e2": {
+      "source": "raw/gold_sources/公积金/GJJ-002_住房公积金新建商品房个人住房贷款业务指南_2024-09-04.html",
+      "heading": "★贷款申请条件："
+    },
+    "cl-0e031c55a7031158b084": {
+      "source": "raw/gold_sources/公积金/GJJ-002_住房公积金新建商品房个人住房贷款业务指南_2024-09-04.html",
+      "heading": "★贷款额度、比例、期限及利率："
+    },
+    "cl-3bd79b54934016d9ca18": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-2026-3_关于调整住房公积金使用政策的通知_2026-10-12.html",
+      "heading": "二、延长公积金贷款最长期限"
+    },
+    "cl-8d883c3fa56127931fca": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-2026-3_关于调整住房公积金使用政策的通知_2026-10-12.html",
+      "heading": "三、调整借款人贷款年龄上限"
+    },
+    "cl-f700b085175ca98834f6": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-2026-3_关于调整住房公积金使用政策的通知_2026-10-12.html",
+      "heading": "四、加大对特定群体购房支持力度"
+    },
+    "cl-7d3998538d0162d98642": {
+      "source": "raw/gold_sources/公积金/GJJ-008_关于优化调整部分住房公积金使用政策的通知_2025-05-06.html",
+      "heading": "1．调整多子女家庭贷款政策。第二次使用住房公积金贷款且生育抚养二孩及以上的多子女家庭，单笔贷款最高额度可上浮40%。"
+    },
+    "cl-364089d83056f5cbb94b": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第四条"
+    },
+    "cl-f86d6c870c59fb56199d": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第五条"
+    },
+    "cl-f11f797c0a81f10130fd": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第六条"
+    },
+    "cl-eef1ef5982c0ce17f136": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第二十四条"
+    },
+    "cl-f22d48340a903ade050c": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第十二条"
+    },
+    "cl-d64d0d010cbba235ce8a": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第三十二条"
+    },
+    "cl-45c074aaff3ba06ba20a": {
+      "source": "raw/gold_sources/公积金/GJJ-002_住房公积金新建商品房个人住房贷款业务指南_2024-09-04.html",
+      "heading": "★借款人及配偶申请公积金贷款时有下列情形之一的，不予贷款："
+    },
+    "cl-8270a5ae44f5d60d1a40": {
+      "source": "raw/gold_sources/公积金/GJJ-002_住房公积金新建商品房个人住房贷款业务指南_2024-09-04.html",
+      "heading": "★贷款要件："
+    },
+    "cl-fcf4173c7ccac93a3e2d": {
+      "source": "raw/gold_sources/公积金/GJJ-002_住房公积金新建商品房个人住房贷款业务指南_2024-09-04.html",
+      "heading": "★贷款办理程序："
+    },
+    "cl-ed006967e08bb97f6019": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第二条"
+    },
+    "cl-2a4b19007feeb8a5cbe5": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第七条"
+    },
+    "cl-462926f4f400bf063084": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第八条"
+    },
+    "cl-ceca51abeaafc9598502": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第九条"
+    },
+    "cl-233023457c6cfd7f1a45": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第十条"
+    },
+    "cl-4355917d2dfab3be59dd": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第十三条"
+    },
+    "cl-7a351573d9d733e845bd": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第十四条"
+    },
+    "cl-3703ef4c1e5ffa3dbe56": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第十五条"
+    },
+    "cl-3c4f34631ce4194e03bf": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第十六条"
+    },
+    "cl-d7b6f87160781d830a5d": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第十七条"
+    },
+    "cl-e1e90f0f6d0f907d7a4a": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第十九条"
+    },
+    "cl-45f4ccf5ef40ce9e0d3b": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第二十条"
+    },
+    "cl-d11c238ee3e522ff4c09": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第二十一条"
+    },
+    "cl-b42b2c09542d14d99185": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第二十二条"
+    },
+    "cl-fe139b5bf7a21d4f8064": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第二十三条"
+    },
+    "cl-fb9577bfcc118c0274e3": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第二十五条"
+    },
+    "cl-2a99bbc9395116afe4b9": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第二十六条"
+    },
+    "cl-e6e13a08c21791f0a22a": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第二十七条"
+    },
+    "cl-b56451bb33e2d7f98646": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第二十八条"
+    },
+    "cl-be7e4439741d5685716e": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第二十九条"
+    },
+    "cl-7aa55238bac8a6ee3a99": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第三十条"
+    },
+    "cl-471d2f42b241e038d9da": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第三十一条"
+    },
+    "cl-4d6b9895f57fd5779454": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第三十三条"
+    },
+    "cl-0239b46504687ceff6c1": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第三十四条"
+    },
+    "cl-6aecbcc86ba5b439ba60": {
+      "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+      "heading": "第三十五条"
+    },
+    "cl-6762ffea7ca7744f8715": {
+      "source": "raw/gold_sources/公积金/GJJ-003_职工异地贷款如何开具缴存证明材料_2021-07-06.html",
+      "heading": "正文"
+    },
+    "cl-3579cf71f2b8a7953112": {
+      "source": "raw/gold_sources/公积金/GJJ-003_职工异地贷款如何开具缴存证明材料_2021-07-06.html",
+      "heading": "办理须知："
+    },
+    "cl-e9d4dca021bfd96b4ace": {
+      "source": "raw/gold_sources/公积金/GJJ-003_职工异地贷款如何开具缴存证明材料_2021-07-06.html",
+      "heading": "办理地点："
+    }
+  },
+  "rules_sha256": "34a9eec1042fa49de8d3427ea10a01736c650be02c45f25fd6881bedabafa41a"
+}

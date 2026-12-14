@@ -1,0 +1,3524 @@
+{
+  "cl-1a8651df8bdefe4840d4": {
+    "cl-1a8651df8bdefe4840d4/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "construction-basis",
+        "construction-build-proof",
+        "construction-rebuild-documents-guide",
+        "out-of-area-home-extraction-guide",
+        "policy-spouse-identity",
+        "extraction-parent-child-materials"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-0cfe483dfe541a4e12e7": {
+    "cl-0cfe483dfe541a4e12e7/3": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "repayment-event-once",
+        "repayment-event-date",
+        "repayment-municipal-cash",
+        "repayment-offset",
+        "policy-repayment-settlement",
+        "policy-repayment-settlement-guide",
+        "policy-repayment-before-offset",
+        "extraction-loan-priority-policy",
+        "repayment-2024-guide-documents",
+        "repayment-network-material-waiver",
+        "repayment-early-part",
+        "repayment-settlement-materials"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-0cfe483dfe541a4e12e7/4": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "repayment-event-once",
+        "repayment-event-date",
+        "repayment-municipal-cash",
+        "repayment-offset",
+        "policy-repayment-settlement",
+        "policy-repayment-settlement-guide",
+        "policy-repayment-before-offset",
+        "extraction-loan-priority-policy",
+        "repayment-2024-guide-documents",
+        "repayment-network-material-waiver",
+        "repayment-early-part",
+        "repayment-settlement-materials"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-119705db661bdbc08e86": {
+    "cl-119705db661bdbc08e86/1": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "rent-market-sources",
+        "rent-market-conflict",
+        "rent-fixed-other-standard",
+        "rent-fixed-urban-standard",
+        "rent-fixed-other-multi",
+        "rent-eligibility",
+        "policy-rent-multi-calculation",
+        "rent-private-documents"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-119705db661bdbc08e86/2": {
+      "scope": "complete",
+      "result": "missing",
+      "rules": [
+        "rent-market-sources",
+        "rent-market-conflict",
+        "rent-fixed-other-standard",
+        "rent-fixed-urban-standard",
+        "rent-fixed-other-multi",
+        "rent-eligibility",
+        "policy-rent-multi-calculation",
+        "rent-private-documents"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-119705db661bdbc08e86/4": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "rent-market-sources",
+        "rent-market-conflict",
+        "rent-fixed-other-standard",
+        "rent-fixed-urban-standard",
+        "rent-fixed-other-multi",
+        "rent-eligibility",
+        "policy-rent-multi-calculation",
+        "rent-private-documents"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-09f53b3e6dd3c008d410": {
+    "cl-09f53b3e6dd3c008d410/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "rent-private-guide-contact",
+        "rent-private-documents",
+        "rent-market-sources",
+        "rent-actual-market",
+        "rent-public",
+        "rent-eligibility",
+        "policy-rent-multi-calculation",
+        "rent-filing"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-09f53b3e6dd3c008d410/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "rent-private-guide-contact",
+        "rent-private-documents",
+        "rent-market-sources",
+        "rent-actual-market",
+        "rent-public",
+        "rent-eligibility",
+        "policy-rent-multi-calculation",
+        "rent-filing"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-09f53b3e6dd3c008d410/3": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "rent-private-guide-contact",
+        "rent-private-documents",
+        "rent-market-sources",
+        "rent-actual-market",
+        "rent-public",
+        "rent-eligibility",
+        "policy-rent-multi-calculation",
+        "rent-filing"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-09f53b3e6dd3c008d410/4": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-private-guide-contact",
+        "rent-private-documents",
+        "rent-market-sources",
+        "rent-actual-market",
+        "rent-public",
+        "rent-eligibility",
+        "policy-rent-multi-calculation",
+        "rent-filing"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-0e932b4ba835cddfe709": {
+    "cl-0e932b4ba835cddfe709/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "emergency-basis",
+        "emergency-overlap",
+        "emergency-verification",
+        "extraction-guide-review-deadline",
+        "extraction-guide-approval-deadline",
+        "extraction-approval-deadline",
+        "extraction-historical-service-location",
+        "extraction-investigation-deadline",
+        "extraction-materials",
+        "emergency-aid-eligible",
+        "extraction-credit-restoration",
+        "emergency-eligibility",
+        "emergency-other",
+        "emergency-rent"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-0e932b4ba835cddfe709/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "emergency-basis",
+        "emergency-overlap",
+        "emergency-verification",
+        "extraction-guide-review-deadline",
+        "extraction-guide-approval-deadline",
+        "extraction-approval-deadline",
+        "extraction-historical-service-location",
+        "extraction-investigation-deadline",
+        "extraction-materials",
+        "emergency-aid-eligible",
+        "extraction-credit-restoration",
+        "emergency-eligibility",
+        "emergency-other",
+        "emergency-rent"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-0e932b4ba835cddfe709/4": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "emergency-basis",
+        "emergency-overlap",
+        "emergency-verification",
+        "extraction-guide-review-deadline",
+        "extraction-guide-approval-deadline",
+        "extraction-approval-deadline",
+        "extraction-historical-service-location",
+        "extraction-investigation-deadline",
+        "extraction-materials",
+        "emergency-aid-eligible",
+        "extraction-credit-restoration",
+        "emergency-eligibility",
+        "emergency-other",
+        "emergency-rent"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-0e932b4ba835cddfe709/5": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "emergency-basis",
+        "emergency-overlap",
+        "emergency-verification",
+        "extraction-guide-review-deadline",
+        "extraction-guide-approval-deadline",
+        "extraction-approval-deadline",
+        "extraction-historical-service-location",
+        "extraction-investigation-deadline",
+        "extraction-materials",
+        "emergency-aid-eligible",
+        "extraction-credit-restoration",
+        "emergency-eligibility",
+        "emergency-other",
+        "emergency-rent"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-0e031c55a7031158b084": {
+    "cl-0e031c55a7031158b084/1": {
+      "scope": "complete",
+      "result": "missing",
+      "rules": [
+        "loan-basis",
+        "policy-loan-new-minimum",
+        "loan-rate-reset",
+        "loan-green-home-cap",
+        "loan-combination",
+        "loan-new-home-process",
+        "loan-new",
+        "loan-amount-assessment",
+        "loan-borrower-change-conditions",
+        "loan-graduate-cap",
+        "loan-basic",
+        "loan-history",
+        "loan-new-home-documents",
+        "loan-collateral-value",
+        "loan-regulation-effective-date",
+        "loan-deposit",
+        "loan-updated"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-0e031c55a7031158b084/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "loan-basis",
+        "policy-loan-new-minimum",
+        "loan-rate-reset",
+        "loan-green-home-cap",
+        "loan-combination",
+        "loan-new-home-process",
+        "loan-new",
+        "loan-amount-assessment",
+        "loan-borrower-change-conditions",
+        "loan-graduate-cap",
+        "loan-basic",
+        "loan-history",
+        "loan-new-home-documents",
+        "loan-collateral-value",
+        "loan-regulation-effective-date",
+        "loan-deposit",
+        "loan-updated"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-0e031c55a7031158b084/3": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "loan-basis",
+        "policy-loan-new-minimum",
+        "loan-rate-reset",
+        "loan-green-home-cap",
+        "loan-combination",
+        "loan-new-home-process",
+        "loan-new",
+        "loan-amount-assessment",
+        "loan-borrower-change-conditions",
+        "loan-graduate-cap",
+        "loan-basic",
+        "loan-history",
+        "loan-new-home-documents",
+        "loan-collateral-value",
+        "loan-regulation-effective-date",
+        "loan-deposit",
+        "loan-updated"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-0e031c55a7031158b084/5": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "loan-basis",
+        "policy-loan-new-minimum",
+        "loan-rate-reset",
+        "loan-green-home-cap",
+        "loan-combination",
+        "loan-new-home-process",
+        "loan-new",
+        "loan-amount-assessment",
+        "loan-borrower-change-conditions",
+        "loan-graduate-cap",
+        "loan-basic",
+        "loan-history",
+        "loan-new-home-documents",
+        "loan-collateral-value",
+        "loan-regulation-effective-date",
+        "loan-deposit",
+        "loan-updated"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-44526d940057b3b171d4": {
+    "cl-44526d940057b3b171d4/1": {
+      "scope": "complete",
+      "result": "missing",
+      "rules": [
+        "emigration-basis",
+        "emigration-sealing-conflict",
+        "emigration-passport-conflict",
+        "policy-emigration-guide",
+        "emigration-outcome",
+        "emigration-eligibility",
+        "policy-emigration",
+        "extraction-credit-restoration",
+        "extraction-loan-priority-policy",
+        "extraction-guide-review-deadline"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-44526d940057b3b171d4/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "emigration-basis",
+        "emigration-sealing-conflict",
+        "emigration-passport-conflict",
+        "policy-emigration-guide",
+        "emigration-outcome",
+        "emigration-eligibility",
+        "policy-emigration",
+        "extraction-credit-restoration",
+        "extraction-loan-priority-policy",
+        "extraction-guide-review-deadline"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-44526d940057b3b171d4/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "emigration-basis",
+        "emigration-sealing-conflict",
+        "emigration-passport-conflict",
+        "policy-emigration-guide",
+        "emigration-outcome",
+        "emigration-eligibility",
+        "policy-emigration",
+        "extraction-credit-restoration",
+        "extraction-loan-priority-policy",
+        "extraction-guide-review-deadline"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-1e3c10132cad8cfb20c1": {
+    "cl-1e3c10132cad8cfb20c1/1": {
+      "scope": "partial",
+      "result": "missing",
+      "rules": [
+        "purchase-timing-review",
+        "purchase-public",
+        "purchase-new",
+        "out-of-area-home-extraction-guide",
+        "purchase-second-wait",
+        "purchase-second",
+        "extraction-handling",
+        "purchase-eligible",
+        "purchase-valid-trade",
+        "purchase-downpayment",
+        "purchase-distressed-housing-documents",
+        "purchase-resettlement"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-1e3c10132cad8cfb20c1/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-timing-review",
+        "purchase-public",
+        "purchase-new",
+        "out-of-area-home-extraction-guide",
+        "purchase-second-wait",
+        "purchase-second",
+        "extraction-handling",
+        "purchase-eligible",
+        "purchase-valid-trade",
+        "purchase-downpayment",
+        "purchase-distressed-housing-documents",
+        "purchase-resettlement"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-1e3c10132cad8cfb20c1/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "purchase-timing-review",
+        "purchase-public",
+        "purchase-new",
+        "out-of-area-home-extraction-guide",
+        "purchase-second-wait",
+        "purchase-second",
+        "extraction-handling",
+        "purchase-eligible",
+        "purchase-valid-trade",
+        "purchase-downpayment",
+        "purchase-distressed-housing-documents",
+        "purchase-resettlement"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-34f825b12da52c50898e": {
+    "cl-34f825b12da52c50898e/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "purchase-local-review",
+        "purchase-new",
+        "purchase-second",
+        "purchase-auction",
+        "purchase-public",
+        "purchase-resettlement",
+        "purchase-affordable",
+        "purchase-new-home-title-deed-guide",
+        "purchase-distressed-housing-documents",
+        "out-of-area-home-extraction-guide",
+        "purchase-second-wait",
+        "extraction-guide-approval-deadline",
+        "extraction-materials",
+        "policy-agent-identity"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-34f825b12da52c50898e/5": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "purchase-local-review",
+        "purchase-new",
+        "purchase-second",
+        "purchase-auction",
+        "purchase-public",
+        "purchase-resettlement",
+        "purchase-affordable",
+        "purchase-new-home-title-deed-guide",
+        "purchase-distressed-housing-documents",
+        "out-of-area-home-extraction-guide",
+        "purchase-second-wait",
+        "extraction-guide-approval-deadline",
+        "extraction-materials",
+        "policy-agent-identity"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-3bc4fd455fc3a3fd40d0": {
+    "cl-3bc4fd455fc3a3fd40d0/3": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "repayment-event-once",
+        "repayment-settlement-materials",
+        "repayment-settlement",
+        "policy-repayment-settlement",
+        "repayment-early-part",
+        "repayment-municipal-cash",
+        "repayment-network-material-waiver",
+        "repayment-2024-guide-documents",
+        "policy-repayment-repeat-cap",
+        "repayment-annual"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-3bc4fd455fc3a3fd40d0/4": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "repayment-event-once",
+        "repayment-settlement-materials",
+        "repayment-settlement",
+        "policy-repayment-settlement",
+        "repayment-early-part",
+        "repayment-municipal-cash",
+        "repayment-network-material-waiver",
+        "repayment-2024-guide-documents",
+        "policy-repayment-repeat-cap",
+        "repayment-annual"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-3c116c8134dbb3bec062": {
+    "cl-3c116c8134dbb3bec062/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-market-withdrawal-frequency",
+        "rent-market-conflict",
+        "rent-fixed-urban-standard",
+        "rent-fixed-urban-multi",
+        "rent-fixed-other-standard",
+        "rent-fixed-other-multi",
+        "rent-contribution",
+        "rent-actual-market",
+        "rent-special-group",
+        "rent-filing",
+        "policy-rent-multi-calculation",
+        "rent-eligibility",
+        "rent-private-documents",
+        "rent-market-sources",
+        "rent-policy-transition",
+        "extraction-railway-scope",
+        "extraction-counter-location",
+        "extraction-historical-service-location"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-3c116c8134dbb3bec062/2": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "rent-market-withdrawal-frequency",
+        "rent-market-conflict",
+        "rent-fixed-urban-standard",
+        "rent-fixed-urban-multi",
+        "rent-fixed-other-standard",
+        "rent-fixed-other-multi",
+        "rent-contribution",
+        "rent-actual-market",
+        "rent-special-group",
+        "rent-filing",
+        "policy-rent-multi-calculation",
+        "rent-eligibility",
+        "rent-private-documents",
+        "rent-market-sources",
+        "rent-policy-transition",
+        "extraction-railway-scope",
+        "extraction-counter-location",
+        "extraction-historical-service-location"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-40a04aa4ea86bf203df7": {
+    "cl-40a04aa4ea86bf203df7/1": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "rent-policy-transition",
+        "rent-market-conflict",
+        "rent-fixed-urban-standard",
+        "rent-fixed-urban-multi",
+        "rent-fixed-other-standard",
+        "rent-fixed-other-multi",
+        "rent-actual-market",
+        "purchase-downpayment",
+        "rent-private-guide-contact",
+        "purchase-eligible",
+        "extraction-guide-review-deadline",
+        "extraction-approval-deadline",
+        "extraction-violation-reporting",
+        "extraction-handling",
+        "purchase-timing-review",
+        "extraction-historical-service-location",
+        "extraction-authority",
+        "rent-private-documents"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-40a04aa4ea86bf203df7/3": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "rent-policy-transition",
+        "rent-market-conflict",
+        "rent-fixed-urban-standard",
+        "rent-fixed-urban-multi",
+        "rent-fixed-other-standard",
+        "rent-fixed-other-multi",
+        "rent-actual-market",
+        "purchase-downpayment",
+        "rent-private-guide-contact",
+        "purchase-eligible",
+        "extraction-guide-review-deadline",
+        "extraction-approval-deadline",
+        "extraction-violation-reporting",
+        "extraction-handling",
+        "purchase-timing-review",
+        "extraction-historical-service-location",
+        "extraction-authority",
+        "rent-private-documents"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-40a04aa4ea86bf203df7/4": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "rent-policy-transition",
+        "rent-market-conflict",
+        "rent-fixed-urban-standard",
+        "rent-fixed-urban-multi",
+        "rent-fixed-other-standard",
+        "rent-fixed-other-multi",
+        "rent-actual-market",
+        "purchase-downpayment",
+        "rent-private-guide-contact",
+        "purchase-eligible",
+        "extraction-guide-review-deadline",
+        "extraction-approval-deadline",
+        "extraction-violation-reporting",
+        "extraction-handling",
+        "purchase-timing-review",
+        "extraction-historical-service-location",
+        "extraction-authority",
+        "rent-private-documents"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-53295dd4f92cf7399b27": {
+    "cl-53295dd4f92cf7399b27/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "departure-eligibility",
+        "departure-outcome",
+        "departure-priority",
+        "disability-outcome",
+        "disability-eligibility",
+        "disability-proof",
+        "disability-proof-current",
+        "departure-proof",
+        "extraction-authority",
+        "extraction-approval-deadline",
+        "extraction-historical-service-location",
+        "extraction-handling"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-53295dd4f92cf7399b27/4": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "departure-eligibility",
+        "departure-outcome",
+        "departure-priority",
+        "disability-outcome",
+        "disability-eligibility",
+        "disability-proof",
+        "disability-proof-current",
+        "departure-proof",
+        "extraction-authority",
+        "extraction-approval-deadline",
+        "extraction-historical-service-location",
+        "extraction-handling"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-53b511448dbaaa740ab5": {
+    "cl-53b511448dbaaa740ab5/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "extraction-handling",
+        "extraction-historical-service-location",
+        "rent-private-documents",
+        "repayment-2024-guide-documents",
+        "policy-repayment-before-offset",
+        "extraction-authority"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-539ca388b935205c6d83": {
+    "cl-539ca388b935205c6d83/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "repayment-early-part",
+        "repayment-early-materials",
+        "policy-repayment-first-cap",
+        "repayment-2024-guide-documents",
+        "repayment-annual",
+        "repayment-settlement"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-55009154231d1607465e": {
+    "cl-55009154231d1607465e/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "repayment-annual-start",
+        "repayment-annual-repeat",
+        "repayment-annual",
+        "repayment-event-once",
+        "repayment-early-part",
+        "repayment-settlement",
+        "repayment-municipal-cash",
+        "repayment-offset",
+        "repayment-agreement",
+        "policy-repayment-first-cap",
+        "policy-repayment-settlement",
+        "policy-repayment-before-offset",
+        "policy-repayment-repeat-cap",
+        "repayment-affordable-home-proof",
+        "repayment-existing-home-documents-guide",
+        "repayment-network-material-waiver",
+        "repayment-2024-guide-documents",
+        "repayment-early-materials",
+        "repayment-settlement-materials",
+        "policy-repayment-settlement-guide",
+        "extraction-loan-priority-policy",
+        "extraction-restriction",
+        "housing-balance",
+        "repayment-bank-card-faq",
+        "extraction-approval-deadline",
+        "extraction-guide-approval-deadline"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-55009154231d1607465e/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "repayment-annual-start",
+        "repayment-annual-repeat",
+        "repayment-annual",
+        "repayment-event-once",
+        "repayment-early-part",
+        "repayment-settlement",
+        "repayment-municipal-cash",
+        "repayment-offset",
+        "repayment-agreement",
+        "policy-repayment-first-cap",
+        "policy-repayment-settlement",
+        "policy-repayment-before-offset",
+        "policy-repayment-repeat-cap",
+        "repayment-affordable-home-proof",
+        "repayment-existing-home-documents-guide",
+        "repayment-network-material-waiver",
+        "repayment-2024-guide-documents",
+        "repayment-early-materials",
+        "repayment-settlement-materials",
+        "policy-repayment-settlement-guide",
+        "extraction-loan-priority-policy",
+        "extraction-restriction",
+        "housing-balance",
+        "repayment-bank-card-faq",
+        "extraction-approval-deadline",
+        "extraction-guide-approval-deadline"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-55009154231d1607465e/4": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "repayment-annual-start",
+        "repayment-annual-repeat",
+        "repayment-annual",
+        "repayment-event-once",
+        "repayment-early-part",
+        "repayment-settlement",
+        "repayment-municipal-cash",
+        "repayment-offset",
+        "repayment-agreement",
+        "policy-repayment-first-cap",
+        "policy-repayment-settlement",
+        "policy-repayment-before-offset",
+        "policy-repayment-repeat-cap",
+        "repayment-affordable-home-proof",
+        "repayment-existing-home-documents-guide",
+        "repayment-network-material-waiver",
+        "repayment-2024-guide-documents",
+        "repayment-early-materials",
+        "repayment-settlement-materials",
+        "policy-repayment-settlement-guide",
+        "extraction-loan-priority-policy",
+        "extraction-restriction",
+        "housing-balance",
+        "repayment-bank-card-faq",
+        "extraction-approval-deadline",
+        "extraction-guide-approval-deadline"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-55009154231d1607465e/5": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "repayment-annual-start",
+        "repayment-annual-repeat",
+        "repayment-annual",
+        "repayment-event-once",
+        "repayment-early-part",
+        "repayment-settlement",
+        "repayment-municipal-cash",
+        "repayment-offset",
+        "repayment-agreement",
+        "policy-repayment-first-cap",
+        "policy-repayment-settlement",
+        "policy-repayment-before-offset",
+        "policy-repayment-repeat-cap",
+        "repayment-affordable-home-proof",
+        "repayment-existing-home-documents-guide",
+        "repayment-network-material-waiver",
+        "repayment-2024-guide-documents",
+        "repayment-early-materials",
+        "repayment-settlement-materials",
+        "policy-repayment-settlement-guide",
+        "extraction-loan-priority-policy",
+        "extraction-restriction",
+        "housing-balance",
+        "repayment-bank-card-faq",
+        "extraction-approval-deadline",
+        "extraction-guide-approval-deadline"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-567ebcae7be387785336": {
+    "cl-567ebcae7be387785336/1": {
+      "scope": "complete",
+      "result": "missing",
+      "rules": [
+        "extraction-handling",
+        "rent-private-documents",
+        "repayment-2024-guide-documents",
+        "retirement-proof",
+        "inheritance-proof",
+        "inheritance-relative",
+        "extraction-credit-restoration",
+        "inheritance-basis",
+        "new-items-loan-priority",
+        "extraction-fraud-sanctions",
+        "extraction-restriction",
+        "rent-private-guide-contact"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-567ebcae7be387785336/2": {
+      "scope": "complete",
+      "result": "missing",
+      "rules": [
+        "extraction-handling",
+        "rent-private-documents",
+        "repayment-2024-guide-documents",
+        "retirement-proof",
+        "inheritance-proof",
+        "inheritance-relative",
+        "extraction-credit-restoration",
+        "inheritance-basis",
+        "new-items-loan-priority",
+        "extraction-fraud-sanctions",
+        "extraction-restriction",
+        "rent-private-guide-contact"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-567ebcae7be387785336/3": {
+      "scope": "partial",
+      "result": "missing",
+      "rules": [
+        "extraction-handling",
+        "rent-private-documents",
+        "repayment-2024-guide-documents",
+        "retirement-proof",
+        "inheritance-proof",
+        "inheritance-relative",
+        "extraction-credit-restoration",
+        "inheritance-basis",
+        "new-items-loan-priority",
+        "extraction-fraud-sanctions",
+        "extraction-restriction",
+        "rent-private-guide-contact"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-567ebcae7be387785336/4": {
+      "scope": "complete",
+      "result": "missing",
+      "rules": [
+        "extraction-handling",
+        "rent-private-documents",
+        "repayment-2024-guide-documents",
+        "retirement-proof",
+        "inheritance-proof",
+        "inheritance-relative",
+        "extraction-credit-restoration",
+        "inheritance-basis",
+        "new-items-loan-priority",
+        "extraction-fraud-sanctions",
+        "extraction-restriction",
+        "rent-private-guide-contact"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-567ebcae7be387785336/5": {
+      "scope": "complete",
+      "result": "missing",
+      "rules": [
+        "extraction-handling",
+        "rent-private-documents",
+        "repayment-2024-guide-documents",
+        "retirement-proof",
+        "inheritance-proof",
+        "inheritance-relative",
+        "extraction-credit-restoration",
+        "inheritance-basis",
+        "new-items-loan-priority",
+        "extraction-fraud-sanctions",
+        "extraction-restriction",
+        "rent-private-guide-contact"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-576a9b3b8134a370c771": {
+    "cl-576a9b3b8134a370c771/1": {
+      "scope": "partial",
+      "result": "missing",
+      "rules": [
+        "purchase-valid-trade",
+        "repayment-repeat-property",
+        "extraction-approval-deadline",
+        "extraction-guide-approval-deadline",
+        "extraction-historical-service-location",
+        "purchase-auction",
+        "repayment-2024-guide-documents",
+        "repayment-contract-materials",
+        "repayment-offset",
+        "repayment-early-part",
+        "policy-repayment-settlement",
+        "policy-repayment-before-offset"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-576a9b3b8134a370c771/2": {
+      "scope": "partial",
+      "result": "partial",
+      "rules": [
+        "purchase-valid-trade",
+        "repayment-repeat-property",
+        "extraction-approval-deadline",
+        "extraction-guide-approval-deadline",
+        "extraction-historical-service-location",
+        "purchase-auction",
+        "repayment-2024-guide-documents",
+        "repayment-contract-materials",
+        "repayment-offset",
+        "repayment-early-part",
+        "policy-repayment-settlement",
+        "policy-repayment-before-offset"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-576a9b3b8134a370c771/3": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "purchase-valid-trade",
+        "repayment-repeat-property",
+        "extraction-approval-deadline",
+        "extraction-guide-approval-deadline",
+        "extraction-historical-service-location",
+        "purchase-auction",
+        "repayment-2024-guide-documents",
+        "repayment-contract-materials",
+        "repayment-offset",
+        "repayment-early-part",
+        "policy-repayment-settlement",
+        "policy-repayment-before-offset"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-576a9b3b8134a370c771/4": {
+      "scope": "partial",
+      "result": "partial",
+      "rules": [
+        "purchase-valid-trade",
+        "repayment-repeat-property",
+        "extraction-approval-deadline",
+        "extraction-guide-approval-deadline",
+        "extraction-historical-service-location",
+        "purchase-auction",
+        "repayment-2024-guide-documents",
+        "repayment-contract-materials",
+        "repayment-offset",
+        "repayment-early-part",
+        "policy-repayment-settlement",
+        "policy-repayment-before-offset"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-576a9b3b8134a370c771/5": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "purchase-valid-trade",
+        "repayment-repeat-property",
+        "extraction-approval-deadline",
+        "extraction-guide-approval-deadline",
+        "extraction-historical-service-location",
+        "purchase-auction",
+        "repayment-2024-guide-documents",
+        "repayment-contract-materials",
+        "repayment-offset",
+        "repayment-early-part",
+        "policy-repayment-settlement",
+        "policy-repayment-before-offset"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-6289977df9505d52fc46": {
+    "cl-6289977df9505d52fc46/1": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "renovation-material-gap",
+        "extraction-guide-review-deadline",
+        "renovation-frequency",
+        "renovation-interval-review",
+        "extraction-materials",
+        "extraction-handling",
+        "extraction-violation-reporting",
+        "extraction-approval-deadline",
+        "renovation-cap",
+        "renovation-eligibility",
+        "extraction-guide-approval-deadline"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-6289977df9505d52fc46/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "renovation-material-gap",
+        "extraction-guide-review-deadline",
+        "renovation-frequency",
+        "renovation-interval-review",
+        "extraction-materials",
+        "extraction-handling",
+        "extraction-violation-reporting",
+        "extraction-approval-deadline",
+        "renovation-cap",
+        "renovation-eligibility",
+        "extraction-guide-approval-deadline"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-6289977df9505d52fc46/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "renovation-material-gap",
+        "extraction-guide-review-deadline",
+        "renovation-frequency",
+        "renovation-interval-review",
+        "extraction-materials",
+        "extraction-handling",
+        "extraction-violation-reporting",
+        "extraction-approval-deadline",
+        "renovation-cap",
+        "renovation-eligibility",
+        "extraction-guide-approval-deadline"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-6289977df9505d52fc46/4": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "renovation-material-gap",
+        "extraction-guide-review-deadline",
+        "renovation-frequency",
+        "renovation-interval-review",
+        "extraction-materials",
+        "extraction-handling",
+        "extraction-violation-reporting",
+        "extraction-approval-deadline",
+        "renovation-cap",
+        "renovation-eligibility",
+        "extraction-guide-approval-deadline"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-6b312eb78537a5eb8a91": {
+    "cl-6b312eb78537a5eb8a91/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "repayment-local-review",
+        "repayment-contract-materials",
+        "repayment-early-materials",
+        "repayment-settlement",
+        "policy-repayment-repeat-proof",
+        "repayment-2024-guide-documents",
+        "repayment-affordable-home-proof",
+        "repayment-existing-home-documents-guide",
+        "repayment-network-material-waiver"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-6aecbcc86ba5b439ba60": {
+    "cl-6aecbcc86ba5b439ba60/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "loan-regulation-effective-date",
+        "loan-new-home-process",
+        "loan-amount-assessment",
+        "loan-regulation-scope",
+        "loan-developer-project-review",
+        "loan-repayment-income-limit",
+        "loan-basis",
+        "loan-green-home-cap"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-6aecbcc86ba5b439ba60/4": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "loan-regulation-effective-date",
+        "loan-new-home-process",
+        "loan-amount-assessment",
+        "loan-regulation-scope",
+        "loan-developer-project-review",
+        "loan-repayment-income-limit",
+        "loan-basis",
+        "loan-green-home-cap"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-6aecbcc86ba5b439ba60/5": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "loan-regulation-effective-date",
+        "loan-new-home-process",
+        "loan-amount-assessment",
+        "loan-regulation-scope",
+        "loan-developer-project-review",
+        "loan-repayment-income-limit",
+        "loan-basis",
+        "loan-green-home-cap"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-59e0d0e9f41153dd4c5a": {
+    "cl-59e0d0e9f41153dd4c5a/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "extraction-materials",
+        "retirement-proof",
+        "repayment-contract-materials",
+        "disability-proof",
+        "disability-proof-current",
+        "policy-departure-materials",
+        "policy-disability-agent",
+        "policy-agent-unit",
+        "policy-agent-family",
+        "policy-agent-spouse",
+        "policy-agent-other",
+        "policy-self-identity",
+        "policy-spouse-identity",
+        "extraction-parent-child-materials",
+        "policy-agent-identity",
+        "policy-repayment-repeat-proof",
+        "rent-private-documents",
+        "repayment-2024-guide-documents",
+        "rent-market-sources",
+        "assistance-basis",
+        "repayment-mortgage-proof"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-59e0d0e9f41153dd4c5a/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "extraction-materials",
+        "retirement-proof",
+        "repayment-contract-materials",
+        "disability-proof",
+        "disability-proof-current",
+        "policy-departure-materials",
+        "policy-disability-agent",
+        "policy-agent-unit",
+        "policy-agent-family",
+        "policy-agent-spouse",
+        "policy-agent-other",
+        "policy-self-identity",
+        "policy-spouse-identity",
+        "extraction-parent-child-materials",
+        "policy-agent-identity",
+        "policy-repayment-repeat-proof",
+        "rent-private-documents",
+        "repayment-2024-guide-documents",
+        "rent-market-sources",
+        "assistance-basis",
+        "repayment-mortgage-proof"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-6e73d9f258db8e1dd509": {
+    "cl-6e73d9f258db8e1dd509/1": {
+      "scope": "partial",
+      "result": "partial",
+      "rules": [
+        "purchase-timing-review",
+        "purchase-new",
+        "purchase-second-wait",
+        "out-of-area-home-extraction-guide",
+        "purchase-second",
+        "purchase-public",
+        "purchase-valid-trade",
+        "purchase-downpayment",
+        "purchase-eligible",
+        "purchase-local-review"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-6e73d9f258db8e1dd509/2": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "purchase-timing-review",
+        "purchase-new",
+        "purchase-second-wait",
+        "out-of-area-home-extraction-guide",
+        "purchase-second",
+        "purchase-public",
+        "purchase-valid-trade",
+        "purchase-downpayment",
+        "purchase-eligible",
+        "purchase-local-review"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-7540b62f8ffbc907b5d1": {
+    "cl-7540b62f8ffbc907b5d1/1": {
+      "scope": "partial",
+      "result": "missing",
+      "rules": [
+        "purchase-eligible",
+        "repayment-eligible",
+        "housing-balance",
+        "repayment-2024-guide-documents",
+        "repayment-early-part",
+        "extraction-loan-priority-policy",
+        "repayment-settlement-materials",
+        "repayment-repeat-property",
+        "extraction-approval-deadline",
+        "extraction-guide-approval-deadline",
+        "repayment-first-definition",
+        "extraction-handling",
+        "purchase-timing-review",
+        "repayment-offset"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-7540b62f8ffbc907b5d1/2": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "purchase-eligible",
+        "repayment-eligible",
+        "housing-balance",
+        "repayment-2024-guide-documents",
+        "repayment-early-part",
+        "extraction-loan-priority-policy",
+        "repayment-settlement-materials",
+        "repayment-repeat-property",
+        "extraction-approval-deadline",
+        "extraction-guide-approval-deadline",
+        "repayment-first-definition",
+        "extraction-handling",
+        "purchase-timing-review",
+        "repayment-offset"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-7540b62f8ffbc907b5d1/3": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "purchase-eligible",
+        "repayment-eligible",
+        "housing-balance",
+        "repayment-2024-guide-documents",
+        "repayment-early-part",
+        "extraction-loan-priority-policy",
+        "repayment-settlement-materials",
+        "repayment-repeat-property",
+        "extraction-approval-deadline",
+        "extraction-guide-approval-deadline",
+        "repayment-first-definition",
+        "extraction-handling",
+        "purchase-timing-review",
+        "repayment-offset"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-7540b62f8ffbc907b5d1/4": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "purchase-eligible",
+        "repayment-eligible",
+        "housing-balance",
+        "repayment-2024-guide-documents",
+        "repayment-early-part",
+        "extraction-loan-priority-policy",
+        "repayment-settlement-materials",
+        "repayment-repeat-property",
+        "extraction-approval-deadline",
+        "extraction-guide-approval-deadline",
+        "repayment-first-definition",
+        "extraction-handling",
+        "purchase-timing-review",
+        "repayment-offset"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-7540b62f8ffbc907b5d1/5": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "purchase-eligible",
+        "repayment-eligible",
+        "housing-balance",
+        "repayment-2024-guide-documents",
+        "repayment-early-part",
+        "extraction-loan-priority-policy",
+        "repayment-settlement-materials",
+        "repayment-repeat-property",
+        "extraction-approval-deadline",
+        "extraction-guide-approval-deadline",
+        "repayment-first-definition",
+        "extraction-handling",
+        "purchase-timing-review",
+        "repayment-offset"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-797a517fb71a4aff07cd": {
+    "cl-797a517fb71a4aff07cd/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "retirement-eligibility",
+        "retirement-proof",
+        "extraction-guide-review-deadline",
+        "extraction-credit-restoration",
+        "extraction-historical-service-location",
+        "retirement-outcome",
+        "extraction-loan-priority-policy",
+        "extraction-fraud-sanctions"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-797a517fb71a4aff07cd/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "retirement-eligibility",
+        "retirement-proof",
+        "extraction-guide-review-deadline",
+        "extraction-credit-restoration",
+        "extraction-historical-service-location",
+        "retirement-outcome",
+        "extraction-loan-priority-policy",
+        "extraction-fraud-sanctions"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-79df7719f9ba17b76bf1": {
+    "cl-79df7719f9ba17b76bf1/2": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "renovation-eligibility",
+        "renovation-cap",
+        "renovation-frequency",
+        "renovation-material-gap",
+        "extraction-credit-restoration",
+        "extraction-loan-priority-policy",
+        "extraction-restriction",
+        "renovation-interval-review"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-79c548a1b652703e6c64": {
+    "cl-79c548a1b652703e6c64/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-timing-review",
+        "purchase-second",
+        "purchase-second-wait",
+        "purchase-new",
+        "out-of-area-home-extraction-guide",
+        "purchase-auction",
+        "purchase-valid-trade",
+        "extraction-historical-service-location",
+        "purchase-new-home-title-deed-guide",
+        "purchase-distressed-housing-documents"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-79c548a1b652703e6c64/2": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "purchase-timing-review",
+        "purchase-second",
+        "purchase-second-wait",
+        "purchase-new",
+        "out-of-area-home-extraction-guide",
+        "purchase-auction",
+        "purchase-valid-trade",
+        "extraction-historical-service-location",
+        "purchase-new-home-title-deed-guide",
+        "purchase-distressed-housing-documents"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-79c548a1b652703e6c64/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "purchase-timing-review",
+        "purchase-second",
+        "purchase-second-wait",
+        "purchase-new",
+        "out-of-area-home-extraction-guide",
+        "purchase-auction",
+        "purchase-valid-trade",
+        "extraction-historical-service-location",
+        "purchase-new-home-title-deed-guide",
+        "purchase-distressed-housing-documents"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-79c548a1b652703e6c64/4": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "purchase-timing-review",
+        "purchase-second",
+        "purchase-second-wait",
+        "purchase-new",
+        "out-of-area-home-extraction-guide",
+        "purchase-auction",
+        "purchase-valid-trade",
+        "extraction-historical-service-location",
+        "purchase-new-home-title-deed-guide",
+        "purchase-distressed-housing-documents"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-7d3998538d0162d98642": {
+    "cl-7d3998538d0162d98642/1": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "loan-basis",
+        "loan-green-home-cap",
+        "loan-graduate-cap",
+        "loan-amount-assessment",
+        "loan-history",
+        "loan-new",
+        "loan-resale",
+        "loan-new-home-process"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-7d3998538d0162d98642/2": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "loan-basis",
+        "loan-green-home-cap",
+        "loan-graduate-cap",
+        "loan-amount-assessment",
+        "loan-history",
+        "loan-new",
+        "loan-resale",
+        "loan-new-home-process"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-7d3998538d0162d98642/3": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "loan-basis",
+        "loan-green-home-cap",
+        "loan-graduate-cap",
+        "loan-amount-assessment",
+        "loan-history",
+        "loan-new",
+        "loan-resale",
+        "loan-new-home-process"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-84a883146054b8db9dda": {
+    "cl-84a883146054b8db9dda/1": {
+      "scope": "complete",
+      "result": "missing",
+      "rules": [
+        "loan-basis",
+        "loan-term",
+        "loan-home-age",
+        "loan-old",
+        "loan-new-home-process",
+        "loan-regulation-effective-date",
+        "loan-updated",
+        "loan-green-home-cap",
+        "loan-amount-assessment",
+        "loan-deposit",
+        "loan-credit",
+        "loan-application-property-stage",
+        "loan-early",
+        "loan-new-home-documents",
+        "loan-contract-and-registration",
+        "loan-borrower-change-documents",
+        "loan-repayment-income-limit",
+        "loan-regulation-scope"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-84a883146054b8db9dda/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "loan-basis",
+        "loan-term",
+        "loan-home-age",
+        "loan-old",
+        "loan-new-home-process",
+        "loan-regulation-effective-date",
+        "loan-updated",
+        "loan-green-home-cap",
+        "loan-amount-assessment",
+        "loan-deposit",
+        "loan-credit",
+        "loan-application-property-stage",
+        "loan-early",
+        "loan-new-home-documents",
+        "loan-contract-and-registration",
+        "loan-borrower-change-documents",
+        "loan-repayment-income-limit",
+        "loan-regulation-scope"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-84a883146054b8db9dda/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "loan-basis",
+        "loan-term",
+        "loan-home-age",
+        "loan-old",
+        "loan-new-home-process",
+        "loan-regulation-effective-date",
+        "loan-updated",
+        "loan-green-home-cap",
+        "loan-amount-assessment",
+        "loan-deposit",
+        "loan-credit",
+        "loan-application-property-stage",
+        "loan-early",
+        "loan-new-home-documents",
+        "loan-contract-and-registration",
+        "loan-borrower-change-documents",
+        "loan-repayment-income-limit",
+        "loan-regulation-scope"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-84a883146054b8db9dda/4": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "loan-basis",
+        "loan-term",
+        "loan-home-age",
+        "loan-old",
+        "loan-new-home-process",
+        "loan-regulation-effective-date",
+        "loan-updated",
+        "loan-green-home-cap",
+        "loan-amount-assessment",
+        "loan-deposit",
+        "loan-credit",
+        "loan-application-property-stage",
+        "loan-early",
+        "loan-new-home-documents",
+        "loan-contract-and-registration",
+        "loan-borrower-change-documents",
+        "loan-repayment-income-limit",
+        "loan-regulation-scope"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-84a883146054b8db9dda/5": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "loan-basis",
+        "loan-term",
+        "loan-home-age",
+        "loan-old",
+        "loan-new-home-process",
+        "loan-regulation-effective-date",
+        "loan-updated",
+        "loan-green-home-cap",
+        "loan-amount-assessment",
+        "loan-deposit",
+        "loan-credit",
+        "loan-application-property-stage",
+        "loan-early",
+        "loan-new-home-documents",
+        "loan-contract-and-registration",
+        "loan-borrower-change-documents",
+        "loan-repayment-income-limit",
+        "loan-regulation-scope"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-84bf3ec666681a6cbc5f": {
+    "cl-84bf3ec666681a6cbc5f/1": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "purchase-eligible",
+        "repayment-eligible",
+        "repayment-repeat-property",
+        "extraction-parent-child-materials",
+        "policy-repayment-repeat-proof",
+        "repayment-2024-guide-documents",
+        "extraction-historical-service-location",
+        "purchase-local-review",
+        "housing-interval",
+        "purchase-valid-trade",
+        "repayment-early-part",
+        "repayment-affordable-home-proof",
+        "repayment-existing-home-documents-guide",
+        "extraction-handling"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-84bf3ec666681a6cbc5f/2": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "purchase-eligible",
+        "repayment-eligible",
+        "repayment-repeat-property",
+        "extraction-parent-child-materials",
+        "policy-repayment-repeat-proof",
+        "repayment-2024-guide-documents",
+        "extraction-historical-service-location",
+        "purchase-local-review",
+        "housing-interval",
+        "purchase-valid-trade",
+        "repayment-early-part",
+        "repayment-affordable-home-proof",
+        "repayment-existing-home-documents-guide",
+        "extraction-handling"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-84bf3ec666681a6cbc5f/3": {
+      "scope": "partial",
+      "result": "missing",
+      "rules": [
+        "purchase-eligible",
+        "repayment-eligible",
+        "repayment-repeat-property",
+        "extraction-parent-child-materials",
+        "policy-repayment-repeat-proof",
+        "repayment-2024-guide-documents",
+        "extraction-historical-service-location",
+        "purchase-local-review",
+        "housing-interval",
+        "purchase-valid-trade",
+        "repayment-early-part",
+        "repayment-affordable-home-proof",
+        "repayment-existing-home-documents-guide",
+        "extraction-handling"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-84bf3ec666681a6cbc5f/4": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "purchase-eligible",
+        "repayment-eligible",
+        "repayment-repeat-property",
+        "extraction-parent-child-materials",
+        "policy-repayment-repeat-proof",
+        "repayment-2024-guide-documents",
+        "extraction-historical-service-location",
+        "purchase-local-review",
+        "housing-interval",
+        "purchase-valid-trade",
+        "repayment-early-part",
+        "repayment-affordable-home-proof",
+        "repayment-existing-home-documents-guide",
+        "extraction-handling"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-84bf3ec666681a6cbc5f/5": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "purchase-eligible",
+        "repayment-eligible",
+        "repayment-repeat-property",
+        "extraction-parent-child-materials",
+        "policy-repayment-repeat-proof",
+        "repayment-2024-guide-documents",
+        "extraction-historical-service-location",
+        "purchase-local-review",
+        "housing-interval",
+        "purchase-valid-trade",
+        "repayment-early-part",
+        "repayment-affordable-home-proof",
+        "repayment-existing-home-documents-guide",
+        "extraction-handling"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-85b8b623f49c90b5b174": {
+    "cl-85b8b623f49c90b5b174/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-public",
+        "rent-eligibility",
+        "rent-private-documents",
+        "rent-market-sources",
+        "rent-fixed-urban-standard",
+        "rent-private-guide-contact",
+        "rent-cycle",
+        "rent-actual-market",
+        "rent-policy-transition",
+        "extraction-guide-review-deadline"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-85b8b623f49c90b5b174/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-public",
+        "rent-eligibility",
+        "rent-private-documents",
+        "rent-market-sources",
+        "rent-fixed-urban-standard",
+        "rent-private-guide-contact",
+        "rent-cycle",
+        "rent-actual-market",
+        "rent-policy-transition",
+        "extraction-guide-review-deadline"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-85b8b623f49c90b5b174/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "rent-public",
+        "rent-eligibility",
+        "rent-private-documents",
+        "rent-market-sources",
+        "rent-fixed-urban-standard",
+        "rent-private-guide-contact",
+        "rent-cycle",
+        "rent-actual-market",
+        "rent-policy-transition",
+        "extraction-guide-review-deadline"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-85b8b623f49c90b5b174/4": {
+      "scope": "partial",
+      "result": "partial",
+      "rules": [
+        "rent-public",
+        "rent-eligibility",
+        "rent-private-documents",
+        "rent-market-sources",
+        "rent-fixed-urban-standard",
+        "rent-private-guide-contact",
+        "rent-cycle",
+        "rent-actual-market",
+        "rent-policy-transition",
+        "extraction-guide-review-deadline"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-97268b414c7f17175aa2": {
+    "cl-97268b414c7f17175aa2/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "retirement-proof",
+        "retirement-outcome",
+        "retirement-eligibility",
+        "extraction-guide-review-deadline",
+        "extraction-loan-priority-policy",
+        "extraction-violation-reporting",
+        "extraction-fraud-sanctions"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-97268b414c7f17175aa2/5": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "retirement-proof",
+        "retirement-outcome",
+        "retirement-eligibility",
+        "extraction-guide-review-deadline",
+        "extraction-loan-priority-policy",
+        "extraction-violation-reporting",
+        "extraction-fraud-sanctions"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-8d883c3fa56127931fca": {
+    "cl-8d883c3fa56127931fca/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "loan-basis",
+        "loan-home-age",
+        "loan-updated",
+        "loan-new-home-process",
+        "loan-old",
+        "loan-new",
+        "loan-resale",
+        "loan-graduate-cap",
+        "loan-mortgage-demolition-compensation"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-8d883c3fa56127931fca/4": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "loan-basis",
+        "loan-home-age",
+        "loan-updated",
+        "loan-new-home-process",
+        "loan-old",
+        "loan-new",
+        "loan-resale",
+        "loan-graduate-cap",
+        "loan-mortgage-demolition-compensation"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-8d883c3fa56127931fca/5": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "loan-basis",
+        "loan-home-age",
+        "loan-updated",
+        "loan-new-home-process",
+        "loan-old",
+        "loan-new",
+        "loan-resale",
+        "loan-graduate-cap",
+        "loan-mortgage-demolition-compensation"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-9910f3307885ad6fe72c": {
+    "cl-9910f3307885ad6fe72c/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "departure-proof",
+        "departure-eligibility",
+        "departure-outcome",
+        "departure-priority",
+        "extraction-restriction",
+        "policy-departure-materials",
+        "policy-agent-identity",
+        "extraction-materials"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-9910f3307885ad6fe72c/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "departure-proof",
+        "departure-eligibility",
+        "departure-outcome",
+        "departure-priority",
+        "extraction-restriction",
+        "policy-departure-materials",
+        "policy-agent-identity",
+        "extraction-materials"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-8893e17e9b0ac36cc0e2": {
+    "cl-8893e17e9b0ac36cc0e2/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "loan-basis",
+        "loan-deposit",
+        "loan-new-home-process",
+        "loan-repayment-income-limit",
+        "loan-new-home-credit-guide",
+        "loan-new-home-documents",
+        "loan-application-review",
+        "loan-basic",
+        "loan-guarantee-options",
+        "loan-post-disbursement-risk",
+        "loan-repayment-methods"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-8893e17e9b0ac36cc0e2/2": {
+      "scope": "complete",
+      "result": "missing",
+      "rules": [
+        "loan-basis",
+        "loan-deposit",
+        "loan-new-home-process",
+        "loan-repayment-income-limit",
+        "loan-new-home-credit-guide",
+        "loan-new-home-documents",
+        "loan-application-review",
+        "loan-basic",
+        "loan-guarantee-options",
+        "loan-post-disbursement-risk",
+        "loan-repayment-methods"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-8893e17e9b0ac36cc0e2/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "loan-basis",
+        "loan-deposit",
+        "loan-new-home-process",
+        "loan-repayment-income-limit",
+        "loan-new-home-credit-guide",
+        "loan-new-home-documents",
+        "loan-application-review",
+        "loan-basic",
+        "loan-guarantee-options",
+        "loan-post-disbursement-risk",
+        "loan-repayment-methods"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-8893e17e9b0ac36cc0e2/4": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "loan-basis",
+        "loan-deposit",
+        "loan-new-home-process",
+        "loan-repayment-income-limit",
+        "loan-new-home-credit-guide",
+        "loan-new-home-documents",
+        "loan-application-review",
+        "loan-basic",
+        "loan-guarantee-options",
+        "loan-post-disbursement-risk",
+        "loan-repayment-methods"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-8893e17e9b0ac36cc0e2/5": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "loan-basis",
+        "loan-deposit",
+        "loan-new-home-process",
+        "loan-repayment-income-limit",
+        "loan-new-home-credit-guide",
+        "loan-new-home-documents",
+        "loan-application-review",
+        "loan-basic",
+        "loan-guarantee-options",
+        "loan-post-disbursement-risk",
+        "loan-repayment-methods"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-966261346054dc7986c6": {
+    "cl-966261346054dc7986c6/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "repayment-agreement",
+        "repayment-cumulative-interest-cap",
+        "extraction-interval",
+        "repayment-annual-start",
+        "repayment-annual-repeat",
+        "repayment-network-material-waiver",
+        "repayment-early-part",
+        "repayment-2024-guide-documents",
+        "repayment-event-date",
+        "repayment-early-materials",
+        "repayment-annual",
+        "policy-repayment-first-cap",
+        "policy-repayment-repeat-cap",
+        "repayment-settlement"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-966261346054dc7986c6/2": {
+      "scope": "partial",
+      "result": "partial",
+      "rules": [
+        "repayment-agreement",
+        "repayment-cumulative-interest-cap",
+        "extraction-interval",
+        "repayment-annual-start",
+        "repayment-annual-repeat",
+        "repayment-network-material-waiver",
+        "repayment-early-part",
+        "repayment-2024-guide-documents",
+        "repayment-event-date",
+        "repayment-early-materials",
+        "repayment-annual",
+        "policy-repayment-first-cap",
+        "policy-repayment-repeat-cap",
+        "repayment-settlement"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-966261346054dc7986c6/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "repayment-agreement",
+        "repayment-cumulative-interest-cap",
+        "extraction-interval",
+        "repayment-annual-start",
+        "repayment-annual-repeat",
+        "repayment-network-material-waiver",
+        "repayment-early-part",
+        "repayment-2024-guide-documents",
+        "repayment-event-date",
+        "repayment-early-materials",
+        "repayment-annual",
+        "policy-repayment-first-cap",
+        "policy-repayment-repeat-cap",
+        "repayment-settlement"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-966261346054dc7986c6/4": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "repayment-agreement",
+        "repayment-cumulative-interest-cap",
+        "extraction-interval",
+        "repayment-annual-start",
+        "repayment-annual-repeat",
+        "repayment-network-material-waiver",
+        "repayment-early-part",
+        "repayment-2024-guide-documents",
+        "repayment-event-date",
+        "repayment-early-materials",
+        "repayment-annual",
+        "policy-repayment-first-cap",
+        "policy-repayment-repeat-cap",
+        "repayment-settlement"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-966261346054dc7986c6/5": {
+      "scope": "complete",
+      "result": "missing",
+      "rules": [
+        "repayment-agreement",
+        "repayment-cumulative-interest-cap",
+        "extraction-interval",
+        "repayment-annual-start",
+        "repayment-annual-repeat",
+        "repayment-network-material-waiver",
+        "repayment-early-part",
+        "repayment-2024-guide-documents",
+        "repayment-event-date",
+        "repayment-early-materials",
+        "repayment-annual",
+        "policy-repayment-first-cap",
+        "policy-repayment-repeat-cap",
+        "repayment-settlement"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-a7943d454f67bcc68e9c": {
+    "cl-a7943d454f67bcc68e9c/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "extraction-handling",
+        "repayment-2024-guide-documents",
+        "extraction-guide-review-deadline",
+        "rent-private-documents",
+        "retirement-proof",
+        "repayment-network-material-waiver",
+        "emergency-verification"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-a7943d454f67bcc68e9c/2": {
+      "scope": "complete",
+      "result": "missing",
+      "rules": [
+        "extraction-handling",
+        "repayment-2024-guide-documents",
+        "extraction-guide-review-deadline",
+        "rent-private-documents",
+        "retirement-proof",
+        "repayment-network-material-waiver",
+        "emergency-verification"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-a7943d454f67bcc68e9c/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "extraction-handling",
+        "repayment-2024-guide-documents",
+        "extraction-guide-review-deadline",
+        "rent-private-documents",
+        "retirement-proof",
+        "repayment-network-material-waiver",
+        "emergency-verification"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-ad6e88d15afdf3102b58": {
+    "cl-ad6e88d15afdf3102b58/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "elevator-basis",
+        "elevator-outcome",
+        "elevator-repeat-project-proof",
+        "elevator-eligibility",
+        "extraction-investigation-deadline",
+        "extraction-guide-review-deadline",
+        "extraction-materials",
+        "extraction-handling",
+        "extraction-historical-service-location",
+        "extraction-restriction"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-ad6e88d15afdf3102b58/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "elevator-basis",
+        "elevator-outcome",
+        "elevator-repeat-project-proof",
+        "elevator-eligibility",
+        "extraction-investigation-deadline",
+        "extraction-guide-review-deadline",
+        "extraction-materials",
+        "extraction-handling",
+        "extraction-historical-service-location",
+        "extraction-restriction"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-ad6e88d15afdf3102b58/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "elevator-basis",
+        "elevator-outcome",
+        "elevator-repeat-project-proof",
+        "elevator-eligibility",
+        "extraction-investigation-deadline",
+        "extraction-guide-review-deadline",
+        "extraction-materials",
+        "extraction-handling",
+        "extraction-historical-service-location",
+        "extraction-restriction"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-afcaac2f877e0690e7d7": {
+    "cl-afcaac2f877e0690e7d7/2": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "construction-basis",
+        "construction-major",
+        "policy-construction-grade",
+        "extraction-historical-service-location",
+        "extraction-handling",
+        "extraction-authority",
+        "extraction-approval-deadline",
+        "extraction-railway-scope"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-afcaac2f877e0690e7d7/3": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "construction-basis",
+        "construction-major",
+        "policy-construction-grade",
+        "extraction-historical-service-location",
+        "extraction-handling",
+        "extraction-authority",
+        "extraction-approval-deadline",
+        "extraction-railway-scope"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-afcaac2f877e0690e7d7/4": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "construction-basis",
+        "construction-major",
+        "policy-construction-grade",
+        "extraction-historical-service-location",
+        "extraction-handling",
+        "extraction-authority",
+        "extraction-approval-deadline",
+        "extraction-railway-scope"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-afcaac2f877e0690e7d7/5": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "construction-basis",
+        "construction-major",
+        "policy-construction-grade",
+        "extraction-historical-service-location",
+        "extraction-handling",
+        "extraction-authority",
+        "extraction-approval-deadline",
+        "extraction-railway-scope"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-ab5aecd8530f70a035d2": {
+    "cl-ab5aecd8530f70a035d2/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "housing-balance",
+        "repayment-offset",
+        "policy-repayment-before-offset",
+        "repayment-2024-guide-documents",
+        "extraction-approval-deadline",
+        "extraction-loan-priority-policy",
+        "repayment-early-part",
+        "purchase-timing-review",
+        "extraction-handling"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-ab5aecd8530f70a035d2/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "housing-balance",
+        "repayment-offset",
+        "policy-repayment-before-offset",
+        "repayment-2024-guide-documents",
+        "extraction-approval-deadline",
+        "extraction-loan-priority-policy",
+        "repayment-early-part",
+        "purchase-timing-review",
+        "extraction-handling"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-ab5aecd8530f70a035d2/4": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "housing-balance",
+        "repayment-offset",
+        "policy-repayment-before-offset",
+        "repayment-2024-guide-documents",
+        "extraction-approval-deadline",
+        "extraction-loan-priority-policy",
+        "repayment-early-part",
+        "purchase-timing-review",
+        "extraction-handling"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-ab5aecd8530f70a035d2/5": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "housing-balance",
+        "repayment-offset",
+        "policy-repayment-before-offset",
+        "repayment-2024-guide-documents",
+        "extraction-approval-deadline",
+        "extraction-loan-priority-policy",
+        "repayment-early-part",
+        "purchase-timing-review",
+        "extraction-handling"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-b34a48a34080b53b0fb0": {
+    "cl-b34a48a34080b53b0fb0/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-valid-trade",
+        "purchase-second-wait",
+        "purchase-timing-review",
+        "purchase-new",
+        "purchase-second",
+        "purchase-auction",
+        "purchase-public",
+        "purchase-resettlement",
+        "purchase-affordable",
+        "extraction-credit-restoration",
+        "out-of-area-home-extraction-guide",
+        "purchase-distressed-housing-documents",
+        "extraction-approval-deadline",
+        "purchase-eligible",
+        "purchase-local-review",
+        "purchase-downpayment",
+        "housing-balance",
+        "housing-interval",
+        "extraction-handling"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-b34a48a34080b53b0fb0/3": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "purchase-valid-trade",
+        "purchase-second-wait",
+        "purchase-timing-review",
+        "purchase-new",
+        "purchase-second",
+        "purchase-auction",
+        "purchase-public",
+        "purchase-resettlement",
+        "purchase-affordable",
+        "extraction-credit-restoration",
+        "out-of-area-home-extraction-guide",
+        "purchase-distressed-housing-documents",
+        "extraction-approval-deadline",
+        "purchase-eligible",
+        "purchase-local-review",
+        "purchase-downpayment",
+        "housing-balance",
+        "housing-interval",
+        "extraction-handling"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-b34a48a34080b53b0fb0/4": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "purchase-valid-trade",
+        "purchase-second-wait",
+        "purchase-timing-review",
+        "purchase-new",
+        "purchase-second",
+        "purchase-auction",
+        "purchase-public",
+        "purchase-resettlement",
+        "purchase-affordable",
+        "extraction-credit-restoration",
+        "out-of-area-home-extraction-guide",
+        "purchase-distressed-housing-documents",
+        "extraction-approval-deadline",
+        "purchase-eligible",
+        "purchase-local-review",
+        "purchase-downpayment",
+        "housing-balance",
+        "housing-interval",
+        "extraction-handling"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-b34a48a34080b53b0fb0/5": {
+      "scope": "partial",
+      "result": "partial",
+      "rules": [
+        "purchase-valid-trade",
+        "purchase-second-wait",
+        "purchase-timing-review",
+        "purchase-new",
+        "purchase-second",
+        "purchase-auction",
+        "purchase-public",
+        "purchase-resettlement",
+        "purchase-affordable",
+        "extraction-credit-restoration",
+        "out-of-area-home-extraction-guide",
+        "purchase-distressed-housing-documents",
+        "extraction-approval-deadline",
+        "purchase-eligible",
+        "purchase-local-review",
+        "purchase-downpayment",
+        "housing-balance",
+        "housing-interval",
+        "extraction-handling"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-ad9825e4ee5491fb4403": {
+    "cl-ad9825e4ee5491fb4403/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-timing-review",
+        "purchase-resettlement",
+        "purchase-second-wait",
+        "purchase-new",
+        "purchase-auction",
+        "purchase-second",
+        "purchase-valid-trade",
+        "purchase-eligible",
+        "purchase-local-review",
+        "housing-interval",
+        "purchase-distressed-housing-documents"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-ad9825e4ee5491fb4403/2": {
+      "scope": "missing",
+      "result": "partial",
+      "rules": [
+        "purchase-timing-review",
+        "purchase-resettlement",
+        "purchase-second-wait",
+        "purchase-new",
+        "purchase-auction",
+        "purchase-second",
+        "purchase-valid-trade",
+        "purchase-eligible",
+        "purchase-local-review",
+        "housing-interval",
+        "purchase-distressed-housing-documents"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-ad9825e4ee5491fb4403/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-timing-review",
+        "purchase-resettlement",
+        "purchase-second-wait",
+        "purchase-new",
+        "purchase-auction",
+        "purchase-second",
+        "purchase-valid-trade",
+        "purchase-eligible",
+        "purchase-local-review",
+        "housing-interval",
+        "purchase-distressed-housing-documents"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-b7be5814618885eaeb7c": {
+    "cl-b7be5814618885eaeb7c/3": {
+      "scope": "partial",
+      "result": "missing",
+      "rules": [
+        "extraction-handling",
+        "extraction-counter-location",
+        "rent-market-withdrawal-frequency",
+        "repayment-2024-guide-documents",
+        "extraction-historical-service-location",
+        "renovation-material-gap"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-c1a6e7552e35859ddfcf": {
+    "cl-c1a6e7552e35859ddfcf/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "loan-basis",
+        "certificate-basis",
+        "loan-new",
+        "loan-resale",
+        "loan-new-home-documents",
+        "certificate-spouse",
+        "certificate-agent",
+        "certificate-self",
+        "loan-borrower-change-documents",
+        "loan-guarantee-options",
+        "loan-settlement-release",
+        "certificate-eligibility"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-c1a6e7552e35859ddfcf/4": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "loan-basis",
+        "certificate-basis",
+        "loan-new",
+        "loan-resale",
+        "loan-new-home-documents",
+        "certificate-spouse",
+        "certificate-agent",
+        "certificate-self",
+        "loan-borrower-change-documents",
+        "loan-guarantee-options",
+        "loan-settlement-release",
+        "certificate-eligibility"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-c1a6e7552e35859ddfcf/5": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "loan-basis",
+        "certificate-basis",
+        "loan-new",
+        "loan-resale",
+        "loan-new-home-documents",
+        "certificate-spouse",
+        "certificate-agent",
+        "certificate-self",
+        "loan-borrower-change-documents",
+        "loan-guarantee-options",
+        "loan-settlement-release",
+        "certificate-eligibility"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-c4201c4a14b7b4786dd5": {
+    "cl-c4201c4a14b7b4786dd5/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "repayment-local-review",
+        "repayment-2024-guide-documents",
+        "repayment-contract-materials",
+        "repayment-existing-home-documents-guide",
+        "extraction-parent-child-materials",
+        "extraction-handling",
+        "repayment-settlement-materials",
+        "repayment-mortgage-proof",
+        "repayment-network-material-waiver",
+        "extraction-historical-service-location",
+        "extraction-railway-scope"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-c4201c4a14b7b4786dd5/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "repayment-local-review",
+        "repayment-2024-guide-documents",
+        "repayment-contract-materials",
+        "repayment-existing-home-documents-guide",
+        "extraction-parent-child-materials",
+        "extraction-handling",
+        "repayment-settlement-materials",
+        "repayment-mortgage-proof",
+        "repayment-network-material-waiver",
+        "extraction-historical-service-location",
+        "extraction-railway-scope"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-c4201c4a14b7b4786dd5/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "repayment-local-review",
+        "repayment-2024-guide-documents",
+        "repayment-contract-materials",
+        "repayment-existing-home-documents-guide",
+        "extraction-parent-child-materials",
+        "extraction-handling",
+        "repayment-settlement-materials",
+        "repayment-mortgage-proof",
+        "repayment-network-material-waiver",
+        "extraction-historical-service-location",
+        "extraction-railway-scope"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-c4201c4a14b7b4786dd5/4": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "repayment-local-review",
+        "repayment-2024-guide-documents",
+        "repayment-contract-materials",
+        "repayment-existing-home-documents-guide",
+        "extraction-parent-child-materials",
+        "extraction-handling",
+        "repayment-settlement-materials",
+        "repayment-mortgage-proof",
+        "repayment-network-material-waiver",
+        "extraction-historical-service-location",
+        "extraction-railway-scope"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-d1f45a2a7d882fc21537": {
+    "cl-d1f45a2a7d882fc21537/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "purchase-timing-review",
+        "purchase-affordable",
+        "out-of-area-home-extraction-guide",
+        "extraction-credit-restoration",
+        "extraction-approval-deadline",
+        "extraction-guide-approval-deadline",
+        "purchase-valid-trade",
+        "purchase-distressed-housing-documents",
+        "purchase-eligible",
+        "purchase-local-review",
+        "extraction-materials",
+        "policy-spouse-identity"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-d1f45a2a7d882fc21537/2": {
+      "scope": "partial",
+      "result": "missing",
+      "rules": [
+        "purchase-timing-review",
+        "purchase-affordable",
+        "out-of-area-home-extraction-guide",
+        "extraction-credit-restoration",
+        "extraction-approval-deadline",
+        "extraction-guide-approval-deadline",
+        "purchase-valid-trade",
+        "purchase-distressed-housing-documents",
+        "purchase-eligible",
+        "purchase-local-review",
+        "extraction-materials",
+        "policy-spouse-identity"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-d1f45a2a7d882fc21537/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-timing-review",
+        "purchase-affordable",
+        "out-of-area-home-extraction-guide",
+        "extraction-credit-restoration",
+        "extraction-approval-deadline",
+        "extraction-guide-approval-deadline",
+        "purchase-valid-trade",
+        "purchase-distressed-housing-documents",
+        "purchase-eligible",
+        "purchase-local-review",
+        "extraction-materials",
+        "policy-spouse-identity"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-c6670bdb007475a6d72c": {
+    "cl-c6670bdb007475a6d72c/1": {
+      "scope": "partial",
+      "result": "partial",
+      "rules": [
+        "departure-eligibility",
+        "departure-interval",
+        "inheritance-basis",
+        "retirement-interval",
+        "purchase-eligible",
+        "repayment-eligible",
+        "disability-outcome",
+        "inheritance-unclaimed-balance",
+        "extraction-loan-priority-policy",
+        "repayment-offset",
+        "repayment-2024-guide-documents",
+        "disability-eligibility",
+        "policy-disability-agent",
+        "disability-proof",
+        "disability-proof-current"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-c6670bdb007475a6d72c/4": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "departure-eligibility",
+        "departure-interval",
+        "inheritance-basis",
+        "retirement-interval",
+        "purchase-eligible",
+        "repayment-eligible",
+        "disability-outcome",
+        "inheritance-unclaimed-balance",
+        "extraction-loan-priority-policy",
+        "repayment-offset",
+        "repayment-2024-guide-documents",
+        "disability-eligibility",
+        "policy-disability-agent",
+        "disability-proof",
+        "disability-proof-current"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-cea0bfd847262d2ed1d9": {
+    "cl-cea0bfd847262d2ed1d9/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "departure-interval",
+        "extraction-interval",
+        "renovation-interval-review",
+        "retirement-interval",
+        "rent-cycle",
+        "housing-interval",
+        "repayment-early-part",
+        "repayment-2024-guide-documents",
+        "renovation-eligibility",
+        "repayment-repeat-property",
+        "policy-repayment-settlement-guide",
+        "extraction-handling",
+        "purchase-valid-trade",
+        "extraction-loan-priority-policy",
+        "repayment-settlement-materials",
+        "extraction-approval-deadline"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-cea0bfd847262d2ed1d9/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "departure-interval",
+        "extraction-interval",
+        "renovation-interval-review",
+        "retirement-interval",
+        "rent-cycle",
+        "housing-interval",
+        "repayment-early-part",
+        "repayment-2024-guide-documents",
+        "renovation-eligibility",
+        "repayment-repeat-property",
+        "policy-repayment-settlement-guide",
+        "extraction-handling",
+        "purchase-valid-trade",
+        "extraction-loan-priority-policy",
+        "repayment-settlement-materials",
+        "extraction-approval-deadline"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-cea0bfd847262d2ed1d9/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "departure-interval",
+        "extraction-interval",
+        "renovation-interval-review",
+        "retirement-interval",
+        "rent-cycle",
+        "housing-interval",
+        "repayment-early-part",
+        "repayment-2024-guide-documents",
+        "renovation-eligibility",
+        "repayment-repeat-property",
+        "policy-repayment-settlement-guide",
+        "extraction-handling",
+        "purchase-valid-trade",
+        "extraction-loan-priority-policy",
+        "repayment-settlement-materials",
+        "extraction-approval-deadline"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-cea0bfd847262d2ed1d9/4": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "departure-interval",
+        "extraction-interval",
+        "renovation-interval-review",
+        "retirement-interval",
+        "rent-cycle",
+        "housing-interval",
+        "repayment-early-part",
+        "repayment-2024-guide-documents",
+        "renovation-eligibility",
+        "repayment-repeat-property",
+        "policy-repayment-settlement-guide",
+        "extraction-handling",
+        "purchase-valid-trade",
+        "extraction-loan-priority-policy",
+        "repayment-settlement-materials",
+        "extraction-approval-deadline"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-cea0bfd847262d2ed1d9/5": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "departure-interval",
+        "extraction-interval",
+        "renovation-interval-review",
+        "retirement-interval",
+        "rent-cycle",
+        "housing-interval",
+        "repayment-early-part",
+        "repayment-2024-guide-documents",
+        "renovation-eligibility",
+        "repayment-repeat-property",
+        "policy-repayment-settlement-guide",
+        "extraction-handling",
+        "purchase-valid-trade",
+        "extraction-loan-priority-policy",
+        "repayment-settlement-materials",
+        "extraction-approval-deadline"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-d976f6dbbb71d954d038": {
+    "cl-d976f6dbbb71d954d038/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "renovation-material-gap",
+        "extraction-materials",
+        "policy-departure-materials",
+        "policy-disability-agent",
+        "repayment-2024-guide-documents",
+        "rent-private-documents",
+        "retirement-proof",
+        "policy-agent-unit",
+        "repayment-bank-card-faq",
+        "renovation-cap",
+        "policy-agent-family",
+        "extraction-parent-child-materials",
+        "rent-fixed-other-standard",
+        "rent-fixed-other-multi",
+        "rent-market-sources",
+        "policy-spouse-identity"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-d976f6dbbb71d954d038/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "renovation-material-gap",
+        "extraction-materials",
+        "policy-departure-materials",
+        "policy-disability-agent",
+        "repayment-2024-guide-documents",
+        "rent-private-documents",
+        "retirement-proof",
+        "policy-agent-unit",
+        "repayment-bank-card-faq",
+        "renovation-cap",
+        "policy-agent-family",
+        "extraction-parent-child-materials",
+        "rent-fixed-other-standard",
+        "rent-fixed-other-multi",
+        "rent-market-sources",
+        "policy-spouse-identity"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-d976f6dbbb71d954d038/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "renovation-material-gap",
+        "extraction-materials",
+        "policy-departure-materials",
+        "policy-disability-agent",
+        "repayment-2024-guide-documents",
+        "rent-private-documents",
+        "retirement-proof",
+        "policy-agent-unit",
+        "repayment-bank-card-faq",
+        "renovation-cap",
+        "policy-agent-family",
+        "extraction-parent-child-materials",
+        "rent-fixed-other-standard",
+        "rent-fixed-other-multi",
+        "rent-market-sources",
+        "policy-spouse-identity"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-d976f6dbbb71d954d038/4": {
+      "scope": "partial",
+      "result": "partial",
+      "rules": [
+        "renovation-material-gap",
+        "extraction-materials",
+        "policy-departure-materials",
+        "policy-disability-agent",
+        "repayment-2024-guide-documents",
+        "rent-private-documents",
+        "retirement-proof",
+        "policy-agent-unit",
+        "repayment-bank-card-faq",
+        "renovation-cap",
+        "policy-agent-family",
+        "extraction-parent-child-materials",
+        "rent-fixed-other-standard",
+        "rent-fixed-other-multi",
+        "rent-market-sources",
+        "policy-spouse-identity"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-d976f6dbbb71d954d038/5": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "renovation-material-gap",
+        "extraction-materials",
+        "policy-departure-materials",
+        "policy-disability-agent",
+        "repayment-2024-guide-documents",
+        "rent-private-documents",
+        "retirement-proof",
+        "policy-agent-unit",
+        "repayment-bank-card-faq",
+        "renovation-cap",
+        "policy-agent-family",
+        "extraction-parent-child-materials",
+        "rent-fixed-other-standard",
+        "rent-fixed-other-multi",
+        "rent-market-sources",
+        "policy-spouse-identity"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-e4c19a573cf6daedb1ed": {
+    "cl-e4c19a573cf6daedb1ed/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "inheritance-basis",
+        "inheritance-eligibility",
+        "inheritance-death-evidence",
+        "inheritance-standard",
+        "inheritance-unclaimed-balance",
+        "inheritance-relative",
+        "inheritance-proof",
+        "inheritance-other",
+        "extraction-credit-restoration"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-e4c19a573cf6daedb1ed/4": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "inheritance-basis",
+        "inheritance-eligibility",
+        "inheritance-death-evidence",
+        "inheritance-standard",
+        "inheritance-unclaimed-balance",
+        "inheritance-relative",
+        "inheritance-proof",
+        "inheritance-other",
+        "extraction-credit-restoration"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-e4c19a573cf6daedb1ed/5": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "inheritance-basis",
+        "inheritance-eligibility",
+        "inheritance-death-evidence",
+        "inheritance-standard",
+        "inheritance-unclaimed-balance",
+        "inheritance-relative",
+        "inheritance-proof",
+        "inheritance-other",
+        "extraction-credit-restoration"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-e15db15a5d5be1ebee52": {
+    "cl-e15db15a5d5be1ebee52/1": {
+      "scope": "complete",
+      "result": "missing",
+      "rules": [
+        "renovation-eligibility",
+        "extraction-restriction",
+        "renovation-interval-review",
+        "loan-home-age",
+        "loan-updated",
+        "loan-graduate-cap",
+        "loan-basis",
+        "rent-policy-transition",
+        "rent-market-conflict",
+        "repayment-contract-materials",
+        "extraction-violation-reporting",
+        "repayment-2024-guide-documents",
+        "out-of-area-home-extraction-guide",
+        "purchase-timing-review",
+        "repayment-offset",
+        "emergency-overlap"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-e15db15a5d5be1ebee52/2": {
+      "scope": "complete",
+      "result": "missing",
+      "rules": [
+        "renovation-eligibility",
+        "extraction-restriction",
+        "renovation-interval-review",
+        "loan-home-age",
+        "loan-updated",
+        "loan-graduate-cap",
+        "loan-basis",
+        "rent-policy-transition",
+        "rent-market-conflict",
+        "repayment-contract-materials",
+        "extraction-violation-reporting",
+        "repayment-2024-guide-documents",
+        "out-of-area-home-extraction-guide",
+        "purchase-timing-review",
+        "repayment-offset",
+        "emergency-overlap"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-e15db15a5d5be1ebee52/3": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "renovation-eligibility",
+        "extraction-restriction",
+        "renovation-interval-review",
+        "loan-home-age",
+        "loan-updated",
+        "loan-graduate-cap",
+        "loan-basis",
+        "rent-policy-transition",
+        "rent-market-conflict",
+        "repayment-contract-materials",
+        "extraction-violation-reporting",
+        "repayment-2024-guide-documents",
+        "out-of-area-home-extraction-guide",
+        "purchase-timing-review",
+        "repayment-offset",
+        "emergency-overlap"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-e90aab339a5b90dca1dd": {
+    "cl-e90aab339a5b90dca1dd/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-downpayment",
+        "extraction-historical-service-location",
+        "extraction-loan-priority-policy",
+        "purchase-eligible",
+        "purchase-timing-review",
+        "purchase-valid-trade",
+        "extraction-railway-scope",
+        "extraction-counter-location"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-e90aab339a5b90dca1dd/2": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "purchase-downpayment",
+        "extraction-historical-service-location",
+        "extraction-loan-priority-policy",
+        "purchase-eligible",
+        "purchase-timing-review",
+        "purchase-valid-trade",
+        "extraction-railway-scope",
+        "extraction-counter-location"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-e90aab339a5b90dca1dd/3": {
+      "scope": "missing",
+      "result": "partial",
+      "rules": [
+        "purchase-downpayment",
+        "extraction-historical-service-location",
+        "extraction-loan-priority-policy",
+        "purchase-eligible",
+        "purchase-timing-review",
+        "purchase-valid-trade",
+        "extraction-railway-scope",
+        "extraction-counter-location"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-e90aab339a5b90dca1dd/4": {
+      "scope": "partial",
+      "result": "partial",
+      "rules": [
+        "purchase-downpayment",
+        "extraction-historical-service-location",
+        "extraction-loan-priority-policy",
+        "purchase-eligible",
+        "purchase-timing-review",
+        "purchase-valid-trade",
+        "extraction-railway-scope",
+        "extraction-counter-location"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-e90aab339a5b90dca1dd/5": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "purchase-downpayment",
+        "extraction-historical-service-location",
+        "extraction-loan-priority-policy",
+        "purchase-eligible",
+        "purchase-timing-review",
+        "purchase-valid-trade",
+        "extraction-railway-scope",
+        "extraction-counter-location"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-f22d48340a903ade050c": {
+    "cl-f22d48340a903ade050c/1": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "loan-rate-reset",
+        "loan-new-home-documents",
+        "loan-new-home-process",
+        "loan-guarantee-options",
+        "loan-contract-and-registration",
+        "loan-statement-and-settlement-proof",
+        "loan-application-review",
+        "loan-borrower-contact-change",
+        "loan-borrower-change-conditions",
+        "loan-regulation-effective-date",
+        "loan-early-shortened-rate",
+        "loan-green-home-cap"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-f22d48340a903ade050c/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "loan-rate-reset",
+        "loan-new-home-documents",
+        "loan-new-home-process",
+        "loan-guarantee-options",
+        "loan-contract-and-registration",
+        "loan-statement-and-settlement-proof",
+        "loan-application-review",
+        "loan-borrower-contact-change",
+        "loan-borrower-change-conditions",
+        "loan-regulation-effective-date",
+        "loan-early-shortened-rate",
+        "loan-green-home-cap"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-f22d48340a903ade050c/4": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "loan-rate-reset",
+        "loan-new-home-documents",
+        "loan-new-home-process",
+        "loan-guarantee-options",
+        "loan-contract-and-registration",
+        "loan-statement-and-settlement-proof",
+        "loan-application-review",
+        "loan-borrower-contact-change",
+        "loan-borrower-change-conditions",
+        "loan-regulation-effective-date",
+        "loan-early-shortened-rate",
+        "loan-green-home-cap"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-ea118cd319c75c6f6ab7": {
+    "cl-ea118cd319c75c6f6ab7/5": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-public",
+        "rent-market-sources",
+        "rent-private-documents",
+        "rent-contribution",
+        "policy-rent-multi-calculation",
+        "rent-fixed-urban-standard"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-f3d2a0a0d698047af4f3": {
+    "cl-f3d2a0a0d698047af4f3/5": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "repayment-annual-start",
+        "repayment-annual-repeat",
+        "repayment-annual",
+        "repayment-event-date",
+        "repayment-settlement-materials",
+        "policy-repayment-first-cap",
+        "policy-repayment-settlement-guide",
+        "policy-repayment-repeat-cap",
+        "repayment-cumulative-interest-cap",
+        "repayment-mortgage-proof",
+        "repayment-2024-guide-documents",
+        "repayment-contract-materials",
+        "repayment-existing-home-documents-guide",
+        "repayment-affordable-home-proof"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-f4e2eb174af69018a662": {
+    "cl-f4e2eb174af69018a662/3": {
+      "scope": "partial",
+      "result": "partial",
+      "rules": [
+        "retirement-proof",
+        "extraction-materials",
+        "extraction-parent-child-materials",
+        "policy-agent-family",
+        "policy-self-identity",
+        "policy-spouse-identity",
+        "policy-agent-identity",
+        "extraction-restriction",
+        "policy-agent-unit"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-f4e2eb174af69018a662/4": {
+      "scope": "partial",
+      "result": "missing",
+      "rules": [
+        "retirement-proof",
+        "extraction-materials",
+        "extraction-parent-child-materials",
+        "policy-agent-family",
+        "policy-self-identity",
+        "policy-spouse-identity",
+        "policy-agent-identity",
+        "extraction-restriction",
+        "policy-agent-unit"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-f4e2eb174af69018a662/5": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [
+        "retirement-proof",
+        "extraction-materials",
+        "extraction-parent-child-materials",
+        "policy-agent-family",
+        "policy-self-identity",
+        "policy-spouse-identity",
+        "policy-agent-identity",
+        "extraction-restriction",
+        "policy-agent-unit"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-f700b085175ca98834f6": {
+    "cl-f700b085175ca98834f6/3": {
+      "scope": "partial",
+      "result": "missing",
+      "rules": [
+        "loan-basis",
+        "loan-graduate-cap",
+        "loan-repayment-income-limit",
+        "loan-green-home-cap",
+        "loan-new-home-process",
+        "loan-collateral-value"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-fc53d6327400444247b9": {
+    "cl-fc53d6327400444247b9/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "emigration-basis",
+        "emigration-eligibility",
+        "emigration-outcome",
+        "emigration-sealing-conflict",
+        "emigration-passport-conflict",
+        "policy-emigration",
+        "policy-emigration-guide",
+        "extraction-investigation-deadline",
+        "extraction-guide-review-deadline",
+        "extraction-guide-approval-deadline",
+        "extraction-historical-service-location"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  },
+  "cl-fea8de5e7a5e56a4e121": {
+    "cl-fea8de5e7a5e56a4e121/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "repayment-contract-materials",
+        "repayment-settlement-materials",
+        "repayment-agreement",
+        "policy-repayment-repeat-proof",
+        "repayment-first-definition",
+        "repayment-network-material-waiver",
+        "repayment-affordable-home-proof",
+        "repayment-mortgage-proof",
+        "repayment-bank-card-faq",
+        "repayment-2024-guide-documents",
+        "repayment-guide-contact",
+        "extraction-loan-priority-policy",
+        "repayment-early-part",
+        "extraction-parent-child-materials",
+        "extraction-materials",
+        "extraction-guide-review-deadline",
+        "repayment-existing-home-documents-guide",
+        "repayment-annual",
+        "repayment-early-materials"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-fea8de5e7a5e56a4e121/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "repayment-contract-materials",
+        "repayment-settlement-materials",
+        "repayment-agreement",
+        "policy-repayment-repeat-proof",
+        "repayment-first-definition",
+        "repayment-network-material-waiver",
+        "repayment-affordable-home-proof",
+        "repayment-mortgage-proof",
+        "repayment-bank-card-faq",
+        "repayment-2024-guide-documents",
+        "repayment-guide-contact",
+        "extraction-loan-priority-policy",
+        "repayment-early-part",
+        "extraction-parent-child-materials",
+        "extraction-materials",
+        "extraction-guide-review-deadline",
+        "repayment-existing-home-documents-guide",
+        "repayment-annual",
+        "repayment-early-materials"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    },
+    "cl-fea8de5e7a5e56a4e121/4": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "repayment-contract-materials",
+        "repayment-settlement-materials",
+        "repayment-agreement",
+        "policy-repayment-repeat-proof",
+        "repayment-first-definition",
+        "repayment-network-material-waiver",
+        "repayment-affordable-home-proof",
+        "repayment-mortgage-proof",
+        "repayment-bank-card-faq",
+        "repayment-2024-guide-documents",
+        "repayment-guide-contact",
+        "extraction-loan-priority-policy",
+        "repayment-early-part",
+        "extraction-parent-child-materials",
+        "extraction-materials",
+        "extraction-guide-review-deadline",
+        "repayment-existing-home-documents-guide",
+        "repayment-annual",
+        "repayment-early-materials"
+      ],
+      "reason": "Jev 原文覆盖判断"
+    }
+  }
+}

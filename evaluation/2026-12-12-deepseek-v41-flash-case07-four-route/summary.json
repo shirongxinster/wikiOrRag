@@ -1,0 +1,49 @@
+{
+  "model": "deepseek-v4.1-flash",
+  "judge_model": "deepseek-v4.1-flash",
+  "reasoning_effort": "low",
+  "judge_provider": "rayinai",
+  "evidence_jev_provider": "openrouter",
+  "evidence_jev_model": "typesafe/jev-1.13",
+  "questions": 49,
+  "answers": 196,
+  "phase_s": {
+    "retrieval": 65.202,
+    "generation": 908.103,
+    "grade_deepseek": 72.697
+  },
+  "new_evaluation_s": 1046.001,
+  "api_calls": 208,
+  "api_median_s": 6.958,
+  "generation_failures": 0,
+  "grades": {
+    "deepseek": {
+      "source_wiki": {
+        "pass": 48,
+        "partial": 1
+      },
+      "knowledge_wiki": {
+        "pass": 47,
+        "partial": 2
+      },
+      "traditional": {
+        "pass": 47,
+        "partial": 1,
+        "fail": 1
+      },
+      "traditional_jev": {
+        "pass": 48,
+        "partial": 1
+      }
+    }
+  },
+  "original_questions": 50,
+  "original_answers": 200,
+  "excluded_questions": [
+    {
+      "number": "0019",
+      "case_id": "cl-6aecbcc86ba5b439ba60/3",
+      "reason": "题面未明确“该细则”所指文件"
+    }
+  ]
+}

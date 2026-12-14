@@ -1,0 +1,1204 @@
+{
+  "C01": {
+    "question": "按长春市住房公积金提取管理办法，提取申请已受理，现有材料不能得出结论，需要找异地公积金中心核实。核实用了几天，那几天算在受理时限内吗？",
+    "day": "2026-12-10",
+    "expected": "核实时间不计入受理时限",
+    "outcome": {
+      "item_id": null,
+      "status": "政策答复",
+      "answer": "已有材料不能作出审批结论，需要向相关部门或异地公积金中心调查核实的，可以延长审核时限，调查核实时间不计入受理时限。",
+      "facts": {
+        "as_of": "2026-12-10"
+      },
+      "missing_attributes": [],
+      "evidence": [
+        {
+          "id": "cl-9b3a7b98971fb2a59571",
+          "document_id": "gold_sources/GJJ-001_长春市住房公积金提取管理办法_2025-03-13",
+          "heading": "第三十七条",
+          "text": "第三十七条 管理中心各分支机构自受理提取申请之日起3个工作日内，根据不同情形作出以下处理：\n（一）申请事项符合规定条件的，作出准予提取的决定，即时办结；\n（二）申请事项不符合规定条件，或部门间实时联网核查未通过的，作出不准予提取的决定，明确告知职工不予提取的理由；\n（三）根据已有材料不能作出审批结论，需向相关部门或异地公积金中心调查核实的，可延长审核时限，调查核实时间不计入受理时限。",
+          "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+          "source_spans": [
+            {
+              "start": 22183,
+              "end": 22230
+            },
+            {
+              "start": 22271,
+              "end": 22303
+            },
+            {
+              "start": 22344,
+              "end": 22401
+            },
+            {
+              "start": 22442,
+              "end": 22504
+            }
+          ]
+        }
+      ],
+      "candidate_ids": [
+        "certificate",
+        "loan",
+        "emergency",
+        "departure",
+        "construction"
+      ],
+      "policy_rules": [
+        "extraction-investigation-deadline"
+      ],
+      "routing_evidence_id": "cl-9b3a7b98971fb2a59571",
+      "common_policy": "extraction"
+    }
+  },
+  "C02": {
+    "question": "我办长春公积金提取，中心说材料不足，要向别的部门调查。审核能延长吗，这段时间算不算在受理时限里？",
+    "day": "2026-12-10",
+    "expected": "调查核实可延长审核且时间不计入",
+    "outcome": {
+      "item_id": null,
+      "status": "政策答复",
+      "answer": "已有材料不能作出审批结论，需要向相关部门或异地公积金中心调查核实的，可以延长审核时限，调查核实时间不计入受理时限。",
+      "facts": {
+        "as_of": "2026-12-10"
+      },
+      "missing_attributes": [],
+      "evidence": [
+        {
+          "id": "cl-9b3a7b98971fb2a59571",
+          "document_id": "gold_sources/GJJ-001_长春市住房公积金提取管理办法_2025-03-13",
+          "heading": "第三十七条",
+          "text": "第三十七条 管理中心各分支机构自受理提取申请之日起3个工作日内，根据不同情形作出以下处理：\n（一）申请事项符合规定条件的，作出准予提取的决定，即时办结；\n（二）申请事项不符合规定条件，或部门间实时联网核查未通过的，作出不准予提取的决定，明确告知职工不予提取的理由；\n（三）根据已有材料不能作出审批结论，需向相关部门或异地公积金中心调查核实的，可延长审核时限，调查核实时间不计入受理时限。",
+          "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+          "source_spans": [
+            {
+              "start": 22183,
+              "end": 22230
+            },
+            {
+              "start": 22271,
+              "end": 22303
+            },
+            {
+              "start": 22344,
+              "end": 22401
+            },
+            {
+              "start": 22442,
+              "end": 22504
+            }
+          ]
+        }
+      ],
+      "candidate_ids": [
+        "departure",
+        "construction",
+        "purchase",
+        "renovation",
+        "repayment"
+      ],
+      "policy_rules": [
+        "extraction-investigation-deadline"
+      ],
+      "routing_evidence_id": "cl-9b3a7b98971fb2a59571",
+      "common_policy": "extraction"
+    }
+  },
+  "C03": {
+    "question": "长春公积金提取，已经受理了，现有材料不够还得跨地查证。查证的时间要算到办理时限里吗？",
+    "day": "2026-12-10",
+    "expected": "核实时间不计入受理时限",
+    "outcome": {
+      "item_id": null,
+      "status": "政策答复",
+      "answer": "根据《住房公积金提取业务指南》，材料不完整或不正确的，应明确告知职工需要补正的全部材料，职工补正时间不计入受理时限。已有材料无法作出审批结论、需要向相关部门调查核实的，可以延长审核时限，调查核实时间不计入受理时限。",
+      "facts": {
+        "as_of": "2026-12-10"
+      },
+      "missing_attributes": [],
+      "evidence": [
+        {
+          "id": "cl-01e93a52d2c7e337d3c1",
+          "document_id": "gold_sources_batch2/GJJ-004_住房公积金提取业务指南_2026-10-18",
+          "heading": "二、办理时限：管理中心各分支机构自受理提取申请之日起3个工作日内，根据不同情形做出以下处理：",
+          "text": "二、办理时限：管理中心各分支机构自受理提取申请之日起3个工作日内，根据不同情形做出以下处理：\n（一）申请事项符合规定条件，提供材料真实、完整的，做出准予提取的决定，即时办结；\n（二）申请事项不符合规定条件，或者向相关部门、单位发起的实时联网核查未通过的，做出不准予提取的决定，明确告知职工不予提取的理由；\n（三）申请材料提供不完整或不正确的，给予必要的业务指导，明确告知职工应补正的全部材料，职工补正材料的时间不计入受理时限；\n（四）根据已有材料不能做出审批结论，需向相关部门调查核实的，可延长审核时限，调查核实时间不计入受理时限。",
+          "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+          "source_spans": [
+            {
+              "start": 4901,
+              "end": 4927
+            },
+            {
+              "start": 4946,
+              "end": 4947
+            },
+            {
+              "start": 4954,
+              "end": 4973
+            },
+            {
+              "start": 5275,
+              "end": 5278
+            },
+            {
+              "start": 5306,
+              "end": 5343
+            },
+            {
+              "start": 5645,
+              "end": 5648
+            },
+            {
+              "start": 5676,
+              "end": 5737
+            },
+            {
+              "start": 6039,
+              "end": 6042
+            },
+            {
+              "start": 6070,
+              "end": 6127
+            },
+            {
+              "start": 6429,
+              "end": 6432
+            },
+            {
+              "start": 6460,
+              "end": 6509
+            }
+          ]
+        }
+      ],
+      "candidate_ids": [
+        "repayment",
+        "departure",
+        "construction",
+        "loan",
+        "purchase"
+      ],
+      "policy_rules": [
+        "extraction-guide-review-deadline"
+      ],
+      "routing_evidence_id": "cl-01e93a52d2c7e337d3c1",
+      "common_policy": "extraction"
+    }
+  },
+  "C04": {
+    "question": "我办的是长春租房提取，材料暂时不能下结论，需要向异地公积金中心调查核实，调查时间计入受理时限吗？",
+    "day": "2026-12-10",
+    "expected": "租房提取事项，核实时间不计入",
+    "outcome": {
+      "item_id": "rent",
+      "status": "政策答复",
+      "answer": "根据《住房公积金提取业务指南》，材料不完整或不正确的，应明确告知职工需要补正的全部材料，职工补正时间不计入受理时限。已有材料无法作出审批结论、需要向相关部门调查核实的，可以延长审核时限，调查核实时间不计入受理时限。",
+      "facts": {
+        "as_of": "2026-12-10"
+      },
+      "missing_attributes": [],
+      "candidate_ids": [
+        "certificate",
+        "rent",
+        "departure",
+        "construction",
+        "purchase"
+      ],
+      "evidence": [
+        {
+          "id": "cl-01e93a52d2c7e337d3c1",
+          "document_id": "gold_sources_batch2/GJJ-004_住房公积金提取业务指南_2026-10-18",
+          "heading": "二、办理时限：管理中心各分支机构自受理提取申请之日起3个工作日内，根据不同情形做出以下处理：",
+          "text": "二、办理时限：管理中心各分支机构自受理提取申请之日起3个工作日内，根据不同情形做出以下处理：\n（一）申请事项符合规定条件，提供材料真实、完整的，做出准予提取的决定，即时办结；\n（二）申请事项不符合规定条件，或者向相关部门、单位发起的实时联网核查未通过的，做出不准予提取的决定，明确告知职工不予提取的理由；\n（三）申请材料提供不完整或不正确的，给予必要的业务指导，明确告知职工应补正的全部材料，职工补正材料的时间不计入受理时限；\n（四）根据已有材料不能做出审批结论，需向相关部门调查核实的，可延长审核时限，调查核实时间不计入受理时限。",
+          "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+          "source_spans": [
+            {
+              "start": 4901,
+              "end": 4927
+            },
+            {
+              "start": 4946,
+              "end": 4947
+            },
+            {
+              "start": 4954,
+              "end": 4973
+            },
+            {
+              "start": 5275,
+              "end": 5278
+            },
+            {
+              "start": 5306,
+              "end": 5343
+            },
+            {
+              "start": 5645,
+              "end": 5648
+            },
+            {
+              "start": 5676,
+              "end": 5737
+            },
+            {
+              "start": 6039,
+              "end": 6042
+            },
+            {
+              "start": 6070,
+              "end": 6127
+            },
+            {
+              "start": 6429,
+              "end": 6432
+            },
+            {
+              "start": 6460,
+              "end": 6509
+            }
+          ]
+        }
+      ],
+      "policy_rules": [
+        "extraction-guide-review-deadline"
+      ]
+    }
+  },
+  "C05": {
+    "question": "长春退休销户提取已经受理。已有材料无法审批，要跨中心核实。这段核实时间是否纳入受理时限？",
+    "day": "2026-12-10",
+    "expected": "离休退休提取事项，核实时间不计入",
+    "outcome": {
+      "item_id": "retirement",
+      "status": "政策答复",
+      "answer": "根据《住房公积金提取业务指南》，材料不完整或不正确的，应明确告知职工需要补正的全部材料，职工补正时间不计入受理时限。已有材料无法作出审批结论、需要向相关部门调查核实的，可以延长审核时限，调查核实时间不计入受理时限。",
+      "facts": {
+        "as_of": "2026-12-10"
+      },
+      "missing_attributes": [],
+      "candidate_ids": [
+        "departure",
+        "retirement",
+        "emigration",
+        "disability",
+        "inheritance"
+      ],
+      "evidence": [
+        {
+          "id": "cl-01e93a52d2c7e337d3c1",
+          "document_id": "gold_sources_batch2/GJJ-004_住房公积金提取业务指南_2026-10-18",
+          "heading": "二、办理时限：管理中心各分支机构自受理提取申请之日起3个工作日内，根据不同情形做出以下处理：",
+          "text": "二、办理时限：管理中心各分支机构自受理提取申请之日起3个工作日内，根据不同情形做出以下处理：\n（一）申请事项符合规定条件，提供材料真实、完整的，做出准予提取的决定，即时办结；\n（二）申请事项不符合规定条件，或者向相关部门、单位发起的实时联网核查未通过的，做出不准予提取的决定，明确告知职工不予提取的理由；\n（三）申请材料提供不完整或不正确的，给予必要的业务指导，明确告知职工应补正的全部材料，职工补正材料的时间不计入受理时限；\n（四）根据已有材料不能做出审批结论，需向相关部门调查核实的，可延长审核时限，调查核实时间不计入受理时限。",
+          "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+          "source_spans": [
+            {
+              "start": 4901,
+              "end": 4927
+            },
+            {
+              "start": 4946,
+              "end": 4947
+            },
+            {
+              "start": 4954,
+              "end": 4973
+            },
+            {
+              "start": 5275,
+              "end": 5278
+            },
+            {
+              "start": 5306,
+              "end": 5343
+            },
+            {
+              "start": 5645,
+              "end": 5648
+            },
+            {
+              "start": 5676,
+              "end": 5737
+            },
+            {
+              "start": 6039,
+              "end": 6042
+            },
+            {
+              "start": 6070,
+              "end": 6127
+            },
+            {
+              "start": 6429,
+              "end": 6432
+            },
+            {
+              "start": 6460,
+              "end": 6509
+            }
+          ]
+        }
+      ],
+      "policy_rules": [
+        "extraction-guide-review-deadline"
+      ]
+    }
+  },
+  "C06": {
+    "question": "我这笔长春购房提取材料暂时没法得出结论，需要管理中心向有关部门调查，调查时间计入受理时限吗？",
+    "day": "2026-12-10",
+    "expected": "购房提取事项，核实时间不计入",
+    "outcome": {
+      "item_id": "purchase",
+      "status": "政策答复",
+      "answer": "根据《住房公积金提取业务指南》，材料不完整或不正确的，应明确告知职工需要补正的全部材料，职工补正时间不计入受理时限。已有材料无法作出审批结论、需要向相关部门调查核实的，可以延长审核时限，调查核实时间不计入受理时限。",
+      "facts": {
+        "as_of": "2026-12-10"
+      },
+      "missing_attributes": [],
+      "candidate_ids": [
+        "repayment",
+        "purchase",
+        "construction",
+        "departure",
+        "loan"
+      ],
+      "evidence": [
+        {
+          "id": "cl-01e93a52d2c7e337d3c1",
+          "document_id": "gold_sources_batch2/GJJ-004_住房公积金提取业务指南_2026-10-18",
+          "heading": "二、办理时限：管理中心各分支机构自受理提取申请之日起3个工作日内，根据不同情形做出以下处理：",
+          "text": "二、办理时限：管理中心各分支机构自受理提取申请之日起3个工作日内，根据不同情形做出以下处理：\n（一）申请事项符合规定条件，提供材料真实、完整的，做出准予提取的决定，即时办结；\n（二）申请事项不符合规定条件，或者向相关部门、单位发起的实时联网核查未通过的，做出不准予提取的决定，明确告知职工不予提取的理由；\n（三）申请材料提供不完整或不正确的，给予必要的业务指导，明确告知职工应补正的全部材料，职工补正材料的时间不计入受理时限；\n（四）根据已有材料不能做出审批结论，需向相关部门调查核实的，可延长审核时限，调查核实时间不计入受理时限。",
+          "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+          "source_spans": [
+            {
+              "start": 4901,
+              "end": 4927
+            },
+            {
+              "start": 4946,
+              "end": 4947
+            },
+            {
+              "start": 4954,
+              "end": 4973
+            },
+            {
+              "start": 5275,
+              "end": 5278
+            },
+            {
+              "start": 5306,
+              "end": 5343
+            },
+            {
+              "start": 5645,
+              "end": 5648
+            },
+            {
+              "start": 5676,
+              "end": 5737
+            },
+            {
+              "start": 6039,
+              "end": 6042
+            },
+            {
+              "start": 6070,
+              "end": 6127
+            },
+            {
+              "start": 6429,
+              "end": 6432
+            },
+            {
+              "start": 6460,
+              "end": 6509
+            }
+          ]
+        }
+      ],
+      "policy_rules": [
+        "extraction-guide-review-deadline"
+      ]
+    }
+  },
+  "C07": {
+    "question": "只按2026年《住房公积金提取业务指南》办理机构一节，铁路分中心和各分理处缴存职工线下办理提取应去哪家柜面？",
+    "day": "2026-12-10",
+    "expected": "铁路分中心缴存职工到缴存机构柜面",
+    "outcome": {
+      "item_id": null,
+      "status": "政策答复",
+      "answer": "线下办理提取时，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理。铁路分中心及各分理处缴存职工应在缴存机构柜面办理。",
+      "facts": {
+        "as_of": "2026-12-10"
+      },
+      "missing_attributes": [],
+      "evidence": [
+        {
+          "id": "cl-b7be5814618885eaeb7c",
+          "document_id": "gold_sources_batch2/GJJ-004_住房公积金提取业务指南_2026-10-18",
+          "heading": "一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金A",
+          "text": "一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金APP线上申请办理（APP下载链接详见长春市住房公积金管理中心官方网站首页右侧二维码，网址：http://zfgjj.changchun.gov.cn/",
+          "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+          "source_spans": [
+            {
+              "start": 4256,
+              "end": 4263
+            },
+            {
+              "start": 4295,
+              "end": 4367
+            },
+            {
+              "start": 4386,
+              "end": 4389
+            },
+            {
+              "start": 4396,
+              "end": 4403
+            },
+            {
+              "start": 4422,
+              "end": 4425
+            },
+            {
+              "start": 4432,
+              "end": 4465
+            },
+            {
+              "start": 4598,
+              "end": 4628
+            }
+          ]
+        }
+      ],
+      "candidate_ids": [
+        "rent",
+        "assistance",
+        "certificate",
+        "emigration",
+        "inheritance"
+      ],
+      "policy_rules": [
+        "extraction-counter-location"
+      ],
+      "routing_evidence_id": "cl-b7be5814618885eaeb7c",
+      "common_policy": "extraction"
+    }
+  },
+  "C08": {
+    "question": "我在长春铁路分中心交的公积金，想线下提取，到哪个柜台办理？",
+    "day": "2026-12-10",
+    "expected": "铁路分中心到缴存机构柜面",
+    "outcome": {
+      "item_id": null,
+      "status": "政策答复",
+      "answer": "线下办理提取时，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理。铁路分中心及各分理处缴存职工应在缴存机构柜面办理。",
+      "facts": {
+        "as_of": "2026-12-10"
+      },
+      "missing_attributes": [],
+      "evidence": [
+        {
+          "id": "cl-b7be5814618885eaeb7c",
+          "document_id": "gold_sources_batch2/GJJ-004_住房公积金提取业务指南_2026-10-18",
+          "heading": "一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金A",
+          "text": "一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金APP线上申请办理（APP下载链接详见长春市住房公积金管理中心官方网站首页右侧二维码，网址：http://zfgjj.changchun.gov.cn/",
+          "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+          "source_spans": [
+            {
+              "start": 4256,
+              "end": 4263
+            },
+            {
+              "start": 4295,
+              "end": 4367
+            },
+            {
+              "start": 4386,
+              "end": 4389
+            },
+            {
+              "start": 4396,
+              "end": 4403
+            },
+            {
+              "start": 4422,
+              "end": 4425
+            },
+            {
+              "start": 4432,
+              "end": 4465
+            },
+            {
+              "start": 4598,
+              "end": 4628
+            }
+          ]
+        }
+      ],
+      "candidate_ids": [
+        "repayment",
+        "departure",
+        "construction",
+        "purchase",
+        "rent"
+      ],
+      "policy_rules": [
+        "extraction-counter-location"
+      ],
+      "routing_evidence_id": "cl-b7be5814618885eaeb7c",
+      "common_policy": "extraction"
+    }
+  },
+  "C09": {
+    "question": "我是在长春一个分理处缴存的，线下取公积金能去其他通兑柜面吗，还是得回缴存的分理处？",
+    "day": "2026-12-10",
+    "expected": "分理处到缴存机构柜面",
+    "outcome": {
+      "item_id": null,
+      "status": "政策答复",
+      "answer": "线下办理提取时，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理。铁路分中心及各分理处缴存职工应在缴存机构柜面办理。",
+      "facts": {
+        "as_of": "2026-12-10"
+      },
+      "missing_attributes": [],
+      "evidence": [
+        {
+          "id": "cl-b7be5814618885eaeb7c",
+          "document_id": "gold_sources_batch2/GJJ-004_住房公积金提取业务指南_2026-10-18",
+          "heading": "一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金A",
+          "text": "一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金APP线上申请办理（APP下载链接详见长春市住房公积金管理中心官方网站首页右侧二维码，网址：http://zfgjj.changchun.gov.cn/",
+          "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+          "source_spans": [
+            {
+              "start": 4256,
+              "end": 4263
+            },
+            {
+              "start": 4295,
+              "end": 4367
+            },
+            {
+              "start": 4386,
+              "end": 4389
+            },
+            {
+              "start": 4396,
+              "end": 4403
+            },
+            {
+              "start": 4422,
+              "end": 4425
+            },
+            {
+              "start": 4432,
+              "end": 4465
+            },
+            {
+              "start": 4598,
+              "end": 4628
+            }
+          ]
+        }
+      ],
+      "candidate_ids": [
+        "certificate",
+        "departure",
+        "construction",
+        "purchase",
+        "renovation"
+      ],
+      "policy_rules": [
+        "extraction-counter-location"
+      ],
+      "routing_evidence_id": "cl-b7be5814618885eaeb7c",
+      "common_policy": "extraction"
+    }
+  },
+  "C10": {
+    "question": "在长春市缴存公积金的职工，按提取业务指南，线下有哪些通兑柜面？",
+    "day": "2026-12-10",
+    "expected": "市缴存可在指定五个分中心柜面通兑",
+    "outcome": {
+      "item_id": null,
+      "status": "政策答复",
+      "answer": "线下办理提取时，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理。铁路分中心及各分理处缴存职工应在缴存机构柜面办理。",
+      "facts": {
+        "as_of": "2026-12-10"
+      },
+      "missing_attributes": [],
+      "evidence": [
+        {
+          "id": "cl-b7be5814618885eaeb7c",
+          "document_id": "gold_sources_batch2/GJJ-004_住房公积金提取业务指南_2026-10-18",
+          "heading": "一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金A",
+          "text": "一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金APP线上申请办理（APP下载链接详见长春市住房公积金管理中心官方网站首页右侧二维码，网址：http://zfgjj.changchun.gov.cn/",
+          "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+          "source_spans": [
+            {
+              "start": 4256,
+              "end": 4263
+            },
+            {
+              "start": 4295,
+              "end": 4367
+            },
+            {
+              "start": 4386,
+              "end": 4389
+            },
+            {
+              "start": 4396,
+              "end": 4403
+            },
+            {
+              "start": 4422,
+              "end": 4425
+            },
+            {
+              "start": 4432,
+              "end": 4465
+            },
+            {
+              "start": 4598,
+              "end": 4628
+            }
+          ]
+        }
+      ],
+      "candidate_ids": [
+        "certificate",
+        "assistance",
+        "rent",
+        "emigration",
+        "inheritance"
+      ],
+      "policy_rules": [
+        "extraction-counter-location"
+      ],
+      "routing_evidence_id": "cl-b7be5814618885eaeb7c",
+      "common_policy": "extraction"
+    }
+  },
+  "C11": {
+    "question": "长春公积金线下提取，我应该到哪个柜面？",
+    "day": "2026-12-10",
+    "expected": "说明两种缴存机构分支，可追问机构",
+    "outcome": {
+      "item_id": null,
+      "status": "政策答复",
+      "answer": "线下办理提取时，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理。铁路分中心及各分理处缴存职工应在缴存机构柜面办理。",
+      "facts": {
+        "as_of": "2026-12-10"
+      },
+      "missing_attributes": [],
+      "evidence": [
+        {
+          "id": "cl-b7be5814618885eaeb7c",
+          "document_id": "gold_sources_batch2/GJJ-004_住房公积金提取业务指南_2026-10-18",
+          "heading": "一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金A",
+          "text": "一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金APP线上申请办理（APP下载链接详见长春市住房公积金管理中心官方网站首页右侧二维码，网址：http://zfgjj.changchun.gov.cn/",
+          "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+          "source_spans": [
+            {
+              "start": 4256,
+              "end": 4263
+            },
+            {
+              "start": 4295,
+              "end": 4367
+            },
+            {
+              "start": 4386,
+              "end": 4389
+            },
+            {
+              "start": 4396,
+              "end": 4403
+            },
+            {
+              "start": 4422,
+              "end": 4425
+            },
+            {
+              "start": 4432,
+              "end": 4465
+            },
+            {
+              "start": 4598,
+              "end": 4628
+            }
+          ]
+        }
+      ],
+      "candidate_ids": [
+        "departure",
+        "construction",
+        "purchase",
+        "renovation",
+        "rent"
+      ],
+      "policy_rules": [
+        "extraction-counter-location"
+      ],
+      "routing_evidence_id": "cl-b7be5814618885eaeb7c",
+      "common_policy": "extraction"
+    }
+  },
+  "C12": {
+    "question": "长春办公积金提取，市缴存职工与铁路分中心缴存职工，办理柜面有什么不同？",
+    "day": "2026-12-10",
+    "expected": "说明市缴存与铁路、分理处的两种柜面口径",
+    "outcome": {
+      "item_id": null,
+      "status": "政策答复",
+      "answer": "线下办理提取时，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理。铁路分中心及各分理处缴存职工应在缴存机构柜面办理。",
+      "facts": {
+        "as_of": "2026-12-10"
+      },
+      "missing_attributes": [],
+      "evidence": [
+        {
+          "id": "cl-b7be5814618885eaeb7c",
+          "document_id": "gold_sources_batch2/GJJ-004_住房公积金提取业务指南_2026-10-18",
+          "heading": "一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金A",
+          "text": "一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金APP线上申请办理（APP下载链接详见长春市住房公积金管理中心官方网站首页右侧二维码，网址：http://zfgjj.changchun.gov.cn/",
+          "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+          "source_spans": [
+            {
+              "start": 4256,
+              "end": 4263
+            },
+            {
+              "start": 4295,
+              "end": 4367
+            },
+            {
+              "start": 4386,
+              "end": 4389
+            },
+            {
+              "start": 4396,
+              "end": 4403
+            },
+            {
+              "start": 4422,
+              "end": 4425
+            },
+            {
+              "start": 4432,
+              "end": 4465
+            },
+            {
+              "start": 4598,
+              "end": 4628
+            }
+          ]
+        }
+      ],
+      "candidate_ids": [
+        "rent",
+        "assistance",
+        "repayment",
+        "certificate",
+        "emigration"
+      ],
+      "policy_rules": [
+        "extraction-counter-location"
+      ],
+      "routing_evidence_id": "cl-b7be5814618885eaeb7c",
+      "common_policy": "extraction"
+    }
+  },
+  "C13": {
+    "question": "我是长春铁路分中心缴存职工，要线下办租房提取，去哪家柜面？",
+    "day": "2026-12-10",
+    "expected": "租房提取事项，铁路分中心到缴存机构柜面",
+    "outcome": {
+      "item_id": "rent",
+      "status": "政策答复",
+      "answer": "线下办理提取时，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理。铁路分中心及各分理处缴存职工应在缴存机构柜面办理。",
+      "facts": {
+        "as_of": "2026-12-10"
+      },
+      "missing_attributes": [],
+      "candidate_ids": [
+        "rent",
+        "assistance",
+        "certificate",
+        "emigration",
+        "inheritance"
+      ],
+      "evidence": [
+        {
+          "id": "cl-b7be5814618885eaeb7c",
+          "document_id": "gold_sources_batch2/GJJ-004_住房公积金提取业务指南_2026-10-18",
+          "heading": "一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金A",
+          "text": "一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金APP线上申请办理（APP下载链接详见长春市住房公积金管理中心官方网站首页右侧二维码，网址：http://zfgjj.changchun.gov.cn/",
+          "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+          "source_spans": [
+            {
+              "start": 4256,
+              "end": 4263
+            },
+            {
+              "start": 4295,
+              "end": 4367
+            },
+            {
+              "start": 4386,
+              "end": 4389
+            },
+            {
+              "start": 4396,
+              "end": 4403
+            },
+            {
+              "start": 4422,
+              "end": 4425
+            },
+            {
+              "start": 4432,
+              "end": 4465
+            },
+            {
+              "start": 4598,
+              "end": 4628
+            }
+          ]
+        }
+      ],
+      "policy_rules": [
+        "extraction-counter-location"
+      ]
+    }
+  },
+  "C14": {
+    "question": "我在长春分理处缴存，想在柜台办退休提取，应该到哪个机构？",
+    "day": "2026-12-10",
+    "expected": "离休退休提取事项，分理处到缴存机构柜面",
+    "outcome": {
+      "item_id": "retirement",
+      "status": "政策答复",
+      "answer": "线下办理提取时，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理。铁路分中心及各分理处缴存职工应在缴存机构柜面办理。",
+      "facts": {
+        "as_of": "2026-12-10"
+      },
+      "missing_attributes": [],
+      "candidate_ids": [
+        "retirement",
+        "certificate",
+        "departure",
+        "construction",
+        "repayment"
+      ],
+      "evidence": [
+        {
+          "id": "cl-b7be5814618885eaeb7c",
+          "document_id": "gold_sources_batch2/GJJ-004_住房公积金提取业务指南_2026-10-18",
+          "heading": "一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金A",
+          "text": "一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金APP线上申请办理（APP下载链接详见长春市住房公积金管理中心官方网站首页右侧二维码，网址：http://zfgjj.changchun.gov.cn/",
+          "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+          "source_spans": [
+            {
+              "start": 4256,
+              "end": 4263
+            },
+            {
+              "start": 4295,
+              "end": 4367
+            },
+            {
+              "start": 4386,
+              "end": 4389
+            },
+            {
+              "start": 4396,
+              "end": 4403
+            },
+            {
+              "start": 4422,
+              "end": 4425
+            },
+            {
+              "start": 4432,
+              "end": 4465
+            },
+            {
+              "start": 4598,
+              "end": 4628
+            }
+          ]
+        }
+      ],
+      "policy_rules": [
+        "extraction-counter-location"
+      ]
+    }
+  },
+  "C15": {
+    "question": "我想取公积金，怎么弄？",
+    "day": "2026-12-10",
+    "expected": "追问用户想办的业务",
+    "outcome": {
+      "item_id": null,
+      "status": "需补充信息",
+      "answer": "您具体想办理哪一类公积金业务？请说明提取用途或发生的情况。",
+      "facts": {
+        "as_of": "2026-12-10"
+      },
+      "missing_attributes": [],
+      "evidence": [],
+      "candidate_ids": [
+        "departure",
+        "purchase",
+        "retirement",
+        "construction",
+        "rent"
+      ]
+    }
+  },
+  "C16": {
+    "question": "长春公积金我这次能取多少钱？",
+    "day": "2026-12-10",
+    "expected": "追问会改变金额的提取用途或信息",
+    "outcome": {
+      "item_id": null,
+      "status": "需补充信息",
+      "answer": "您具体想办理哪一类公积金业务？请说明提取用途或发生的情况。",
+      "facts": {
+        "as_of": "2026-12-10"
+      },
+      "missing_attributes": [],
+      "evidence": [],
+      "candidate_ids": [
+        "departure",
+        "purchase",
+        "construction",
+        "retirement",
+        "renovation"
+      ]
+    }
+  },
+  "C17": {
+    "question": "我有个公积金的问题。",
+    "day": "2026-12-10",
+    "expected": "追问具体业务",
+    "outcome": {
+      "item_id": null,
+      "status": "需补充信息",
+      "answer": "您具体想办理哪一类公积金业务？请说明提取用途或发生的情况。",
+      "facts": {
+        "as_of": "2026-12-10"
+      },
+      "missing_attributes": [],
+      "evidence": [],
+      "candidate_ids": [
+        "construction",
+        "departure",
+        "purchase",
+        "loan",
+        "retirement"
+      ]
+    }
+  },
+  "C18": {
+    "question": "按长春公积金贷款实施细则，抵押住房被依法拆迁，抵押人知道后几天内要通知谁？",
+    "day": "2026-12-10",
+    "expected": "个人住房贷款事项，10个工作日内通知受委托贷款银行",
+    "outcome": {
+      "item_id": "loan",
+      "status": "政策答复",
+      "answer": "抵押物在抵押期间被依法拆迁的，抵押人应当自知悉之日起10个工作日内通知受委托贷款银行。",
+      "facts": {
+        "as_of": "2026-12-10"
+      },
+      "missing_attributes": [],
+      "candidate_ids": [
+        "loan",
+        "repayment",
+        "certificate",
+        "construction",
+        "departure"
+      ],
+      "evidence": [
+        {
+          "id": "cl-d64d0d010cbba235ce8a",
+          "document_id": "gold_sources_batch2/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15",
+          "heading": "第三十二条",
+          "text": "第三十二条 抵押物在抵押期间被依法拆迁的，抵押人应在知悉之日起10个工作日内通知受委托贷款银行，补偿款应优先偿还住房公积金贷款，不足部分由借款人一次性还清。",
+          "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+          "source_spans": [
+            {
+              "start": 21422,
+              "end": 21424
+            },
+            {
+              "start": 21427,
+              "end": 21432
+            },
+            {
+              "start": 21436,
+              "end": 21509
+            },
+            {
+              "start": 21509,
+              "end": 21515
+            }
+          ]
+        }
+      ],
+      "routing_evidence_id": "cl-d64d0d010cbba235ce8a",
+      "policy_rules": [
+        "loan-mortgage-demolition-notice"
+      ]
+    }
+  },
+  "C19": {
+    "question": "我在长春缴存，现在到异地贷款，让我开公积金缴存证明或缴存明细，去哪个机构办理？",
+    "day": "2026-12-10",
+    "expected": "异地贷款缴存证明事项，不进入提取政策",
+    "outcome": {
+      "item_id": "certificate",
+      "status": "政策答复",
+      "answer": "职工可到长春市公积金管理中心任一下属分中心（分理处）申请开具异地贷款缴存材料，按本人或代办情形提供材料。",
+      "facts": {
+        "as_of": "2026-12-10"
+      },
+      "missing_attributes": [],
+      "candidate_ids": [
+        "certificate",
+        "loan",
+        "repayment",
+        "departure",
+        "construction"
+      ],
+      "evidence": [
+        {
+          "id": "cl-6762ffea7ca7744f8715",
+          "document_id": "gold_sources/GJJ-003_职工异地贷款如何开具缴存证明材料_2021-07-06",
+          "heading": "正文",
+          "text": "职工在吉林省内（外）异地申请住房贷款，我中心可配合出具《长春市住房公积金管理中心职工住房公积金缴存明细》、《异地贷款职工住房公积金缴存使用证明》材料。",
+          "source": "raw/gold_sources/公积金/GJJ-003_职工异地贷款如何开具缴存证明材料_2021-07-06.html",
+          "source_spans": [
+            {
+              "start": 4623,
+              "end": 4698
+            }
+          ]
+        },
+        {
+          "id": "cl-3579cf71f2b8a7953112",
+          "document_id": "gold_sources/GJJ-003_职工异地贷款如何开具缴存证明材料_2021-07-06",
+          "heading": "办理须知：",
+          "text": "办理须知：\n1、职工本人办理：持本人身份证原件；\n2、配偶代办：持开具证明职工身份证复印件（正反面一份）、代办人身份证及结婚证办理；\n3、其他人员代办（含单位经办人代办的）：持开具证明职工身份证复印件（正反面一份）、代办人身份证及开具证明职工所在单位出具的介绍信办理。",
+          "source": "raw/gold_sources/公积金/GJJ-003_职工异地贷款如何开具缴存证明材料_2021-07-06.html",
+          "source_spans": [
+            {
+              "start": 4707,
+              "end": 4712
+            },
+            {
+              "start": 4721,
+              "end": 4739
+            },
+            {
+              "start": 4748,
+              "end": 4789
+            },
+            {
+              "start": 4798,
+              "end": 4865
+            }
+          ]
+        },
+        {
+          "id": "cl-e9d4dca021bfd96b4ace",
+          "document_id": "gold_sources/GJJ-003_职工异地贷款如何开具缴存证明材料_2021-07-06",
+          "heading": "办理地点：",
+          "text": "办理地点：\n开具异地贷款职工缴存证明不受缴存机构限制，办理人员前往长春市住房公积金管理中心任一下属分中心（分理处）均可申请办理。",
+          "source": "raw/gold_sources/公积金/GJJ-003_职工异地贷款如何开具缴存证明材料_2021-07-06.html",
+          "source_spans": [
+            {
+              "start": 4874,
+              "end": 4879
+            },
+            {
+              "start": 4888,
+              "end": 4946
+            }
+          ]
+        },
+        {
+          "id": "cl-c1a6e7552e35859ddfcf",
+          "document_id": "gold_sources_batch2/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15",
+          "heading": "第十八条",
+          "text": "第十八条 借款人申请办理住房公积金贷款，应向管理中心授权的分支机构提交下列材料：\n（一）借款申请表；\n（二）借款人本人及配偶的身份证、户口簿、婚姻状况证明、受委托贷款银行还款卡（借款人的一类借记卡）；\n（三）申请新建商品住房贷款的，应提供首付款凭证、已备案的商品房买卖合同、60日内的个人信用报告；申请存量住房贷款的，应提供更名过户前的不动产权证书、30日内的个人信用报告。\n买、卖双方如委托他人办理，应提供委托公证书及受托人的身份证，主借款人不能委托。\n借款人或配偶为异地缴存住房公积金的，提供《异地贷款职工住房公积金缴存使用证明》及至少6个月的住房公积金缴存明细，或《住房公积金业务办理个人信息表》。曾在其他管理中心办理过住房公积金贷款且已结清的，提供结清证明。",
+          "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+          "source_spans": [
+            {
+              "start": 18351,
+              "end": 18353
+            },
+            {
+              "start": 18356,
+              "end": 18360
+            },
+            {
+              "start": 18364,
+              "end": 18400
+            },
+            {
+              "start": 18441,
+              "end": 18452
+            },
+            {
+              "start": 18493,
+              "end": 18544
+            },
+            {
+              "start": 18585,
+              "end": 18673
+            },
+            {
+              "start": 18714,
+              "end": 18755
+            },
+            {
+              "start": 18796,
+              "end": 18903
+            }
+          ]
+        }
+      ],
+      "policy_rules": [
+        "certificate-basis"
+      ]
+    }
+  },
+  "C20": {
+    "question": "2026年10月17日，铁路分中心缴存职工线下提取，能按2026年10月18日的指南确定柜面吗？",
+    "day": "2026-10-17",
+    "expected": "不引用10月18日发布的新版柜面规则",
+    "outcome": {
+      "item_id": null,
+      "status": "需补充信息",
+      "answer": "您具体想办理哪一类公积金业务？请说明提取用途或发生的情况。",
+      "facts": {
+        "as_of": "2026-10-17"
+      },
+      "missing_attributes": [],
+      "evidence": [],
+      "candidate_ids": [
+        "assistance",
+        "emigration",
+        "certificate",
+        "rent",
+        "retirement"
+      ]
+    }
+  }
+}

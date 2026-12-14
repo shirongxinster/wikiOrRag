@@ -1,0 +1,146 @@
+{
+  "questions": 35,
+  "gate_counts": {
+    "gap": 17,
+    "enough": 18
+  },
+  "selected": [
+    "E2356",
+    "E1938",
+    "E2288",
+    "E2266",
+    "E2374",
+    "E2184",
+    "E2115"
+  ],
+  "reviewed": [
+    "E2356",
+    "E2060",
+    "E2004",
+    "E1915",
+    "E2374",
+    "E2064",
+    "E2022",
+    "E1976",
+    "E2386",
+    "E2115",
+    "E2059",
+    "E2075"
+  ],
+  "supplement_cited": [
+    "E2356",
+    "E1938",
+    "E2288",
+    "E2266",
+    "E2374",
+    "E2184",
+    "E2115"
+  ],
+  "selection_differs_from_rank11": [
+    "E1938",
+    "E2266",
+    "E2374",
+    "E2184",
+    "E2115"
+  ],
+  "initial": {
+    "fusion": {
+      "grades": {
+        "review": 11,
+        "fail": 3,
+        "partial": 5,
+        "pass": 16
+      },
+      "rescued": [],
+      "lost": [],
+      "new_errors": []
+    },
+    "unguarded": {
+      "grades": {
+        "review": 11,
+        "fail": 3,
+        "partial": 5,
+        "pass": 16
+      },
+      "rescued": [],
+      "lost": [],
+      "new_errors": []
+    },
+    "gated": {
+      "grades": {
+        "review": 10,
+        "fail": 5,
+        "partial": 5,
+        "pass": 15
+      },
+      "rescued": [],
+      "lost": [
+        "E2374"
+      ],
+      "new_errors": [
+        "E2374",
+        "E2115"
+      ]
+    }
+  },
+  "final": {
+    "fusion": {
+      "grades": {
+        "partial": 8,
+        "fail": 4,
+        "pass": 17,
+        "review": 6
+      },
+      "rescued": [],
+      "lost": [],
+      "new_errors": []
+    },
+    "unguarded": {
+      "grades": {
+        "partial": 8,
+        "fail": 4,
+        "pass": 17,
+        "review": 6
+      },
+      "rescued": [],
+      "lost": [],
+      "new_errors": []
+    },
+    "gated": {
+      "grades": {
+        "partial": 7,
+        "fail": 6,
+        "pass": 16,
+        "review": 6
+      },
+      "rescued": [],
+      "lost": [
+        "E2374"
+      ],
+      "new_errors": [
+        "E2374",
+        "E2115"
+      ]
+    }
+  },
+  "gated_vs_rank11": {
+    "grades": {
+      "partial": 7,
+      "fail": 6,
+      "pass": 16,
+      "review": 6
+    },
+    "rescued": [],
+    "lost": [
+      "E2374"
+    ],
+    "new_errors": [
+      "E2374",
+      "E2115"
+    ]
+  },
+  "jev_calls": 52,
+  "jev_total_cost_usd": 0.01489026,
+  "cost_coverage": 52,
+  "mean_jev_seconds_per_question": 1.0722209857143232
+}

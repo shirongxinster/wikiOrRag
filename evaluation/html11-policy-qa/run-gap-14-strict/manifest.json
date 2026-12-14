@@ -1,0 +1,57 @@
+{
+  "cases": "bd0b135e5092abc8444d6eeee29cda2f896f6787ae8b1df9bc0fa855b6eef543",
+  "sources": {
+    "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html": "7acaf010217566577af4d1572336c1369b9c37a1ce634afc2b615f5f26d66847",
+    "raw/gold_sources/公积金/GJJ-002_住房公积金新建商品房个人住房贷款业务指南_2024-09-04.html": "37c672c2ffc5237e51e2bd94c90fb86f8f9bd8df9dc6375753ae01db3c9390af",
+    "raw/gold_sources/公积金/GJJ-003_职工异地贷款如何开具缴存证明材料_2021-07-06.html": "7ee3fa70c28c876a3281469f3ffad8888916bd38c0b4bf2558ae130146462efd",
+    "raw/gold_sources/公积金/GJJ-006_离休退休提取住房公积金_2025-03-17.html": "206abdcc4178c8631048871fe76180d2cd65b80a4f3f5a96aad4550d28e66f3d",
+    "raw/gold_sources/公积金/GJJ-007_无房职工租住商品房提取住房公积金_2025-05-06.html": "e66def2dbd722dbc26cf42ae9f9f6d9ecbf0d15fd938118f1ae5c7364d5372c7",
+    "raw/gold_sources/公积金/GJJ-008_关于优化调整部分住房公积金使用政策的通知_2025-05-06.html": "95b0fea3c209d7281845b307ac45850a3daa9255346902274525fd6899bb3738",
+    "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html": "fb23e75674fa139f03377e5fc087927ab86edda9d56811915fd91cea168c0086",
+    "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html": "0876489f957f34634406d194b479ad282f9d3ff0babd3f854537289f38ed77ed",
+    "raw/gold_sources_batch2/公积金/GJJ-005_偿还商业银行个人住房贷款本息提取指南_2024-05-17.html": "aad1158f79fb43260bad737ab9220462fbfa21126f336857b16e6ec93897d7e8",
+    "raw/gold_sources_batch2/公积金/GJJ-009_偿还商业银行住房贷款提取材料常见问题_2026-07-30.html": "030c9e8f5d025cf7b2cdd865a79aa01f80742f3eb63217a4dfe4b0a67d335b6f",
+    "raw/gold_sources_batch2/公积金/GJJ-2026-3_关于调整住房公积金使用政策的通知_2026-10-12.html": "6695286b4ccc0329c9582518e28dad05173b707f9760f44f03027dca6f1925dd"
+  },
+  "routes": {
+    "fusion": "Fusion 前10",
+    "unguarded": "缺证据时补 Fusion 下一段",
+    "gated": "Jev 判缺再选补充证据"
+  },
+  "answer_model": "deepseek-v4.1-flash",
+  "effort": "low",
+  "embedding": "qwen3-embedding:8b-2k",
+  "jev": "typesafe/jev-1.13",
+  "judge": "按题面限定的政策、业务分支和日期，以归档原文为准独立核对每个匿名答复。逐条核对已列出的必答点。met 表示答复有实际表述且语义满足，wrong 表示答复明确写错，missing 表示答复没有交代或只交代了一部分。每项给出 status、answer_quote、reason。met 和 wrong 必须从答复逐字摘录足以支持该判断的连续原句，禁止改写、补字、添加省略号。missing 的 answer_quote 填空字符串。禁止把题面、参考答案或政策原文中的事实算成答复已答。答对最终数字，只能覆盖结果这一项。若另有独立的上限、前提或步骤，逐项查答复是否表达。接受同义表达、等价单位和答复中清楚展示的等价运算。再看答复最终给用户的办理结论。有些答复先答对，又用另一业务分支、地域、时点或文件的条件改变、否定或附条件保留前面的结论。这类附加条件在题面指定口径下不成立或缺乏适用依据，且会改变能否办理、时间、额度、材料、顺序等结论时，记 material_error。妥当说明题面证据能够证明到什么程度，或给出不改变正确结论的补充，不扣分。直接答错题面所问的核心结论，或原文足够作答却拒绝给出核心结论，记 core_wrong。每项实质错误必须有答复的连续原句、所依据的一段归档原文的连续逐字引文，以及它如何影响该题办理结论的 reason。只引用输入的归档原文，不推测其他文件内容。仅输出 JSON 对象，以匿名编号为键。每个值含 points（按必答点顺序，每项如上）、issues（无实质错误填 []，每项含 kind、answer_quote、source_quote、reason；kind 为 core_wrong 或 material_error）及 reason（简要总结）。",
+  "judge_model": "deepseek-v4.1-flash",
+  "files": {
+    "evaluation/html11-policy-qa/run.py": "2e75b54c8b3f8bf29477b3fc8fbaa99b70281eff49fba37d55d45b0f255e5f00",
+    "scripts/evaluate_final_answers.py": "7a2ebad033e77c9dac67953e5c1eb33f585dac88a8a4c7a04bf4c9a660ef04b1",
+    "scripts/evaluate_jev_gap_retrieval.py": "82a32d6db3cf119d44f6a64637f24b6835139e889f8e2f0c0f181b4d5914809b",
+    "scripts/evaluate_traditional_rag.py": "b4a5ac4862bb644fa831dd3f4c1fe1004410b2e40598d1766d5e9aed1f08bb2b",
+    "governance/build.py": "5375ad7bb94a2539674f48b473b08677382f96c535e5fbb61efffdf954d3a886",
+    "governance/source.py": "b8c17e39198c705af08704854102b89b606097e57c620f066d67ab4bd46185c0",
+    "decisionrag/jev.py": "173cd51e3e686ef713fd2076d576ddce42a7652751170c1834730bb539854647",
+    "scripts/evaluate_jev_accuracy.py": "f9e5f38eda20e895d01f8358c6654f03d58e26067d1ee98075adda4cc1a38ea6"
+  },
+  "rejudge_from": {
+    "path": "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\evaluation\\html11-policy-qa\\run-gap-14",
+    "manifest": "c016a2e28bcad315914c20d1d822f91ae95ac6527bdab4454028e86a8d19bd94",
+    "trials": {
+      "H01": "d8feb4d491b8be0f7242f8e2b614a4598cfbe504d5ac0f3d905b23a7cb30d9e0",
+      "H02": "c89e5261b221d42d8551dc049436eba806a2ef3238c85b99f713fbc51dcd01b6",
+      "H03": "93d9f5aefadb611c7fc656ca9bfc31b84dadcbbdc03d3d942583cec28039da61",
+      "H04": "20dc699a35647b8625e59da1d86955a4cdf6de277c6e00fa8de767648913fffd",
+      "H05": "91a22db9fb4f8463eb1f6bedd5e0aed255a11f95cf0b614b590dd7e9aed8649c",
+      "H06": "1ec85db9cc93fdbc5f9d4ee7b4c5892bac7004e7bd14c94264217e0d154d2013",
+      "H07": "7f91ec0770678bd02c48eca9ca3aabaae4e3e326312bcf976ca6ce26de09b184",
+      "H08": "65aed9aa24f513750f32c37ce1bed219bb449e74eb044f1f914d9f376130ec18",
+      "H09": "af70e56d36dc74d8e8a5afd433cb8481f4dd67cdb5ef2107a3a6fd34dea8a9ad",
+      "H10": "9b1576a8b495d4b9fbdcc763e031ce2f7ed6a2e3617a4b4424fcb85b7e5aadd3",
+      "H11": "fd62ddaeb976cfe0a265cbd6100e902a719df4701bebeafd81be20a850bafbad",
+      "H12": "8cab62213ef02e3eada9fdb8841d2c7ff210f871ba14ce65936632e0bcf5a764",
+      "H13": "6f865233a41fd3a92f366df7a3b1122d3b2a29e65f831410845d1a265411cfa9",
+      "H14": "1d75bbbcef40808fcebd8767d674d96c2083bca73a065807cadc0c5d4bc2ec2b"
+    }
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "D01": {
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass"
+  },
+  "D02": {
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "pass"
+  },
+  "D03": {
+    "27b-traditional": "fail",
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass"
+  },
+  "D04": {
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "partial"
+  },
+  "D05": {
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass"
+  },
+  "D06": {
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "pass"
+  },
+  "D07": {
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass"
+  },
+  "D08": {
+    "27b-traditional_jev": "partial",
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "partial"
+  },
+  "D09": {
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass"
+  },
+  "D10": {
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "partial"
+  },
+  "D11": {
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass"
+  },
+  "D12": {
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "partial"
+  },
+  "D13": {
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass"
+  },
+  "D14": {
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "pass"
+  },
+  "D15": {
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass"
+  },
+  "D16": {
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "pass"
+  },
+  "D17": {
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass"
+  },
+  "D18": {
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "pass"
+  },
+  "D19": {
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "partial",
+    "sol-traditional_jev": "partial"
+  },
+  "D20": {
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "partial",
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "pass"
+  },
+  "E01": {
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass"
+  },
+  "E02": {
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "pass"
+  },
+  "E03": {
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass"
+  },
+  "E04": {
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "pass"
+  },
+  "E05": {
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass"
+  },
+  "E06": {
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "partial",
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "pass"
+  },
+  "E07": {
+    "27b-traditional": "fail",
+    "27b-traditional_jev": "fail",
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass"
+  },
+  "E08": {
+    "27b-traditional_jev": "partial",
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "fail"
+  },
+  "E09": {
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass"
+  },
+  "E10": {
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "pass"
+  },
+  "E11": {
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass"
+  },
+  "E12": {
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "pass"
+  },
+  "E13": {
+    "sol-traditional": "partial",
+    "sol-traditional_jev": "partial",
+    "27b-traditional": "fail",
+    "27b-traditional_jev": "fail"
+  },
+  "E14": {
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "pass"
+  },
+  "E15": {
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass"
+  },
+  "E16": {
+    "27b-traditional_jev": "partial",
+    "sol-traditional": "partial",
+    "sol-traditional_jev": "partial",
+    "27b-traditional": "partial"
+  },
+  "E17": {
+    "sol-traditional": "partial",
+    "sol-traditional_jev": "partial",
+    "27b-traditional": "partial",
+    "27b-traditional_jev": "partial"
+  },
+  "E18": {
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "partial",
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "pass"
+  },
+  "E19": {
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass"
+  },
+  "E20": {
+    "27b-traditional_jev": "fail",
+    "sol-traditional": "pass",
+    "sol-traditional_jev": "pass",
+    "27b-traditional": "fail"
+  }
+}

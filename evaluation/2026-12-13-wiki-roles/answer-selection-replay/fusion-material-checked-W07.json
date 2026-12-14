@@ -1,0 +1,22 @@
+{
+  "source": "evaluation/2026-12-13-wiki-roles/fusion-material-checked/W07.json",
+  "selections": {
+    "traditional": {
+      "choice": "keep",
+      "route": "traditional",
+      "grade": {
+        "grade": "fail",
+        "reason": "虽正确计算6500元与7800元并指出60%口径已过有效期，但最终断言2027年1月“应当按6500元掌握”，将50%口径视为可确认，遗漏归档无法核定2027年是否续期或替代口径这一关键限定，结论具有误导性。"
+      }
+    },
+    "wiki": {
+      "choice": "keep",
+      "route": "wiki",
+      "grade": {
+        "grade": "pass",
+        "reason": "准确列出50%与60%两个口径及60%有效期至2026-12-31，并说明2027年1月是否续期或另有替代口径归档未载明，因此不能仅凭归档核定实际适用比例，结论完整正确。"
+      }
+    }
+  },
+  "seconds": 0.7029999999977008
+}

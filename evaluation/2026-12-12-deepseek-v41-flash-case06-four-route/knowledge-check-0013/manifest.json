@@ -1,0 +1,82 @@
+{
+  "source": "evaluation/2026-12-10-rule-coverage/splits-10/cases-06.json",
+  "source_sha256": "294ce0c33e23f14f9b2eab81c28355a2d29bdc5e60b3cc3d165ef5881b01d1e1",
+  "cases": {
+    "cl-40a04aa4ea86bf203df7/2": {
+      "question": "长住金管规字〔2025〕5号通知何时施行？",
+      "as_of": "2026-12-10",
+      "gold": "长住金管规字〔2025〕5号通知自2025年5月7日起施行。",
+      "target": "cl-40a04aa4ea86bf203df7"
+    }
+  },
+  "files": {
+    "cl-40a04aa4ea86bf203df7/2": "0013"
+  },
+  "model": "deepseek-v4.1-flash",
+  "judge_model": "deepseek-v4.1-flash",
+  "judge_provider": "rayinai",
+  "evidence_jev_provider": "openrouter",
+  "evidence_jev_model": "typesafe/jev-1.13",
+  "answer_grading_rubric": {
+    "instructions": "对同一题的匿名回答逐条独立判分。使用给定规则和参考答案，允许等价表达和准确且不误导的补充。每个回答给出具体理由，扣分时说明错漏的条件、数值或结论。只返回 JSON 对象，键为回答编号，值为含 grade 和 reason 的对象。",
+    "options": {
+      "pass": "正确回答题目要求的全部要点。准确且不误导的补充不扣分，即使它不属于题目所问、也不在简短标准答案中。",
+      "partial": "核心答案正确，但漏答题目明确要求的重要要点、缺少必要限定或未完成题目要求的计算。不能仅因回答比标准答案长或包含正确额外说明而扣分。",
+      "fail": "答错题目核心结论，拒答可答问题，或增加会误导办理的错误要求。"
+    }
+  },
+  "runner_sha256": "fe0500231814421f8c94865e4f74c87cafba6102d8b6c2fc6ae99393a9a5b8e5",
+  "knowledge_sha256": {
+    "knowledge/attributes.json": "5e45f60229ee110c0c870e3653ea556c41799a57dbeba9879c91dfc91daf1a19",
+    "knowledge/clauses.json": "218bf4e89c0b00fd75fa33257574a95584405076b6cc874a264e627fcf2d5a2d",
+    "knowledge/coverage.json": "667792fc57cb124d0cdc0aa698151b0a831ed3cacba4e34dc14926c665ba13ef",
+    "knowledge/documents.json": "e4ff9a4b0d231c101129137cec4898d5ada845b4ec6664564fb46d64812d7816",
+    "knowledge/item_vectors.json": "f07281d56b0ab6768b62675aa1d7e748f07fca9918a5215e466dbeaf0a6a8213",
+    "knowledge/items.json": "ab7b6da82698371c39fbd8a83f532cad0567d50469157629514a1129f919829f",
+    "knowledge/relations.json": "95fcd6fc37fe7466643566d167f0151008c41ec57dd9b8575bdc157b949908ce",
+    "knowledge/rules.json": "3d7e5613767802ee4c932b5dc0efeea847d68b6e0d198e4cf422b6ac1c81904b",
+    "knowledge/wiki/assistance.md": "b1bf256a989cdcbb96df3bd927de4f57e46deda569a92187da5e0e90a8f8f69e",
+    "knowledge/wiki/certificate.md": "737e7747f9de4645d0024e6848ca2beae5cff3f4fd81b4096c50f29f908e8a2d",
+    "knowledge/wiki/construction.md": "0f268d24c35ee3786661e1c82d41739454710ce4479317173653a81f32a78de8",
+    "knowledge/wiki/departure.md": "61e7b239a0c05d9d4f3141a596649000552394c5bdbef0c16a0b3b6eb4835b8d",
+    "knowledge/wiki/disability.md": "01203714869d5a421e31cfbddfcd952873f63c42cff99d477619742f7b2fddd3",
+    "knowledge/wiki/elevator.md": "fee87117335e00a04bc0dcf80bf411f6698294ad9ec70013f903474a13ba598e",
+    "knowledge/wiki/emergency.md": "0faa0533c376b1ef15f4934a491a499b4513f7e8c41e181545d522a42f17ca20",
+    "knowledge/wiki/emigration.md": "57cddb583782396f00d037d75bf71e4ac09d4dc331c1a68ebc9e821d612ddd06",
+    "knowledge/wiki/flexible.md": "0d0a0f2a3a65c637563eedcfb1145203bc8409c82921b0b8e8ec1ac147b3aa00",
+    "knowledge/wiki/index.md": "b5d31b767f53f947239118e5ee3516d702de3d3ce16370377f46ff07ad5b03da",
+    "knowledge/wiki/inheritance.md": "43736770e38d49a94c1716466aacade23713641a1420580ffda76bd2d83d2e15",
+    "knowledge/wiki/loan.md": "6ccb7a8aa6795d3ae20fe5ff9c8a1835a986a3bef6061c84a3b17ea31de51340",
+    "knowledge/wiki/purchase.md": "e710ed17a8eaefe306a48aca145a1ece99e0f1c89a7e697e381f002a15e49351",
+    "knowledge/wiki/renovation.md": "d7351681518ef36fccfdbd8cc5ce834c3f5be68d02707ac44b37c729e3c50527",
+    "knowledge/wiki/rent.md": "29720af1e7395baca3e649f98096fbdd3ffbc2531c00b1ea1e41c7136791a0e6",
+    "knowledge/wiki/repayment.md": "e141740fb2658a886c6f14d6c47e465eeb536bd1d10da20327cf05c7d0d8c7a8",
+    "knowledge/wiki/retirement.md": "4054c16ed74a421640d12046c06b3af9fd389e20c579b9b486439c88bb908cd6",
+    "公积金政策Wiki/pages/gold_sources/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.md": "bf685d43f70b0002d4c92d1c149c08ac4653d5131886f24c5fcfd57f8a435eaa",
+    "公积金政策Wiki/pages/gold_sources/GJJ-002_住房公积金新建商品房个人住房贷款业务指南_2024-09-04.md": "534a3c60c5c0411b05c706f92eacc86f9c0eb05c1b4360e47e82838ae184e116",
+    "公积金政策Wiki/pages/gold_sources/GJJ-003_职工异地贷款如何开具缴存证明材料_2021-07-06.md": "e900b635afd067a018d7c2095f00516d21d508b319f56d44b8477c7d1d152462",
+    "公积金政策Wiki/pages/gold_sources/GJJ-006_离休退休提取住房公积金_2025-03-17.md": "da0ca671083d301087b19e8c3c27bf9f289adc656f70c2647227244f4db7ef87",
+    "公积金政策Wiki/pages/gold_sources/GJJ-007_无房职工租住商品房提取住房公积金_2025-05-06.md": "3cbd22b9dcdf551709a83df826e60c71c0b09593ecf5dfcba0bb432ced4079bc",
+    "公积金政策Wiki/pages/gold_sources/GJJ-008_关于优化调整部分住房公积金使用政策的通知_2025-05-06.md": "4f33a82cd965d5b5ee65f0a329ea363310750e673f278e55387b3e799808d17a",
+    "公积金政策Wiki/pages/gold_sources_batch2/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.md": "d112922b35d2f95a11dcd3da2c5de958d5c8d6660312e76d035adaaa6273b54c",
+    "公积金政策Wiki/pages/gold_sources_batch2/GJJ-004_住房公积金提取业务指南_2026-10-18.md": "1d62d199a212dc61e1de3443073105f740dd3815284e7b7d8329c4570f499183",
+    "公积金政策Wiki/pages/gold_sources_batch2/GJJ-005_偿还商业银行个人住房贷款本息提取指南_2024-05-17.md": "08be48025b93fe8fd32260287809e7b5253973ced2177bdcc604d59f03ddfdd2",
+    "公积金政策Wiki/pages/gold_sources_batch2/GJJ-009_偿还商业银行住房贷款提取材料常见问题_2026-07-30.md": "ec034b5fd2103a73c0bb4a7f6615830f53e723e960759f8567215a5d3a0eec34",
+    "公积金政策Wiki/pages/gold_sources_batch2/GJJ-2026-3_关于调整住房公积金使用政策的通知_2026-10-12.md": "c6b450f212d18afe73d7151a96b00ff0acf3ccdb6d6dc4726290f01c7bc09b79"
+  },
+  "answer_template_sha256": "3fc1c8f60819578f5ca3b84e09a46eb6c8747d14911aa5a3671692970d989739",
+  "evidence_jev_routes": [
+    "source_wiki",
+    "knowledge_wiki",
+    "traditional_jev"
+  ],
+  "base_url": "https://www.rayinai.com/v1",
+  "reasoning_effort": "low",
+  "routes": [
+    "source_wiki",
+    "knowledge_wiki",
+    "traditional",
+    "traditional_jev"
+  ],
+  "generation_workers": 2
+}

@@ -1,0 +1,50 @@
+{
+  "case_count": 14,
+  "cases_sha256": "bd0b135e5092abc8444d6eeee29cda2f896f6787ae8b1df9bc0fa855b6eef543",
+  "sources": {
+    "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html": {
+      "sha256": "7acaf010217566577af4d1572336c1369b9c37a1ce634afc2b615f5f26d66847",
+      "reference_count": 1
+    },
+    "raw/gold_sources/公积金/GJJ-002_住房公积金新建商品房个人住房贷款业务指南_2024-09-04.html": {
+      "sha256": "37c672c2ffc5237e51e2bd94c90fb86f8f9bd8df9dc6375753ae01db3c9390af",
+      "reference_count": 1
+    },
+    "raw/gold_sources/公积金/GJJ-003_职工异地贷款如何开具缴存证明材料_2021-07-06.html": {
+      "sha256": "7ee3fa70c28c876a3281469f3ffad8888916bd38c0b4bf2558ae130146462efd",
+      "reference_count": 3
+    },
+    "raw/gold_sources/公积金/GJJ-006_离休退休提取住房公积金_2025-03-17.html": {
+      "sha256": "206abdcc4178c8631048871fe76180d2cd65b80a4f3f5a96aad4550d28e66f3d",
+      "reference_count": 2
+    },
+    "raw/gold_sources/公积金/GJJ-007_无房职工租住商品房提取住房公积金_2025-05-06.html": {
+      "sha256": "e66def2dbd722dbc26cf42ae9f9f6d9ecbf0d15fd938118f1ae5c7364d5372c7",
+      "reference_count": 1
+    },
+    "raw/gold_sources/公积金/GJJ-008_关于优化调整部分住房公积金使用政策的通知_2025-05-06.html": {
+      "sha256": "95b0fea3c209d7281845b307ac45850a3daa9255346902274525fd6899bb3738",
+      "reference_count": 2
+    },
+    "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html": {
+      "sha256": "fb23e75674fa139f03377e5fc087927ab86edda9d56811915fd91cea168c0086",
+      "reference_count": 2
+    },
+    "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html": {
+      "sha256": "0876489f957f34634406d194b479ad282f9d3ff0babd3f854537289f38ed77ed",
+      "reference_count": 2
+    },
+    "raw/gold_sources_batch2/公积金/GJJ-005_偿还商业银行个人住房贷款本息提取指南_2024-05-17.html": {
+      "sha256": "aad1158f79fb43260bad737ab9220462fbfa21126f336857b16e6ec93897d7e8",
+      "reference_count": 1
+    },
+    "raw/gold_sources_batch2/公积金/GJJ-009_偿还商业银行住房贷款提取材料常见问题_2026-07-30.html": {
+      "sha256": "030c9e8f5d025cf7b2cdd865a79aa01f80742f3eb63217a4dfe4b0a67d335b6f",
+      "reference_count": 1
+    },
+    "raw/gold_sources_batch2/公积金/GJJ-2026-3_关于调整住房公积金使用政策的通知_2026-10-12.html": {
+      "sha256": "6695286b4ccc0329c9582518e28dad05173b707f9760f44f03027dca6f1925dd",
+      "reference_count": 2
+    }
+  }
+}

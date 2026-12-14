@@ -1,0 +1,94 @@
+{
+  "questions": 50,
+  "answers": 200,
+  "elapsed_s": 8.304,
+  "routes": {
+    "source_wiki": {
+      "before": {
+        "pass": 24,
+        "partial": 25,
+        "fail": 1
+      },
+      "after": {
+        "pass": 49,
+        "fail": 1
+      },
+      "transitions": {
+        "pass -> pass": 24,
+        "partial -> pass": 25,
+        "fail -> fail": 1
+      }
+    },
+    "knowledge_wiki": {
+      "before": {
+        "pass": 29,
+        "partial": 21
+      },
+      "after": {
+        "pass": 48,
+        "fail": 1,
+        "partial": 1
+      },
+      "transitions": {
+        "pass -> pass": 29,
+        "partial -> pass": 19,
+        "partial -> fail": 1,
+        "partial -> partial": 1
+      }
+    },
+    "traditional": {
+      "before": {
+        "pass": 21,
+        "partial": 27,
+        "fail": 2
+      },
+      "after": {
+        "pass": 47,
+        "fail": 3
+      },
+      "transitions": {
+        "pass -> pass": 21,
+        "partial -> pass": 26,
+        "fail -> fail": 2,
+        "partial -> fail": 1
+      }
+    },
+    "traditional_jev": {
+      "before": {
+        "pass": 27,
+        "partial": 22,
+        "fail": 1
+      },
+      "after": {
+        "pass": 48,
+        "partial": 1,
+        "fail": 1
+      },
+      "transitions": {
+        "pass -> pass": 27,
+        "partial -> pass": 21,
+        "partial -> partial": 1,
+        "fail -> fail": 1
+      }
+    }
+  },
+  "total": {
+    "before": {
+      "pass": 101,
+      "partial": 95,
+      "fail": 4
+    },
+    "after": {
+      "pass": 192,
+      "partial": 2,
+      "fail": 6
+    }
+  },
+  "transitions": {
+    "pass -> pass": 101,
+    "partial -> pass": 91,
+    "fail -> fail": 4,
+    "partial -> fail": 2,
+    "partial -> partial": 2
+  }
+}

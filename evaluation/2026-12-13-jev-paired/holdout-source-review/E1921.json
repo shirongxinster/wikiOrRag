@@ -1,0 +1,43 @@
+{
+  "blind": {
+    "baseline": {
+      "grade": "partial",
+      "reason": "核心身份证件正确：本人及配偶身份证件、结婚证；但把结婚证与户口簿等列为可选，并附加归档口径，存在不影响核心结论的表述瑕疵。"
+    },
+    "protected": {
+      "grade": "partial",
+      "reason": "核心身份证件正确，但加入受托代办等题面未要求的复杂情形及法规核对提示，超出范围且可能干扰直接办理结论。"
+    },
+    "reranked": {
+      "grade": "pass",
+      "reason": "完整列出本人及配偶身份证件、结婚证，符合参考答案。"
+    }
+  },
+  "source_review": {
+    "baseline": {
+      "grade": "partial",
+      "reason": "核心材料答对，但把结婚证扩展表述为“或居民户口簿等亲属关系材料”，在配偶情形下结婚证为明确要求，替代性表述不够准确，属实质限定瑕疵。"
+    },
+    "protected": {
+      "grade": "pass",
+      "reason": "答出双方身份证件及结婚证，并对配偶作为材料提供方与受托代办情形作了准确区分，补充说明不改变结论，符合等价表达。"
+    },
+    "reranked": {
+      "grade": "pass",
+      "reason": "完整答出本人身份证件、配偶身份证件及结婚证，与参考答案一致。"
+    }
+  },
+  "source_ids": [
+    "cl-6a8561adf73a8c6c152e",
+    "cl-59e0d0e9f41153dd4c5a",
+    "cl-7de68d26d36d140bad5a",
+    "cl-9910f3307885ad6fe72c",
+    "cl-d976f6dbbb71d954d038",
+    "cl-67badea708ba83e12467",
+    "cl-1bf8abba7d1cc6fd059d",
+    "cl-f4e2eb174af69018a662",
+    "cl-aa53f20773c44f0bea5d",
+    "cl-ea118cd319c75c6f6ab7",
+    "cl-53295dd4f92cf7399b27"
+  ]
+}

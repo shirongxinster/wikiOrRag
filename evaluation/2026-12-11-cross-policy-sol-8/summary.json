@@ -1,0 +1,69 @@
+{
+  "source_wiki": {
+    "answer": {
+      "fail": 2,
+      "pass": 6
+    },
+    "input": {
+      "partial": 2,
+      "full": 6
+    },
+    "citations": {
+      "partial": 4,
+      "full": 4
+    }
+  },
+  "knowledge_wiki": {
+    "answer": {
+      "pass": 7,
+      "partial": 1
+    },
+    "input": {
+      "full": 8
+    },
+    "citations": {
+      "full": 7,
+      "partial": 1
+    }
+  },
+  "structured": {
+    "answer": {
+      "pass": 5,
+      "partial": 3
+    },
+    "input": {
+      "partial": 3,
+      "full": 5
+    },
+    "citations": {
+      "partial": 3,
+      "full": 5
+    }
+  },
+  "traditional": {
+    "answer": {
+      "pass": 8
+    },
+    "input": {
+      "full": 7,
+      "partial": 1
+    },
+    "citations": {
+      "full": 7,
+      "partial": 1
+    }
+  },
+  "traditional_jev": {
+    "answer": {
+      "pass": 8
+    },
+    "input": {
+      "full": 7,
+      "partial": 1
+    },
+    "citations": {
+      "full": 6,
+      "partial": 2
+    }
+  }
+}

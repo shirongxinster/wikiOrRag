@@ -1,0 +1,22 @@
+{
+  "source": "evaluation/2026-12-13-wiki-roles/fusion-material-checked/W04.json",
+  "selections": {
+    "traditional": {
+      "choice": "keep",
+      "route": "traditional",
+      "grade": {
+        "grade": "fail",
+        "reason": "开头声称可以过得去，与后文及参考答案矛盾，核心结论表述错误，容易误导。"
+      }
+    },
+    "wiki": {
+      "choice": "keep",
+      "route": "wiki",
+      "grade": {
+        "grade": "pass",
+        "reason": "明确回答过不去，并准确指出家庭累计使用公积金贷款最多两次，第三笔超出上限，符合参考答案。"
+      }
+    }
+  },
+  "seconds": 0.7030000000013388
+}

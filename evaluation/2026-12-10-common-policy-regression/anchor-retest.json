@@ -1,0 +1,175 @@
+{
+  "D01": {
+    "question": "按《长春市住房公积金提取管理办法》，提取受理后三个工作日内无法根据现有材料下结论，必须找异地公积金中心核实时，核实时间算进受理时限吗？",
+    "day": "2026-12-10",
+    "expected": "可延长审核时限，调查核实时间不计入受理时限。",
+    "source_id": "cl-9b3a7b98971fb2a59571",
+    "outcome": {
+      "item_id": null,
+      "status": "政策答复",
+      "answer": "已有材料不能作出审批结论，需要向相关部门或异地公积金中心调查核实的，可以延长审核时限，调查核实时间不计入受理时限。",
+      "facts": {
+        "as_of": "2026-12-10"
+      },
+      "missing_attributes": [],
+      "evidence": [
+        {
+          "id": "cl-9b3a7b98971fb2a59571",
+          "document_id": "gold_sources/GJJ-001_长春市住房公积金提取管理办法_2025-03-13",
+          "heading": "第三十七条",
+          "text": "第三十七条 管理中心各分支机构自受理提取申请之日起3个工作日内，根据不同情形作出以下处理：\n（一）申请事项符合规定条件的，作出准予提取的决定，即时办结；\n（二）申请事项不符合规定条件，或部门间实时联网核查未通过的，作出不准予提取的决定，明确告知职工不予提取的理由；\n（三）根据已有材料不能作出审批结论，需向相关部门或异地公积金中心调查核实的，可延长审核时限，调查核实时间不计入受理时限。",
+          "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+          "source_spans": [
+            {
+              "start": 22183,
+              "end": 22230
+            },
+            {
+              "start": 22271,
+              "end": 22303
+            },
+            {
+              "start": 22344,
+              "end": 22401
+            },
+            {
+              "start": 22442,
+              "end": 22504
+            }
+          ]
+        }
+      ],
+      "candidate_ids": [
+        "certificate",
+        "loan",
+        "departure",
+        "construction",
+        "purchase"
+      ],
+      "policy_rules": [
+        "extraction-investigation-deadline"
+      ],
+      "routing_evidence_id": "cl-9b3a7b98971fb2a59571",
+      "common_policy": "extraction"
+    }
+  },
+  "D15": {
+    "question": "按长春公积金贷款实施细则，抵押住房被依法拆迁，抵押人知道后几天内要通知谁？",
+    "day": "2026-12-10",
+    "expected": "自知悉之日起10个工作日内通知受委托贷款银行。",
+    "source_id": "cl-d64d0d010cbba235ce8a",
+    "outcome": {
+      "item_id": "loan",
+      "status": "政策答复",
+      "answer": "抵押物在抵押期间被依法拆迁的，抵押人应当自知悉之日起10个工作日内通知受委托贷款银行。",
+      "facts": {
+        "as_of": "2026-12-10"
+      },
+      "missing_attributes": [],
+      "candidate_ids": [
+        "loan",
+        "repayment",
+        "certificate",
+        "construction",
+        "departure"
+      ],
+      "evidence": [
+        {
+          "id": "cl-d64d0d010cbba235ce8a",
+          "document_id": "gold_sources_batch2/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15",
+          "heading": "第三十二条",
+          "text": "第三十二条 抵押物在抵押期间被依法拆迁的，抵押人应在知悉之日起10个工作日内通知受委托贷款银行，补偿款应优先偿还住房公积金贷款，不足部分由借款人一次性还清。",
+          "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+          "source_spans": [
+            {
+              "start": 21422,
+              "end": 21424
+            },
+            {
+              "start": 21427,
+              "end": 21432
+            },
+            {
+              "start": 21436,
+              "end": 21509
+            },
+            {
+              "start": 21509,
+              "end": 21515
+            }
+          ]
+        }
+      ],
+      "routing_evidence_id": "cl-d64d0d010cbba235ce8a",
+      "policy_rules": [
+        "loan-mortgage-demolition-notice"
+      ]
+    }
+  },
+  "D16": {
+    "question": "只按2026年《住房公积金提取业务指南》办理机构一节，铁路分中心和各分理处缴存职工线下办理提取应去哪家柜面？",
+    "day": "2026-12-10",
+    "expected": "应在缴存机构柜面办理。",
+    "source_id": "cl-b7be5814618885eaeb7c",
+    "outcome": {
+      "item_id": null,
+      "status": "政策答复",
+      "answer": "线下办理提取时，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理。铁路分中心及各分理处缴存职工应在缴存机构柜面办理。",
+      "facts": {
+        "as_of": "2026-12-10"
+      },
+      "missing_attributes": [],
+      "evidence": [
+        {
+          "id": "cl-b7be5814618885eaeb7c",
+          "document_id": "gold_sources_batch2/GJJ-004_住房公积金提取业务指南_2026-10-18",
+          "heading": "一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金A",
+          "text": "一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金APP线上申请办理（APP下载链接详见长春市住房公积金管理中心官方网站首页右侧二维码，网址：http://zfgjj.changchun.gov.cn/",
+          "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+          "source_spans": [
+            {
+              "start": 4256,
+              "end": 4263
+            },
+            {
+              "start": 4295,
+              "end": 4367
+            },
+            {
+              "start": 4386,
+              "end": 4389
+            },
+            {
+              "start": 4396,
+              "end": 4403
+            },
+            {
+              "start": 4422,
+              "end": 4425
+            },
+            {
+              "start": 4432,
+              "end": 4465
+            },
+            {
+              "start": 4598,
+              "end": 4628
+            }
+          ]
+        }
+      ],
+      "candidate_ids": [
+        "rent",
+        "assistance",
+        "certificate",
+        "emigration",
+        "inheritance"
+      ],
+      "policy_rules": [
+        "extraction-counter-location"
+      ],
+      "routing_evidence_id": "cl-b7be5814618885eaeb7c",
+      "common_policy": "extraction"
+    }
+  }
+}

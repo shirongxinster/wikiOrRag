@@ -1,0 +1,22 @@
+{
+  "source": "evaluation/2026-12-13-wiki-roles/fusion-both-correct-run/R10.json",
+  "selections": {
+    "traditional": {
+      "choice": "keep",
+      "route": "traditional",
+      "grade": {
+        "grade": "pass",
+        "reason": "准确列出施工费用分摊方案和出资人名单两项内容，符合第二十七条规定。"
+      }
+    },
+    "wiki": {
+      "choice": "keep",
+      "route": "wiki",
+      "grade": {
+        "grade": "pass",
+        "reason": "准确列出两项内容，与参考答案一致。"
+      }
+    }
+  },
+  "seconds": 0.6879999999982829
+}

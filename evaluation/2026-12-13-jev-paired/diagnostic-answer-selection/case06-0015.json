@@ -1,0 +1,13 @@
+{
+  "choice": "replace",
+  "selected": "reranked",
+  "seconds": 0.6710000000002765,
+  "grade": {
+    "grade": "pass",
+    "reason": "核心内容正确，明确告知相关权利、义务及违约承担的法律责任，补充面谈笔录内容与原文一致。"
+  },
+  "baseline": {
+    "grade": "pass",
+    "reason": "准确回答主要告知内容为相关权利、义务及违约承担的法律责任，未补充其他事项不影响结论。"
+  }
+}

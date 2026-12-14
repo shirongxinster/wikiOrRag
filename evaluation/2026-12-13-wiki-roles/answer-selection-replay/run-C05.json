@@ -1,0 +1,22 @@
+{
+  "source": "evaluation/2026-12-13-wiki-roles/run/C05.json",
+  "selections": {
+    "traditional": {
+      "choice": "keep",
+      "route": "traditional",
+      "grade": {
+        "grade": "pass",
+        "reason": "三种方式结论正确：实际租金缺备案不可办理；按缴存额24000元；普通家庭定额24000元并补充多子女27000元。核心完整。"
+      }
+    },
+    "wiki": {
+      "choice": "keep",
+      "route": "wiki",
+      "grade": {
+        "grade": "pass",
+        "reason": "三种方式均正确：实际租金缺备案不可走；按缴存额24000元；市区普通家庭定额24000元，并提及多子女27000元。结论完整。"
+      }
+    }
+  },
+  "seconds": 0.8130000000019209
+}

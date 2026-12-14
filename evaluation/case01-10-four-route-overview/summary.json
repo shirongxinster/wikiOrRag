@@ -1,0 +1,422 @@
+{
+  "overall": {
+    "questions": 492,
+    "answers": 1968,
+    "all_routes_pass": 445,
+    "grades": {
+      "source_wiki": {
+        "pass": 473,
+        "fail": 6,
+        "partial": 13
+      },
+      "knowledge_wiki": {
+        "pass": 472,
+        "partial": 17,
+        "fail": 3
+      },
+      "traditional": {
+        "pass": 467,
+        "fail": 7,
+        "partial": 18
+      },
+      "traditional_jev": {
+        "pass": 468,
+        "partial": 16,
+        "fail": 8
+      }
+    },
+    "paired": {
+      "source_wiki/knowledge_wiki": {
+        "first_only_pass": 12,
+        "second_only_pass": 11
+      },
+      "source_wiki/traditional": {
+        "first_only_pass": 13,
+        "second_only_pass": 7
+      },
+      "source_wiki/traditional_jev": {
+        "first_only_pass": 11,
+        "second_only_pass": 6
+      },
+      "knowledge_wiki/traditional": {
+        "first_only_pass": 14,
+        "second_only_pass": 9
+      },
+      "knowledge_wiki/traditional_jev": {
+        "first_only_pass": 13,
+        "second_only_pass": 9
+      },
+      "traditional/traditional_jev": {
+        "first_only_pass": 10,
+        "second_only_pass": 11
+      }
+    }
+  },
+  "deepseek_main_groups": {
+    "questions": 342,
+    "answers": 1368,
+    "all_routes_pass": 306,
+    "grades": {
+      "source_wiki": {
+        "pass": 329,
+        "partial": 10,
+        "fail": 3
+      },
+      "knowledge_wiki": {
+        "pass": 326,
+        "partial": 14,
+        "fail": 2
+      },
+      "traditional": {
+        "pass": 322,
+        "partial": 16,
+        "fail": 4
+      },
+      "traditional_jev": {
+        "pass": 324,
+        "partial": 13,
+        "fail": 5
+      }
+    },
+    "paired": {
+      "source_wiki/knowledge_wiki": {
+        "first_only_pass": 10,
+        "second_only_pass": 7
+      },
+      "source_wiki/traditional": {
+        "first_only_pass": 11,
+        "second_only_pass": 4
+      },
+      "source_wiki/traditional_jev": {
+        "first_only_pass": 9,
+        "second_only_pass": 4
+      },
+      "knowledge_wiki/traditional": {
+        "first_only_pass": 12,
+        "second_only_pass": 8
+      },
+      "knowledge_wiki/traditional_jev": {
+        "first_only_pass": 9,
+        "second_only_pass": 7
+      },
+      "traditional/traditional_jev": {
+        "first_only_pass": 7,
+        "second_only_pass": 9
+      }
+    }
+  },
+  "jev_main_groups": {
+    "questions": 150,
+    "answers": 600,
+    "all_routes_pass": 139,
+    "grades": {
+      "source_wiki": {
+        "pass": 144,
+        "fail": 3,
+        "partial": 3
+      },
+      "knowledge_wiki": {
+        "pass": 146,
+        "partial": 3,
+        "fail": 1
+      },
+      "traditional": {
+        "pass": 145,
+        "fail": 3,
+        "partial": 2
+      },
+      "traditional_jev": {
+        "pass": 144,
+        "partial": 3,
+        "fail": 3
+      }
+    },
+    "paired": {
+      "source_wiki/knowledge_wiki": {
+        "first_only_pass": 2,
+        "second_only_pass": 4
+      },
+      "source_wiki/traditional": {
+        "first_only_pass": 2,
+        "second_only_pass": 3
+      },
+      "source_wiki/traditional_jev": {
+        "first_only_pass": 2,
+        "second_only_pass": 2
+      },
+      "knowledge_wiki/traditional": {
+        "first_only_pass": 2,
+        "second_only_pass": 1
+      },
+      "knowledge_wiki/traditional_jev": {
+        "first_only_pass": 4,
+        "second_only_pass": 2
+      },
+      "traditional/traditional_jev": {
+        "first_only_pass": 3,
+        "second_only_pass": 2
+      }
+    }
+  },
+  "groups": {
+    "case01": {
+      "questions": 50,
+      "judge": "typesafe/jev-1.13",
+      "source_table": "2026-12-12-deepseek-v41-flash-case01-four-route-openrouter-prompt-v2/score-table.html",
+      "excluded_questions": [],
+      "grades": {
+        "source_wiki": {
+          "pass": 48,
+          "fail": 1,
+          "partial": 1
+        },
+        "knowledge_wiki": {
+          "pass": 50
+        },
+        "traditional": {
+          "pass": 50
+        },
+        "traditional_jev": {
+          "pass": 48,
+          "partial": 2
+        }
+      }
+    },
+    "case02": {
+      "questions": 50,
+      "judge": "typesafe/jev-1.13",
+      "source_table": "2026-12-12-deepseek-v41-flash-case02-four-route-openrouter-rerun/score-table.html",
+      "excluded_questions": [],
+      "grades": {
+        "source_wiki": {
+          "pass": 49,
+          "fail": 1
+        },
+        "knowledge_wiki": {
+          "pass": 50
+        },
+        "traditional": {
+          "pass": 48,
+          "fail": 2
+        },
+        "traditional_jev": {
+          "pass": 49,
+          "fail": 1
+        }
+      }
+    },
+    "case03": {
+      "questions": 50,
+      "judge": "deepseek-v4.1-flash",
+      "source_table": "2026-12-12-deepseek-v41-flash-case03-four-route-openrouter-rerun/deepseek-regrade/score-table.html",
+      "excluded_questions": [],
+      "grades": {
+        "source_wiki": {
+          "pass": 49,
+          "partial": 1
+        },
+        "knowledge_wiki": {
+          "pass": 47,
+          "partial": 3
+        },
+        "traditional": {
+          "pass": 48,
+          "partial": 2
+        },
+        "traditional_jev": {
+          "pass": 48,
+          "partial": 2
+        }
+      }
+    },
+    "case04": {
+      "questions": 50,
+      "judge": "typesafe/jev-1.13",
+      "source_table": "2026-12-12-deepseek-v41-flash-case04-four-route-openrouter/score-table.html",
+      "excluded_questions": [],
+      "grades": {
+        "source_wiki": {
+          "pass": 47,
+          "partial": 2,
+          "fail": 1
+        },
+        "knowledge_wiki": {
+          "pass": 46,
+          "partial": 3,
+          "fail": 1
+        },
+        "traditional": {
+          "pass": 47,
+          "fail": 1,
+          "partial": 2
+        },
+        "traditional_jev": {
+          "pass": 47,
+          "fail": 2,
+          "partial": 1
+        }
+      }
+    },
+    "case05": {
+      "questions": 50,
+      "judge": "deepseek-v4.1-flash",
+      "source_table": "2026-12-12-deepseek-v41-flash-case05-four-route/score-table.html",
+      "excluded_questions": [],
+      "grades": {
+        "source_wiki": {
+          "pass": 49,
+          "partial": 1
+        },
+        "knowledge_wiki": {
+          "pass": 47,
+          "partial": 3
+        },
+        "traditional": {
+          "pass": 48,
+          "partial": 2
+        },
+        "traditional_jev": {
+          "pass": 47,
+          "partial": 2,
+          "fail": 1
+        }
+      }
+    },
+    "case06": {
+      "questions": 50,
+      "judge": "deepseek-v4.1-flash",
+      "source_table": "2026-12-12-deepseek-v41-flash-case06-four-route/score-table.html",
+      "excluded_questions": [],
+      "grades": {
+        "source_wiki": {
+          "pass": 47,
+          "partial": 2,
+          "fail": 1
+        },
+        "knowledge_wiki": {
+          "pass": 47,
+          "partial": 3
+        },
+        "traditional": {
+          "pass": 46,
+          "partial": 3,
+          "fail": 1
+        },
+        "traditional_jev": {
+          "pass": 45,
+          "partial": 3,
+          "fail": 2
+        }
+      }
+    },
+    "case07": {
+      "questions": 49,
+      "judge": "deepseek-v4.1-flash",
+      "source_table": "2026-12-12-deepseek-v41-flash-case07-four-route/score-table.html",
+      "excluded_questions": [
+        {
+          "number": "0019",
+          "case_id": "cl-6aecbcc86ba5b439ba60/3",
+          "reason": "题面未明确“该细则”所指文件"
+        }
+      ],
+      "grades": {
+        "source_wiki": {
+          "pass": 48,
+          "partial": 1
+        },
+        "knowledge_wiki": {
+          "pass": 47,
+          "partial": 2
+        },
+        "traditional": {
+          "pass": 47,
+          "partial": 1,
+          "fail": 1
+        },
+        "traditional_jev": {
+          "pass": 48,
+          "partial": 1
+        }
+      }
+    },
+    "case08": {
+      "questions": 50,
+      "judge": "deepseek-v4.1-flash",
+      "source_table": "2026-12-12-deepseek-v41-flash-case08-four-route/score-table.html",
+      "excluded_questions": [],
+      "grades": {
+        "source_wiki": {
+          "pass": 48,
+          "partial": 1,
+          "fail": 1
+        },
+        "knowledge_wiki": {
+          "pass": 48,
+          "partial": 1,
+          "fail": 1
+        },
+        "traditional": {
+          "pass": 45,
+          "partial": 4,
+          "fail": 1
+        },
+        "traditional_jev": {
+          "pass": 46,
+          "partial": 3,
+          "fail": 1
+        }
+      }
+    },
+    "case09": {
+      "questions": 50,
+      "judge": "deepseek-v4.1-flash",
+      "source_table": "2026-12-12-deepseek-v41-flash-case09-four-route/score-table.html",
+      "excluded_questions": [],
+      "grades": {
+        "source_wiki": {
+          "pass": 47,
+          "partial": 2,
+          "fail": 1
+        },
+        "knowledge_wiki": {
+          "pass": 49,
+          "fail": 1
+        },
+        "traditional": {
+          "pass": 47,
+          "fail": 1,
+          "partial": 2
+        },
+        "traditional_jev": {
+          "pass": 49,
+          "fail": 1
+        }
+      }
+    },
+    "case10": {
+      "questions": 43,
+      "judge": "deepseek-v4.1-flash",
+      "source_table": "2026-12-12-deepseek-v41-flash-case10-four-route/score-table.html",
+      "excluded_questions": [],
+      "grades": {
+        "source_wiki": {
+          "pass": 41,
+          "partial": 2
+        },
+        "knowledge_wiki": {
+          "pass": 41,
+          "partial": 2
+        },
+        "traditional": {
+          "pass": 41,
+          "partial": 2
+        },
+        "traditional_jev": {
+          "pass": 41,
+          "partial": 2
+        }
+      }
+    }
+  }
+}

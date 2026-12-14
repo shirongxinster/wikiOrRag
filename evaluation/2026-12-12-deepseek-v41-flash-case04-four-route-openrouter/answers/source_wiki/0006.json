@@ -1,0 +1,15 @@
+{
+  "answer": "购买公有住房提取公积金，除不动产权证书外，还需提供国有住房出售统一专用票据等相关证明材料。",
+  "citations": [
+    1
+  ],
+  "generation_s": [
+    60.3415,
+    40.1508
+  ],
+  "api_attempts": 2,
+  "wall_s": 104.803,
+  "errors": [
+    "The read operation timed out"
+  ]
+}

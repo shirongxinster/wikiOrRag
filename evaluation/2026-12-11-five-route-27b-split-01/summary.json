@@ -1,0 +1,27 @@
+{
+  "source_wiki": {
+    "partial": 15,
+    "pass": 33,
+    "fail": 2
+  },
+  "knowledge_wiki": {
+    "pass": 37,
+    "partial": 11,
+    "fail": 2
+  },
+  "structured": {
+    "pass": 36,
+    "partial": 8,
+    "fail": 6
+  },
+  "traditional": {
+    "partial": 7,
+    "pass": 41,
+    "fail": 2
+  },
+  "traditional_jev": {
+    "partial": 10,
+    "pass": 38,
+    "fail": 2
+  }
+}

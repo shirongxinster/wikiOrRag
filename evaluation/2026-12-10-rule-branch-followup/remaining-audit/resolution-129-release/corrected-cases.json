@@ -1,0 +1,222 @@
+{
+  "cl-09f53b3e6dd3c008d410/1": {
+    "question": "按商品房租房专项指南，申请按实际房租支出提取，除规定材料外还要提供什么？",
+    "expected": "租赁备案证明和房屋租赁合同。",
+    "quote": "",
+    "clause": "cl-7de68d26d36d140bad5a",
+    "item_ids": [
+      "rent"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-09f53b3e6dd3c008d410/2": {
+    "question": "商品房租房提取时，职工及配偶在哪个范围内应无自有住房？",
+    "expected": "在缴存城市无自有住房。",
+    "quote": "",
+    "clause": "cl-3c116c8134dbb3bec062",
+    "item_ids": [
+      "rent"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-09f53b3e6dd3c008d410/3": {
+    "question": "商品房租房专项指南是否规定申请按实际租金提取时租赁合同须为近一年内？",
+    "expected": "指南列出备案证明及租赁合同，未在该段规定近一年内。",
+    "quote": "",
+    "clause": "cl-7de68d26d36d140bad5a",
+    "item_ids": [
+      "rent"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-0e031c55a7031158b084/1": {
+    "question": "按归档新建商品房贷款指南，绿色住宅和多子女上浮可以叠加吗？新建毛坯上浮多少？",
+    "expected": "绿色住宅30%和多子女40%互不叠加，符合条件的毛坯上浮10%可与其他适用政策叠加。",
+    "quote": "",
+    "clause": "cl-0e031c55a7031158b084",
+    "item_ids": [
+      "loan"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-0e031c55a7031158b084/2": {
+    "question": "只问归档贷款指南的区域基础上限，双阳区或公主岭市有共同借款人时是多少？",
+    "expected": "65万元。",
+    "quote": "",
+    "clause": "cl-0e031c55a7031158b084",
+    "item_ids": [
+      "loan"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-40a04aa4ea86bf203df7/3": {
+    "question": "2025年《关于优化调整部分住房公积金使用政策的通知》未涉及的公积金政策如何执行？",
+    "expected": "不变。",
+    "quote": "",
+    "clause": "cl-40a04aa4ea86bf203df7",
+    "item_ids": [
+      "purchase",
+      "rent"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-40a04aa4ea86bf203df7/4": {
+    "question": "2025年《关于优化调整部分住房公积金使用政策的通知》的发布机关和发布日期是什么？",
+    "expected": "长春市住房公积金管理委员会，2025年5月6日。",
+    "quote": "",
+    "clause": "cl-40a04aa4ea86bf203df7",
+    "item_ids": [
+      "purchase",
+      "rent"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-567ebcae7be387785336/3": {
+    "question": "按提取管理办法第三十八条，死亡提取是否属于必须转入申请人本人储蓄卡的例外？",
+    "expected": "属于例外。第三十八条同时将约定对公转账另列为一种例外。",
+    "quote": "",
+    "clause": "cl-567ebcae7be387785336",
+    "item_ids": [
+      "departure",
+      "renovation",
+      "purchase",
+      "construction",
+      "rent",
+      "repayment",
+      "retirement",
+      "disability",
+      "emigration",
+      "assistance",
+      "emergency",
+      "inheritance",
+      "elevator",
+      "flexible"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-7540b62f8ffbc907b5d1/2": {
+    "question": "职工配偶在非长春市中心缴存且已就同一套房提取，职工再申请时可提多少？",
+    "expected": "仅提取未提足的差额。",
+    "quote": "",
+    "clause": "cl-7540b62f8ffbc907b5d1",
+    "item_ids": [
+      "purchase",
+      "repayment"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-84a883146054b8db9dda/1": {
+    "question": "截至2026年10月11日，按2023年贷款实施细则第十一条，贷款最长期限是多少？",
+    "expected": "30年。",
+    "quote": "",
+    "clause": "cl-84a883146054b8db9dda",
+    "item_ids": [
+      "loan"
+    ],
+    "day": "2026-10-11"
+  },
+  "cl-84a883146054b8db9dda/2": {
+    "question": "截至2026年10月11日，按2023年贷款实施细则第十一条，到期日不得迟于法定退休后几年？",
+    "expected": "5年。",
+    "quote": "",
+    "clause": "cl-84a883146054b8db9dda",
+    "item_ids": [
+      "loan"
+    ],
+    "day": "2026-10-11"
+  },
+  "cl-84a883146054b8db9dda/3": {
+    "question": "截至2026年10月11日，按2023年贷款实施细则第十一条，存量住房房龄与贷款期限合计上限是多少？",
+    "expected": "40年。",
+    "quote": "",
+    "clause": "cl-84a883146054b8db9dda",
+    "item_ids": [
+      "loan"
+    ],
+    "day": "2026-10-11"
+  },
+  "cl-84a883146054b8db9dda/5": {
+    "question": "长春市住房公积金个人住房贷款管理办法实施细则的公布日期是什么？",
+    "expected": "2023年9月15日。",
+    "quote": "",
+    "clause": "cl-6aecbcc86ba5b439ba60",
+    "item_ids": [
+      "loan"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-85b8b623f49c90b5b174/3": {
+    "question": "按综合指南，无房职工家庭租住公租房，提取总额的上限依据是什么？",
+    "expected": "每年实际租金支出。",
+    "quote": "",
+    "clause": "cl-85b8b623f49c90b5b174",
+    "item_ids": [
+      "rent"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-966261346054dc7986c6/2": {
+    "question": "按商贷专项指南，贷款自然结清或提前结清后多久内可申请提取，是否受常规12个月间隔限制？",
+    "expected": "结清后12个月内可申请一次，不受常规两次提取间隔12个月限制。",
+    "quote": "",
+    "clause": "cl-966261346054dc7986c6",
+    "item_ids": [
+      "repayment"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-e15db15a5d5be1ebee52/1": {
+    "question": "2026年《关于调整住房公积金使用政策的通知》从哪天施行？",
+    "expected": "2026年10月12日。",
+    "quote": "",
+    "clause": "cl-e15db15a5d5be1ebee52",
+    "item_ids": [
+      "departure",
+      "renovation",
+      "purchase",
+      "construction",
+      "rent",
+      "repayment",
+      "retirement",
+      "disability",
+      "emigration",
+      "assistance",
+      "emergency",
+      "inheritance",
+      "elevator",
+      "flexible",
+      "loan"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-e90aab339a5b90dca1dd/2": {
+    "question": "2025年阶段性新房首付款提取购房地调整之前，铁路电力缴存职工适用什么购房地口径？",
+    "expected": "缴存地或工作地。",
+    "quote": "",
+    "clause": "cl-e90aab339a5b90dca1dd",
+    "item_ids": [
+      "purchase"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-e90aab339a5b90dca1dd/5": {
+    "question": "2025年通知将新房首付款提取购房地范围调整到哪里？",
+    "expected": "吉林省行政区域内。",
+    "quote": "",
+    "clause": "cl-e90aab339a5b90dca1dd",
+    "item_ids": [
+      "purchase"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-f700b085175ca98834f6/3": {
+    "question": "2026年通知对普通高校、职业院校毕业生贷款额度上浮规定了什么毕业年限门槛？",
+    "expected": "毕业未满5年。",
+    "quote": "",
+    "clause": "cl-f700b085175ca98834f6",
+    "item_ids": [
+      "loan"
+    ],
+    "day": "2026-12-10"
+  }
+}

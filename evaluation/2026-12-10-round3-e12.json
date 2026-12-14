@@ -1,0 +1,630 @@
+{
+  "cases": {
+    "E12": {
+      "question": "在长春买存量房申请公积金贷款，评估价92万、交易价87万。只问计算贷款比例时抵押物价值取多少？",
+      "decision": {
+        "item_id": "loan",
+        "status": "政策答复",
+        "answer": "按第八条计算，抵押物价值为87万元。存量住房取评估价与交易价中的较低值。",
+        "facts": {
+          "loan_appraisal_price": "920000",
+          "loan_trade_price": "870000",
+          "loan_collateral_home": "存量住房",
+          "loan_collateral_request": "求值",
+          "as_of": "2026-12-10"
+        },
+        "missing_attributes": [],
+        "candidate_ids": [
+          "loan",
+          "certificate",
+          "repayment",
+          "emergency",
+          "purchase"
+        ],
+        "evidence": [
+          {
+            "id": "cl-462926f4f400bf063084",
+            "document_id": "gold_sources_batch2/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15",
+            "heading": "第八条",
+            "text": "第八条 住房公积金贷款额度不得超过抵押物价值的规定比例，抵押物价值根据购房类型分别确定：\n（一）所购住房为新建商品住房的，以房地产交易管理部门备案的商品房买卖合同中房屋交易价格作为抵押物价值；\n（二）所购住房为存量住房的，以所购住房评估价值、房屋交易价格相比较低者作为抵押物价值。",
+            "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+            "source_spans": [
+              {
+                "start": 16274,
+                "end": 16276
+              },
+              {
+                "start": 16279,
+                "end": 16282
+              },
+              {
+                "start": 16286,
+                "end": 16327
+              },
+              {
+                "start": 16368,
+                "end": 16421
+              },
+              {
+                "start": 16421,
+                "end": 16427
+              },
+              {
+                "start": 16468,
+                "end": 16513
+              }
+            ]
+          }
+        ],
+        "calculation_rule_id": "loan-collateral-resale-price",
+        "policy_rules": [
+          "loan-collateral-value"
+        ]
+      }
+    },
+    "equal": {
+      "question": "申请长春公积金贷款买二手房，评估价87万元、成交价87万元，抵押物价值是多少？",
+      "decision": {
+        "item_id": "loan",
+        "status": "政策答复",
+        "answer": "按第八条计算，抵押物价值为87万元。存量住房取评估价与交易价中的较低值。",
+        "facts": {
+          "loan_appraisal_price": "870000",
+          "loan_trade_price": "870000",
+          "loan_collateral_home": "存量住房",
+          "loan_collateral_request": "求值",
+          "purchase_kind": "二手房",
+          "loan_kind": "二手房",
+          "as_of": "2026-12-10"
+        },
+        "missing_attributes": [],
+        "candidate_ids": [
+          "loan",
+          "certificate",
+          "purchase",
+          "repayment",
+          "emergency"
+        ],
+        "evidence": [
+          {
+            "id": "cl-462926f4f400bf063084",
+            "document_id": "gold_sources_batch2/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15",
+            "heading": "第八条",
+            "text": "第八条 住房公积金贷款额度不得超过抵押物价值的规定比例，抵押物价值根据购房类型分别确定：\n（一）所购住房为新建商品住房的，以房地产交易管理部门备案的商品房买卖合同中房屋交易价格作为抵押物价值；\n（二）所购住房为存量住房的，以所购住房评估价值、房屋交易价格相比较低者作为抵押物价值。",
+            "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+            "source_spans": [
+              {
+                "start": 16274,
+                "end": 16276
+              },
+              {
+                "start": 16279,
+                "end": 16282
+              },
+              {
+                "start": 16286,
+                "end": 16327
+              },
+              {
+                "start": 16368,
+                "end": 16421
+              },
+              {
+                "start": 16421,
+                "end": 16427
+              },
+              {
+                "start": 16468,
+                "end": 16513
+              }
+            ]
+          }
+        ],
+        "calculation_rule_id": "loan-collateral-resale-price",
+        "policy_rules": [
+          "loan-collateral-value"
+        ]
+      }
+    },
+    "reverse": {
+      "question": "买二手住房申请长春公积金贷款，评估价86.5万，成交价920000元，抵押物价值是多少？",
+      "decision": {
+        "item_id": "loan",
+        "status": "政策答复",
+        "answer": "按第八条计算，抵押物价值为86.5万元。存量住房取评估价与交易价中的较低值。",
+        "facts": {
+          "loan_appraisal_price": "865000.0",
+          "loan_trade_price": "920000",
+          "loan_collateral_home": "存量住房",
+          "loan_collateral_request": "求值",
+          "as_of": "2026-12-10"
+        },
+        "missing_attributes": [],
+        "candidate_ids": [
+          "loan",
+          "certificate",
+          "repayment",
+          "emergency",
+          "purchase"
+        ],
+        "evidence": [
+          {
+            "id": "cl-462926f4f400bf063084",
+            "document_id": "gold_sources_batch2/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15",
+            "heading": "第八条",
+            "text": "第八条 住房公积金贷款额度不得超过抵押物价值的规定比例，抵押物价值根据购房类型分别确定：\n（一）所购住房为新建商品住房的，以房地产交易管理部门备案的商品房买卖合同中房屋交易价格作为抵押物价值；\n（二）所购住房为存量住房的，以所购住房评估价值、房屋交易价格相比较低者作为抵押物价值。",
+            "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+            "source_spans": [
+              {
+                "start": 16274,
+                "end": 16276
+              },
+              {
+                "start": 16279,
+                "end": 16282
+              },
+              {
+                "start": 16286,
+                "end": 16327
+              },
+              {
+                "start": 16368,
+                "end": 16421
+              },
+              {
+                "start": 16421,
+                "end": 16427
+              },
+              {
+                "start": 16468,
+                "end": 16513
+              }
+            ]
+          }
+        ],
+        "calculation_rule_id": "loan-collateral-resale-price",
+        "policy_rules": [
+          "loan-collateral-value"
+        ]
+      }
+    },
+    "new": {
+      "question": "长春公积金贷款购买新建商品住房，备案合同价96万元，抵押物价值是多少？",
+      "decision": {
+        "item_id": "loan",
+        "status": "政策答复",
+        "answer": "按第八条计算，抵押物价值为96万元。新建商品住房采用备案商品房买卖合同中的房屋交易价。",
+        "facts": {
+          "loan_trade_price": "960000",
+          "loan_collateral_home": "新建商品住房",
+          "loan_collateral_request": "求值",
+          "as_of": "2026-12-10"
+        },
+        "missing_attributes": [],
+        "candidate_ids": [
+          "loan",
+          "repayment",
+          "purchase",
+          "certificate",
+          "renovation"
+        ],
+        "evidence": [
+          {
+            "id": "cl-462926f4f400bf063084",
+            "document_id": "gold_sources_batch2/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15",
+            "heading": "第八条",
+            "text": "第八条 住房公积金贷款额度不得超过抵押物价值的规定比例，抵押物价值根据购房类型分别确定：\n（一）所购住房为新建商品住房的，以房地产交易管理部门备案的商品房买卖合同中房屋交易价格作为抵押物价值；\n（二）所购住房为存量住房的，以所购住房评估价值、房屋交易价格相比较低者作为抵押物价值。",
+            "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+            "source_spans": [
+              {
+                "start": 16274,
+                "end": 16276
+              },
+              {
+                "start": 16279,
+                "end": 16282
+              },
+              {
+                "start": 16286,
+                "end": 16327
+              },
+              {
+                "start": 16368,
+                "end": 16421
+              },
+              {
+                "start": 16421,
+                "end": 16427
+              },
+              {
+                "start": 16468,
+                "end": 16513
+              }
+            ]
+          }
+        ],
+        "calculation_rule_id": "loan-collateral-new-price",
+        "policy_rules": [
+          "loan-collateral-value"
+        ]
+      }
+    },
+    "missing_trade": {
+      "question": "买存量房申请长春公积金贷款，评估价92万元，抵押物价值是多少？",
+      "decision": {
+        "item_id": "loan",
+        "status": "需补充信息",
+        "answer": "请提供房屋交易价。新建商品住房请以备案买卖合同的交易价为准，并注明元或万元。",
+        "facts": {
+          "loan_appraisal_price": "920000",
+          "loan_collateral_home": "存量住房",
+          "loan_collateral_request": "求值",
+          "as_of": "2026-12-10"
+        },
+        "missing_attributes": [
+          "loan_trade_price"
+        ],
+        "candidate_ids": [
+          "loan",
+          "certificate",
+          "repayment",
+          "emergency",
+          "construction"
+        ],
+        "evidence": [
+          {
+            "id": "cl-462926f4f400bf063084",
+            "document_id": "gold_sources_batch2/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15",
+            "heading": "第八条",
+            "text": "第八条 住房公积金贷款额度不得超过抵押物价值的规定比例，抵押物价值根据购房类型分别确定：\n（一）所购住房为新建商品住房的，以房地产交易管理部门备案的商品房买卖合同中房屋交易价格作为抵押物价值；\n（二）所购住房为存量住房的，以所购住房评估价值、房屋交易价格相比较低者作为抵押物价值。",
+            "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+            "source_spans": [
+              {
+                "start": 16274,
+                "end": 16276
+              },
+              {
+                "start": 16279,
+                "end": 16282
+              },
+              {
+                "start": 16286,
+                "end": 16327
+              },
+              {
+                "start": 16368,
+                "end": 16421
+              },
+              {
+                "start": 16421,
+                "end": 16427
+              },
+              {
+                "start": 16468,
+                "end": 16513
+              }
+            ]
+          }
+        ],
+        "policy_rules": [
+          "loan-collateral-value"
+        ]
+      }
+    },
+    "missing_appraisal": {
+      "question": "买存量房申请长春公积金贷款，交易价87万元，抵押物价值是多少？",
+      "decision": {
+        "item_id": "loan",
+        "status": "需补充信息",
+        "answer": "请提供住房评估价，并注明元或万元。",
+        "facts": {
+          "loan_trade_price": "870000",
+          "loan_collateral_home": "存量住房",
+          "loan_collateral_request": "求值",
+          "as_of": "2026-12-10"
+        },
+        "missing_attributes": [
+          "loan_appraisal_price"
+        ],
+        "candidate_ids": [
+          "loan",
+          "certificate",
+          "repayment",
+          "emergency",
+          "purchase"
+        ],
+        "evidence": [
+          {
+            "id": "cl-462926f4f400bf063084",
+            "document_id": "gold_sources_batch2/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15",
+            "heading": "第八条",
+            "text": "第八条 住房公积金贷款额度不得超过抵押物价值的规定比例，抵押物价值根据购房类型分别确定：\n（一）所购住房为新建商品住房的，以房地产交易管理部门备案的商品房买卖合同中房屋交易价格作为抵押物价值；\n（二）所购住房为存量住房的，以所购住房评估价值、房屋交易价格相比较低者作为抵押物价值。",
+            "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+            "source_spans": [
+              {
+                "start": 16274,
+                "end": 16276
+              },
+              {
+                "start": 16279,
+                "end": 16282
+              },
+              {
+                "start": 16286,
+                "end": 16327
+              },
+              {
+                "start": 16368,
+                "end": 16421
+              },
+              {
+                "start": 16421,
+                "end": 16427
+              },
+              {
+                "start": 16468,
+                "end": 16513
+              }
+            ]
+          }
+        ],
+        "policy_rules": [
+          "loan-collateral-value"
+        ]
+      }
+    },
+    "missing_type": {
+      "question": "长春公积金贷款抵押物价值是多少？评估价92万元，交易价87万元。",
+      "decision": {
+        "item_id": "loan",
+        "status": "需补充信息",
+        "answer": "请确认是新建商品住房还是存量住房？",
+        "facts": {
+          "loan_appraisal_price": "920000",
+          "loan_trade_price": "870000",
+          "loan_collateral_request": "求值",
+          "as_of": "2026-12-10"
+        },
+        "missing_attributes": [
+          "loan_collateral_home"
+        ],
+        "candidate_ids": [
+          "loan",
+          "certificate",
+          "repayment",
+          "renovation",
+          "purchase"
+        ],
+        "evidence": [
+          {
+            "id": "cl-462926f4f400bf063084",
+            "document_id": "gold_sources_batch2/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15",
+            "heading": "第八条",
+            "text": "第八条 住房公积金贷款额度不得超过抵押物价值的规定比例，抵押物价值根据购房类型分别确定：\n（一）所购住房为新建商品住房的，以房地产交易管理部门备案的商品房买卖合同中房屋交易价格作为抵押物价值；\n（二）所购住房为存量住房的，以所购住房评估价值、房屋交易价格相比较低者作为抵押物价值。",
+            "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+            "source_spans": [
+              {
+                "start": 16274,
+                "end": 16276
+              },
+              {
+                "start": 16279,
+                "end": 16282
+              },
+              {
+                "start": 16286,
+                "end": 16327
+              },
+              {
+                "start": 16368,
+                "end": 16421
+              },
+              {
+                "start": 16421,
+                "end": 16427
+              },
+              {
+                "start": 16468,
+                "end": 16513
+              }
+            ]
+          }
+        ],
+        "policy_rules": [
+          "loan-collateral-value"
+        ]
+      }
+    },
+    "explain": {
+      "question": "按长春公积金贷款实施细则第八条，新建商品住房和存量住房的抵押物价值分别如何确定？",
+      "decision": {
+        "item_id": "loan",
+        "status": "政策答复",
+        "answer": "第八条 住房公积金贷款额度不得超过抵押物价值的规定比例，抵押物价值根据购房类型分别确定：\n（一）所购住房为新建商品住房的，以房地产交易管理部门备案的商品房买卖合同中房屋交易价格作为抵押物价值；\n（二）所购住房为存量住房的，以所购住房评估价值、房屋交易价格相比较低者作为抵押物价值。",
+        "facts": {
+          "as_of": "2026-12-10"
+        },
+        "missing_attributes": [],
+        "candidate_ids": [
+          "loan",
+          "repayment",
+          "certificate",
+          "purchase",
+          "renovation"
+        ],
+        "evidence": [
+          {
+            "id": "cl-462926f4f400bf063084",
+            "document_id": "gold_sources_batch2/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15",
+            "heading": "第八条",
+            "text": "第八条 住房公积金贷款额度不得超过抵押物价值的规定比例，抵押物价值根据购房类型分别确定：\n（一）所购住房为新建商品住房的，以房地产交易管理部门备案的商品房买卖合同中房屋交易价格作为抵押物价值；\n（二）所购住房为存量住房的，以所购住房评估价值、房屋交易价格相比较低者作为抵押物价值。",
+            "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+            "source_spans": [
+              {
+                "start": 16274,
+                "end": 16276
+              },
+              {
+                "start": 16279,
+                "end": 16282
+              },
+              {
+                "start": 16286,
+                "end": 16327
+              },
+              {
+                "start": 16368,
+                "end": 16421
+              },
+              {
+                "start": 16421,
+                "end": 16427
+              },
+              {
+                "start": 16468,
+                "end": 16513
+              }
+            ]
+          }
+        ],
+        "policy_rules": [
+          "loan-collateral-value"
+        ]
+      }
+    }
+  },
+  "dialogue": [
+    {
+      "decision": {
+        "item_id": "loan",
+        "status": "需补充信息",
+        "answer": "请提供房屋交易价。新建商品住房请以备案买卖合同的交易价为准，并注明元或万元。",
+        "facts": {
+          "loan_appraisal_price": "920000",
+          "loan_collateral_home": "存量住房",
+          "loan_collateral_request": "求值",
+          "as_of": "2026-12-10"
+        },
+        "missing_attributes": [
+          "loan_trade_price"
+        ],
+        "candidate_ids": [
+          "loan",
+          "certificate",
+          "repayment",
+          "emergency",
+          "construction"
+        ],
+        "evidence": [
+          {
+            "id": "cl-462926f4f400bf063084",
+            "document_id": "gold_sources_batch2/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15",
+            "heading": "第八条",
+            "text": "第八条 住房公积金贷款额度不得超过抵押物价值的规定比例，抵押物价值根据购房类型分别确定：\n（一）所购住房为新建商品住房的，以房地产交易管理部门备案的商品房买卖合同中房屋交易价格作为抵押物价值；\n（二）所购住房为存量住房的，以所购住房评估价值、房屋交易价格相比较低者作为抵押物价值。",
+            "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+            "source_spans": [
+              {
+                "start": 16274,
+                "end": 16276
+              },
+              {
+                "start": 16279,
+                "end": 16282
+              },
+              {
+                "start": 16286,
+                "end": 16327
+              },
+              {
+                "start": 16368,
+                "end": 16421
+              },
+              {
+                "start": 16421,
+                "end": 16427
+              },
+              {
+                "start": 16468,
+                "end": 16513
+              }
+            ]
+          }
+        ],
+        "policy_rules": [
+          "loan-collateral-value"
+        ]
+      },
+      "opening": "买存量房申请长春公积金贷款，评估价92万元，抵押物价值是多少？",
+      "pending": "loan_trade_price",
+      "last_answered": null,
+      "date_parts": {},
+      "reply": "请提供房屋交易价。新建商品住房请以备案买卖合同的交易价为准，并注明元或万元。"
+    },
+    {
+      "decision": {
+        "item_id": "loan",
+        "status": "政策答复",
+        "answer": "按第八条计算，抵押物价值为87万元。存量住房取评估价与交易价中的较低值。",
+        "facts": {
+          "loan_appraisal_price": "920000",
+          "loan_collateral_home": "存量住房",
+          "loan_collateral_request": "求值",
+          "as_of": "2026-12-10",
+          "loan_trade_price": "870000"
+        },
+        "missing_attributes": [],
+        "candidate_ids": [
+          "loan",
+          "certificate",
+          "repayment",
+          "emergency",
+          "construction"
+        ],
+        "evidence": [
+          {
+            "id": "cl-462926f4f400bf063084",
+            "document_id": "gold_sources_batch2/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15",
+            "heading": "第八条",
+            "text": "第八条 住房公积金贷款额度不得超过抵押物价值的规定比例，抵押物价值根据购房类型分别确定：\n（一）所购住房为新建商品住房的，以房地产交易管理部门备案的商品房买卖合同中房屋交易价格作为抵押物价值；\n（二）所购住房为存量住房的，以所购住房评估价值、房屋交易价格相比较低者作为抵押物价值。",
+            "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+            "source_spans": [
+              {
+                "start": 16274,
+                "end": 16276
+              },
+              {
+                "start": 16279,
+                "end": 16282
+              },
+              {
+                "start": 16286,
+                "end": 16327
+              },
+              {
+                "start": 16368,
+                "end": 16421
+              },
+              {
+                "start": 16421,
+                "end": 16427
+              },
+              {
+                "start": 16468,
+                "end": 16513
+              }
+            ]
+          }
+        ],
+        "calculation_rule_id": "loan-collateral-resale-price",
+        "policy_rules": [
+          "loan-collateral-value"
+        ]
+      },
+      "opening": "买存量房申请长春公积金贷款，评估价92万元，抵押物价值是多少？",
+      "pending": null,
+      "last_answered": "loan_trade_price",
+      "date_parts": {},
+      "reply": "按第八条计算，抵押物价值为87万元。存量住房取评估价与交易价中的较低值。"
+    }
+  ]
+}

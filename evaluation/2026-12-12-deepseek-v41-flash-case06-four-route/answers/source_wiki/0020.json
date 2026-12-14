@@ -1,0 +1,12 @@
+{
+  "answer": "提取申请人为监护人时，除监护人身份证件外，必须额外提交监护人证明材料。",
+  "citations": [
+    1
+  ],
+  "generation_s": [
+    5.0603
+  ],
+  "api_attempts": 1,
+  "wall_s": 5.2495,
+  "errors": []
+}

@@ -1,0 +1,132 @@
+{
+  "model": "tev1:4b",
+  "source": "本轮编写的模拟问法，事项已给定，仅评估意图选择",
+  "cases": [
+    {
+      "item": "disability",
+      "question": "单位跟我解除合同了，我爱人替我去，窗口要看啥？",
+      "expected": "spouse",
+      "regex": null,
+      "regex_rules": [],
+      "jev": "spouse"
+    },
+    {
+      "item": "disability",
+      "question": "配偶没空，改由单位经办人代办，得带哪些材料？",
+      "expected": "unit",
+      "regex": "spouse",
+      "regex_rules": [
+        "policy-agent-spouse",
+        "disability-basis"
+      ],
+      "jev": "unit"
+    },
+    {
+      "item": "disability",
+      "question": "我母亲帮我跑一趟，除了她身份证还要拿什么？",
+      "expected": "family",
+      "regex": null,
+      "regex_rules": [],
+      "jev": "family"
+    },
+    {
+      "item": "disability",
+      "question": "我让朋友替我交材料，得公证吗？",
+      "expected": "other",
+      "regex": "identity",
+      "regex_rules": [
+        "disability-proof"
+      ],
+      "jev": "other"
+    },
+    {
+      "item": "disability",
+      "question": "由配偶代办需要哪些证件？",
+      "expected": "spouse",
+      "regex": "spouse",
+      "regex_rules": [
+        "policy-agent-spouse",
+        "disability-basis"
+      ],
+      "jev": "spouse"
+    },
+    {
+      "item": "construction",
+      "question": "我自己去办大修提取，窗口要看我的身份证吗？",
+      "expected": "identity",
+      "regex": null,
+      "regex_rules": [],
+      "jev": "identity"
+    },
+    {
+      "item": "construction",
+      "question": "已经拿到鉴定报告了，申请大修取公积金还要哪些资料？",
+      "expected": "proof",
+      "regex": "proof",
+      "regex_rules": [
+        "construction-major-proof"
+      ],
+      "jev": "proof"
+    },
+    {
+      "item": "construction",
+      "question": "自住房大修，我什么时候去申请还来得及？",
+      "expected": "deadline",
+      "regex": "deadline",
+      "regex_rules": [
+        "construction-eligibility"
+      ],
+      "jev": "deadline"
+    },
+    {
+      "item": "repayment",
+      "question": "房贷那笔去年已经取过一次了，再来要隔多久？",
+      "expected": "interval",
+      "regex": null,
+      "regex_rules": [],
+      "jev": "interval"
+    },
+    {
+      "item": "repayment",
+      "question": "上次已经拿过公积金还商贷了，这次银行扣掉的本息怎么算进能取的钱？",
+      "expected": "repeat_cap",
+      "regex": null,
+      "regex_rules": [],
+      "jev": "repeat_cap"
+    },
+    {
+      "item": "repayment",
+      "question": "还是上次那套房，取公积金还贷时借款合同可以不用再交一遍吧？",
+      "expected": "repeat_proof",
+      "regex": null,
+      "regex_rules": [],
+      "jev": "repeat_proof"
+    },
+    {
+      "item": "repayment",
+      "question": "还没签冲还贷协议，我想签之前先取一次，可以吗？",
+      "expected": "before_offset",
+      "regex": null,
+      "regex_rules": [],
+      "jev": "before_offset"
+    },
+    {
+      "item": "repayment",
+      "question": "已经签订冲还贷协议了，后续是账户余额直接扣吗？",
+      "expected": "offset",
+      "regex": "offset",
+      "regex_rules": [
+        "repayment-offset"
+      ],
+      "jev": "offset"
+    },
+    {
+      "item": "repayment",
+      "question": "今天长春会下雪吗？",
+      "expected": null,
+      "regex": null,
+      "regex_rules": [],
+      "jev": null
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "cl-01e93a52d2c7e337d3c1/1": {
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass"
+  },
+  "cl-119705db661bdbc08e86/2": {
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass"
+  },
+  "cl-0e932b4ba835cddfe709/1": {
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass"
+  },
+  "cl-0e031c55a7031158b084/4": {
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass"
+  },
+  "cl-119705db661bdbc08e86/5": {
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass"
+  },
+  "cl-1a8651df8bdefe4840d4/2": {
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass"
+  },
+  "cl-1bf8abba7d1cc6fd059d/2": {
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass"
+  },
+  "cl-242eb45cb3b45021e052/4": {
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass"
+  },
+  "cl-34f825b12da52c50898e/2": {
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass"
+  },
+  "cl-3579cf71f2b8a7953112/5": {
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass"
+  },
+  "cl-3b41cf42b4d350d0b52c/1": {
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass"
+  },
+  "cl-3bc4fd455fc3a3fd40d0/3": {
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass"
+  },
+  "cl-3c116c8134dbb3bec062/3": {
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass"
+  },
+  "cl-45c074aaff3ba06ba20a/5": {
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass"
+  },
+  "cl-45f0a6cacfba0bb7f352/1": {
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass"
+  },
+  "cl-462926f4f400bf063084/3": {
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass"
+  },
+  "cl-471d2f42b241e038d9da/3": {
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass"
+  },
+  "cl-4a4b0f6b252ce341a97e/1": {
+    "structured": "partial",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass"
+  },
+  "cl-539ca388b935205c6d83/3": {
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass"
+  },
+  "cl-576a9b3b8134a370c771/1": {
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass"
+  },
+  "cl-67badea708ba83e12467/5": {
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass"
+  },
+  "cl-6aecbcc86ba5b439ba60/4": {
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass"
+  },
+  "cl-70e3e6fefe2602d9ac92/2": {
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass"
+  },
+  "cl-79c548a1b652703e6c64/3": {
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "fail",
+    "knowledge_wiki": "pass",
+    "structured": "pass"
+  },
+  "cl-79df7719f9ba17b76bf1/5": {
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass"
+  },
+  "cl-7a351573d9d733e845bd/5": {
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass"
+  },
+  "cl-84bf3ec666681a6cbc5f/4": {
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "fail",
+    "source_wiki": "partial"
+  },
+  "cl-95c7ada77bdb3c807f1a/5": {
+    "structured": null,
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass"
+  },
+  "cl-aa53f20773c44f0bea5d/5": {
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass"
+  },
+  "cl-b34a48a34080b53b0fb0/3": {
+    "traditional_jev": "pass",
+    "source_wiki": "fail",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass"
+  },
+  "cl-b51b3346cf44e0e7d2b3/5": {
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass"
+  },
+  "cl-b56451bb33e2d7f98646/5": {
+    "knowledge_wiki": "partial",
+    "structured": "fail",
+    "traditional": "pass",
+    "traditional_jev": "partial",
+    "source_wiki": "pass"
+  },
+  "cl-b6f16092198ef9ba6c13/2": {
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass"
+  },
+  "cl-b7be5814618885eaeb7c/2": {
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass"
+  },
+  "cl-be7e4439741d5685716e/4": {
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": null,
+    "traditional": "pass"
+  },
+  "cl-c1a6e7552e35859ddfcf/1": {
+    "source_wiki": "fail",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "fail"
+  },
+  "cl-c6670bdb007475a6d72c/3": {
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass"
+  },
+  "cl-d11c238ee3e522ff4c09/2": {
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "fail",
+    "knowledge_wiki": "pass"
+  },
+  "cl-d3f33aec95e9f95de48d/1": {
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "partial"
+  },
+  "cl-d6433f242bbfa8098656/5": {
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": null,
+    "traditional": "pass"
+  },
+  "cl-d7b6f87160781d830a5d/1": {
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass"
+  },
+  "cl-e3b4c0e44fda9f5f5146/4": {
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass"
+  },
+  "cl-ea118cd319c75c6f6ab7/4": {
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass"
+  },
+  "cl-ed006967e08bb97f6019/1": {
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass"
+  },
+  "cl-f3d2a0a0d698047af4f3/4": {
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass"
+  },
+  "cl-f4e2eb174af69018a662/3": {
+    "source_wiki": "partial",
+    "knowledge_wiki": "partial",
+    "structured": "partial",
+    "traditional": "partial",
+    "traditional_jev": "pass"
+  },
+  "cl-f700b085175ca98834f6/5": {
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass"
+  },
+  "cl-fa1126bbec7f50b932a9/2": {
+    "structured": "fail",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass"
+  },
+  "cl-fcf4173c7ccac93a3e2d/2": {
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass"
+  },
+  "cl-fea8de5e7a5e56a4e121/4": {
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "fail",
+    "structured": "fail",
+    "traditional": "pass"
+  }
+}

@@ -1,0 +1,186 @@
+Building prefix dict from the default dictionary ...
+Loading model from cache C:\Users\user\AppData\Local\Temp\jieba.cache
+Loading model cost 0.608 seconds.
+Prefix dict has been built successfully.
+完成索引 180 401 179
+检索已处理 10 / 50
+检索已处理 20 / 50
+检索已处理 30 / 50
+检索已处理 40 / 50
+检索已处理 50 / 50
+检索阶段用时 189.7 秒
+开始 DeepSeek 作答 200
+作答重试 0031 source_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0031 knowledge_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0031 traditional 1 模型服务暂时失败，HTTP 429
+作答重试 0031 traditional_jev 1 模型服务暂时失败，HTTP 429
+作答重试 0031 source_wiki 2 模型服务暂时失败，HTTP 429
+作答重试 0031 knowledge_wiki 2 模型服务暂时失败，HTTP 429
+作答重试 0031 traditional 2 模型服务暂时失败，HTTP 429
+作答重试 0031 traditional_jev 2 模型服务暂时失败，HTTP 429
+作答重试 0031 source_wiki 3 模型服务暂时失败，HTTP 429
+作答重试 0031 knowledge_wiki 3 模型服务暂时失败，HTTP 429
+作答重试 0031 traditional 3 模型服务暂时失败，HTTP 429
+作答重试 0031 traditional_jev 3 模型服务暂时失败，HTTP 429
+作答重试 0032 source_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0032 knowledge_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0032 traditional 1 模型服务暂时失败，HTTP 429
+作答重试 0032 traditional_jev 1 模型服务暂时失败，HTTP 429
+作答重试 0032 knowledge_wiki 2 模型服务暂时失败，HTTP 429
+作答重试 0032 source_wiki 2 模型服务暂时失败，HTTP 429
+作答重试 0032 traditional 2 模型服务暂时失败，HTTP 429
+作答重试 0032 traditional_jev 2 模型服务暂时失败，HTTP 429
+作答重试 0032 knowledge_wiki 3 模型服务暂时失败，HTTP 429
+作答重试 0032 source_wiki 3 模型服务暂时失败，HTTP 429
+作答重试 0032 traditional 3 模型服务暂时失败，HTTP 429
+作答重试 0032 traditional_jev 3 模型服务暂时失败，HTTP 429
+作答重试 0033 traditional 1 模型服务暂时失败，HTTP 429
+作答重试 0033 source_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0033 knowledge_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0033 traditional_jev 1 模型服务暂时失败，HTTP 429
+作答重试 0033 source_wiki 2 模型服务暂时失败，HTTP 429
+作答重试 0033 traditional 2 模型服务暂时失败，HTTP 429
+作答重试 0033 knowledge_wiki 2 模型服务暂时失败，HTTP 429
+作答重试 0033 traditional_jev 2 模型服务暂时失败，HTTP 429
+作答重试 0033 source_wiki 3 模型服务暂时失败，HTTP 429
+作答重试 0033 knowledge_wiki 3 模型服务暂时失败，HTTP 429
+作答重试 0033 traditional 3 模型服务暂时失败，HTTP 429
+作答重试 0033 traditional_jev 3 模型服务暂时失败，HTTP 429
+作答重试 0034 traditional_jev 1 模型服务暂时失败，HTTP 429
+作答重试 0034 knowledge_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0034 traditional 1 模型服务暂时失败，HTTP 429
+作答重试 0034 source_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0034 traditional 2 模型服务暂时失败，HTTP 429
+作答重试 0034 knowledge_wiki 2 模型服务暂时失败，HTTP 429
+作答重试 0034 traditional_jev 2 模型服务暂时失败，HTTP 429
+作答重试 0034 source_wiki 2 模型服务暂时失败，HTTP 429
+作答重试 0034 traditional_jev 3 模型服务暂时失败，HTTP 429
+作答重试 0034 traditional 3 模型服务暂时失败，HTTP 429
+作答重试 0034 knowledge_wiki 3 模型服务暂时失败，HTTP 429
+作答重试 0034 source_wiki 3 模型服务暂时失败，HTTP 429
+作答重试 0035 source_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0035 knowledge_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0035 traditional 1 模型服务暂时失败，HTTP 429
+作答重试 0035 traditional_jev 1 模型服务暂时失败，HTTP 429
+作答重试 0035 source_wiki 2 模型服务暂时失败，HTTP 429
+作答重试 0035 knowledge_wiki 2 模型服务暂时失败，HTTP 429
+作答重试 0035 traditional 2 模型服务暂时失败，HTTP 429
+作答重试 0035 traditional_jev 2 模型服务暂时失败，HTTP 429
+作答重试 0035 source_wiki 3 模型服务暂时失败，HTTP 429
+作答重试 0035 knowledge_wiki 3 模型服务暂时失败，HTTP 429
+作答重试 0035 traditional 3 模型服务暂时失败，HTTP 429
+作答重试 0035 traditional_jev 3 模型服务暂时失败，HTTP 429
+作答重试 0036 source_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0036 knowledge_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0036 traditional 1 模型服务暂时失败，HTTP 429
+作答重试 0036 traditional_jev 1 模型服务暂时失败，HTTP 429
+作答重试 0036 source_wiki 2 模型服务暂时失败，HTTP 429
+作答重试 0036 knowledge_wiki 2 模型服务暂时失败，HTTP 429
+作答重试 0036 traditional_jev 2 模型服务暂时失败，HTTP 429
+作答重试 0036 traditional 2 模型服务暂时失败，HTTP 429
+作答重试 0036 source_wiki 3 模型服务暂时失败，HTTP 429
+作答重试 0036 knowledge_wiki 3 模型服务暂时失败，HTTP 429
+作答重试 0036 traditional_jev 3 模型服务暂时失败，HTTP 429
+作答重试 0036 traditional 3 模型服务暂时失败，HTTP 429
+作答重试 0037 source_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0037 knowledge_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0037 traditional 1 模型服务暂时失败，HTTP 429
+作答重试 0037 traditional_jev 1 模型服务暂时失败，HTTP 429
+作答重试 0037 source_wiki 2 模型服务暂时失败，HTTP 429
+作答重试 0037 knowledge_wiki 2 模型服务暂时失败，HTTP 429
+作答重试 0037 traditional 2 模型服务暂时失败，HTTP 429
+作答重试 0037 traditional_jev 2 模型服务暂时失败，HTTP 429
+作答重试 0037 source_wiki 3 模型服务暂时失败，HTTP 429
+作答重试 0037 knowledge_wiki 3 模型服务暂时失败，HTTP 429
+作答重试 0037 traditional 3 模型服务暂时失败，HTTP 429
+作答重试 0037 traditional_jev 3 模型服务暂时失败，HTTP 429
+作答重试 0038 source_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0038 knowledge_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0038 traditional 1 模型服务暂时失败，HTTP 429
+作答重试 0038 traditional_jev 1 模型服务暂时失败，HTTP 429
+作答重试 0038 source_wiki 2 模型服务暂时失败，HTTP 429
+作答重试 0038 knowledge_wiki 2 模型服务暂时失败，HTTP 429
+作答重试 0038 traditional 2 模型服务暂时失败，HTTP 429
+作答重试 0038 traditional_jev 2 模型服务暂时失败，HTTP 429
+作答重试 0038 knowledge_wiki 3 模型服务暂时失败，HTTP 429
+作答重试 0038 source_wiki 3 模型服务暂时失败，HTTP 429
+作答重试 0038 traditional 3 模型服务暂时失败，HTTP 429
+作答重试 0038 traditional_jev 3 模型服务暂时失败，HTTP 429
+作答重试 0039 source_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0039 knowledge_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0039 traditional_jev 1 模型服务暂时失败，HTTP 429
+作答重试 0039 traditional 1 模型服务暂时失败，HTTP 429
+作答重试 0039 knowledge_wiki 2 模型服务暂时失败，HTTP 429
+作答重试 0039 source_wiki 2 模型服务暂时失败，HTTP 429
+作答重试 0039 traditional_jev 2 模型服务暂时失败，HTTP 429
+作答重试 0039 traditional 2 模型服务暂时失败，HTTP 429
+作答重试 0039 traditional_jev 3 模型服务暂时失败，HTTP 429
+作答重试 0039 knowledge_wiki 3 模型服务暂时失败，HTTP 429
+作答重试 0039 traditional 3 模型服务暂时失败，HTTP 429
+作答重试 0039 source_wiki 3 模型服务暂时失败，HTTP 429
+作答重试 0040 source_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0040 knowledge_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0040 traditional 1 模型服务暂时失败，HTTP 429
+作答重试 0040 traditional_jev 1 模型服务暂时失败，HTTP 429
+作答重试 0040 source_wiki 2 模型服务暂时失败，HTTP 429
+作答重试 0040 knowledge_wiki 2 模型服务暂时失败，HTTP 429
+作答重试 0040 traditional 2 模型服务暂时失败，HTTP 429
+作答重试 0040 traditional_jev 2 模型服务暂时失败，HTTP 429
+作答重试 0040 source_wiki 3 模型服务暂时失败，HTTP 429
+作答重试 0040 knowledge_wiki 3 模型服务暂时失败，HTTP 429
+作答重试 0040 traditional 3 模型服务暂时失败，HTTP 429
+作答重试 0040 traditional_jev 3 模型服务暂时失败，HTTP 429
+作答重试 0041 source_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0041 knowledge_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0041 traditional 1 模型服务暂时失败，HTTP 429
+作答重试 0041 traditional_jev 1 模型服务暂时失败，HTTP 429
+作答重试 0041 source_wiki 2 模型服务暂时失败，HTTP 429
+作答重试 0041 knowledge_wiki 2 模型服务暂时失败，HTTP 429
+作答重试 0041 traditional 2 模型服务暂时失败，HTTP 429
+作答重试 0041 traditional_jev 2 模型服务暂时失败，HTTP 429
+作答重试 0041 source_wiki 3 模型服务暂时失败，HTTP 429
+作答重试 0041 knowledge_wiki 3 模型服务暂时失败，HTTP 429
+作答重试 0041 traditional 3 模型服务暂时失败，HTTP 429
+作答重试 0041 traditional_jev 3 模型服务暂时失败，HTTP 429
+作答重试 0042 source_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0042 knowledge_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0042 traditional 1 模型服务暂时失败，HTTP 429
+作答重试 0042 traditional_jev 1 模型服务暂时失败，HTTP 429
+作答重试 0042 source_wiki 2 模型服务暂时失败，HTTP 429
+作答重试 0042 traditional 2 模型服务暂时失败，HTTP 429
+作答重试 0042 knowledge_wiki 2 模型服务暂时失败，HTTP 429
+作答重试 0042 traditional_jev 2 模型服务暂时失败，HTTP 429
+作答重试 0042 source_wiki 3 模型服务暂时失败，HTTP 429
+作答重试 0042 knowledge_wiki 3 模型服务暂时失败，HTTP 429
+作答重试 0042 traditional 3 模型服务暂时失败，HTTP 429
+作答重试 0042 traditional_jev 3 模型服务暂时失败，HTTP 429
+作答重试 0043 source_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0043 knowledge_wiki 1 模型服务暂时失败，HTTP 429
+作答重试 0043 traditional_jev 1 模型服务暂时失败，HTTP 429
+作答重试 0043 traditional 1 模型服务暂时失败，HTTP 429
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "K:\works\028.数产尖刀班\others\decisionRag20261208\evaluation\2026-12-12-deepseek-v41-flash-case01-four-route\run.py", line 172, in <module>
+    save_progress(item_path(answer_dir / route, case_id), job.result())
+                                                          ^^^^^^^^^^^^
+  File "D:\anaconda3\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda3\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "D:\anaconda3\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "K:\works\028.数产尖刀班\others\decisionRag20261208\evaluation\2026-12-12-deepseek-v41-flash-case01-four-route\run.py", line 153, in generate
+    result: dict[str, Any] = dict(answers.answer_at_url(case['question'], case['as_of'], evidence, pilot.MODEL, url))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "K:\works\028.数产尖刀班\others\decisionRag20261208\scripts\evaluate_final_answers.py", line 31, in answer_at_url
+    response: dict[str, object] = _request(url, "/api/chat", {
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "K:\works\028.数产尖刀班\others\decisionRag20261208\evaluation\2026-12-12-deepseek-v41-flash-case01-four-route\run.py", line 135, in adapter
+    return pilot.remote_request(body, key, thread_state.timing)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "K:\works\028.数产尖刀班\others\decisionRag20261208\evaluation\2026-12-12-deepseek-v41-flash-5\run.py", line 75, in remote_request
+    raise PermissionError(f'模型请求被拒绝，HTTP {exc.code}') from None
+PermissionError: 模型请求被拒绝，HTTP 401

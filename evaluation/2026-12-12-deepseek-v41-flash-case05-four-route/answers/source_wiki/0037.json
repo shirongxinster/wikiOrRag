@@ -1,0 +1,13 @@
+{
+  "answer": "需提供至少6个月的住房公积金缴存明细。",
+  "citations": [
+    1,
+    2
+  ],
+  "generation_s": [
+    3.8771
+  ],
+  "api_attempts": 1,
+  "wall_s": 3.8772,
+  "errors": []
+}

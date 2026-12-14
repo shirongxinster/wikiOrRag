@@ -1,0 +1,22 @@
+{
+  "source": "evaluation/2026-12-13-wiki-roles/fusion-both-correct-run/R12.json",
+  "selections": {
+    "traditional": {
+      "choice": "keep",
+      "route": "traditional",
+      "grade": {
+        "grade": "pass",
+        "reason": "准确引用第二十四条，答案与原合同约定利率档次执行一致。"
+      }
+    },
+    "wiki": {
+      "choice": "keep",
+      "route": "wiki",
+      "grade": {
+        "grade": "pass",
+        "reason": "结论正确，补充说明不调整利率档次与规定一致。"
+      }
+    }
+  },
+  "seconds": 0.75
+}

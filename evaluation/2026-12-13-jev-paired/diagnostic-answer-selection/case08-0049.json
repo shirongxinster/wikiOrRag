@@ -1,0 +1,13 @@
+{
+  "choice": "keep",
+  "selected": "baseline",
+  "seconds": 0.6410000000005311,
+  "grade": {
+    "grade": "pass",
+    "reason": "夏季、冬季一般办理时间及各分理处标注时间均与参考答案一致。"
+  },
+  "baseline": {
+    "grade": "pass",
+    "reason": "夏季、冬季一般办理时间及各分理处标注时间均与参考答案一致。"
+  }
+}

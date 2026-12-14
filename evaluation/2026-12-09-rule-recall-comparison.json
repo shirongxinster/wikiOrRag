@@ -1,0 +1,2453 @@
+{
+  "embedding_model": "qwen3-embedding:8b-2k",
+  "jev_model": "tev1:4b",
+  "candidate_limit": 5,
+  "min_matching_terms": 2,
+  "rule_rrf_weight": 0.5,
+  "jev_scope": "select_item",
+  "reused_jev_result_for_identical_ordered_candidates": true,
+  "cases": [
+    {
+      "dataset": "公积金第三轮题集.json",
+      "id": "E56",
+      "question": "个人申请离休、退休销户提取住房公积金需要提供哪些身份材料？",
+      "expected": "retirement",
+      "before_candidates": [
+        "retirement",
+        "departure",
+        "disability",
+        "emigration",
+        "inheritance"
+      ],
+      "after_candidates": [
+        "retirement",
+        "departure",
+        "disability",
+        "emigration",
+        "flexible"
+      ],
+      "rule_ranks": {
+        "retirement": 1,
+        "departure": 2,
+        "disability": 3,
+        "emigration": 5,
+        "flexible": 6
+      },
+      "before_jev": "retirement",
+      "after_jev": "retirement"
+    },
+    {
+      "dataset": "公积金第三轮题集.json",
+      "id": "E1912",
+      "question": "与单位终止劳动关系后提取公积金，受托代办时是否必须提供提取申请人的身份证？",
+      "expected": "departure",
+      "before_candidates": [
+        "departure",
+        "disability",
+        "retirement",
+        "inheritance",
+        "emigration"
+      ],
+      "after_candidates": [
+        "departure",
+        "disability",
+        "retirement",
+        "inheritance",
+        "purchase"
+      ],
+      "rule_ranks": {
+        "departure": 2,
+        "disability": 1,
+        "retirement": 5,
+        "inheritance": 7,
+        "purchase": 4
+      },
+      "before_jev": "departure",
+      "after_jev": "departure"
+    },
+    {
+      "dataset": "公积金第三轮题集.json",
+      "id": "E1928",
+      "question": "个人申请大修自住住房提取住房公积金，需要提供哪些身份证件材料？",
+      "expected": "construction",
+      "before_candidates": [
+        "construction",
+        "emergency",
+        "loan",
+        "renovation",
+        "purchase"
+      ],
+      "after_candidates": [
+        "construction",
+        "emergency",
+        "loan",
+        "purchase",
+        "departure"
+      ],
+      "rule_ranks": {
+        "construction": 1,
+        "emergency": 2,
+        "loan": 16,
+        "purchase": 5,
+        "departure": 3
+      },
+      "before_jev": "construction",
+      "after_jev": "construction"
+    },
+    {
+      "dataset": "公积金第三轮题集.json",
+      "id": "E1947",
+      "question": "使用商业贷款购房，再次申请公积金还贷提取时，提取额度如何计算？",
+      "expected": "repayment",
+      "before_candidates": [
+        "repayment",
+        "loan",
+        "purchase",
+        "certificate",
+        "emergency"
+      ],
+      "after_candidates": [
+        "repayment",
+        "loan",
+        "purchase",
+        "certificate",
+        "emergency"
+      ],
+      "rule_ranks": {
+        "repayment": 1,
+        "loan": 4,
+        "purchase": 2,
+        "certificate": 8,
+        "emergency": 3
+      },
+      "before_jev": "repayment",
+      "after_jev": "repayment"
+    },
+    {
+      "dataset": "公积金第三轮题集.json",
+      "id": "E1960",
+      "question": "使用配偶名义提取公积金购买自住住房，需要提供哪些材料？",
+      "expected": "purchase",
+      "before_candidates": [
+        "purchase",
+        "certificate",
+        "construction",
+        "departure",
+        "rent"
+      ],
+      "after_candidates": [
+        "purchase",
+        "certificate",
+        "construction",
+        "departure",
+        "rent"
+      ],
+      "rule_ranks": {
+        "purchase": 4,
+        "certificate": 8,
+        "construction": 1,
+        "departure": 2,
+        "rent": 7
+      },
+      "before_jev": "purchase",
+      "after_jev": "purchase"
+    },
+    {
+      "dataset": "公积金第三轮题集.json",
+      "id": "E1968",
+      "question": "使用长春市公积金贷款购房，未签订冲还贷协议的，能否申请一次性提取？",
+      "expected": "repayment",
+      "before_candidates": [
+        "repayment",
+        "loan",
+        "purchase",
+        "certificate",
+        "emergency"
+      ],
+      "after_candidates": [
+        "repayment",
+        "purchase",
+        "loan",
+        "certificate",
+        "emergency"
+      ],
+      "rule_ranks": {
+        "repayment": 1,
+        "purchase": 2,
+        "loan": 5,
+        "certificate": 4,
+        "emergency": 13
+      },
+      "before_jev": "repayment",
+      "after_jev": "purchase"
+    },
+    {
+      "dataset": "公积金第三轮题集.json",
+      "id": "E1981",
+      "question": "公积金单位经办人办理职工死亡封存需要提供哪些材料？",
+      "expected": null,
+      "before_candidates": [
+        "inheritance",
+        "disability",
+        "emigration",
+        "flexible",
+        "retirement"
+      ],
+      "after_candidates": [
+        "inheritance",
+        "disability",
+        "emigration",
+        "retirement",
+        "flexible"
+      ],
+      "rule_ranks": {
+        "inheritance": 1,
+        "disability": 2,
+        "emigration": 11,
+        "retirement": 3,
+        "flexible": 12
+      },
+      "before_jev": null,
+      "after_jev": null
+    },
+    {
+      "dataset": "公积金第三轮题集.json",
+      "id": "E1994",
+      "question": "再次以同一套住房申请偿还非长春市住房公积金贷款本息提取，是否需要重新提交不动产权证和借款合同？",
+      "expected": "repayment",
+      "before_candidates": [
+        "repayment",
+        "certificate",
+        "loan",
+        "emergency",
+        "purchase"
+      ],
+      "after_candidates": [
+        "repayment",
+        "loan",
+        "certificate",
+        "emergency",
+        "purchase"
+      ],
+      "rule_ranks": {
+        "repayment": 1,
+        "loan": 2,
+        "certificate": 15,
+        "emergency": 7,
+        "purchase": 4
+      },
+      "before_jev": "repayment",
+      "after_jev": "repayment"
+    },
+    {
+      "dataset": "公积金第三轮题集.json",
+      "id": "E2014",
+      "question": "单位公积金经办人办理职工账户启封需要准备哪些材料？",
+      "expected": null,
+      "before_candidates": [
+        "disability",
+        "emigration",
+        "retirement",
+        "inheritance",
+        "assistance"
+      ],
+      "after_candidates": [
+        "disability",
+        "retirement",
+        "emigration",
+        "assistance",
+        "inheritance"
+      ],
+      "rule_ranks": {
+        "disability": 2,
+        "retirement": 1,
+        "emigration": 11,
+        "assistance": 9,
+        "inheritance": 16
+      },
+      "before_jev": null,
+      "after_jev": null
+    },
+    {
+      "dataset": "公积金第三轮题集.json",
+      "id": "E2058",
+      "question": "单位经办人代办住房公积金转移时，公章必须加盖在哪个单位的申请表上？",
+      "expected": null,
+      "before_candidates": [
+        "disability",
+        "certificate",
+        "departure",
+        "loan",
+        "construction"
+      ],
+      "after_candidates": [
+        "disability",
+        "departure",
+        "certificate",
+        "construction",
+        "purchase"
+      ],
+      "rule_ranks": {
+        "disability": 3,
+        "departure": 2,
+        "certificate": 6,
+        "construction": 1,
+        "purchase": 4
+      },
+      "before_jev": null,
+      "after_jev": null
+    },
+    {
+      "dataset": "公积金第三轮题集.json",
+      "id": "E2139",
+      "question": "如果上次提取后间隔不到12个月，能申请再次提取公积金还贷吗？",
+      "expected": "repayment",
+      "before_candidates": [
+        "repayment",
+        "loan",
+        "emergency",
+        "purchase",
+        "construction"
+      ],
+      "after_candidates": [
+        "repayment",
+        "loan",
+        "emergency",
+        "purchase",
+        "construction"
+      ],
+      "rule_ranks": {
+        "repayment": 1,
+        "loan": 2,
+        "emergency": 9,
+        "purchase": 5,
+        "construction": 3
+      },
+      "before_jev": "repayment",
+      "after_jev": "repayment"
+    },
+    {
+      "dataset": "公积金第三轮题集.json",
+      "id": "E2221",
+      "question": "我是低保职工想提取公积金想问一下提取额度是多少",
+      "expected": "assistance",
+      "before_candidates": [
+        "assistance",
+        "retirement",
+        "rent",
+        "inheritance",
+        "emigration"
+      ],
+      "after_candidates": [
+        "assistance",
+        "rent",
+        "retirement",
+        "inheritance",
+        "emigration"
+      ],
+      "rule_ranks": {
+        "assistance": 1,
+        "rent": 2
+      },
+      "before_jev": "assistance",
+      "after_jev": "assistance"
+    },
+    {
+      "dataset": "公积金第三轮题集.json",
+      "id": "E2352",
+      "question": "离休人员提取住房公积金需要提供哪些材料？",
+      "expected": "retirement",
+      "before_candidates": [
+        "retirement",
+        "flexible",
+        "departure",
+        "assistance",
+        "emigration"
+      ],
+      "after_candidates": [
+        "retirement",
+        "flexible",
+        "departure",
+        "assistance",
+        "construction"
+      ],
+      "rule_ranks": {
+        "retirement": 5,
+        "flexible": 11,
+        "departure": 2,
+        "assistance": 6,
+        "construction": 1
+      },
+      "before_jev": "retirement",
+      "after_jev": "retirement"
+    },
+    {
+      "dataset": "公积金第三轮题集.json",
+      "id": "E2359",
+      "question": "离职满半年未再就业，申请提取住房公积金需要满足什么条件？",
+      "expected": "departure",
+      "before_candidates": [
+        "departure",
+        "emergency",
+        "flexible",
+        "loan",
+        "retirement"
+      ],
+      "after_candidates": [
+        "departure",
+        "emergency",
+        "flexible",
+        "loan",
+        "retirement"
+      ],
+      "rule_ranks": {
+        "departure": 3,
+        "emergency": 4,
+        "flexible": 1,
+        "loan": 11,
+        "retirement": 12
+      },
+      "before_jev": "departure",
+      "after_jev": "departure"
+    },
+    {
+      "dataset": "公积金第二轮题集.json",
+      "id": "E1910",
+      "question": "与单位终止劳动关系后提取住房公积金，企业职工需要提供哪些材料？",
+      "expected": "departure",
+      "before_candidates": [
+        "departure",
+        "disability",
+        "emigration",
+        "retirement",
+        "rent"
+      ],
+      "after_candidates": [
+        "departure",
+        "disability",
+        "retirement",
+        "emigration",
+        "inheritance"
+      ],
+      "rule_ranks": {
+        "departure": 2,
+        "disability": 1,
+        "retirement": 6,
+        "emigration": 11,
+        "inheritance": 7
+      },
+      "before_jev": "departure",
+      "after_jev": "departure"
+    },
+    {
+      "dataset": "公积金第二轮题集.json",
+      "id": "E1911",
+      "question": "与单位终止劳动关系后提取住房公积金，需要提供哪些身份证件材料？",
+      "expected": "departure",
+      "before_candidates": [
+        "departure",
+        "disability",
+        "retirement",
+        "emigration",
+        "inheritance"
+      ],
+      "after_candidates": [
+        "departure",
+        "disability",
+        "retirement",
+        "emigration",
+        "construction"
+      ],
+      "rule_ranks": {
+        "departure": 2,
+        "disability": 1,
+        "retirement": 5,
+        "emigration": 9,
+        "construction": 3
+      },
+      "before_jev": "departure",
+      "after_jev": "departure"
+    },
+    {
+      "dataset": "公积金第二轮题集.json",
+      "id": "E1913",
+      "question": "与单位终止劳动关系后提取公积金，委托单位经办人代办需要提供哪些材料？",
+      "expected": "departure",
+      "before_candidates": [
+        "departure",
+        "disability",
+        "retirement",
+        "inheritance",
+        "emigration"
+      ],
+      "after_candidates": [
+        "departure",
+        "disability",
+        "retirement",
+        "construction",
+        "emigration"
+      ],
+      "rule_ranks": {
+        "departure": 2,
+        "disability": 1,
+        "retirement": 5,
+        "construction": 3,
+        "emigration": 9
+      },
+      "before_jev": "departure",
+      "after_jev": "departure"
+    },
+    {
+      "dataset": "公积金第二轮题集.json",
+      "id": "E1914",
+      "question": "与单位终止劳动关系后提取公积金，委托非配偶、非父母子女、非单位经办人的他人代办需要提供什么材料？",
+      "expected": "departure",
+      "before_candidates": [
+        "departure",
+        "disability",
+        "inheritance",
+        "retirement",
+        "certificate"
+      ],
+      "after_candidates": [
+        "departure",
+        "disability",
+        "inheritance",
+        "retirement",
+        "purchase"
+      ],
+      "rule_ranks": {
+        "departure": 2,
+        "disability": 1,
+        "inheritance": 3,
+        "retirement": 6,
+        "purchase": 5
+      },
+      "before_jev": "departure",
+      "after_jev": "departure"
+    },
+    {
+      "dataset": "公积金第二轮题集.json",
+      "id": "E1988",
+      "question": "公积金账户封存后多久可以申请转移？",
+      "expected": null,
+      "before_candidates": [
+        "loan",
+        "flexible",
+        "emergency",
+        "departure",
+        "retirement"
+      ],
+      "after_candidates": [
+        "flexible",
+        "loan",
+        "emergency",
+        "departure",
+        "retirement"
+      ],
+      "rule_ranks": {
+        "flexible": 2,
+        "departure": 1,
+        "retirement": 4
+      },
+      "before_jev": null,
+      "after_jev": null
+    },
+    {
+      "dataset": "公积金第二轮题集.json",
+      "id": "E2078",
+      "question": "商贷第二次提取公积金，间隔不足12个月可以申请吗？",
+      "expected": "repayment",
+      "before_candidates": [
+        "repayment",
+        "loan",
+        "emergency",
+        "purchase",
+        "construction"
+      ],
+      "after_candidates": [
+        "repayment",
+        "emergency",
+        "loan",
+        "purchase",
+        "construction"
+      ],
+      "rule_ranks": {
+        "repayment": 1,
+        "emergency": 8,
+        "purchase": 4,
+        "construction": 2
+      },
+      "before_jev": "repayment",
+      "after_jev": "repayment"
+    },
+    {
+      "dataset": "公积金第二轮题集.json",
+      "id": "E2081",
+      "question": "因灾租房提取公积金提取额度",
+      "expected": "emergency",
+      "before_candidates": [
+        "rent",
+        "emergency",
+        "construction",
+        "departure",
+        "assistance"
+      ],
+      "after_candidates": [
+        "rent",
+        "emergency",
+        "construction",
+        "departure",
+        "assistance"
+      ],
+      "rule_ranks": {
+        "rent": 2,
+        "emergency": 1
+      },
+      "before_jev": "emergency",
+      "after_jev": "emergency"
+    },
+    {
+      "dataset": "公积金第二轮题集.json",
+      "id": "E2102",
+      "question": "在长春市申请公积金贷款需要连续缴存多久？",
+      "expected": "loan",
+      "before_candidates": [
+        "loan",
+        "certificate",
+        "repayment",
+        "emergency",
+        "renovation"
+      ],
+      "after_candidates": [
+        "loan",
+        "certificate",
+        "emergency",
+        "repayment",
+        "renovation"
+      ],
+      "rule_ranks": {
+        "loan": 3,
+        "certificate": 4,
+        "emergency": 1,
+        "repayment": 8,
+        "renovation": 6
+      },
+      "before_jev": "loan",
+      "after_jev": "loan"
+    },
+    {
+      "dataset": "公积金第二轮题集.json",
+      "id": "E2107",
+      "question": "多子女家庭申请公积金租房提取时，额度是按夫妻合计还是各自计算？",
+      "expected": "rent",
+      "before_candidates": [
+        "rent",
+        "emergency",
+        "loan",
+        "construction",
+        "purchase"
+      ],
+      "after_candidates": [
+        "rent",
+        "emergency",
+        "loan",
+        "purchase",
+        "repayment"
+      ],
+      "rule_ranks": {
+        "rent": 1,
+        "emergency": 2,
+        "loan": 5,
+        "purchase": 3,
+        "repayment": 4
+      },
+      "before_jev": "rent",
+      "after_jev": "rent"
+    },
+    {
+      "dataset": "公积金第二轮题集.json",
+      "id": "E2108",
+      "question": "多子女家庭申请租房公积金提取，能否按月缴存额的倍数计算提取额度？",
+      "expected": "rent",
+      "before_candidates": [
+        "emergency",
+        "rent",
+        "certificate",
+        "loan",
+        "departure"
+      ],
+      "after_candidates": [
+        "emergency",
+        "rent",
+        "certificate",
+        "loan",
+        "departure"
+      ],
+      "rule_ranks": {
+        "emergency": 2,
+        "rent": 1,
+        "certificate": 6,
+        "loan": 3,
+        "departure": 7
+      },
+      "before_jev": "rent",
+      "after_jev": "rent"
+    },
+    {
+      "dataset": "公积金第二轮题集.json",
+      "id": "E2116",
+      "question": "大修自住住房提取住房公积金，房屋鉴定为A级可以申请吗？",
+      "expected": "construction",
+      "before_candidates": [
+        "construction",
+        "emergency",
+        "loan",
+        "renovation",
+        "purchase"
+      ],
+      "after_candidates": [
+        "construction",
+        "emergency",
+        "loan",
+        "purchase",
+        "renovation"
+      ],
+      "rule_ranks": {
+        "construction": 1,
+        "purchase": 2
+      },
+      "before_jev": "construction",
+      "after_jev": "construction"
+    },
+    {
+      "dataset": "公积金第二轮题集.json",
+      "id": "E2173",
+      "question": "完全丧失劳动能力并与单位终止劳动关系提取住房公积金，由父母或子女代办需要提供哪些身份证件材料？",
+      "expected": "disability",
+      "before_candidates": [
+        "disability",
+        "departure",
+        "inheritance",
+        "retirement",
+        "construction"
+      ],
+      "after_candidates": [
+        "disability",
+        "departure",
+        "inheritance",
+        "construction",
+        "retirement"
+      ],
+      "rule_ranks": {
+        "disability": 1,
+        "departure": 2,
+        "inheritance": 6,
+        "construction": 3,
+        "retirement": 5
+      },
+      "before_jev": "disability",
+      "after_jev": "disability"
+    },
+    {
+      "dataset": "公积金第二轮题集.json",
+      "id": "E2174",
+      "question": "完全丧失劳动能力并与单位终止劳动关系提取住房公积金，由配偶代办需要提供哪些身份证件材料？",
+      "expected": "disability",
+      "before_candidates": [
+        "disability",
+        "departure",
+        "inheritance",
+        "retirement",
+        "construction"
+      ],
+      "after_candidates": [
+        "disability",
+        "departure",
+        "retirement",
+        "construction",
+        "inheritance"
+      ],
+      "rule_ranks": {
+        "disability": 1,
+        "departure": 2,
+        "retirement": 6,
+        "construction": 4,
+        "inheritance": 15
+      },
+      "before_jev": "disability",
+      "after_jev": "disability"
+    },
+    {
+      "dataset": "公积金第二轮题集.json",
+      "id": "E2175",
+      "question": "完全丧失劳动能力并与单位终止劳动关系提取住房公积金，由非配偶、非父母子女、非单位经办人的其他人代办需要提供哪些材料？",
+      "expected": "disability",
+      "before_candidates": [
+        "disability",
+        "departure",
+        "inheritance",
+        "retirement",
+        "emergency"
+      ],
+      "after_candidates": [
+        "disability",
+        "departure",
+        "inheritance",
+        "retirement",
+        "emergency"
+      ],
+      "rule_ranks": {
+        "disability": 1,
+        "departure": 2,
+        "inheritance": 4,
+        "retirement": 7,
+        "emergency": 9
+      },
+      "before_jev": "disability",
+      "after_jev": "disability"
+    },
+    {
+      "dataset": "公积金第二轮题集.json",
+      "id": "E2222",
+      "question": "我是洪涝受灾要申请困难救助租房提取是长春市公积金提取额度是多少啊",
+      "expected": "emergency",
+      "before_candidates": [
+        "emergency",
+        "rent",
+        "loan",
+        "construction",
+        "renovation"
+      ],
+      "after_candidates": [
+        "emergency",
+        "rent",
+        "loan",
+        "assistance",
+        "purchase"
+      ],
+      "rule_ranks": {
+        "emergency": 1,
+        "rent": 2,
+        "loan": 4,
+        "assistance": 3,
+        "purchase": 7
+      },
+      "before_jev": "emergency",
+      "after_jev": "emergency"
+    },
+    {
+      "dataset": "公积金第二轮题集.json",
+      "id": "E2280",
+      "question": "申请公积金商品房贷款的最短期限是多久？",
+      "expected": "loan",
+      "before_candidates": [
+        "loan",
+        "repayment",
+        "certificate",
+        "rent",
+        "emergency"
+      ],
+      "after_candidates": [
+        "loan",
+        "repayment",
+        "rent",
+        "certificate",
+        "emergency"
+      ],
+      "rule_ranks": {
+        "loan": 1,
+        "repayment": 5,
+        "rent": 2,
+        "certificate": 6,
+        "emergency": 3
+      },
+      "before_jev": null,
+      "after_jev": null
+    },
+    {
+      "dataset": "公积金第二轮题集.json",
+      "id": "E2283",
+      "question": "申请公积金贷款时，贷款年限如何根据借款人年龄计算？",
+      "expected": "loan",
+      "before_candidates": [
+        "loan",
+        "repayment",
+        "certificate",
+        "emergency",
+        "purchase"
+      ],
+      "after_candidates": [
+        "loan",
+        "repayment",
+        "certificate",
+        "emergency",
+        "construction"
+      ],
+      "rule_ranks": {
+        "loan": 1,
+        "repayment": 2,
+        "certificate": 3,
+        "construction": 4
+      },
+      "before_jev": null,
+      "after_jev": null
+    },
+    {
+      "dataset": "公积金第二轮题集.json",
+      "id": "E2292",
+      "question": "申请存量住房公积金贷款时，对房屋年龄有什么限制？",
+      "expected": "loan",
+      "before_candidates": [
+        "loan",
+        "certificate",
+        "repayment",
+        "emergency",
+        "construction"
+      ],
+      "after_candidates": [
+        "loan",
+        "certificate",
+        "repayment",
+        "emergency",
+        "purchase"
+      ],
+      "rule_ranks": {
+        "loan": 1,
+        "certificate": 4,
+        "repayment": 3,
+        "purchase": 2
+      },
+      "before_jev": null,
+      "after_jev": null
+    },
+    {
+      "dataset": "公积金第二轮题集.json",
+      "id": "E2293",
+      "question": "申请存量房个人住房公积金贷款，最长可以贷多少年？",
+      "expected": "loan",
+      "before_candidates": [
+        "loan",
+        "certificate",
+        "repayment",
+        "emergency",
+        "purchase"
+      ],
+      "after_candidates": [
+        "loan",
+        "certificate",
+        "repayment",
+        "emergency",
+        "purchase"
+      ],
+      "rule_ranks": {
+        "loan": 1,
+        "certificate": 2,
+        "repayment": 9,
+        "purchase": 6
+      },
+      "before_jev": "loan",
+      "after_jev": "loan"
+    },
+    {
+      "dataset": "公积金第二轮题集.json",
+      "id": "E2297",
+      "question": "申请存量房公积金贷款，最长可以贷多少年？",
+      "expected": "loan",
+      "before_candidates": [
+        "loan",
+        "certificate",
+        "repayment",
+        "emergency",
+        "purchase"
+      ],
+      "after_candidates": [
+        "loan",
+        "certificate",
+        "repayment",
+        "emergency",
+        "purchase"
+      ],
+      "rule_ranks": {
+        "loan": 1,
+        "certificate": 2,
+        "repayment": 9,
+        "purchase": 6
+      },
+      "before_jev": null,
+      "after_jev": null
+    },
+    {
+      "dataset": "公积金第五轮题集.json",
+      "id": "E2212",
+      "question": "异地购房贷款申请公积金提取，材料与本地不一致时怎么办？",
+      "expected": "repayment",
+      "before_candidates": [
+        "certificate",
+        "repayment",
+        "purchase",
+        "emergency",
+        "loan"
+      ],
+      "after_candidates": [
+        "certificate",
+        "repayment",
+        "purchase",
+        "loan",
+        "emergency"
+      ],
+      "rule_ranks": {
+        "certificate": 1,
+        "repayment": 2,
+        "purchase": 4,
+        "loan": 10
+      },
+      "before_jev": null,
+      "after_jev": null
+    },
+    {
+      "dataset": "公积金第五轮题集.json",
+      "id": "E2011",
+      "question": "单位住房公积金缴存基数未变化，需要提交哪些材料？",
+      "expected": null,
+      "before_candidates": [
+        "certificate",
+        "disability",
+        "construction",
+        "departure",
+        "rent"
+      ],
+      "after_candidates": [
+        "certificate",
+        "disability",
+        "construction",
+        "departure",
+        "rent"
+      ],
+      "rule_ranks": {
+        "certificate": 7,
+        "disability": 2,
+        "construction": 3,
+        "departure": 4,
+        "rent": 9
+      },
+      "before_jev": null,
+      "after_jev": null
+    },
+    {
+      "dataset": "公积金第五轮题集.json",
+      "id": "E2311",
+      "question": "申请提取公积金偿还住房贷款时，不动产权证没有'已抵押'字样怎么办？",
+      "expected": "repayment",
+      "before_candidates": [
+        "repayment",
+        "loan",
+        "emergency",
+        "certificate",
+        "construction"
+      ],
+      "after_candidates": [
+        "repayment",
+        "loan",
+        "emergency",
+        "construction",
+        "purchase"
+      ],
+      "rule_ranks": {
+        "repayment": 3,
+        "loan": 9,
+        "construction": 4,
+        "purchase": 1
+      },
+      "before_jev": "repayment",
+      "after_jev": "repayment"
+    },
+    {
+      "dataset": "公积金第五轮题集.json",
+      "id": "E1925",
+      "question": "个人住房公积金贷款发放后，多久可以申请提前还款？",
+      "expected": "loan",
+      "before_candidates": [
+        "repayment",
+        "loan",
+        "certificate",
+        "emergency",
+        "departure"
+      ],
+      "after_candidates": [
+        "repayment",
+        "loan",
+        "certificate",
+        "emergency",
+        "construction"
+      ],
+      "rule_ranks": {
+        "repayment": 1,
+        "loan": 2,
+        "certificate": 3,
+        "construction": 4
+      },
+      "before_jev": "loan",
+      "after_jev": "loan"
+    },
+    {
+      "dataset": "公积金第五轮题集.json",
+      "id": "E2230",
+      "question": "拆迁补偿安置住房提取公积金时，免税相关证明可以替代什么材料？",
+      "expected": "purchase",
+      "before_candidates": [
+        "certificate",
+        "construction",
+        "rent",
+        "departure",
+        "purchase"
+      ],
+      "after_candidates": [
+        "certificate",
+        "construction",
+        "rent",
+        "purchase",
+        "emigration"
+      ],
+      "rule_ranks": {
+        "construction": 2,
+        "rent": 4,
+        "purchase": 1,
+        "emigration": 3
+      },
+      "before_jev": null,
+      "after_jev": null
+    },
+    {
+      "dataset": "公积金第五轮题集.json",
+      "id": "E2400",
+      "question": "职工死亡后，单位经办人申请公积金账户封存的条件是什么？",
+      "expected": null,
+      "before_candidates": [
+        "inheritance",
+        "disability",
+        "flexible",
+        "emigration",
+        "emergency"
+      ],
+      "after_candidates": [
+        "inheritance",
+        "disability",
+        "flexible",
+        "emigration",
+        "retirement"
+      ],
+      "rule_ranks": {
+        "inheritance": 1,
+        "disability": 5,
+        "flexible": 8,
+        "emigration": 10,
+        "retirement": 7
+      },
+      "before_jev": null,
+      "after_jev": null
+    },
+    {
+      "dataset": "公积金第五轮题集.json",
+      "id": "E2312",
+      "question": "申请提取公积金偿还住房贷款时，婚姻状况证明材料包括哪些？",
+      "expected": "repayment",
+      "before_candidates": [
+        "certificate",
+        "repayment",
+        "loan",
+        "emergency",
+        "purchase"
+      ],
+      "after_candidates": [
+        "certificate",
+        "repayment",
+        "loan",
+        "emergency",
+        "purchase"
+      ],
+      "rule_ranks": {
+        "certificate": 3,
+        "repayment": 4,
+        "loan": 10,
+        "purchase": 2
+      },
+      "before_jev": "repayment",
+      "after_jev": "repayment"
+    },
+    {
+      "dataset": "公积金第五轮题集.json",
+      "id": "E2126",
+      "question": "夫妻双方共同申请提取住房公积金购买拆迁安置住房，是否需要提供配偶材料？",
+      "expected": "purchase",
+      "before_candidates": [
+        "emergency",
+        "purchase",
+        "loan",
+        "construction",
+        "departure"
+      ],
+      "after_candidates": [
+        "purchase",
+        "emergency",
+        "loan",
+        "construction",
+        "departure"
+      ],
+      "rule_ranks": {
+        "purchase": 1,
+        "emergency": 2,
+        "loan": 9,
+        "construction": 4,
+        "departure": 5
+      },
+      "before_jev": null,
+      "after_jev": "purchase"
+    },
+    {
+      "dataset": "公积金第五轮题集.json",
+      "id": "E2093",
+      "question": "在长春全款购买新房提取住房公积金时，未婚人士申请是否需要提供结婚证？",
+      "expected": "purchase",
+      "before_candidates": [
+        "purchase",
+        "loan",
+        "repayment",
+        "emergency",
+        "departure"
+      ],
+      "after_candidates": [
+        "purchase",
+        "loan",
+        "emergency",
+        "repayment",
+        "departure"
+      ],
+      "rule_ranks": {
+        "purchase": 6,
+        "loan": 1,
+        "emergency": 2,
+        "repayment": 9,
+        "departure": 4
+      },
+      "before_jev": "purchase",
+      "after_jev": "purchase"
+    },
+    {
+      "dataset": "公积金第五轮题集.json",
+      "id": "E1980",
+      "question": "全款购买自住住房可以申请提取公积金吗？",
+      "expected": "purchase",
+      "before_candidates": [
+        "purchase",
+        "emergency",
+        "loan",
+        "construction",
+        "departure"
+      ],
+      "after_candidates": [
+        "purchase",
+        "emergency",
+        "loan",
+        "construction",
+        "departure"
+      ],
+      "rule_ranks": {},
+      "before_jev": "purchase",
+      "after_jev": "purchase"
+    },
+    {
+      "dataset": "公积金第五轮题集.json",
+      "id": "E2275",
+      "question": "申请偿还非长春市住房公积金贷款本息提取，监护人代为办理需要提供哪些材料？",
+      "expected": "repayment",
+      "before_candidates": [
+        "repayment",
+        "certificate",
+        "loan",
+        "emergency",
+        "purchase"
+      ],
+      "after_candidates": [
+        "repayment",
+        "certificate",
+        "loan",
+        "emergency",
+        "purchase"
+      ],
+      "rule_ranks": {
+        "repayment": 1,
+        "certificate": 3,
+        "loan": 14,
+        "emergency": 8,
+        "purchase": 2
+      },
+      "before_jev": "repayment",
+      "after_jev": "repayment"
+    },
+    {
+      "dataset": "公积金第五轮题集.json",
+      "id": "E2179",
+      "question": "家庭生活困难需要申请提取公积金我是长春市的这个提取额度是多少啊",
+      "expected": "emergency",
+      "before_candidates": [
+        "emergency",
+        "assistance",
+        "loan",
+        "construction",
+        "renovation"
+      ],
+      "after_candidates": [
+        "emergency",
+        "assistance",
+        "loan",
+        "rent",
+        "purchase"
+      ],
+      "rule_ranks": {
+        "emergency": 1,
+        "assistance": 4,
+        "loan": 3,
+        "rent": 2,
+        "purchase": 7
+      },
+      "before_jev": "emergency",
+      "after_jev": "emergency"
+    },
+    {
+      "dataset": "公积金第四轮题集.json",
+      "id": "E1932",
+      "question": "个人申请翻建自住住房提取住房公积金，需要提供哪些身份证件材料？",
+      "expected": "construction",
+      "before_candidates": [
+        "construction",
+        "loan",
+        "emergency",
+        "renovation",
+        "purchase"
+      ],
+      "after_candidates": [
+        "construction",
+        "emergency",
+        "loan",
+        "purchase",
+        "renovation"
+      ],
+      "rule_ranks": {
+        "construction": 1,
+        "emergency": 2,
+        "loan": 16,
+        "purchase": 5,
+        "renovation": 11
+      },
+      "before_jev": "construction",
+      "after_jev": "construction"
+    },
+    {
+      "dataset": "公积金第四轮题集.json",
+      "id": "E1962",
+      "question": "使用配偶名义申请大修自住住房提取住房公积金，需要提供哪些材料？",
+      "expected": "construction",
+      "before_candidates": [
+        "construction",
+        "emergency",
+        "certificate",
+        "loan",
+        "renovation"
+      ],
+      "after_candidates": [
+        "construction",
+        "emergency",
+        "certificate",
+        "loan",
+        "purchase"
+      ],
+      "rule_ranks": {
+        "construction": 1,
+        "emergency": 6,
+        "certificate": 7,
+        "loan": 9,
+        "purchase": 4
+      },
+      "before_jev": "construction",
+      "after_jev": "construction"
+    },
+    {
+      "dataset": "公积金第四轮题集.json",
+      "id": "E1972",
+      "question": "偿还异地商业性购房贷款本息首次提取公积金，主借款人需要准备哪些材料？",
+      "expected": "repayment",
+      "before_candidates": [
+        "certificate",
+        "repayment",
+        "purchase",
+        "loan",
+        "construction"
+      ],
+      "after_candidates": [
+        "repayment",
+        "certificate",
+        "loan",
+        "purchase",
+        "construction"
+      ],
+      "rule_ranks": {
+        "repayment": 1,
+        "certificate": 3,
+        "loan": 2,
+        "purchase": 6,
+        "construction": 9
+      },
+      "before_jev": "repayment",
+      "after_jev": "repayment"
+    },
+    {
+      "dataset": "公积金第四轮题集.json",
+      "id": "E1997",
+      "question": "再次申请同一套住房的非长春市公积金贷款本息提取，是否需要重新提交购房和贷款合同？",
+      "expected": "repayment",
+      "before_candidates": [
+        "repayment",
+        "loan",
+        "purchase",
+        "certificate",
+        "emergency"
+      ],
+      "after_candidates": [
+        "repayment",
+        "loan",
+        "purchase",
+        "certificate",
+        "emergency"
+      ],
+      "rule_ranks": {
+        "repayment": 1,
+        "loan": 3,
+        "purchase": 2,
+        "certificate": 9,
+        "emergency": 8
+      },
+      "before_jev": "repayment",
+      "after_jev": "repayment"
+    },
+    {
+      "dataset": "公积金第四轮题集.json",
+      "id": "E1998",
+      "question": "再次申请提取公积金偿还同一套住房贷款，可以免交哪些材料？",
+      "expected": "repayment",
+      "before_candidates": [
+        "repayment",
+        "loan",
+        "emergency",
+        "purchase",
+        "certificate"
+      ],
+      "after_candidates": [
+        "repayment",
+        "loan",
+        "emergency",
+        "purchase",
+        "certificate"
+      ],
+      "rule_ranks": {
+        "repayment": 1,
+        "loan": 2,
+        "purchase": 8,
+        "certificate": 7
+      },
+      "before_jev": "repayment",
+      "after_jev": "repayment"
+    },
+    {
+      "dataset": "公积金第四轮题集.json",
+      "id": "E2119",
+      "question": "大修自有住房提取住房公积金的线上申请受理后多久能办结？",
+      "expected": "construction",
+      "before_candidates": [
+        "construction",
+        "loan",
+        "rent",
+        "emergency",
+        "purchase"
+      ],
+      "after_candidates": [
+        "construction",
+        "rent",
+        "emergency",
+        "loan",
+        "departure"
+      ],
+      "rule_ranks": {
+        "construction": 1,
+        "rent": 2,
+        "emergency": 7,
+        "departure": 4
+      },
+      "before_jev": "construction",
+      "after_jev": "construction"
+    },
+    {
+      "dataset": "公积金第四轮题集.json",
+      "id": "E2120",
+      "question": "大修自有住房提取公积金，委托父母或子女代办需要提供哪些证明材料？",
+      "expected": "construction",
+      "before_candidates": [
+        "construction",
+        "certificate",
+        "rent",
+        "renovation",
+        "purchase"
+      ],
+      "after_candidates": [
+        "construction",
+        "certificate",
+        "rent",
+        "purchase",
+        "renovation"
+      ],
+      "rule_ranks": {
+        "construction": 1,
+        "certificate": 15,
+        "rent": 13,
+        "purchase": 4,
+        "renovation": 12
+      },
+      "before_jev": "construction",
+      "after_jev": "construction"
+    },
+    {
+      "dataset": "公积金第四轮题集.json",
+      "id": "E2121",
+      "question": "大修自有住房提取公积金，委托非配偶、非亲属、非单位经办人代办需要提供什么材料？",
+      "expected": "construction",
+      "before_candidates": [
+        "construction",
+        "rent",
+        "disability",
+        "renovation",
+        "purchase"
+      ],
+      "after_candidates": [
+        "construction",
+        "rent",
+        "disability",
+        "purchase",
+        "departure"
+      ],
+      "rule_ranks": {
+        "construction": 2,
+        "rent": 6,
+        "disability": 1,
+        "purchase": 4,
+        "departure": 3
+      },
+      "before_jev": "construction",
+      "after_jev": "construction"
+    },
+    {
+      "dataset": "公积金第四轮题集.json",
+      "id": "E2137",
+      "question": "如何线上申请大修自有住房提取住房公积金？",
+      "expected": "construction",
+      "before_candidates": [
+        "construction",
+        "emergency",
+        "rent",
+        "loan",
+        "renovation"
+      ],
+      "after_candidates": [
+        "construction",
+        "rent",
+        "emergency",
+        "loan",
+        "renovation"
+      ],
+      "rule_ranks": {
+        "construction": 1,
+        "rent": 2,
+        "emergency": 7,
+        "renovation": 12
+      },
+      "before_jev": "construction",
+      "after_jev": "construction"
+    },
+    {
+      "dataset": "公积金第四轮题集.json",
+      "id": "E2155",
+      "question": "委托单位经办人代办大修自住住房提取公积金，需要提供哪些材料？",
+      "expected": "construction",
+      "before_candidates": [
+        "construction",
+        "disability",
+        "renovation",
+        "purchase",
+        "rent"
+      ],
+      "after_candidates": [
+        "construction",
+        "disability",
+        "purchase",
+        "departure",
+        "renovation"
+      ],
+      "rule_ranks": {
+        "construction": 2,
+        "disability": 1,
+        "purchase": 4,
+        "departure": 3,
+        "renovation": 12
+      },
+      "before_jev": "construction",
+      "after_jev": "construction"
+    },
+    {
+      "dataset": "公积金第四轮题集.json",
+      "id": "E2156",
+      "question": "委托单位经办人代办翻建自住住房提取公积金，需要提供哪些材料？",
+      "expected": "construction",
+      "before_candidates": [
+        "construction",
+        "disability",
+        "renovation",
+        "purchase",
+        "rent"
+      ],
+      "after_candidates": [
+        "construction",
+        "disability",
+        "purchase",
+        "departure",
+        "renovation"
+      ],
+      "rule_ranks": {
+        "construction": 2,
+        "disability": 1,
+        "purchase": 4,
+        "departure": 3,
+        "renovation": 12
+      },
+      "before_jev": "construction",
+      "after_jev": "construction"
+    },
+    {
+      "dataset": "公积金第四轮题集.json",
+      "id": "E2171",
+      "question": "完全丧失劳动能力并与单位终止劳动关系提取住房公积金，使用配偶材料办理需要提供哪些身份证件？",
+      "expected": "disability",
+      "before_candidates": [
+        "disability",
+        "departure",
+        "certificate",
+        "repayment",
+        "inheritance"
+      ],
+      "after_candidates": [
+        "disability",
+        "departure",
+        "certificate",
+        "repayment",
+        "retirement"
+      ],
+      "rule_ranks": {
+        "disability": 1,
+        "departure": 2,
+        "certificate": 16,
+        "repayment": 14,
+        "retirement": 6
+      },
+      "before_jev": "disability",
+      "after_jev": "disability"
+    },
+    {
+      "dataset": "公积金第四轮题集.json",
+      "id": "E2235",
+      "question": "提前结清贷款后申请公积金提取，上次还贷提取不满12个月怎么办？",
+      "expected": "repayment",
+      "before_candidates": [
+        "repayment",
+        "loan",
+        "certificate",
+        "emergency",
+        "departure"
+      ],
+      "after_candidates": [
+        "repayment",
+        "loan",
+        "certificate",
+        "emergency",
+        "departure"
+      ],
+      "rule_ranks": {
+        "repayment": 1,
+        "loan": 2,
+        "certificate": 16,
+        "emergency": 10,
+        "departure": 9
+      },
+      "before_jev": "repayment",
+      "after_jev": "repayment"
+    },
+    {
+      "dataset": "公积金第四轮题集.json",
+      "id": "E2239",
+      "question": "提前结清非长春市住房公积金贷款后申请提取，是否需要与同一套住房的还贷提取间隔12个月？",
+      "expected": "repayment",
+      "before_candidates": [
+        "repayment",
+        "loan",
+        "certificate",
+        "emergency",
+        "departure"
+      ],
+      "after_candidates": [
+        "repayment",
+        "loan",
+        "certificate",
+        "emergency",
+        "purchase"
+      ],
+      "rule_ranks": {
+        "repayment": 1,
+        "loan": 6,
+        "certificate": 15,
+        "emergency": 5,
+        "purchase": 4
+      },
+      "before_jev": "repayment",
+      "after_jev": "repayment"
+    },
+    {
+      "dataset": "公积金第四轮题集.json",
+      "id": "E2305",
+      "question": "申请提前结清非长春市住房公积金贷款后提取，需要提供哪些材料？",
+      "expected": "repayment",
+      "before_candidates": [
+        "repayment",
+        "certificate",
+        "loan",
+        "emergency",
+        "departure"
+      ],
+      "after_candidates": [
+        "repayment",
+        "certificate",
+        "loan",
+        "emergency",
+        "purchase"
+      ],
+      "rule_ranks": {
+        "repayment": 1,
+        "certificate": 3,
+        "loan": 2,
+        "emergency": 4,
+        "purchase": 5
+      },
+      "before_jev": "repayment",
+      "after_jev": "repayment"
+    },
+    {
+      "dataset": "公积金第四轮题集.json",
+      "id": "E2381",
+      "question": "翻建自有产权自住住房，申请提取住房公积金的时限是多久？",
+      "expected": "construction",
+      "before_candidates": [
+        "construction",
+        "emergency",
+        "loan",
+        "rent",
+        "renovation"
+      ],
+      "after_candidates": [
+        "construction",
+        "rent",
+        "emergency",
+        "loan",
+        "purchase"
+      ],
+      "rule_ranks": {
+        "construction": 1,
+        "rent": 2,
+        "purchase": 4
+      },
+      "before_jev": "construction",
+      "after_jev": "construction"
+    },
+    {
+      "dataset": "公积金首轮题集.json",
+      "id": "E1924",
+      "question": "两次申请偿还商业性购房贷款本息提取公积金，时间间隔有什么要求？",
+      "expected": "repayment",
+      "before_candidates": [
+        "repayment",
+        "loan",
+        "purchase",
+        "certificate",
+        "emergency"
+      ],
+      "after_candidates": [
+        "repayment",
+        "loan",
+        "purchase",
+        "certificate",
+        "emergency"
+      ],
+      "rule_ranks": {
+        "repayment": 1,
+        "loan": 2,
+        "purchase": 4,
+        "certificate": 16,
+        "emergency": 12
+      },
+      "before_jev": "repayment",
+      "after_jev": "repayment"
+    },
+    {
+      "dataset": "公积金首轮题集.json",
+      "id": "E1939",
+      "question": "从单位离职后，如何申请提取住房公积金？",
+      "expected": "departure",
+      "before_candidates": [
+        "departure",
+        "disability",
+        "emergency",
+        "loan",
+        "retirement"
+      ],
+      "after_candidates": [
+        "departure",
+        "loan",
+        "disability",
+        "emergency",
+        "certificate"
+      ],
+      "rule_ranks": {
+        "departure": 1,
+        "loan": 3,
+        "certificate": 2
+      },
+      "before_jev": "departure",
+      "after_jev": "departure"
+    },
+    {
+      "dataset": "公积金首轮题集.json",
+      "id": "E1943",
+      "question": "低保职工提取公积金额度",
+      "expected": "assistance",
+      "before_candidates": [
+        "assistance",
+        "rent",
+        "retirement",
+        "inheritance",
+        "emigration"
+      ],
+      "after_candidates": [
+        "assistance",
+        "rent",
+        "retirement",
+        "inheritance",
+        "emigration"
+      ],
+      "rule_ranks": {
+        "assistance": 1,
+        "rent": 2
+      },
+      "before_jev": "assistance",
+      "after_jev": "assistance"
+    },
+    {
+      "dataset": "公积金首轮题集.json",
+      "id": "E1948",
+      "question": "使用商业贷款购房，首次申请公积金还贷提取时，最多能提取多少钱？",
+      "expected": "repayment",
+      "before_candidates": [
+        "repayment",
+        "loan",
+        "purchase",
+        "certificate",
+        "emergency"
+      ],
+      "after_candidates": [
+        "repayment",
+        "loan",
+        "purchase",
+        "certificate",
+        "emergency"
+      ],
+      "rule_ranks": {
+        "repayment": 1,
+        "loan": 3,
+        "purchase": 2,
+        "certificate": 6
+      },
+      "before_jev": "repayment",
+      "after_jev": "repayment"
+    },
+    {
+      "dataset": "公积金首轮题集.json",
+      "id": "E1969",
+      "question": "使用长春市公积金贷款购房，签订冲还贷协议后还能申请还贷提取吗？",
+      "expected": "repayment",
+      "before_candidates": [
+        "repayment",
+        "purchase",
+        "loan",
+        "certificate",
+        "emergency"
+      ],
+      "after_candidates": [
+        "repayment",
+        "purchase",
+        "loan",
+        "certificate",
+        "emergency"
+      ],
+      "rule_ranks": {
+        "repayment": 1,
+        "purchase": 2,
+        "loan": 5,
+        "certificate": 4,
+        "emergency": 12
+      },
+      "before_jev": "repayment",
+      "after_jev": "repayment"
+    },
+    {
+      "dataset": "公积金首轮题集.json",
+      "id": "E1989",
+      "question": "公积金账户封存后，能否立即申请异地转移？",
+      "expected": null,
+      "before_candidates": [
+        "certificate",
+        "flexible",
+        "emergency",
+        "loan",
+        "departure"
+      ],
+      "after_candidates": [
+        "certificate",
+        "flexible",
+        "emergency",
+        "loan",
+        "departure"
+      ],
+      "rule_ranks": {
+        "certificate": 6,
+        "flexible": 3,
+        "departure": 1
+      },
+      "before_jev": null,
+      "after_jev": null
+    },
+    {
+      "dataset": "公积金首轮题集.json",
+      "id": "E2082",
+      "question": "因离职封存满半年且未再就业，申请提取公积金需要提供哪些材料？",
+      "expected": "departure",
+      "before_candidates": [
+        "departure",
+        "emergency",
+        "flexible",
+        "loan",
+        "retirement"
+      ],
+      "after_candidates": [
+        "departure",
+        "flexible",
+        "emergency",
+        "loan",
+        "retirement"
+      ],
+      "rule_ranks": {
+        "departure": 2,
+        "flexible": 1,
+        "emergency": 5,
+        "loan": 13,
+        "retirement": 6
+      },
+      "before_jev": "departure",
+      "after_jev": "departure"
+    },
+    {
+      "dataset": "公积金首轮题集.json",
+      "id": "E2105",
+      "question": "地震导致我得申请困难救助租房提取是长春市公积金问一下提取额度能有多少呢",
+      "expected": "emergency",
+      "before_candidates": [
+        "emergency",
+        "rent",
+        "loan",
+        "construction",
+        "renovation"
+      ],
+      "after_candidates": [
+        "emergency",
+        "rent",
+        "loan",
+        "assistance",
+        "purchase"
+      ],
+      "rule_ranks": {
+        "emergency": 1,
+        "rent": 2,
+        "loan": 4,
+        "assistance": 3,
+        "purchase": 7
+      },
+      "before_jev": "emergency",
+      "after_jev": "emergency"
+    },
+    {
+      "dataset": "公积金首轮题集.json",
+      "id": "E2117",
+      "question": "大修自有产权自住住房后，申请提取住房公积金的时限是多久？",
+      "expected": "construction",
+      "before_candidates": [
+        "construction",
+        "emergency",
+        "rent",
+        "loan",
+        "departure"
+      ],
+      "after_candidates": [
+        "construction",
+        "rent",
+        "emergency",
+        "loan",
+        "purchase"
+      ],
+      "rule_ranks": {
+        "construction": 1,
+        "rent": 2,
+        "purchase": 4
+      },
+      "before_jev": "construction",
+      "after_jev": "construction"
+    },
+    {
+      "dataset": "公积金首轮题集.json",
+      "id": "E2145",
+      "question": "如果提前结清非长春市住房公积金贷款，是否可以申请提取？",
+      "expected": "repayment",
+      "before_candidates": [
+        "repayment",
+        "certificate",
+        "loan",
+        "emergency",
+        "departure"
+      ],
+      "after_candidates": [
+        "repayment",
+        "loan",
+        "certificate",
+        "emergency",
+        "departure"
+      ],
+      "rule_ranks": {
+        "repayment": 1,
+        "loan": 2,
+        "certificate": 14,
+        "emergency": 9,
+        "departure": 7
+      },
+      "before_jev": "repayment",
+      "after_jev": "repayment"
+    },
+    {
+      "dataset": "公积金首轮题集.json",
+      "id": "E2172",
+      "question": "完全丧失劳动能力并与单位终止劳动关系提取住房公积金，由单位经办人代办需要提供哪些材料？",
+      "expected": "disability",
+      "before_candidates": [
+        "disability",
+        "departure",
+        "inheritance",
+        "retirement",
+        "construction"
+      ],
+      "after_candidates": [
+        "disability",
+        "departure",
+        "retirement",
+        "construction",
+        "inheritance"
+      ],
+      "rule_ranks": {
+        "disability": 1,
+        "departure": 2,
+        "retirement": 6,
+        "construction": 4,
+        "inheritance": 16
+      },
+      "before_jev": "disability",
+      "after_jev": "disability"
+    },
+    {
+      "dataset": "公积金首轮题集.json",
+      "id": "E2195",
+      "question": "异地全款购房提取公积金，是否必须在合同备案后才能申请？",
+      "expected": "purchase",
+      "before_candidates": [
+        "certificate",
+        "purchase",
+        "emergency",
+        "repayment",
+        "loan"
+      ],
+      "after_candidates": [
+        "purchase",
+        "certificate",
+        "repayment",
+        "loan",
+        "emergency"
+      ],
+      "rule_ranks": {
+        "purchase": 4,
+        "certificate": 8,
+        "repayment": 2,
+        "loan": 1
+      },
+      "before_jev": "purchase",
+      "after_jev": "purchase"
+    },
+    {
+      "dataset": "公积金首轮题集.json",
+      "id": "E2217",
+      "question": "我家因为突发事件这个情况得提取困难救助我是长春市公积金提取时限有啥要求吗",
+      "expected": "emergency",
+      "before_candidates": [
+        "emergency",
+        "departure",
+        "construction",
+        "assistance",
+        "purchase"
+      ],
+      "after_candidates": [
+        "emergency",
+        "departure",
+        "construction",
+        "assistance",
+        "purchase"
+      ],
+      "rule_ranks": {
+        "emergency": 1
+      },
+      "before_jev": "emergency",
+      "after_jev": "emergency"
+    },
+    {
+      "dataset": "公积金首轮题集.json",
+      "id": "E2218",
+      "question": "我家是因为地震原因想申请困难救助租房提取是长春市公积金提取时限有要求吗",
+      "expected": "emergency",
+      "before_candidates": [
+        "emergency",
+        "rent",
+        "loan",
+        "construction",
+        "departure"
+      ],
+      "after_candidates": [
+        "emergency",
+        "rent",
+        "loan",
+        "construction",
+        "departure"
+      ],
+      "rule_ranks": {
+        "emergency": 1,
+        "rent": 2,
+        "construction": 3,
+        "departure": 4
+      },
+      "before_jev": "emergency",
+      "after_jev": "emergency"
+    },
+    {
+      "dataset": "公积金首轮题集.json",
+      "id": "E2220",
+      "question": "我是低保职工想提取公积金想问一下提取时限",
+      "expected": "assistance",
+      "before_candidates": [
+        "assistance",
+        "retirement",
+        "rent",
+        "inheritance",
+        "emigration"
+      ],
+      "after_candidates": [
+        "assistance",
+        "retirement",
+        "rent",
+        "inheritance",
+        "emigration"
+      ],
+      "rule_ranks": {},
+      "before_jev": "assistance",
+      "after_jev": "assistance"
+    },
+    {
+      "dataset": "公积金首轮题集.json",
+      "id": "E2234",
+      "question": "提前结清商业性购房贷款后，什么时候可以申请提取住房公积金？",
+      "expected": "repayment",
+      "before_candidates": [
+        "repayment",
+        "loan",
+        "purchase",
+        "certificate",
+        "emergency"
+      ],
+      "after_candidates": [
+        "repayment",
+        "loan",
+        "purchase",
+        "certificate",
+        "emergency"
+      ],
+      "rule_ranks": {
+        "repayment": 1,
+        "loan": 3,
+        "purchase": 4,
+        "certificate": 16,
+        "emergency": 11
+      },
+      "before_jev": "repayment",
+      "after_jev": "repayment"
+    },
+    {
+      "dataset": "公积金首轮题集.json",
+      "id": "E2256",
+      "question": "死亡职工的继承人未提供公证书或法院文书，能申请提取住房公积金吗？",
+      "expected": "inheritance",
+      "before_candidates": [
+        "inheritance",
+        "emergency",
+        "emigration",
+        "rent",
+        "assistance"
+      ],
+      "after_candidates": [
+        "inheritance",
+        "emergency",
+        "rent",
+        "assistance",
+        "retirement"
+      ],
+      "rule_ranks": {
+        "inheritance": 1,
+        "emergency": 7,
+        "rent": 9,
+        "assistance": 12,
+        "retirement": 11
+      },
+      "before_jev": "inheritance",
+      "after_jev": "inheritance"
+    },
+    {
+      "dataset": "公积金首轮题集.json",
+      "id": "E2281",
+      "question": "申请公积金商品房贷款的最长期限是多久？",
+      "expected": "loan",
+      "before_candidates": [
+        "loan",
+        "repayment",
+        "certificate",
+        "rent",
+        "emergency"
+      ],
+      "after_candidates": [
+        "loan",
+        "repayment",
+        "rent",
+        "certificate",
+        "emergency"
+      ],
+      "rule_ranks": {
+        "loan": 1,
+        "repayment": 5,
+        "rent": 2,
+        "certificate": 6,
+        "emergency": 3
+      },
+      "before_jev": null,
+      "after_jev": null
+    },
+    {
+      "dataset": "公积金首轮题集.json",
+      "id": "E2353",
+      "question": "离休后如何申请提取公积金？",
+      "expected": "retirement",
+      "before_candidates": [
+        "retirement",
+        "emergency",
+        "loan",
+        "departure",
+        "inheritance"
+      ],
+      "after_candidates": [
+        "retirement",
+        "emergency",
+        "loan",
+        "departure",
+        "inheritance"
+      ],
+      "rule_ranks": {
+        "retirement": 1
+      },
+      "before_jev": "retirement",
+      "after_jev": "retirement"
+    },
+    {
+      "dataset": "公积金首轮题集.json",
+      "id": "E2358",
+      "question": "离职后多久可以申请提取公积金？",
+      "expected": "departure",
+      "before_candidates": [
+        "departure",
+        "emergency",
+        "loan",
+        "retirement",
+        "rent"
+      ],
+      "after_candidates": [
+        "departure",
+        "emergency",
+        "loan",
+        "retirement",
+        "rent"
+      ],
+      "rule_ranks": {
+        "departure": 1
+      },
+      "before_jev": "departure",
+      "after_jev": "departure"
+    },
+    {
+      "dataset": "公积金首轮题集.json",
+      "id": "E2401",
+      "question": "职工死亡后，继承人申请提取住房公积金需要提供哪些基本材料？",
+      "expected": "inheritance",
+      "before_candidates": [
+        "inheritance",
+        "emigration",
+        "retirement",
+        "rent",
+        "emergency"
+      ],
+      "after_candidates": [
+        "inheritance",
+        "emergency",
+        "retirement",
+        "assistance",
+        "emigration"
+      ],
+      "rule_ranks": {
+        "inheritance": 1,
+        "emergency": 2,
+        "retirement": 5,
+        "assistance": 6,
+        "emigration": 13
+      },
+      "before_jev": "inheritance",
+      "after_jev": "inheritance"
+    },
+    {
+      "dataset": "公积金首轮题集.json",
+      "id": "S1",
+      "question": "我在国外定居，长春公积金刚封存一个月，取钱条件是什么？",
+      "expected": "emigration",
+      "before_candidates": [
+        "emigration",
+        "flexible",
+        "departure",
+        "retirement",
+        "disability"
+      ],
+      "after_candidates": [
+        "emigration",
+        "flexible",
+        "disability",
+        "departure",
+        "retirement"
+      ],
+      "rule_ranks": {
+        "emigration": 1,
+        "disability": 2
+      },
+      "before_jev": "emigration",
+      "after_jev": "emigration"
+    },
+    {
+      "dataset": "公积金首轮题集.json",
+      "id": "S2",
+      "question": "父母的老楼在长春加装了电梯，想提公积金，费用最高能算多少？",
+      "expected": "elevator",
+      "before_candidates": [
+        "elevator",
+        "renovation",
+        "construction",
+        "purchase",
+        "rent"
+      ],
+      "after_candidates": [
+        "elevator",
+        "renovation",
+        "construction",
+        "purchase",
+        "rent"
+      ],
+      "rule_ranks": {},
+      "before_jev": "elevator",
+      "after_jev": "elevator"
+    },
+    {
+      "dataset": "公积金首轮题集.json",
+      "id": "S3",
+      "question": "自住住房装修提取公积金，每平方米按多少元算？",
+      "expected": "renovation",
+      "before_candidates": [
+        "renovation",
+        "construction",
+        "rent",
+        "purchase",
+        "elevator"
+      ],
+      "after_candidates": [
+        "renovation",
+        "construction",
+        "rent",
+        "purchase",
+        "elevator"
+      ],
+      "rule_ranks": {},
+      "before_jev": "renovation",
+      "after_jev": "renovation"
+    },
+    {
+      "dataset": "targeted_regression",
+      "id": "cash-settlement",
+      "question": "现金结清后过了12个月还能办吗",
+      "expected": "repayment",
+      "before_candidates": [
+        "loan",
+        "repayment",
+        "purchase",
+        "retirement",
+        "certificate"
+      ],
+      "after_candidates": [
+        "loan",
+        "repayment",
+        "purchase",
+        "retirement",
+        "certificate"
+      ],
+      "rule_ranks": {
+        "repayment": 1
+      },
+      "before_jev": null,
+      "after_jev": null
+    }
+  ]
+}

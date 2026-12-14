@@ -1,0 +1,394 @@
+{
+  "scope": "单个用户问题共享上下文；候选事项的意图均独立判断；真实题13、模拟事实题6；串行仅事项和意图，批量另含事实判断",
+  "cases": [
+    {
+      "id": "E1939",
+      "text": "从单位离职后，如何申请提取住房公积金？",
+      "item": "departure",
+      "facts": {},
+      "retrieval_s": 2.3649295000068378,
+      "serial_s": 0.3495503000012832,
+      "batch_s": 0.4400254999927711,
+      "asks": 4,
+      "serial_item": "departure",
+      "serial_intent": "departure-proof",
+      "batch_item": "departure",
+      "batch_intent": "departure-proof",
+      "batch_gold_item_intent": "departure-proof",
+      "batch_facts": {},
+      "baseline_facts": {}
+    },
+    {
+      "id": "E1948",
+      "text": "使用商业贷款购房，首次申请公积金还贷提取时，最多能提取多少钱？",
+      "item": "repayment",
+      "facts": {},
+      "retrieval_s": 0.05027449999761302,
+      "serial_s": 0.32924149998871144,
+      "batch_s": 0.3595669999922393,
+      "asks": 3,
+      "serial_item": "repayment",
+      "serial_intent": "policy-repayment-first-cap",
+      "batch_item": "repayment",
+      "batch_intent": "policy-repayment-first-cap",
+      "batch_gold_item_intent": "policy-repayment-first-cap",
+      "batch_facts": {},
+      "baseline_facts": {}
+    },
+    {
+      "id": "E2172",
+      "text": "完全丧失劳动能力并与单位终止劳动关系提取住房公积金，由单位经办人代办需要提供哪些材料？",
+      "item": "disability",
+      "facts": {},
+      "retrieval_s": 0.05171189999964554,
+      "serial_s": 0.3434135999996215,
+      "batch_s": 0.5913731999899028,
+      "asks": 5,
+      "serial_item": "disability",
+      "serial_intent": "policy-agent-unit",
+      "batch_item": "disability",
+      "batch_intent": "policy-agent-unit",
+      "batch_gold_item_intent": "policy-agent-unit",
+      "batch_facts": {},
+      "baseline_facts": {}
+    },
+    {
+      "id": "E2281",
+      "text": "申请公积金商品房贷款的最长期限是多久？",
+      "item": "loan",
+      "facts": {},
+      "retrieval_s": 0.04998840000189375,
+      "serial_s": 0.1490808999951696,
+      "batch_s": 0.24541540000063833,
+      "asks": 2,
+      "serial_item": null,
+      "serial_intent": null,
+      "batch_item": null,
+      "batch_intent": null,
+      "batch_gold_item_intent": null,
+      "batch_facts": {},
+      "baseline_facts": {}
+    },
+    {
+      "id": "E2353",
+      "text": "离休后如何申请提取公积金？",
+      "item": "retirement",
+      "facts": {},
+      "retrieval_s": 0.05214900001010392,
+      "serial_s": 0.3366344000096433,
+      "batch_s": 0.3746512000070652,
+      "asks": 3,
+      "serial_item": "retirement",
+      "serial_intent": "retirement-proof",
+      "batch_item": "retirement",
+      "batch_intent": "retirement-proof",
+      "batch_gold_item_intent": "retirement-proof",
+      "batch_facts": {},
+      "baseline_facts": {}
+    },
+    {
+      "id": "E1928",
+      "text": "个人申请大修自住住房提取住房公积金，需要提供哪些身份证件材料？",
+      "item": "construction",
+      "facts": {},
+      "retrieval_s": 0.04905709999729879,
+      "serial_s": 0.3724770999979228,
+      "batch_s": 0.37825039999734145,
+      "asks": 3,
+      "serial_item": "construction",
+      "serial_intent": "policy-self-identity",
+      "batch_item": "construction",
+      "batch_intent": "policy-self-identity",
+      "batch_gold_item_intent": "policy-self-identity",
+      "batch_facts": {},
+      "baseline_facts": {}
+    },
+    {
+      "id": "E1947",
+      "text": "使用商业贷款购房，再次申请公积金还贷提取时，提取额度如何计算？",
+      "item": "repayment",
+      "facts": {},
+      "retrieval_s": 0.04881700000260025,
+      "serial_s": 0.32926189999852795,
+      "batch_s": 0.35276219999650493,
+      "asks": 3,
+      "serial_item": "repayment",
+      "serial_intent": "policy-repayment-repeat-cap",
+      "batch_item": "repayment",
+      "batch_intent": "policy-repayment-repeat-cap",
+      "batch_gold_item_intent": "policy-repayment-repeat-cap",
+      "batch_facts": {},
+      "baseline_facts": {}
+    },
+    {
+      "id": "E1968",
+      "text": "使用长春市公积金贷款购房，未签订冲还贷协议的，能否申请一次性提取？",
+      "item": "repayment",
+      "facts": {},
+      "retrieval_s": 0.05092460000014398,
+      "serial_s": 0.15955229999963194,
+      "batch_s": 0.3556743000081042,
+      "asks": 3,
+      "serial_item": null,
+      "serial_intent": null,
+      "batch_item": null,
+      "batch_intent": null,
+      "batch_gold_item_intent": "policy-repayment-before-offset",
+      "batch_facts": {},
+      "baseline_facts": {}
+    },
+    {
+      "id": "E1994",
+      "text": "再次以同一套住房申请偿还非长春市住房公积金贷款本息提取，是否需要重新提交不动产权证和借款合同？",
+      "item": "repayment",
+      "facts": {},
+      "retrieval_s": 0.05450119999295566,
+      "serial_s": 0.34155599999940023,
+      "batch_s": 0.3601870999991661,
+      "asks": 3,
+      "serial_item": "repayment",
+      "serial_intent": "policy-repayment-repeat-proof",
+      "batch_item": "repayment",
+      "batch_intent": "policy-repayment-repeat-proof",
+      "batch_gold_item_intent": "policy-repayment-repeat-proof",
+      "batch_facts": {},
+      "baseline_facts": {}
+    },
+    {
+      "id": "E1962",
+      "text": "使用配偶名义申请大修自住住房提取住房公积金，需要提供哪些材料？",
+      "item": "construction",
+      "facts": {},
+      "retrieval_s": 0.052758299993001856,
+      "serial_s": 0.3683935000008205,
+      "batch_s": 0.28173940000124276,
+      "asks": 2,
+      "serial_item": "construction",
+      "serial_intent": "policy-spouse-identity",
+      "batch_item": "construction",
+      "batch_intent": "policy-spouse-identity",
+      "batch_gold_item_intent": "policy-spouse-identity",
+      "batch_facts": {},
+      "baseline_facts": {}
+    },
+    {
+      "id": "E1972",
+      "text": "偿还异地商业性购房贷款本息首次提取公积金，主借款人需要准备哪些材料？",
+      "item": "repayment",
+      "facts": {},
+      "retrieval_s": 0.06511230001342483,
+      "serial_s": 0.35483350000868086,
+      "batch_s": 0.4905356000090251,
+      "asks": 4,
+      "serial_item": "repayment",
+      "serial_intent": null,
+      "batch_item": "repayment",
+      "batch_intent": null,
+      "batch_gold_item_intent": null,
+      "batch_facts": {},
+      "baseline_facts": {}
+    },
+    {
+      "id": "E2120",
+      "text": "大修自有住房提取公积金，委托父母或子女代办需要提供哪些证明材料？",
+      "item": "construction",
+      "facts": {},
+      "retrieval_s": 0.05831959999341052,
+      "serial_s": 0.36531929999182466,
+      "batch_s": 0.37427889999526087,
+      "asks": 3,
+      "serial_item": "construction",
+      "serial_intent": "policy-agent-family",
+      "batch_item": "construction",
+      "batch_intent": "policy-agent-family",
+      "batch_gold_item_intent": "policy-agent-family",
+      "batch_facts": {},
+      "baseline_facts": {}
+    },
+    {
+      "id": "E2235",
+      "text": "提前结清贷款后申请公积金提取，上次还贷提取不满12个月怎么办？",
+      "item": "repayment",
+      "facts": {},
+      "retrieval_s": 0.07510339999862481,
+      "serial_s": 0.161432099994272,
+      "batch_s": 0.3647244000021601,
+      "asks": 3,
+      "serial_item": null,
+      "serial_intent": null,
+      "batch_item": null,
+      "batch_intent": null,
+      "batch_gold_item_intent": "repayment-annual-repeat",
+      "batch_facts": {},
+      "baseline_facts": {}
+    },
+    {
+      "id": "F1",
+      "text": "我离职半年了，现在没有在异地继续交公积金，能提取吗？",
+      "item": "departure",
+      "facts": {
+        "terminated": true,
+        "elsewhere": false,
+        "sealed": null
+      },
+      "retrieval_s": 0.050747799992677756,
+      "serial_s": 0.3571471000032034,
+      "batch_s": 0.7134651000087615,
+      "asks": 8,
+      "serial_item": "departure",
+      "serial_intent": "departure-eligibility",
+      "batch_item": "departure",
+      "batch_intent": "departure-eligibility",
+      "batch_gold_item_intent": "departure-eligibility",
+      "batch_facts": {
+        "terminated": true,
+        "elsewhere": false,
+        "sealed": null
+      },
+      "baseline_facts": {
+        "terminated": true,
+        "elsewhere": null,
+        "sealed": null
+      }
+    },
+    {
+      "id": "F2",
+      "text": "我辞职了，账户2026年6月8日封存，还在外地继续缴公积金。",
+      "item": "departure",
+      "facts": {
+        "terminated": true,
+        "elsewhere": true,
+        "sealed": true
+      },
+      "retrieval_s": 0.06649929999548476,
+      "serial_s": 0.15538860000378918,
+      "batch_s": 0.4718087000073865,
+      "asks": 6,
+      "serial_item": null,
+      "serial_intent": null,
+      "batch_item": null,
+      "batch_intent": null,
+      "batch_gold_item_intent": "departure-eligibility",
+      "batch_facts": {
+        "terminated": true,
+        "elsewhere": true,
+        "sealed": false
+      },
+      "baseline_facts": {
+        "terminated": true,
+        "elsewhere": true,
+        "sealed": null
+      }
+    },
+    {
+      "id": "F3",
+      "text": "如果以后我辞职了，但计划在外省继续缴，能提公积金吗？",
+      "item": "departure",
+      "facts": {
+        "terminated": null,
+        "elsewhere": null,
+        "sealed": null
+      },
+      "retrieval_s": 0.060384199998225085,
+      "serial_s": 0.15741020000132266,
+      "batch_s": 0.5201283999922452,
+      "asks": 6,
+      "serial_item": null,
+      "serial_intent": null,
+      "batch_item": "departure",
+      "batch_intent": "departure-eligibility",
+      "batch_gold_item_intent": "departure-eligibility",
+      "batch_facts": {
+        "terminated": null,
+        "elsewhere": null,
+        "sealed": null
+      },
+      "baseline_facts": {
+        "terminated": null,
+        "elsewhere": null,
+        "sealed": null
+      }
+    },
+    {
+      "id": "F4",
+      "text": "我已经退休了，账户也已封存，没有未结清的长春公积金贷款。",
+      "item": "retirement",
+      "facts": {
+        "retired": true,
+        "sealed": true,
+        "local_unpaid": false
+      },
+      "retrieval_s": 0.05052629999408964,
+      "serial_s": 0.3243570000049658,
+      "batch_s": 0.46219430000928696,
+      "asks": 6,
+      "serial_item": "retirement",
+      "serial_intent": "retirement-proof",
+      "batch_item": "retirement",
+      "batch_intent": "retirement-proof",
+      "batch_gold_item_intent": "retirement-proof",
+      "batch_facts": {
+        "retired": true,
+        "sealed": true,
+        "local_unpaid": false
+      },
+      "baseline_facts": {
+        "retired": true,
+        "sealed": true,
+        "local_unpaid": null
+      }
+    },
+    {
+      "id": "F5",
+      "text": "我母亲退休了但我还没退休，我自己的账户也没有封存。",
+      "item": "retirement",
+      "facts": {
+        "retired": false,
+        "sealed": false,
+        "local_unpaid": null
+      },
+      "retrieval_s": 0.050364100010483526,
+      "serial_s": 0.1621266000001924,
+      "batch_s": 0.6408316000015475,
+      "asks": 7,
+      "serial_item": null,
+      "serial_intent": null,
+      "batch_item": null,
+      "batch_intent": null,
+      "batch_gold_item_intent": "personal",
+      "batch_facts": {
+        "retired": false,
+        "sealed": false,
+        "local_unpaid": null
+      },
+      "baseline_facts": {
+        "retired": null,
+        "sealed": null,
+        "local_unpaid": null
+      }
+    },
+    {
+      "id": "F6",
+      "text": "我买的是二手房，准备申请公积金贷款，已经连续足额缴存8个月，账户正常。",
+      "item": "loan",
+      "facts": {
+        "loan_account_ok": true
+      },
+      "retrieval_s": 0.0716800000082003,
+      "serial_s": 0.16197860000829678,
+      "batch_s": 0.3987958000070648,
+      "asks": 4,
+      "serial_item": "loan",
+      "serial_intent": null,
+      "batch_item": "loan",
+      "batch_intent": null,
+      "batch_gold_item_intent": null,
+      "batch_facts": {
+        "loan_account_ok": true
+      },
+      "baseline_facts": {
+        "loan_account_ok": null
+      }
+    }
+  ]
+}

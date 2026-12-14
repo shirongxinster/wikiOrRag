@@ -1,0 +1,66 @@
+{
+  "answers": {
+    "fusion": {
+      "answer": "《长春市住房公积金个人住房贷款管理办法实施细则》（长住金管规字〔2023〕2号）的发布日期为2023年9月15日，该细则自公布之日起施行。",
+      "citations": [
+        2,
+        4
+      ]
+    },
+    "unguarded": {
+      "answer": "《长春市住房公积金个人住房贷款管理办法实施细则》（长住金管规字〔2023〕2号）的发布日期为2023年9月15日，该细则自公布之日起施行。",
+      "citations": [
+        2,
+        4
+      ]
+    },
+    "gated": {
+      "answer": "《长春市住房公积金个人住房贷款管理办法实施细则》（长住金管规字〔2023〕2号）的发布日期为2023年9月15日，该细则自公布之日起施行。",
+      "citations": [
+        2,
+        4
+      ]
+    }
+  },
+  "calls": {
+    "fusion": {
+      "content": "{\"answer\": \"《长春市住房公积金个人住房贷款管理办法实施细则》（长住金管规字〔2023〕2号）的发布日期为2023年9月15日，该细则自公布之日起施行。\", \"citations\": [2, 4]}",
+      "seconds": 4.625,
+      "usage": {
+        "prompt_tokens": 2559,
+        "completion_tokens": 56,
+        "total_tokens": 2615,
+        "prompt_tokens_details": {
+          "cached_tokens": 2432
+        }
+      },
+      "attempts": 1
+    },
+    "unguarded": {
+      "content": "{\"answer\": \"《长春市住房公积金个人住房贷款管理办法实施细则》（长住金管规字〔2023〕2号）的发布日期为2023年9月15日，该细则自公布之日起施行。\", \"citations\": [2, 4]}",
+      "seconds": 4.625,
+      "usage": {
+        "prompt_tokens": 2559,
+        "completion_tokens": 56,
+        "total_tokens": 2615,
+        "prompt_tokens_details": {
+          "cached_tokens": 2432
+        }
+      },
+      "attempts": 1
+    },
+    "gated": {
+      "content": "{\"answer\": \"《长春市住房公积金个人住房贷款管理办法实施细则》（长住金管规字〔2023〕2号）的发布日期为2023年9月15日，该细则自公布之日起施行。\", \"citations\": [2, 4]}",
+      "seconds": 4.625,
+      "usage": {
+        "prompt_tokens": 2559,
+        "completion_tokens": 56,
+        "total_tokens": 2615,
+        "prompt_tokens_details": {
+          "cached_tokens": 2432
+        }
+      },
+      "attempts": 1
+    }
+  }
+}

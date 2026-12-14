@@ -1,0 +1,101 @@
+{
+  "model": "deepseek-v4.1-flash",
+  "judge_model": "tev1:4b",
+  "reasoning_effort": "low",
+  "questions": 50,
+  "answers": 200,
+  "phase_s": {
+    "retrieval": 0.011,
+    "generation": 790.305,
+    "grade_deepseek": 19.526,
+    "grade_qwen27b": 15.108
+  },
+  "first_retrieval_s": 189.7,
+  "new_evaluation_s": 999.542,
+  "including_baseline_regrade_s": 825.039,
+  "api_calls": 204,
+  "api_median_s": 5.331,
+  "generation_failures": 0,
+  "grades": {
+    "deepseek": {
+      "source_wiki": {
+        "pass": 47,
+        "fail": 1,
+        "partial": 2
+      },
+      "knowledge_wiki": {
+        "pass": 49,
+        "partial": 1
+      },
+      "traditional": {
+        "pass": 48,
+        "partial": 2
+      },
+      "traditional_jev": {
+        "pass": 49,
+        "partial": 1
+      }
+    },
+    "qwen27b": {
+      "source_wiki": {
+        "pass": 44,
+        "fail": 5,
+        "partial": 1
+      },
+      "knowledge_wiki": {
+        "pass": 49,
+        "partial": 1
+      },
+      "traditional": {
+        "pass": 47,
+        "fail": 2,
+        "partial": 1
+      },
+      "traditional_jev": {
+        "pass": 46,
+        "fail": 2,
+        "partial": 2
+      }
+    },
+    "last_published_27b_grade": {
+      "source_wiki": {
+        "partial": 15,
+        "pass": 33,
+        "fail": 2
+      },
+      "knowledge_wiki": {
+        "pass": 37,
+        "partial": 11,
+        "fail": 2
+      },
+      "traditional": {
+        "partial": 7,
+        "pass": 41,
+        "fail": 2
+      },
+      "traditional_jev": {
+        "partial": 10,
+        "pass": 38,
+        "fail": 2
+      }
+    }
+  },
+  "paired_pass_changes": {
+    "source_wiki": {
+      "new_only_pass": 4,
+      "old_only_pass": 1
+    },
+    "knowledge_wiki": {
+      "new_only_pass": 1,
+      "old_only_pass": 1
+    },
+    "traditional": {
+      "new_only_pass": 2,
+      "old_only_pass": 1
+    },
+    "traditional_jev": {
+      "new_only_pass": 4,
+      "old_only_pass": 1
+    }
+  }
+}

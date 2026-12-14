@@ -1,0 +1,30 @@
+{
+  "H05": {
+    "fusion": [
+      "pass",
+      "fail"
+    ],
+    "unguarded": [
+      "pass",
+      "fail"
+    ],
+    "gated": [
+      "pass",
+      "fail"
+    ]
+  },
+  "H11": {
+    "fusion": [
+      "pass",
+      "partial"
+    ],
+    "unguarded": [
+      "pass",
+      "partial"
+    ],
+    "gated": [
+      "pass",
+      "partial"
+    ]
+  }
+}

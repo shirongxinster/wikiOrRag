@@ -1,0 +1,229 @@
+{
+  "as_of": "2026-12-08",
+  "single": [
+    {
+      "id": "S01",
+      "dimension": "日期",
+      "item": "loan",
+      "question": "以2026年10月11日为申请日，长春市住房公积金贷款政策规定的最长贷款期限是多少年？",
+      "reference": "30年。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/loan.md",
+          "line": 338
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "dimension": "日期",
+      "item": "loan",
+      "question": "以2026年10月12日为申请日，长春市住房公积金贷款政策规定的最长贷款期限是多少年？",
+      "reference": "40年。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/loan.md",
+          "line": 401
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "dimension": "日期",
+      "item": "departure",
+      "question": "我已与单位解除劳动关系，没有在异地继续缴存，账户没有限制、没有未结清的长春市公积金贷款。账户2026年6月8日封存，2026年12月8日当天能申请普通离职提取吗？",
+      "reference": "当天正好满半年，可以申请一次性提取并销户。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/departure.md",
+          "line": 268
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "dimension": "日期",
+      "item": "departure",
+      "question": "我已与单位解除劳动关系，没有在异地继续缴存，账户没有限制、没有未结清的长春市公积金贷款。账户2026年6月9日封存，2026年12月8日当天能申请普通离职提取吗？",
+      "reference": "当天未满半年，不能申请。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/departure.md",
+          "line": 268
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "dimension": "额度",
+      "item": "renovation",
+      "question": "户主和配偶已经满足装修提取资格，住房建筑面积126平方米，仅按政策公式计算，夫妻合计核定上限是多少元？",
+      "reference": "100000元。126×1000＝126000元，受10万元上限约束。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/renovation.md",
+          "line": 240
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "dimension": "额度",
+      "item": "emergency",
+      "question": "已经符合突发事件政府临时救助提取条件，同一事项实际花费18600元，已获得政府临时救助7250元，按政策计算本次提取额度上限是多少？",
+      "reference": "11350元，为18600元减7250元。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/emergency.md",
+          "line": 379
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "dimension": "额度",
+      "item": "elevator",
+      "question": "符合加装电梯提取条件，建设费分摊额41000元，其中6000元由财政补贴，剩余35000元是本户实际出资。另付维修费1800元，按政策最多核定多少元？",
+      "reference": "35000元，财政补贴及维修费不计入。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/elevator.md",
+          "line": 300
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "dimension": "材料范围",
+      "item": "repayment",
+      "question": "商业银行住房贷款首次办还贷提取，住房是新建商品房，贷款不能联网核验，提前部分还款后尚未正常还款满两个月。请列出购房和贷款的基础业务证明，以及这次提前部分还款要额外交的凭证。",
+      "reference": "备案合同或不动产权证、借款合同、最近两个月正常还款证明、主借款人征信报告，加交提前还款入账凭证和重新核定的未来12个月还款计划。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/repayment.md",
+          "line": 658
+        },
+        {
+          "wiki": "knowledge/wiki/repayment.md",
+          "line": 661
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "dimension": "材料范围",
+      "item": "repayment",
+      "question": "首次商贷还贷提取，提前部分还款后正常还款才一个月，贷款不能联网核验。只问在原有材料之外还要加交什么？",
+      "reference": "提前还款入账凭证和重新核定的未来12个月还款计划。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/repayment.md",
+          "line": 661
+        },
+        {
+          "wiki": "knowledge/wiki/repayment.md",
+          "line": 664
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "dimension": "材料范围",
+      "item": "inheritance",
+      "question": "职工去世后，由配偶申请公积金提取，打算打回逝者名下有效社保卡。需要哪些证明，钱打给谁？",
+      "reference": "申请人身份证明、职工死亡证明、结婚证、逝者名下有效社保卡，资金转入逝者名下该卡。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/inheritance.md",
+          "line": 250
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "dimension": "材料范围",
+      "item": "certificate",
+      "question": "在长春缴存，妻子替丈夫开异地贷款缴存证明。她要带丈夫的身份证原件还是复印件？另外需带什么？",
+      "reference": "丈夫身份证正反面复印件一份、妻子身份证和结婚证。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/certificate.md",
+          "line": 83
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "dimension": "文件口径",
+      "item": "emigration",
+      "question": "已经出境定居并拿到户籍注销证明，账户封存刚满三个月。管理办法和综合指南对封存等待期是怎么规定的，现在能确定受理吗？",
+      "reference": "管理办法为封存后可申请，综合指南要求封存满半年。三个月时应向中心核实执行口径。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/emigration.md",
+          "line": 321
+        },
+        {
+          "wiki": "knowledge/wiki/emigration.md",
+          "line": 335
+        }
+      ]
+    },
+    {
+      "id": "S13",
+      "dimension": "文件口径",
+      "item": "repayment",
+      "question": "只比较文件口径。商贷提前部分还款后提取，《提取管理办法》和综合业务指南对可提额度上限分别怎么写？",
+      "reference": "管理办法以提前部分还款现金支付金额为限，指南为提前部分还款金额加重新核定后未来12个月应还本息。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/repayment.md",
+          "line": 613
+        },
+        {
+          "wiki": "knowledge/wiki/repayment.md",
+          "line": 642
+        }
+      ]
+    },
+    {
+      "id": "S14",
+      "dimension": "原文直答",
+      "item": "assistance",
+      "question": "现在仍享受城镇最低生活保障，有低保材料。按长春提取管理办法，什么时候可以申请低保提取，金额上限是多少？",
+      "reference": "可随时申请，额度不超过申请时公积金账户余额。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/assistance.md",
+          "line": 233
+        }
+      ]
+    },
+    {
+      "id": "S15",
+      "dimension": "原文直答",
+      "item": "disability",
+      "question": "因完全丧失劳动能力已经与单位解除劳动关系。综合业务指南要求谁出具劳动能力鉴定结论，另一份业务证明是什么？",
+      "reference": "劳动能力鉴定委员会出具完全丧失劳动能力鉴定结论，另需单位出具的终止或解除劳动关系证明。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/disability.md",
+          "line": 367
+        }
+      ]
+    },
+    {
+      "id": "S16",
+      "dimension": "原文直答",
+      "item": "emergency",
+      "question": "唯一自住住房因洪涝灾害暂时不能住，需要另租房。长春市缴存地名下仍有这套房，会被普通租房提取的无房要求卡住吗？灾后多久可以申请？",
+      "reference": "该情形不受在缴存城市无房限制，事件发生后12个月内可申请用于租房。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/emergency.md",
+          "line": 378
+        }
+      ]
+    }
+  ]
+}

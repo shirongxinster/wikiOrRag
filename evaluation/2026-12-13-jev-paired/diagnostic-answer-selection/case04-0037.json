@@ -1,0 +1,13 @@
+{
+  "choice": "keep",
+  "selected": "baseline",
+  "seconds": 0.7190000000000509,
+  "grade": {
+    "grade": "pass",
+    "reason": "结论正确，引用依据准确（第十八条），适用日期和文号无误，未添加无依据的额外条件。"
+  },
+  "baseline": {
+    "grade": "pass",
+    "reason": "结论正确，引用依据准确（第十八条），适用日期和文号无误，未添加无依据的额外条件。"
+  }
+}

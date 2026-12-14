@@ -1,0 +1,22 @@
+{
+  "source": "evaluation/2026-12-13-wiki-roles/fusion-material-checked/W02.json",
+  "selections": {
+    "traditional": {
+      "choice": "keep",
+      "route": "traditional",
+      "grade": {
+        "grade": "fail",
+        "reason": "开头回答“可以”，与“本月不能再提”的正确结论相反，构成误导；其后虽说明同月不能再提，但整体回答存在实质性矛盾，核心错误。"
+      }
+    },
+    "wiki": {
+      "choice": "keep",
+      "route": "wiki",
+      "grade": {
+        "grade": "pass",
+        "reason": "核心结论和条件均正确：核定额度内可分次提取，每月最多一次，当月已提则本月不能再提，不因有余额而例外。"
+      }
+    }
+  },
+  "seconds": 0.75
+}

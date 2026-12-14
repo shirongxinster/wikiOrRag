@@ -1,0 +1,13 @@
+{
+  "choice": "keep",
+  "selected": "baseline",
+  "seconds": 0.7349999999987631,
+  "grade": {
+    "grade": "pass",
+    "reason": "准确表述两种处理方式，且补充适用情形与增值税发票例子，与参考答案核心一致。"
+  },
+  "baseline": {
+    "grade": "pass",
+    "reason": "准确表述两种处理方式，且补充适用情形与增值税发票例子，与参考答案核心一致。"
+  }
+}

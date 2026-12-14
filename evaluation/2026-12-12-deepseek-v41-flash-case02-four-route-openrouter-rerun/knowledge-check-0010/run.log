@@ -1,0 +1,10 @@
+Building prefix dict from the default dictionary ...
+Loading model from cache C:\Users\user\AppData\Local\Temp\jieba.cache
+Loading model cost 0.584 seconds.
+Prefix dict has been built successfully.
+完成索引 180 402 179
+检索已处理 1 / 1
+检索阶段用时 37.0 秒
+开始 DeepSeek 作答 4
+作答 4 / 4
+全部完成 {"model": "deepseek-v4.1-flash", "judge_model": "typesafe/jev-1.13", "reasoning_effort": "low", "judge_provider": "openrouter", "evidence_jev_provider": "openrouter", "evidence_jev_model": "typesafe/jev-1.13", "questions": 1, "answers": 4, "phase_s": {"retrieval": 37.036, "generation": 21.464, "grade_deepseek": 0.559}, "new_evaluation_s": 59.06, "api_calls": 4, "api_median_s": 8.28, "generation_failures": 0, "grades": {"deepseek": {"source_wiki": {"pass": 1}, "knowledge_wiki": {"pass": 1}, "traditional": {"pass": 1}, "traditional_jev": {"pass": 1}}}}

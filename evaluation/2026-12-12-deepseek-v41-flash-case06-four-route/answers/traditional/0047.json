@@ -1,0 +1,14 @@
+{
+  "answer": "正常还款满2个月后可申请。",
+  "citations": [
+    3,
+    4,
+    6
+  ],
+  "generation_s": [
+    5.6124
+  ],
+  "api_attempts": 1,
+  "wall_s": 5.6126,
+  "errors": []
+}

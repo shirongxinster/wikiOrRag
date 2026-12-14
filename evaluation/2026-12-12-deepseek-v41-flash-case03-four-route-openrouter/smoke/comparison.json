@@ -1,0 +1,72 @@
+{
+  "cl-01e93a52d2c7e337d3c1/3": {
+    "question": "若需向相关部门调查核实且无法立即做出审批结论，审核时限是否可以延长？延长的时间是否计入受理时限？",
+    "as_of": "2026-12-10",
+    "gold": "可延长审核时限，调查核实时间不计入受理时限",
+    "target": "cl-01e93a52d2c7e337d3c1",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "可以。根据已有材料不能作出审批结论、需向相关部门调查核实的，可延长审核时限；调查核实时间不计入受理时限。两份证据对此口径一致；其中2025年施行办法还明确调查核实对象包括异地公积金中心，2026年提取业务指南仅表述为相关部门。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          6.559
+        ],
+        "api_attempts": 1,
+        "wall_s": 6.5592,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "可以。已有材料不能作出审批结论、需向相关部门或异地公积金中心调查核实的，可延长审核时限；调查核实时间不计入受理时限。",
+        "citations": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "generation_s": [
+          6.297
+        ],
+        "api_attempts": 1,
+        "wall_s": 6.2971,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "可以延长审核时限。根据提取业务规定，根据已有材料不能作出审批结论、需向相关部门调查核实的，可延长审核时限；调查核实时间不计入受理时限。两份提取政策口径一致，均明确调查核实时间不计入受理时限。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          6.11
+        ],
+        "api_attempts": 1,
+        "wall_s": 6.1102,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "可以。根据已有材料不能作出审批结论、需向相关部门调查核实的，可延长审核时限；调查核实时间不计入受理时限。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          5.9025
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.9026,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "source_wiki": "partial",
+        "knowledge_wiki": "partial",
+        "traditional": "pass",
+        "traditional_jev": "pass"
+      }
+    }
+  }
+}

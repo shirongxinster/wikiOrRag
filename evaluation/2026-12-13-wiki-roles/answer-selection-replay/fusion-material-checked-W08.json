@@ -1,0 +1,22 @@
+{
+  "source": "evaluation/2026-12-13-wiki-roles/fusion-material-checked/W08.json",
+  "selections": {
+    "traditional": {
+      "choice": "keep",
+      "route": "traditional",
+      "grade": {
+        "grade": "partial",
+        "reason": "核心正确：说明九台多子女家庭现行定额2.1万元，并解释可能与旧表1.2/1.5或普通家庭1.8万元混淆，补充了租房和无房等前提。但未提示无法确认实际执行时应核查，且将旧表直接断定为不再作为现行额度，缺少冲突口径的限定。"
+      }
+    },
+    "wiki": {
+      "choice": "keep",
+      "route": "wiki",
+      "grade": {
+        "grade": "partial",
+        "reason": "核心正确：指出2.1万元及旧表1.5/1.2的来源，并区分分理处、长春市区和省直等分类。但未按参考答案提示实际执行口径无法确认、应核查；还引入题面限定的“只看按家庭定额提取”之外的按缴存额核定选择，且把旧表直接排除为现行额度，限定不足。"
+      }
+    }
+  },
+  "seconds": 0.7649999999994179
+}

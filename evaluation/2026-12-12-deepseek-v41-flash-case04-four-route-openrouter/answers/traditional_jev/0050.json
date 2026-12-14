@@ -1,0 +1,12 @@
+{
+  "answer": "提取金额大于一万元时，储蓄卡须为Ⅰ类账户。",
+  "citations": [
+    1
+  ],
+  "generation_s": [
+    6.0907
+  ],
+  "api_attempts": 1,
+  "wall_s": 6.3572,
+  "errors": []
+}

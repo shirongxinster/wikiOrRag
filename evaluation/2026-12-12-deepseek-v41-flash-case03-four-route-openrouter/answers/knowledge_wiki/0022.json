@@ -1,0 +1,13 @@
+{
+  "answer": "持有不动产权证满15年。",
+  "citations": [
+    1,
+    2
+  ],
+  "generation_s": [
+    3.5541
+  ],
+  "api_attempts": 1,
+  "wall_s": 3.5542,
+  "errors": []
+}

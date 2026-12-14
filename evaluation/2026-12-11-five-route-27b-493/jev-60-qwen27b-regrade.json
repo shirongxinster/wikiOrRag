@@ -1,0 +1,1205 @@
+{
+  "model": "qwen3.5:27b-q4_K_M",
+  "cases": {
+    "cl-0e932b4ba835cddfe709/5": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "partial",
+          "reason": "核心结论正确但遗漏了标准答案中概括性的前提条件表述，直接展开具体情形导致未完整回应题面关于“前提条件”的直接询问。"
+        },
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "准确复述了标准答案的核心前提条件，并正确补充了两种具体适用情形，内容完整且无误导。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-1bf8abba7d1cc6fd059d/1": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "核心结论、适用对象及必要条件均正确，补充的账户封存要求属于合理且不误导的业务常识。"
+        },
+        "traditional": {
+          "grade": "partial",
+          "reason": "核心结论正确但擅自引入题面未提供的特定城市（长春）政策文件名称及日期，存在超范围且可能误导适用地域的风险。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-27df38e736cbe7732bde/5": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "partial",
+          "reason": "核心结论正确但表述不严谨，将“共性材料”这一类别概念具体化为特定文件，未明确概括为“同一项目中的共性材料”。"
+        },
+        "traditional_jev": {
+          "grade": "fail",
+          "reason": "在回答可不再提供的材料时，擅自增加了题目未询问的“仅需提供”后续材料清单，属于附带内容超范围且可能误导。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-2a99bbc9395116afe4b9/2": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "核心结论正确且包含必要补充信息，未出现事实错误或超范围误导。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "准确回答了借款合同终止的条件，符合标准答案要求。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-3170d8cde3c58ce8d37b/2": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确复述了核心结论，且引用的法规名称与施行日期符合题面语境，无多余错误信息。"
+        },
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "虽然核心结论正确，但擅自引用了题面未提供的《住房公积金提取业务指南》及其具体公布日期，属于超范围补充且可能误导用户认为该文件为必要依据。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-364089d83056f5cbb94b/1": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "答复准确给出了连续超过 3 期及多账户累计超过 6 期的核心结论，且补充的例外情况未改变原意，符合标准答案要求。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确给出了连续超过 3 期及多账户累计超过 6 期的核心结论，完全符合题面询问的关键数据。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-3c116c8134dbb3bec062/2": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确给出了核心结论2.4万元，且未包含任何错误或误导性信息，完全符合题目要求。"
+        },
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "虽然核心结论正确，但擅自引入题面未提供的冲突证据并建议核实，属于超范围补充且可能误导用户认为当前标准存在不确定性。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-40a04aa4ea86bf203df7/3": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "答复准确指出未涉及业务按原规定执行（即政策状态不变），且补充的施行日期与冲突条款解释符合常规公文逻辑，未偏离核心结论。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复明确回应了未涉及业务仍按原规定执行的核心问题，结论正确且引用的文件信息具体，无误导性错误。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-40a04aa4ea86bf203df7/4": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "fail"
+      },
+      "review": {
+        "traditional": {
+          "grade": "pass",
+          "reason": "准确回答了发布单位及发布日期，与标准答案完全一致且无多余错误信息。"
+        },
+        "traditional_jev": {
+          "grade": "fail",
+          "reason": "未直接回答题面所问的具体文件信息，而是罗列多份文件并回避作答，导致核心结论缺失。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-45c074aaff3ba06ba20a/1": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "答复准确给出了核心结论及数值，且补充的国家助学贷款例外情况属于不误导的有益信息，符合标准。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复完整准确地回答了题面关于逾期期数的具体限制条件，无遗漏或错误。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-462926f4f400bf063084/3": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确复述了核心结论及不同购房类型下抵押物价值的确定规则，内容完整且无误导。"
+        },
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "答复清晰阐述了贷款额度与抵押物价值的比例限制关系，并正确区分了新建与存量住房的估值标准。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-4ee97465664259d400a6/2": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "答复准确涵盖了提取金额计算依据和提取频率，且补充的总额限制说明未改变核心结论。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复完整准确地回答了题面关于计算依据和提取频率的两个核心问题。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-53295dd4f92cf7399b27/1": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确复述了核心结论（账户封存满半年），且未包含错误信息或无关内容，符合题目要求。"
+        },
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "虽然核心结论正确，但擅自添加了题面与参考答案中均未提及的具体法规施行日期，属于超范围补充。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-67badea708ba83e12467/1": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "核心结论准确且补充了无继承人时的处理规则，未改变原意且符合政策逻辑。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "核心结论与标准答案完全一致，准确回答了由谁申请的问题。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-6b312eb78537a5eb8a91/5": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确列出了题目要求的两类凭证，且表述与参考答案核心含义一致。"
+        },
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "答复不仅正确列出了所需凭证，还补充了政策依据及名称差异的说明，未改变核心结论且无误导。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-7540b62f8ffbc907b5d1/5": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "核心结论正确但附带了题面未要求的额外限制条件及非必要的补充说明，且未直接引用标准答案中的条款序号。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "准确列出了适用情形并明确对应了标准答案中的具体条款序号，同时正确补充了相关的婚前限制规定。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-797a517fb71a4aff07cd/1": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "partial",
+          "reason": "核心结论正确但附带内容存在逻辑错误，将年龄条件与材料豁免条件表述为并列关系而非需同时满足的联合条件，且擅自增加了标准答案未涵盖的具体材料清单。"
+        },
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "核心结论、适用对象及必要条件均正确，对补充说明中年龄与系统核验条件的逻辑关系表述准确，未引入错误信息。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-79c548a1b652703e6c64/1": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "核心结论正确但附带了与题目无关且可能误导的政策冲突说明，未严格限定在所问范围内作答。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "准确回答了题面询问的时限要求，结论、依据及表述均符合标准答案且无多余干扰信息。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-7a351573d9d733e845bd/3": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确复述了标准答案中关于保证人身份的核心结论，未包含错误信息或无关内容。"
+        },
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "核心结论正确但擅自将通用主体具体化为“长春”并增加了题面未问及的连带责任细节，属于超范围补充。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-84bf3ec666681a6cbc5f/4": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "核心结论正确但附带了题面未询问的亲属共同购房情形，属于超范围补充。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "准确回答了仅主借款人可申请提取的核心结论，且严格限定在题面询问的范围内。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-8893e17e9b0ac36cc0e2/4": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确涵盖了民事行为能力、产权性质及自筹资金比例三个核心要求，且明确标注了政策参考日期，符合标准答案。"
+        },
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "答复完整覆盖了题面要求的三个关键要素，结论与标准答案一致，虽未显式重复日期但内容准确无误。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-8d883c3fa56127931fca/1": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "核心结论正确且包含不误导的补充说明，符合评分标准。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "准确回答了题面询问的年龄上限数值，无错误信息。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-8d883c3fa56127931fca/2": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确给出了题面询问的年龄上限数值，且未包含任何错误或误导性信息。"
+        },
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "虽然核心结论正确，但擅自增加了题面未提及且参考答案中不存在的关于延长贷款期限的补充说明，属于超范围答复。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-95c7ada77bdb3c807f1a/2": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "答复准确给出了核心结论“责令限期全额退款”，且补充的后续处罚措施属于不误导的合理延伸，符合标准答案要求。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复精准命中题面所问的核心措施“责令限期全额退款”，无多余或错误信息，完全符合标准答案。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-95c7ada77bdb3c807f1a/5": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "fail",
+          "reason": "核心结论错误，将‘限制业务资格’这一处罚措施误答为个人账户的处理方式，且未包含标准答案中关于不良信用记录随账户转移的关键信息。"
+        },
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "准确回答了个人账户处理的核心要点（记载不良信用并随账户转移），同时补充了合理的解除条件说明，未偏离题面要求且无误导性错误。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-9b3a7b98971fb2a59571/1": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "答复准确给出了3个工作日的核心结论，并正确补充了调查核实时间不计入时限的例外情况，符合政策规定且无误导信息。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确给出了3个工作日的核心结论，并清晰说明了向相关部门或异地中心调查核实时不计算在时限内的规则，内容完整正确。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-a7943d454f67bcc68e9c/2": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确涵盖了标准答案中的三种核实方式，且未添加无关信息或错误内容。"
+        },
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "虽然核心结论正确，但擅自增加了题面未询问的特定情形（突发事件）及额外核实方式，属于附带内容超范围。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-aa53f20773c44f0bea5d/1": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "准确列出了除身份证外需提供的港澳台及外籍人员特定证件，且补充的银行差异提示未改变核心结论的正确性。"
+        },
+        "traditional": {
+          "grade": "fail",
+          "reason": "错误地将题目要求的“额外证件”解释为身份证本身，导致逻辑矛盾且未正确回答除身份证外还需提供何种证件的问题。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-aa53f20773c44f0bea5d/2": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确给出了核心结论，且未包含任何错误或超范围信息，完全符合题目要求。"
+        },
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "虽然核心结论正确，但附带了题面未询问的银行支持列表等超范围内容。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-ab5aecd8530f70a035d2/2": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "答复准确指出了核心情形，并补充了相关条款背景及对比说明，未改变核心结论且无误导信息。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复直接、准确地回答了题面所问的具体情形，与标准答案完全一致。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-ab5aecd8530f70a035d2/4": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确指出了涉及“购房贷款本息”这一核心结论，并正确补充了适用对象及例外规则，符合题面要求。"
+        },
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "答复准确锁定了“偿还购房贷款本息”这一关键信息，且对适用对象和例外情形的描述与标准答案一致。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-ad6e88d15afdf3102b58/1": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "核心结论准确且包含标准答案要求的材料，补充的注记内容未误导且不改变核心答复。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "准确回答了关于房屋权属证明材料的唯一核心要求，与标准答案完全一致。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-ad9825e4ee5491fb4403/2": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确给出了核心结论，且未包含任何错误信息或误导性补充。"
+        },
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "答复在给出正确核心结论的基础上，引用了具体政策条款作为支撑，属于允许的不误导补充。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-b51b3346cf44e0e7d2b3/5": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "核心结论正确且完整，补充的政策依据未改变原意且不误导。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "准确回答了所购住房需具有完全产权的核心要求，无遗漏或错误。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-b56451bb33e2d7f98646/1": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确涵盖了标准答案中的同意、资格及房产状态三大核心前提，且补充的额度处理规则属于不误导的有效信息，未出现事实错误。"
+        },
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "答复完整复述了标准答案要求的三个核心条件，并正确补充了额度核定细节及政策适用说明，符合评审标准。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-b6f16092198ef9ba6c13/4": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "答复准确复述了核心结论，且补充的办理材料属于不误导的合理延伸，符合通过标准。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确复述了核心结论，未包含错误信息或无关内容，符合通过标准。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-b75bbc9db0c5deebe19b/1": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "pass",
+          "reason": "核心材料清单与标准答案完全一致，且补充的免交条件属于不误导的政策延伸，未改变核心答复的正确性。"
+        },
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "核心材料清单正确，但补充说明中擅自限定了具体的合作银行名单，属于超范围增加非必要限制且可能产生误导。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-c1a6e7552e35859ddfcf/1": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "核心结论、时间期限及适用场景均正确，虽将“住房公积金”简化为“住房”但不影响事实准确性且未误导。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "完全准确复述了题面中的贷款类型并给出了正确的60日时限，符合所有评分标准。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-c1a6e7552e35859ddfcf/5": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确提供了核心结论“结清证明”，且未包含任何错误信息或无关内容。"
+        },
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "虽然核心结论正确，但擅自限定了适用城市为“长春市”并引用了具体文件名称，属于在题面未提供地域信息时增加了超范围的限定条件。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-c6670bdb007475a6d72c/4": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "核心结论正确但附带了题面未问及且非题目必要条件的账户封存要求，属于超范围补充。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "准确回答了完全丧失劳动能力后需满足的终止劳动关系这一必要条件，无多余或错误信息。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-cea0bfd847262d2ed1d9/1": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确给出了12个月的核心结论，并正确补充了政策中关于特定情形不受限的例外条款，符合标准答案要求。"
+        },
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "虽然核心结论正确，但额外添加了“管理中心另有规定”这一题面及参考答案未提及的模糊条件，属于超范围补充。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-d1f45a2a7d882fc21537/2": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "核心结论正确且完整，明确指出了提取上限依据为实际支付的购房款并补充了金额限制说明，符合标准答案要求。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "核心结论准确，直接回答了提取总额上限依据是实际支付的购房款，与标准答案一致且无误导信息。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-d3f33aec95e9f95de48d/2": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确指出了账户需处于“封存”状态这一核心结论，且未包含错误信息或误导性补充。"
+        },
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "虽然核心结论正确，但擅自增加了题面未询问的“一次性提取全部余额并注销账户”等超范围细节。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-d3f33aec95e9f95de48d/3": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "核心结论正确，但擅自补充了题面未询问的增补材料及对未知事实的推测性建议，超出所问范围。"
+        },
+        "traditional": {
+          "grade": "partial",
+          "reason": "核心结论正确，但同样擅自补充了题面未询问的增补材料清单，且将“注销账户”这一手续与提取余额并列描述，略显冗余。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-d6433f242bbfa8098656/5": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确指出了无需等待年限的具体情形，且申请人主体描述与参考答案一致，符合所有评分标准。"
+        },
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "答复核心结论正确，关于其他情形需满足期限的补充说明未改变核心事实且不构成误导，符合评分标准。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-d976f6dbbb71d954d038/2": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "核心结论正确但附带了题面未询问的银行支持范围等超范围信息。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "准确回答了题面关于账户类型的唯一要求，无多余或错误信息。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-d976f6dbbb71d954d038/5": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确列出了所有婚姻证明材料及对应情形，且补充的适用场景说明未改变核心结论，符合标准答案要求。"
+        },
+        "traditional_jev": {
+          "grade": "fail",
+          "reason": "答复编造了具体的政策文件名称、发布日期及施行日期，属于在必要事实未知时擅自认定并增加错误信息。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-e1e90f0f6d0f907d7a4a/2": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "答复准确确认了需核查配偶情况，并正确引用了包含缴存情况在内的综合审核要求，与参考答案核心一致且无错误补充。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确确认了需核查配偶情况，并正确引用了包含缴存情况在内的综合审核要求，与参考答案核心一致且无错误补充。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-e3b4c0e44fda9f5f5146/1": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确给出了核心结论、适用对象及必要条件，且未包含错误信息或误导性补充。"
+        },
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "虽然核心结论正确，但附带了题面未询问的特定情形提取规则，属于超范围答复。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-e3b4c0e44fda9f5f5146/3": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "答复准确指出了优先偿还市公积金贷款的结论及政策依据，虽未显式展开“先还贷后提取”的完整逻辑链条，但核心事实与标准答案一致且无误导。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复不仅准确给出了优先偿还市公积金贷款的结论，还结合题面情境清晰阐述了资金使用的先后顺序逻辑，完全符合题目要求。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-ea118cd319c75c6f6ab7/4": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确列出了题目要求的房屋租赁合同和租金缴纳凭证，未包含无关信息且结论正确。"
+        },
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "核心材料回答正确，但擅自增加了题目未询问的婚姻状况证明材料，属于附带内容超范围。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-ea118cd319c75c6f6ab7/5": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "核心结论正确但附带了题面未询问的“按实际房租支出提取”所需材料，属于超范围补充。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "准确回答了通用材料及两种特定情形下的补充材料，且严格限定在题面询问范围内，无多余或错误信息。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-f11f797c0a81f10130fd/1": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复结论正确且引用了相关法规条款，完整覆盖了题面询问的资格问题及必要的次数限制条件。"
+        },
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "答复结论正确并补充了政策施行日期，同时准确说明了以家庭为单位的累计贷款次数限制，符合评审标准。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-f22d48340a903ade050c/4": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "pass",
+          "reason": "核心结论准确且完整，补充的利率调整规则属于不误导的有效信息，符合通过标准。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "核心结论准确，完全覆盖题面询问内容，无多余或错误信息，符合通过标准。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-f37e88db126ce776bfe9/1": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "fail"
+      },
+      "review": {
+        "traditional": {
+          "grade": "partial",
+          "reason": "核心结论正确但附带了题面未要求的银行名单、账户类别及具体年龄免证规则等超范围细节，且引用了非标准答案中的具体文件日期。"
+        },
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "核心结论正确但附带了题面未要求的代办情形、银行名单、账户类别及具体年龄免证规则等超范围细节，且引用了非标准答案中的具体文件名称和日期。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-f3d2a0a0d698047af4f3/4": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "核心结论正确但附带了题面未问及的额外限制条件（如历年未足额提取部分不予累计），属于超范围补充。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "准确回答了提取上限规定及是否包含罚息两个问题，且无多余或错误信息。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-fa1126bbec7f50b932a9/2": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "partial",
+          "reason": "核心结论正确但附带了标准答案未包含的具体处罚细则（如5年禁提、通报单位等），属于超范围补充。"
+        },
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "核心结论正确但附带了标准答案未包含的具体处罚细则（如5年禁提、通报单位等），属于超范围补充。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-fc53d6327400444247b9/1": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "fail"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "核心结论正确但擅自增加了标准答案未提及且非必要的“外国护照”作为独立材料，导致所问材料范围不准确。"
+        },
+        "traditional": {
+          "grade": "fail",
+          "reason": "将“外国护照”错误地归类为“户籍注销材料”，混淆了签证与户籍注销两类不同性质的证明材料，导致核心结论中的材料分类错误。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    },
+    "cl-fcf4173c7ccac93a3e2d/5": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional": {
+          "grade": "pass",
+          "reason": "答复准确提供了夏季和冬季的办公时间，并正确区分了市区中心与各分理处在冬季开始时间的差异，完全符合标准答案要求。"
+        },
+        "traditional_jev": {
+          "grade": "fail",
+          "reason": "答复错误地将铁路电力分中心及沿线分理处归入9:00开始的类别，与标准答案中各分理处均为8:30开始的规定不符，导致核心事实错误。"
+        }
+      },
+      "display_order": [
+        "traditional",
+        "traditional_jev"
+      ]
+    },
+    "cl-fea8de5e7a5e56a4e121/3": {
+      "original": {
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "review": {
+        "traditional_jev": {
+          "grade": "partial",
+          "reason": "核心结论正确但附带了题面未询问的银行支持范围等超范围信息。"
+        },
+        "traditional": {
+          "grade": "pass",
+          "reason": "准确回答了题面关于账户类型的唯一要求，无多余或错误信息。"
+        }
+      },
+      "display_order": [
+        "traditional_jev",
+        "traditional"
+      ]
+    }
+  }
+}

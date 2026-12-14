@@ -1,0 +1,29 @@
+{
+  "route": "evidence",
+  "ollama_url": "http://127.0.0.1:11434",
+  "generation_model": "qwen3.5:4b-q4_K_M",
+  "embedding_model": "qwen3-embedding:8b-2k",
+  "jev_model": "typesafe/jev-1.13",
+  "inputs": {
+    "evaluation\\2026-12-10-rule-coverage\\cases.json": "8285d8d1e8ff71cb4752fcb8308d384b6ab95bc07ca5bf835a2b9fd9ce03dacb",
+    "evaluation\\2026-12-10-new-cases.txt": "fdf1ba54568da63e88a45c1740be754db2dead6e3292da375477d93bd0204ea8",
+    "knowledge\\attributes.json": "5e45f60229ee110c0c870e3653ea556c41799a57dbeba9879c91dfc91daf1a19",
+    "knowledge\\clauses.json": "218bf4e89c0b00fd75fa33257574a95584405076b6cc874a264e627fcf2d5a2d",
+    "knowledge\\coverage.json": "667792fc57cb124d0cdc0aa698151b0a831ed3cacba4e34dc14926c665ba13ef",
+    "knowledge\\documents.json": "e4ff9a4b0d231c101129137cec4898d5ada845b4ec6664564fb46d64812d7816",
+    "knowledge\\item_vectors.json": "f07281d56b0ab6768b62675aa1d7e748f07fca9918a5215e466dbeaf0a6a8213",
+    "knowledge\\items.json": "ab7b6da82698371c39fbd8a83f532cad0567d50469157629514a1129f919829f",
+    "knowledge\\relations.json": "95fcd6fc37fe7466643566d167f0151008c41ec57dd9b8575bdc157b949908ce",
+    "knowledge\\rules.json": "215cffbea585d26b6774f2eec53ae41865cafa81e9ae6e828fbcac07b3934eb4",
+    "decisionrag\\__init__.py": "45e09ab0d8a3ffc8e2ee56d0ff8beb3d46b258addad2c2f8c6135c8489689c6a",
+    "decisionrag\\application.py": "de981622fdcb2ef7dd32d6a6f0347b5dd21e465144574debc6a0fbb6ad868b85",
+    "decisionrag\\dialogue.py": "23913c2804b9bda75a2c1f5009eb651f926e7c56533f98348de73fbe971ccc2a",
+    "decisionrag\\grounded.py": "fe84be71151c8e279d559856029a3fc37d17e73cd2df3cdfa5c2cf22b57c296c",
+    "decisionrag\\jev.py": "28fd87ac05711403dd81f75e6456d448f2b79536f06972db3802f669f7ee34a5",
+    "decisionrag\\policy.py": "74badb53826dae9e229395735b403d21d8f782c25661eb609587a7cb9d134c24",
+    "decisionrag\\retrieval.py": "a8cd6882130ab628b48bd6718ec839bc7c1be0b2b14141c5f48c0696bdda814a",
+    "decisionrag\\rules.py": "1444d93605d50140d1e24eb5b2185f97c98f55046ff6d9702fc7682ea2b064a4",
+    "decisionrag\\types.py": "cb889ec3f55fd7a3d20889d64348f721ea3278378425cb5b6d56b50ef16a2aee",
+    "decisionrag\\vectors.py": "9726793cfec1152e473fed8f814557ab2da0032021783b09cb1206dea3d14ed8"
+  }
+}

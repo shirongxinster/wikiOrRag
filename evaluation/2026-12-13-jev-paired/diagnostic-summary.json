@@ -1,0 +1,190 @@
+{
+  "routes": {
+    "baseline": {
+      "grades": {
+        "pass": 28,
+        "partial": 7
+      },
+      "answered": 35,
+      "regained": [],
+      "lost": [],
+      "new_failures": [],
+      "paired_exact_p": 1.0,
+      "mean_online_seconds": 6.265542857142775,
+      "mean_deepseek_prompt_tokens": 3230.8,
+      "prompt_usage_coverage": 35,
+      "mean_deepseek_completion_tokens": 218.2,
+      "completion_usage_coverage": 35
+    },
+    "protected": {
+      "grades": {
+        "pass": 26,
+        "partial": 7,
+        "fail": 2
+      },
+      "answered": 35,
+      "regained": [
+        "case03-0049"
+      ],
+      "lost": [
+        "case04-0037",
+        "case05-0038",
+        "case07-0003"
+      ],
+      "new_failures": [
+        "case05-0038",
+        "case07-0003"
+      ],
+      "paired_exact_p": 0.625,
+      "mean_online_seconds": 6.746600505714351,
+      "mean_deepseek_prompt_tokens": 2037.857142857143,
+      "prompt_usage_coverage": 35,
+      "mean_deepseek_completion_tokens": 204.65714285714284,
+      "completion_usage_coverage": 35
+    },
+    "reranked": {
+      "grades": {
+        "pass": 27,
+        "partial": 6,
+        "fail": 2
+      },
+      "answered": 35,
+      "regained": [
+        "case03-0016",
+        "case03-0049",
+        "case05-0002"
+      ],
+      "lost": [
+        "case04-0037",
+        "case05-0038",
+        "case07-0003",
+        "case08-0022"
+      ],
+      "new_failures": [
+        "case05-0038",
+        "case07-0003"
+      ],
+      "paired_exact_p": 1.0,
+      "mean_online_seconds": 6.426457648571523,
+      "mean_deepseek_prompt_tokens": 3226.885714285714,
+      "prompt_usage_coverage": 35,
+      "mean_deepseek_completion_tokens": 211.45714285714286,
+      "completion_usage_coverage": 35
+    },
+    "selection": {
+      "grades": {
+        "pass": 30,
+        "partial": 5
+      },
+      "answered": 35,
+      "regained": [
+        "case03-0016",
+        "case05-0002"
+      ],
+      "lost": [],
+      "new_failures": [],
+      "paired_exact_p": 0.5,
+      "mean_online_seconds": 11.790657648571505,
+      "mean_deepseek_prompt_tokens": 5686.942857142857,
+      "prompt_usage_coverage": 35,
+      "mean_deepseek_completion_tokens": 354.2,
+      "completion_usage_coverage": 35
+    }
+  },
+  "initial_blind": {
+    "baseline": {
+      "grades": {
+        "pass": 28,
+        "partial": 7
+      },
+      "answered": 35,
+      "regained": [],
+      "lost": [],
+      "new_failures": [],
+      "paired_exact_p": 1.0,
+      "mean_online_seconds": 6.265542857142775,
+      "mean_deepseek_prompt_tokens": 3230.8,
+      "prompt_usage_coverage": 35,
+      "mean_deepseek_completion_tokens": 218.2,
+      "completion_usage_coverage": 35
+    },
+    "protected": {
+      "grades": {
+        "pass": 26,
+        "partial": 7,
+        "fail": 2
+      },
+      "answered": 35,
+      "regained": [
+        "case03-0049"
+      ],
+      "lost": [
+        "case04-0037",
+        "case05-0038",
+        "case07-0003"
+      ],
+      "new_failures": [
+        "case05-0038",
+        "case07-0003"
+      ],
+      "paired_exact_p": 0.625,
+      "mean_online_seconds": 6.746600505714351,
+      "mean_deepseek_prompt_tokens": 2037.857142857143,
+      "prompt_usage_coverage": 35,
+      "mean_deepseek_completion_tokens": 204.65714285714284,
+      "completion_usage_coverage": 35
+    },
+    "reranked": {
+      "grades": {
+        "pass": 27,
+        "partial": 6,
+        "fail": 2
+      },
+      "answered": 35,
+      "regained": [
+        "case03-0016",
+        "case03-0049",
+        "case05-0002"
+      ],
+      "lost": [
+        "case04-0037",
+        "case05-0038",
+        "case07-0003",
+        "case08-0022"
+      ],
+      "new_failures": [
+        "case05-0038",
+        "case07-0003"
+      ],
+      "paired_exact_p": 1.0,
+      "mean_online_seconds": 6.426457648571523,
+      "mean_deepseek_prompt_tokens": 3226.885714285714,
+      "prompt_usage_coverage": 35,
+      "mean_deepseek_completion_tokens": 211.45714285714286,
+      "completion_usage_coverage": 35
+    },
+    "selection": {
+      "grades": {
+        "pass": 30,
+        "partial": 5
+      },
+      "answered": 35,
+      "regained": [
+        "case03-0016",
+        "case05-0002"
+      ],
+      "lost": [],
+      "new_failures": [],
+      "paired_exact_p": 0.5,
+      "mean_online_seconds": 11.790657648571505,
+      "mean_deepseek_prompt_tokens": 5686.942857142857,
+      "prompt_usage_coverage": 35,
+      "mean_deepseek_completion_tokens": 354.2,
+      "completion_usage_coverage": 35
+    }
+  },
+  "source_reviewed": [],
+  "jev_fallbacks": {
+    "成功并保留直接依据": 35
+  }
+}

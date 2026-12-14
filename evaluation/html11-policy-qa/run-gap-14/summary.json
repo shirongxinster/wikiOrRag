@@ -1,0 +1,95 @@
+{
+  "questions": 14,
+  "grades": {
+    "fusion": {
+      "pass": 14
+    },
+    "unguarded": {
+      "pass": 14
+    },
+    "gated": {
+      "pass": 14
+    }
+  },
+  "paired": {
+    "H01": [
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "H02": [
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "H03": [
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "H04": [
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "H05": [
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "H06": [
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "H07": [
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "H08": [
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "H09": [
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "H10": [
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "H11": [
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "H12": [
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "H13": [
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "H14": [
+      "pass",
+      "pass",
+      "pass"
+    ]
+  },
+  "gate": {
+    "enough": 13,
+    "gap": 1
+  },
+  "supplemented": [
+    "H12"
+  ],
+  "jev_calls": 15,
+  "jev_cost_usd": 0.003508302
+}

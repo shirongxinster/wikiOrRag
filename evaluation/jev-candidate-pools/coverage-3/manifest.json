@@ -1,0 +1,36 @@
+{
+  "cases_sha256": "5d418824ff9affa763992653d5e8eb8d22659cc81491fac587b84379c65a6544",
+  "case_ids": [
+    "cases-03-0011",
+    "cases-05-0047",
+    "cases-10-0020"
+  ],
+  "pool_size": 20,
+  "answer_size": 10,
+  "routes": {
+    "fusion": "Fusion 前10",
+    "fusion_jev": "Fusion 前20 + Jev 选10",
+    "union_jev": "双路交替去重20 + Jev 选10"
+  },
+  "model": "deepseek-v4.1-flash",
+  "effort": "low",
+  "embedding": "qwen3-embedding:8b-2k",
+  "jev": "typesafe/jev-1.13",
+  "prompt": "这段原文是否直接支持用户所问的至少一项结论？核对业务、对象、办理阶段、条件、文件和政策参考日。只有同一主题或关键词、实际适用范围不同的，应判为否。",
+  "files": {
+    "knowledge/attributes.json": "5e45f60229ee110c0c870e3653ea556c41799a57dbeba9879c91dfc91daf1a19",
+    "knowledge/clauses.json": "b1c30ec29f0f77599eb836573216edb5dbf3bb8e1eda80a73851db5ec59ac23c",
+    "knowledge/coverage.json": "a5aa244c8fffa3ff1d0241e11ce98f214b5993c1ac528000a721c57ce7b981bb",
+    "knowledge/documents.json": "58e03b141b79c18adb8177751fc99f5ecf5412bd791a1ad90ffffdbaea5f65cf",
+    "knowledge/item_vectors.json": "e85ce49a5e428a0ffc70f961867e270d3cf82c137eedd56e8b15feab013e02e3",
+    "knowledge/items.json": "5b67a503611a0ddfd6b843f0e18fdd6a158bf4a71ac301b8769ef174dc538a52",
+    "knowledge/relations.json": "2410f917c61f63413dabeef0741b5fa63adcd7d30104a7af5efb1d99ee8fef0a",
+    "knowledge/rules.json": "84f86c2179faceb55b231cc297b3b2da823e9664ba35503e7bc25a605cb1a1fb",
+    "scripts/evaluate_jev_candidate_pools.py": "b1c7bb0a5a0ba10466cf63c28c92e11d0cda186399251c0d9f672198bacb0fef",
+    "decisionrag/jev.py": "173cd51e3e686ef713fd2076d576ddce42a7652751170c1834730bb539854647",
+    "scripts/evaluate_jev_continuous.py": "afde532323aba75c4a676ffc509bc9f54aac28fa6e9df04754a5dd5fa3293fde",
+    "scripts/evaluate_traditional_rag.py": "b4a5ac4862bb644fa831dd3f4c1fe1004410b2e40598d1766d5e9aed1f08bb2b",
+    "scripts/evaluate_jev_accuracy.py": "f9e5f38eda20e895d01f8358c6654f03d58e26067d1ee98075adda4cc1a38ea6",
+    "scripts/evaluate_final_answers.py": "7a2ebad033e77c9dac67953e5c1eb33f585dac88a8a4c7a04bf4c9a660ef04b1"
+  }
+}

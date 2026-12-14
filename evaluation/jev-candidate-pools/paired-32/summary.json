@@ -1,0 +1,279 @@
+{
+  "questions": 32,
+  "initial_vs_fusion10": {
+    "fusion": {
+      "grades": {
+        "partial": 7,
+        "review": 4,
+        "fail": 8,
+        "pass": 13
+      },
+      "gained": [],
+      "lost": [],
+      "new_errors": [],
+      "changed_final_membership": 0,
+      "cited_new_evidence": [],
+      "mean_jev_seconds": 0,
+      "jev_cost_usd": 0,
+      "cost_coverage": 0
+    },
+    "fusion_jev": {
+      "grades": {
+        "pass": 16,
+        "review": 5,
+        "fail": 6,
+        "partial": 5
+      },
+      "gained": [
+        "E2356",
+        "E2184",
+        "E2022",
+        "E2115"
+      ],
+      "lost": [
+        "E1985"
+      ],
+      "new_errors": [
+        "E2266"
+      ],
+      "changed_final_membership": 32,
+      "cited_new_evidence": [
+        "E2356",
+        "E1938",
+        "E2096",
+        "E2266",
+        "E2068",
+        "E1915",
+        "E2374",
+        "E2184",
+        "E2386",
+        "E2115",
+        "E2350"
+      ],
+      "mean_jev_seconds": 0.7988789156250391,
+      "jev_cost_usd": 0.0153237,
+      "cost_coverage": 32
+    },
+    "union_jev": {
+      "grades": {
+        "fail": 7,
+        "review": 7,
+        "pass": 16,
+        "partial": 2
+      },
+      "gained": [
+        "E2391",
+        "E2184",
+        "E2115"
+      ],
+      "lost": [],
+      "new_errors": [
+        "E2356",
+        "E2266",
+        "E2374"
+      ],
+      "changed_final_membership": 32,
+      "cited_new_evidence": [
+        "E2356",
+        "E1938",
+        "E1931",
+        "E2096",
+        "E2266",
+        "E2068",
+        "E2374",
+        "E2184",
+        "E2225",
+        "E1999",
+        "E2114",
+        "E2386",
+        "E2115",
+        "E2350"
+      ],
+      "mean_jev_seconds": 0.7812182906249632,
+      "jev_cost_usd": 0.015039528,
+      "cost_coverage": 32
+    }
+  },
+  "reviewed": [
+    "E2356",
+    "E2076",
+    "E2391",
+    "E2288",
+    "E2266",
+    "E2004",
+    "E2068",
+    "E1985",
+    "E2374",
+    "E2184",
+    "E2114",
+    "E2022",
+    "E2386",
+    "E2115",
+    "E2075"
+  ],
+  "vs_fusion10": {
+    "fusion": {
+      "grades": {
+        "pass": 17,
+        "review": 5,
+        "fail": 6,
+        "partial": 4
+      },
+      "gained": [],
+      "lost": [],
+      "new_errors": [],
+      "changed_final_membership": 0,
+      "cited_new_evidence": [],
+      "mean_jev_seconds": 0,
+      "jev_cost_usd": 0,
+      "cost_coverage": 0
+    },
+    "fusion_jev": {
+      "grades": {
+        "pass": 16,
+        "review": 5,
+        "fail": 4,
+        "partial": 7
+      },
+      "gained": [
+        "E2374",
+        "E2184",
+        "E2114"
+      ],
+      "lost": [
+        "E2391",
+        "E2288",
+        "E2068",
+        "E1985"
+      ],
+      "new_errors": [],
+      "changed_final_membership": 32,
+      "cited_new_evidence": [
+        "E2356",
+        "E1938",
+        "E2096",
+        "E2266",
+        "E2068",
+        "E1915",
+        "E2374",
+        "E2184",
+        "E2386",
+        "E2115",
+        "E2350"
+      ],
+      "mean_jev_seconds": 0.7988789156250391,
+      "jev_cost_usd": 0.0153237,
+      "cost_coverage": 32
+    },
+    "union_jev": {
+      "grades": {
+        "fail": 5,
+        "review": 7,
+        "pass": 15,
+        "partial": 5
+      },
+      "gained": [
+        "E2374",
+        "E2184"
+      ],
+      "lost": [
+        "E2356",
+        "E2288",
+        "E2068",
+        "E1985"
+      ],
+      "new_errors": [
+        "E2356"
+      ],
+      "changed_final_membership": 32,
+      "cited_new_evidence": [
+        "E2356",
+        "E1938",
+        "E1931",
+        "E2096",
+        "E2266",
+        "E2068",
+        "E2374",
+        "E2184",
+        "E2225",
+        "E1999",
+        "E2114",
+        "E2386",
+        "E2115",
+        "E2350"
+      ],
+      "mean_jev_seconds": 0.7812182906249632,
+      "jev_cost_usd": 0.015039528,
+      "cost_coverage": 32
+    }
+  },
+  "union_vs_fusion20": {
+    "grades": {
+      "fail": 5,
+      "review": 7,
+      "pass": 15,
+      "partial": 5
+    },
+    "gained": [
+      "E2391"
+    ],
+    "lost": [
+      "E2356",
+      "E2114"
+    ],
+    "new_errors": [
+      "E2356"
+    ],
+    "changed_final_membership": 28,
+    "cited_new_evidence": [
+      "E2356",
+      "E1931",
+      "E2068",
+      "E2225",
+      "E2386"
+    ],
+    "mean_jev_seconds": 0.7812182906249632,
+    "jev_cost_usd": 0.015039528,
+    "cost_coverage": 32
+  },
+  "union_new_pool_count": {
+    "E2356": 7,
+    "E2076": 8,
+    "E1938": 4,
+    "E1931": 3,
+    "E2096": 5,
+    "E2101": 6,
+    "E2391": 6,
+    "E2288": 4,
+    "E2266": 4,
+    "E2060": 4,
+    "E2004": 6,
+    "E2068": 4,
+    "E1915": 3,
+    "E2070": 3,
+    "E1985": 4,
+    "E2374": 4,
+    "E2184": 3,
+    "E1975": 6,
+    "E2225": 8,
+    "E1999": 4,
+    "E2064": 3,
+    "E2224": 3,
+    "E2114": 1,
+    "E2022": 4,
+    "E1976": 5,
+    "E2386": 3,
+    "E2154": 4,
+    "E2115": 3,
+    "E2059": 4,
+    "E2075": 7,
+    "E2227": 4,
+    "E2350": 6
+  },
+  "cited_outside_fusion_pool": [
+    "E2356",
+    "E1931",
+    "E2225"
+  ],
+  "identical_answers": 0
+}

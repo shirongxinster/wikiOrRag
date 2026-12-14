@@ -1,0 +1,29 @@
+{
+  "source_wiki": {
+    "fail": 28,
+    "partial": 161,
+    "pass": 302,
+    "unrated": 2
+  },
+  "knowledge_wiki": {
+    "partial": 180,
+    "pass": 282,
+    "fail": 31
+  },
+  "structured": {
+    "partial": 214,
+    "pass": 209,
+    "fail": 69,
+    "unrated": 1
+  },
+  "traditional": {
+    "fail": 29,
+    "partial": 162,
+    "pass": 302
+  },
+  "traditional_jev": {
+    "fail": 28,
+    "partial": 175,
+    "pass": 290
+  }
+}

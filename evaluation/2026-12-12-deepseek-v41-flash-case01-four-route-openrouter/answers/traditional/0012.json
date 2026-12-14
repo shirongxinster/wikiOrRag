@@ -1,0 +1,13 @@
+{
+  "answer": "扣除12个月的还本付息额。",
+  "citations": [
+    1,
+    2
+  ],
+  "generation_s": [
+    4.0831
+  ],
+  "api_attempts": 1,
+  "wall_s": 4.1492,
+  "errors": []
+}

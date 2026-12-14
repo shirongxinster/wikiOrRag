@@ -1,0 +1,101 @@
+{
+  "source_wiki": {
+    "all": {
+      "pass": 36,
+      "partial": 4
+    },
+    "D": {
+      "pass": 17,
+      "partial": 3
+    },
+    "E": {
+      "pass": 19,
+      "partial": 1
+    }
+  },
+  "knowledge_wiki": {
+    "all": {
+      "pass": 35,
+      "partial": 5
+    },
+    "D": {
+      "pass": 17,
+      "partial": 3
+    },
+    "E": {
+      "pass": 18,
+      "partial": 2
+    }
+  },
+  "structured": {
+    "all": {
+      "pass": 30,
+      "partial": 8,
+      "fail": 2
+    },
+    "D": {
+      "pass": 13,
+      "partial": 5,
+      "fail": 2
+    },
+    "E": {
+      "pass": 17,
+      "partial": 3
+    }
+  },
+  "traditional": {
+    "all": {
+      "pass": 34,
+      "partial": 5,
+      "fail": 1
+    },
+    "D": {
+      "pass": 16,
+      "partial": 4
+    },
+    "E": {
+      "pass": 18,
+      "fail": 1,
+      "partial": 1
+    }
+  },
+  "traditional_jev": {
+    "all": {
+      "pass": 38,
+      "partial": 2
+    },
+    "D": {
+      "pass": 19,
+      "partial": 1
+    },
+    "E": {
+      "pass": 19,
+      "partial": 1
+    }
+  },
+  "paired": {
+    "traditional_jev": {
+      "new_pass": [
+        "D10",
+        "D11",
+        "D20",
+        "E13"
+      ],
+      "lost_pass": []
+    },
+    "source_wiki": {
+      "new_pass": [
+        "D11",
+        "D17",
+        "E16"
+      ],
+      "lost_pass": [
+        "D02",
+        "D20"
+      ]
+    }
+  },
+  "no_pass": [
+    "E17"
+  ]
+}

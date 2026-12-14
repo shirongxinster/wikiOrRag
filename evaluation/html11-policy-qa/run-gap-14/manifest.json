@@ -1,0 +1,36 @@
+{
+  "cases": "bd0b135e5092abc8444d6eeee29cda2f896f6787ae8b1df9bc0fa855b6eef543",
+  "sources": {
+    "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html": "7acaf010217566577af4d1572336c1369b9c37a1ce634afc2b615f5f26d66847",
+    "raw/gold_sources/公积金/GJJ-002_住房公积金新建商品房个人住房贷款业务指南_2024-09-04.html": "37c672c2ffc5237e51e2bd94c90fb86f8f9bd8df9dc6375753ae01db3c9390af",
+    "raw/gold_sources/公积金/GJJ-003_职工异地贷款如何开具缴存证明材料_2021-07-06.html": "7ee3fa70c28c876a3281469f3ffad8888916bd38c0b4bf2558ae130146462efd",
+    "raw/gold_sources/公积金/GJJ-006_离休退休提取住房公积金_2025-03-17.html": "206abdcc4178c8631048871fe76180d2cd65b80a4f3f5a96aad4550d28e66f3d",
+    "raw/gold_sources/公积金/GJJ-007_无房职工租住商品房提取住房公积金_2025-05-06.html": "e66def2dbd722dbc26cf42ae9f9f6d9ecbf0d15fd938118f1ae5c7364d5372c7",
+    "raw/gold_sources/公积金/GJJ-008_关于优化调整部分住房公积金使用政策的通知_2025-05-06.html": "95b0fea3c209d7281845b307ac45850a3daa9255346902274525fd6899bb3738",
+    "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html": "fb23e75674fa139f03377e5fc087927ab86edda9d56811915fd91cea168c0086",
+    "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html": "0876489f957f34634406d194b479ad282f9d3ff0babd3f854537289f38ed77ed",
+    "raw/gold_sources_batch2/公积金/GJJ-005_偿还商业银行个人住房贷款本息提取指南_2024-05-17.html": "aad1158f79fb43260bad737ab9220462fbfa21126f336857b16e6ec93897d7e8",
+    "raw/gold_sources_batch2/公积金/GJJ-009_偿还商业银行住房贷款提取材料常见问题_2026-07-30.html": "030c9e8f5d025cf7b2cdd865a79aa01f80742f3eb63217a4dfe4b0a67d335b6f",
+    "raw/gold_sources_batch2/公积金/GJJ-2026-3_关于调整住房公积金使用政策的通知_2026-10-12.html": "6695286b4ccc0329c9582518e28dad05173b707f9760f44f03027dca6f1925dd"
+  },
+  "routes": {
+    "fusion": "Fusion 前10",
+    "unguarded": "缺证据时补 Fusion 下一段",
+    "gated": "Jev 判缺再选补充证据"
+  },
+  "answer_model": "deepseek-v4.1-flash",
+  "effort": "low",
+  "embedding": "qwen3-embedding:8b-2k",
+  "jev": "typesafe/jev-1.13",
+  "judge": "按题面、列出的必答点和归档原文核对匿名答复。只依据给出的原文。每个必答点输出 met、missing 或 wrong。题面已提供的背景无需复述，语义等价记 met。仅当答复增加明确会影响办理的错误时标为有实质错误；准确补充、谨慎提示、措辞差异不扣分。如果核心结论明确答错，标 core_wrong 为 true。只给出有原文支撑的理由。输出 JSON 对象，以匿名编号为键，每个值包含 points 数组（顺序与必答点一致）、core_wrong 布尔值、material_error 布尔值和 reason 字符串。",
+  "files": {
+    "evaluation/html11-policy-qa/run.py": "bcd5f00ce00aa5b2c10dabde1b48e0aa0e2d6e6437ca8932affc315a2b6f785b",
+    "scripts/evaluate_final_answers.py": "7a2ebad033e77c9dac67953e5c1eb33f585dac88a8a4c7a04bf4c9a660ef04b1",
+    "scripts/evaluate_jev_gap_retrieval.py": "82a32d6db3cf119d44f6a64637f24b6835139e889f8e2f0c0f181b4d5914809b",
+    "scripts/evaluate_traditional_rag.py": "b4a5ac4862bb644fa831dd3f4c1fe1004410b2e40598d1766d5e9aed1f08bb2b",
+    "governance/build.py": "5375ad7bb94a2539674f48b473b08677382f96c535e5fbb61efffdf954d3a886",
+    "governance/source.py": "b8c17e39198c705af08704854102b89b606097e57c620f066d67ab4bd46185c0",
+    "decisionrag/jev.py": "173cd51e3e686ef713fd2076d576ddce42a7652751170c1834730bb539854647",
+    "scripts/evaluate_jev_accuracy.py": "f9e5f38eda20e895d01f8358c6654f03d58e26067d1ee98075adda4cc1a38ea6"
+  }
+}

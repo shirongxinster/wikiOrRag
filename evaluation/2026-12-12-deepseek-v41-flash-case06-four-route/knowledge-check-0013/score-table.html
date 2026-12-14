@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cases-06 四路判分表</title>
+<style>
+  :root { color-scheme: light; font-family: "DM Sans", "Microsoft YaHei UI", sans-serif; color: #172337; background: #f4f7fa; }
+  body { margin: 0; }
+  main { max-width: 1050px; margin: auto; padding: clamp(16px, 4vw, 48px); }
+  h1 { font-size: clamp(24px, 4vw, 34px); margin: 0 0 18px; }
+  .filters { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+  .filters label { display: flex; align-items: center; gap: 6px; }
+  .filters span, small { color: #455974; }
+  .table-frame { overflow: auto; max-height: 74vh; background: #fff; border: 1px solid #dce5ee; border-radius: 12px; }
+  table { width: 100%; border-spacing: 0; text-align: center; min-width: 580px; }
+  th, td { padding: 9px 12px; border-bottom: 1px solid #e6edf4; }
+  thead th { background: #eef3f8; position: sticky; top: 0; z-index: 1; }
+  small { display: block; margin-top: 4px; font-weight: normal; }
+  tbody th { width: 90px; font-variant-numeric: tabular-nums; }
+  td { width: 22%; }
+  button { font: inherit; cursor: pointer; }
+  .grade { width: 100%; min-height: 34px; padding: 5px 8px; border: 1px solid transparent; border-radius: 7px; white-space: nowrap; }
+  .grade:hover { border-color: currentColor; }
+  .pass { background: #ddf4e4; color: #205b38; }
+  .partial { background: #fff1bf; color: #715014; }
+  .fail { background: #fbdedf; color: #942e36; }
+  .unrated { background: #ebeff3; color: #475569; }
+  dialog { box-sizing: border-box; width: min(740px, 92vw); padding: 24px; border: 1px solid #dce5ee; border-radius: 12px; color: inherit; }
+  dialog::backdrop { background: #162238a8; }
+  dialog header { display: flex; align-items: start; justify-content: space-between; gap: 16px; }
+  h2 { font-size: 21px; margin: 0; }
+  dialog button { border: 1px solid #dce5ee; background: #f4f7fa; border-radius: 6px; padding: 6px 12px; }
+  dl { margin-bottom: 0; }
+  dt { font-weight: bold; margin-top: 15px; }
+  dd { margin: 5px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.6; }
+</style>
+<main>
+  <h1 id="page-title">四路判分表</h1>
+  <div class="filters">
+    <label><input id="misses" type="checkbox">只看有扣分的题</label>
+    <span id="visible-count" aria-live="polite"></span>
+  </div>
+  <div class="table-frame">
+    <table>
+      <thead><tr><th scope="col">题号</th><th scope="col">政策原文 Wiki<small>1/1 · 100%</small></th><th scope="col">结构化知识 Wiki<small>1/1 · 100%</small></th><th scope="col">传统 RAG<small>1/1 · 100%</small></th><th scope="col">传统 RAG + Jev<small>1/1 · 100%</small></th></tr></thead>
+      <tbody><tr data-result="correct"><th scope="row">0013</th><td><button type="button" class="grade pass" data-cell="0013-source_wiki" aria-label="第 0013 题，政策原文 Wiki，通过">通过</button></td><td><button type="button" class="grade pass" data-cell="0013-knowledge_wiki" aria-label="第 0013 题，结构化知识 Wiki，通过">通过</button></td><td><button type="button" class="grade pass" data-cell="0013-traditional" aria-label="第 0013 题，传统 RAG，通过">通过</button></td><td><button type="button" class="grade pass" data-cell="0013-traditional_jev" aria-label="第 0013 题，传统 RAG + Jev，通过">通过</button></td></tr></tbody>
+    </table>
+  </div>
+</main>
+<dialog id="detail" aria-labelledby="detail-title">
+  <header><h2 id="detail-title"></h2><form method="dialog"><button type="submit" autofocus>关闭</button></form></header>
+  <dl>
+    <dt>题目</dt><dd id="question"></dd>
+    <dt>政策参考日</dt><dd id="date"></dd>
+    <dt>标准答案</dt><dd id="gold"></dd>
+    <dt>该路线答复</dt><dd id="answer"></dd>
+  <dt>DeepSeek 判分理由</dt><dd id="judge-reason"></dd></dl>
+</dialog>
+<script id="cell-data" type="application/json">{"0013-source_wiki": {"number": "0013", "route": "政策原文 Wiki", "verdict": "通过", "question": "长住金管规字〔2025〕5号通知何时施行？", "gold": "长住金管规字〔2025〕5号通知自2025年5月7日起施行。", "answer": "长住金管规字〔2025〕5号通知自2025年5月7日起施行。", "date": "2026-12-10"}, "0013-knowledge_wiki": {"number": "0013", "route": "结构化知识 Wiki", "verdict": "通过", "question": "长住金管规字〔2025〕5号通知何时施行？", "gold": "长住金管规字〔2025〕5号通知自2025年5月7日起施行。", "answer": "长住金管规字〔2025〕5号通知自2025年5月7日起施行。", "date": "2026-12-10"}, "0013-traditional": {"number": "0013", "route": "传统 RAG", "verdict": "通过", "question": "长住金管规字〔2025〕5号通知何时施行？", "gold": "长住金管规字〔2025〕5号通知自2025年5月7日起施行。", "answer": "长住金管规字〔2025〕5号通知自2025年5月7日起施行。", "date": "2026-12-10"}, "0013-traditional_jev": {"number": "0013", "route": "传统 RAG + Jev", "verdict": "通过", "question": "长住金管规字〔2025〕5号通知何时施行？", "gold": "长住金管规字〔2025〕5号通知自2025年5月7日起施行。", "answer": "长住金管规字〔2025〕5号通知自2025年5月7日起施行。", "date": "2026-12-10"}}</script>
+<script>
+  const judgeReasons = {"0013-source_wiki": "准确回答长住金管规字〔2025〕5号通知自2025年5月7日起施行，与参考答案一致，无错漏或误导性补充。", "0013-knowledge_wiki": "准确回答长住金管规字〔2025〕5号通知自2025年5月7日起施行，与参考答案一致，无错漏或误导性补充。", "0013-traditional": "准确回答长住金管规字〔2025〕5号通知自2025年5月7日起施行，与参考答案一致，无错漏或误导性补充。", "0013-traditional_jev": "准确回答长住金管规字〔2025〕5号通知自2025年5月7日起施行，与参考答案一致，无错漏或误导性补充。"};
+  const cells = JSON.parse(document.querySelector("#cell-data").textContent);
+  const dialog = document.querySelector("#detail");
+  const filter = document.querySelector("#misses");
+  const rows = Array.from(document.querySelectorAll("tbody tr"));
+  document.querySelector("#page-title").textContent = document.title;
+  document.querySelector("table").addEventListener("click", event => {
+    const button = event.target.closest("button[data-cell]");
+    if (!button) return;
+    const cell = cells[button.dataset.cell];
+    document.querySelector("#detail-title").textContent = `第 ${cell.number} 题 · ${cell.route} · ${cell.verdict}`;
+    for (const field of ["question", "date", "gold", "answer"]) {
+      document.getElementById(field).textContent = cell[field];
+    }
+    document.getElementById("judge-reason").textContent = judgeReasons[button.dataset.cell];
+    dialog.showModal();
+  });
+  function updateRows() {
+    for (const row of rows) row.hidden = filter.checked && row.dataset.result === "correct";
+    document.querySelector("#visible-count").textContent = `显示 ${rows.filter(row => !row.hidden).length} / ${rows.length} 题`;
+  }
+  filter.addEventListener("change", updateRows);
+  updateRows();
+</script>
+</html>

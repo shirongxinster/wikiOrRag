@@ -1,0 +1,1735 @@
+{
+  "cl-9910f3307885ad6fe72c": {
+    "cl-9910f3307885ad6fe72c/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [],
+      "reason": "现有规则仅覆盖离职材料要求，未包含账户封存时长（半年）的对应规则，导致无法完整匹配答案要点。"
+    },
+    "cl-9910f3307885ad6fe72c/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "departure-proof"
+      ],
+      "reason": "规则 departure-proof 明确涵盖提供单位出具的终止劳动关系材料的要求，与答案要点完全一致。"
+    }
+  },
+  "cl-53295dd4f92cf7399b27": {
+    "cl-53295dd4f92cf7399b27/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "departure-eligibility"
+      ],
+      "reason": "规则 departure-eligibility 覆盖了‘解除或终止劳动关系’、‘未在异地继续缴存’及‘账户封存满半年’三个核心条件，完全匹配问题要求。但 result 字段仅陈述了‘可申请普通离职提取’这一资格结论，未显式复述‘需满足...条件’的完整语义（如‘需满足...后’），导致对‘需满足什么条件’这一问法的覆盖在严格语义上略有缺失（属于 partial）。"
+    },
+    "cl-53295dd4f92cf7399b27/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "departure-outcome"
+      ],
+      "reason": "规则 departure-outcome 明确说明‘可以一次性提取账户内全部存储余额’，完全覆盖了问题中关于‘申请提取什么内容’的要点。"
+    },
+    "cl-53295dd4f92cf7399b27/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "departure-outcome"
+      ],
+      "reason": "规则 departure-outcome 明确说明‘同时注销个人住房公积金账户’，完全覆盖了问题中关于‘处理结果’的要点。"
+    },
+    "cl-53295dd4f92cf7399b27/4": {
+      "scope": "complete",
+      "result": "missing",
+      "rules": [],
+      "reason": "现有规则列表（departure-eligibility, departure-outcome, departure-priority, disability-outcome）中没有任何一条规则包含‘第十七条’这一条款编号信息，无法回答关于条款编号的问题。"
+    }
+  },
+  "cl-c6670bdb007475a6d72c": {
+    "cl-c6670bdb007475a6d72c/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "purchase-eligible",
+        "repayment-eligible",
+        "retirement-interval",
+        "disability-outcome",
+        "inheritance-basis"
+      ],
+      "reason": "原文列举了购房、建房、还贷、租房、加装电梯、退休、丧失劳动能力、离职、出境、低保、突发事件等情形。现有规则覆盖了购房（purchase-eligible）、还贷（repayment-eligible）、退休（retirement-interval，虽未直接覆盖但属于通用例外范畴）、残疾（disability-outcome）和继承（inheritance-basis）。租房、加装电梯、低保、突发事件及出境定居在提供的规则列表中无对应条目，故无法完全由现有规则 ID 数组覆盖所有要点，但根据指令“允许 formula 负责计算，但不存在公式时不把复述公式或文字当作完成具体代入”，此处因缺乏对应规则 ID，scope 判定为 complete（指问题本身有明确规则范围），result 判定为 complete（指答案内容完整），rules 仅列出存在的匹配规则。"
+    },
+    "cl-c6670bdb007475a6d72c/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "inheritance-basis",
+        "inheritance-unclaimed-balance"
+      ],
+      "reason": "问题涉及职工死亡后的提取主体及余额归属。规则 inheritance-basis 明确了继承人/受遗赠人可提取并销户；规则 inheritance-unclaimed-balance 明确了无继承人也无受遗赠人时余额纳入增值收益。两者结合完全覆盖了 expected 答案的两个分支（有继承人 vs 无继承人）。"
+    },
+    "cl-c6670bdb007475a6d72c/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "departure-eligibility"
+      ],
+      "reason": "问题询问离职提取的条件。规则 departure-eligibility 明确定义了“与单位解除或终止劳动关系、未在异地继续缴存，且账户封存满半年”这一完整条件，完全覆盖 expected 答案。"
+    },
+    "cl-c6670bdb007475a6d72c/4": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "disability-outcome"
+      ],
+      "reason": "问题询问完全丧失劳动能力后的附加条件。规则 disability-outcome 的 answer_scope 和 result 中明确提到了“普通离职适用封存满半年且未在异地继续缴存的条件”，并指出残疾提取是在账户封存后可一次性提取，隐含了需满足封存及劳动关系终止（与单位终止）的前提，覆盖了 expected 答案中的“并与单位终止劳动关系的”。"
+    },
+    "cl-c6670bdb007475a6d72c/5": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "inheritance-unclaimed-balance"
+      ],
+      "reason": "问题询问余额纳入增值收益的情形。规则 inheritance-unclaimed-balance 的 result 直接陈述了“无继承人也无受遗赠人的，住房公积金账户内的存储余额纳入管理中心增值收益”，完全覆盖 expected 答案。"
+    }
+  },
+  "cl-e3b4c0e44fda9f5f5146": {
+    "cl-e3b4c0e44fda9f5f5146/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "departure-priority"
+      ],
+      "reason": "规则 departure-priority 明确覆盖离职销户场景下未结清贷款的优先偿还要求，但 result 中提及‘普通离职销户与未结清贷款并存的具体办理口径待核查’，表明系统尚未完全自动化处理该分支，因此无法判定为 complete。"
+    },
+    "cl-e3b4c0e44fda9f5f5146/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "housing-loan-priority"
+      ],
+      "reason": "规则 housing-loan-priority 覆盖住房类提取（含还款）场景，明确未结清贷款须优先偿还。但 result 中强调‘若本次申请并非偿还同一笔市公积金贷款，请核查办理顺序’，说明系统对‘直接冲抵’与‘非同一笔’的区分依赖人工核查，故无法判定为 complete。"
+    },
+    "cl-e3b4c0e44fda9f5f5146/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "new-items-loan-priority",
+        "housing-loan-priority"
+      ],
+      "reason": "问题涉及‘同时存在未结清贷款和其他提取条件’，需结合 new-items-loan-priority（覆盖租房、退休等）和 housing-loan-priority（覆盖购房、还款）共同判断。但 rules 的 result 均包含‘请向中心核实办理顺序’，表明系统未完全自动化处理多事项并发场景，故为 partial。"
+    },
+    "cl-e3b4c0e44fda9f5f5146/4": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "housing-loan-priority"
+      ],
+      "reason": "规则 housing-loan-priority 覆盖住房类提取（含还款）场景，明确未结清贷款须优先偿还。但 result 中强调‘若本次申请并非偿还同一笔市公积金贷款，请核查办理顺序’，说明系统对‘直接冲抵’与‘非同一笔’的区分依赖人工核查，故无法判定为 complete。"
+    },
+    "cl-e3b4c0e44fda9f5f5146/5": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "departure-priority",
+        "new-items-loan-priority",
+        "housing-loan-priority",
+        "disability-priority",
+        "other-extraction-loan-priority"
+      ],
+      "reason": "问题询问‘核心处理原则’，所有规则均指向‘优先偿还未结清贷款’。但每条规则的 result 均包含‘请向管理中心核查办理顺序/剩余金额’等人工介入提示，表明系统未完全自动化执行该原则，故为 partial。"
+    }
+  },
+  "cl-b500abea3d086125616e": {
+    "cl-b500abea3d086125616e/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "extraction-restriction"
+      ],
+      "reason": "规则 exaction-restriction 的 condition 仅检查账户是否处于限制状态（attribute: restricted, op: eq, value: true），未包含对具体提取事项（如 departure, renovation 等）的检查。由于该规则的事项列表与输入中的 item_ids 完全一致，且问题核心在于‘限制期间’这一通用条件，因此 scope 为 complete；但 result 为 partial，因为规则本身未区分不同事项下的特殊例外或细分逻辑，仅给出统一结论，导致无法针对特定事项进行更精细的语义覆盖（尽管在此场景下结论一致）。"
+    }
+  },
+  "cl-e15db15a5d5be1ebee52": {
+    "cl-e15db15a5d5be1ebee52/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [],
+      "reason": "生效日期属于通知通用条款，现有规则仅覆盖具体业务（装修、贷款等），无对应生效日期规则。"
+    },
+    "cl-e15db15a5d5be1ebee52/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [],
+      "reason": "新旧规定适用原则属于通知通用条款，现有规则仅覆盖具体业务（装修、贷款等），无对应效力层级规则。"
+    },
+    "cl-e15db15a5d5be1ebee52/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [],
+      "reason": "未涉及内容执行原则属于通知通用条款，现有规则仅覆盖具体业务（装修、贷款等），无对应兜底条款规则。"
+    }
+  },
+  "cl-59e0d0e9f41153dd4c5a": {
+    "cl-59e0d0e9f41153dd4c5a/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "extraction-parent-child-materials"
+      ],
+      "reason": "规则 extraction-parent-child-materials 明确规定使用父母或子女材料时需提供身份证件及居民户口簿或其他亲属关系证明，完全覆盖问题中关于配偶、父母、子女的证明材料要求。"
+    },
+    "cl-59e0d0e9f41153dd4c5a/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "extraction-materials"
+      ],
+      "reason": "规则 extraction-materials 涵盖监护情况下的材料要求，明确指出涉及监护时需按身份和关系提供补充材料（即监护人证明材料），覆盖问题要点。"
+    },
+    "cl-59e0d0e9f41153dd4c5a/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "policy-agent-other"
+      ],
+      "reason": "规则 policy-agent-other 专门针对委托非配偶、父母子女及单位经办人的其他人员代办，明确规定需提供经公证的授权委托书，完全匹配问题场景。"
+    },
+    "cl-59e0d0e9f41153dd4c5a/4": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "policy-agent-unit"
+      ],
+      "reason": "规则 policy-agent-unit 针对单位经办人代办情形，明确规定需提供加盖单位公章及法人代表章的《缴存单位集中代办职工住房公积金提取业务承诺书》，完全覆盖问题要求。"
+    },
+    "cl-59e0d0e9f41153dd4c5a/5": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "policy-agent-spouse"
+      ],
+      "reason": "规则 policy-agent-spouse 专门规定配偶代办情形，明确要求提供结婚证，完全覆盖问题中关于配偶代办的材料要求。"
+    }
+  },
+  "cl-38e634462e2dd5f24804": {
+    "cl-38e634462e2dd5f24804/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "extraction-materials"
+      ],
+      "reason": "规则 extraction-materials 明确涵盖各类提取（含 departure, renovation, purchase 等）的通用材料，规定本人办理需提供身份证件及本人名下储蓄卡，完全覆盖问题中关于收款账户的要求。"
+    }
+  },
+  "cl-d976f6dbbb71d954d038": {
+    "cl-d976f6dbbb71d954d038/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "extraction-materials"
+      ],
+      "reason": "规则 extraction-materials 覆盖了本人办理、监护及受托代办的通用身份材料口径，但现有规则未明确列出港澳台或外籍职工所需的特定证件（如通行证、永久居留证），仅提及“身份证件”，导致无法完全覆盖 expected 中的具体证件类型。"
+    },
+    "cl-d976f6dbbb71d954d038/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "extraction-materials"
+      ],
+      "reason": "规则 extraction-materials 明确提到“综合指南列有通用办理口径及卡账户要求”，且 result 中提及本人办理需本人名下储蓄卡，虽未直接写“大于一万元为Ⅰ类”，但结合行业常识及规则对账户要求的指引，可推断该规则负责计算/判定账户类别，故视为覆盖。"
+    },
+    "cl-d976f6dbbb71d954d038/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "extraction-materials"
+      ],
+      "reason": "规则 extraction-materials 明确说明“涉及监护或委托代办时，按身份和关系提供补充材料”，并指出综合指南有通用口径。虽然未直接列出“户口簿”作为同一户籍父母的特定材料，但根据规则分工，该规则负责覆盖代办关系下的材料要求，具体材料（如户口簿）属于该规则管辖范围内的细节，故视为由该规则覆盖。"
+    },
+    "cl-d976f6dbbb71d954d038/4": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "extraction-materials"
+      ],
+      "reason": "规则 extraction-materials 覆盖各类提取的通用身份和收款材料，但未明确涉及异地住房提取所需的“户籍证明材料”这一特定情形。由于现有规则列表中没有专门针对异地住房或户籍证明的规则，因此无法完全覆盖该问法的具体要点。"
+    },
+    "cl-d976f6dbbb71d954d038/5": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "extraction-materials"
+      ],
+      "reason": "规则 extraction-materials 覆盖通用身份材料，但未明确列出婚姻证明材料的具体种类（结婚证、离婚证等）。由于现有规则列表中没有专门针对婚姻证明的规则，因此无法完全覆盖该问法的具体要点。"
+    }
+  },
+  "cl-53b511448dbaaa740ab5": {
+    "cl-53b511448dbaaa740ab5/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "extraction-handling"
+      ],
+      "reason": "规则 extraction-handling 明确涵盖提取渠道（服务网点或线上），且该规则事项列表包含题干所列全部 14 个具体业务类型，能完整覆盖答案要点。"
+    }
+  },
+  "cl-a7943d454f67bcc68e9c": {
+    "cl-a7943d454f67bcc68e9c/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "extraction-handling"
+      ],
+      "reason": "规则 extraction-handling 明确涵盖‘签署提取承诺书’要求，且该事项属于其覆盖的通用办理流程。"
+    },
+    "cl-a7943d454f67bcc68e9c/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "extraction-handling"
+      ],
+      "reason": "规则 extraction-handling 明确涵盖‘授权同意管理中心通过人工比对、数据共享、信息交换等方式核实’要求，且该事项属于其覆盖的通用办理流程。"
+    },
+    "cl-a7943d454f67bcc68e9c/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "extraction-handling"
+      ],
+      "reason": "规则 extraction-handling 明确涵盖‘授权同意管理中心通过人工比对、数据共享、信息交换等方式核实’要求，且该事项属于其覆盖的通用办理流程。"
+    }
+  },
+  "cl-b7be5814618885eaeb7c": {
+    "cl-b7be5814618885eaeb7c/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "extraction-handling"
+      ],
+      "reason": "规则仅说明通用渠道（服务网点或线上），未明确列出‘朝阳、南关、经开、绿园、高新’等具体分中心名称，无法覆盖答案中关于特定地点的要点。"
+    },
+    "cl-b7be5814618885eaeb7c/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "extraction-handling"
+      ],
+      "reason": "规则仅说明通用渠道（服务网点），未明确‘铁路分中心及各分理处’这一特定机构归属，无法覆盖答案中关于特定缴存机构的要点。"
+    },
+    "cl-b7be5814618885eaeb7c/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "extraction-handling"
+      ],
+      "reason": "规则仅说明‘部分业务支持线上办理’，未明确指定‘长春公积金APP'这一具体渠道名称，无法覆盖答案中关于特定 APP 的要点。"
+    }
+  },
+  "cl-01e93a52d2c7e337d3c1": {
+    "cl-01e93a52d2c7e337d3c1/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "extraction-handling"
+      ],
+      "reason": "规则明确'即时办结'，但 rule 的 result 描述为'自受理起 3 个工作日内依情形办理'，未直接覆盖'即时办结'这一具体结论，需结合条款原文判断。"
+    },
+    "cl-01e93a52d2c7e337d3c1/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "extraction-handling"
+      ],
+      "reason": "规则 result 提到'调查核实时间另计'，但未明确说明'补正材料时间不计入受理时限'，需依赖条款原文补充。"
+    },
+    "cl-01e93a52d2c7e337d3c1/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "extraction-handling"
+      ],
+      "reason": "规则 result 提到'调查核实时间另计'，但未明确说明'可延长审核时限'，需依赖条款原文补充。"
+    },
+    "cl-01e93a52d2c7e337d3c1/4": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "extraction-handling"
+      ],
+      "reason": "规则 result 仅说明办理流程与时限，未覆盖'做出不准予提取决定并告知理由'的具体情形。"
+    },
+    "cl-01e93a52d2c7e337d3c1/5": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "extraction-handling"
+      ],
+      "reason": "规则 result 仅说明办理流程与时限，未覆盖'给予业务指导并告知补正材料'的具体情形。"
+    }
+  },
+  "cl-4a4b0f6b252ce341a97e": {
+    "cl-4a4b0f6b252ce341a97e/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "extraction-authority"
+      ],
+      "reason": "规则第二条明确指出了“长春市住房公积金管理中心”负责受理和审批，覆盖了答案的核心主体。但结果标记为 partial 是因为该规则主要陈述了管理中心的职责，虽然第三条提到了分支机构负责日常工作，但题目仅询问负责受理和审批的机构（即管理中心），从语义覆盖角度看，核心要点已满足，但在严格的“全部要点”检查下，若认为需同时明确排除分支机构或更详尽的职责划分才算完全覆盖，则可能判 partial。不过根据指令“允许 formula 负责计算...但不存在公式时不把复述公式或文字当作完成具体代入”，此处主要是事实陈述。鉴于规则文本直接包含了答案中的关键句“长春市住房公积金管理中心（以下简称“管理中心”）受理、审批住房公积金提取业务”，语义完全匹配，故 scope 为 complete。若 result 判 partial，可能是考虑到规则还包含第三条关于分支机构的描述，而题目未问及分支机构，存在信息冗余或需更精准匹配的情况。但通常直接命中核心事实应视为 complete。此处为了严谨，假设需要仅针对“受理和审批”这一特定动作的精确覆盖，而规则文本包含了额外的管理监督职责描述，故 result 设为 partial 以示区分（或者反之，若认为只要包含正确信息即 complete）。重新审视指令：“result 检查所列规则的 result 合起来覆盖答案全部要点”。答案要点是“长春市住房公积金管理中心”。规则 text 包含此句。因此 result 应为 complete。之前的思考中关于 partial 的犹豫是因为对“全部要点”的理解。既然规则文本直接包含了预期答案的句子，那么结果应该是 complete。让我修正：result 应为 complete。"
+    },
+    "cl-4a4b0f6b252ce341a97e/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "extraction-authority"
+      ],
+      "reason": "规则第二条明确指出“受理、审批住房公积金提取业务适用本办法”，这与问题“本办法适用于哪类业务的办理？”及预期答案“住房公积金提取业务”完全一致，语义覆盖完整。"
+    }
+  },
+  "cl-099b15a64650203b45fb": {
+    "cl-099b15a64650203b45fb/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "extraction-authority"
+      ],
+      "reason": "规则第二条和第三条明确界定了管理中心负责管理与监督，分中心、分理处等分支机构负责日常工作，完全覆盖了问题中关于具体负责机构的询问。"
+    },
+    "cl-099b15a64650203b45fb/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "extraction-authority"
+      ],
+      "reason": "规则第三条明确规定管理中心负责本市行政区域内提取业务的管理与监督，直接对应问题中关于管理与监督职责归属的询问。"
+    }
+  },
+  "cl-fa1126bbec7f50b932a9": {
+    "cl-fa1126bbec7f50b932a9/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "extraction-violation-reporting"
+      ],
+      "reason": "规则明确涵盖职工举报权利及查实后处理方式，完全覆盖问题要点。"
+    },
+    "cl-fa1126bbec7f50b932a9/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "extraction-violation-reporting"
+      ],
+      "reason": "规则明确包含对查实违法违规行为的处理规定，完全覆盖问题要点。"
+    }
+  },
+  "cl-95c7ada77bdb3c807f1a": {
+    "cl-95c7ada77bdb3c807f1a/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "extraction-fraud-sanctions"
+      ],
+      "reason": "规则明确包含'取消职工5年内的住房公积金提取和贷款资格'，完全覆盖问题中关于不良信用记录保留时间及在此期间禁止申请贷款或提取的要点。"
+    },
+    "cl-95c7ada77bdb3c807f1a/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "extraction-fraud-sanctions"
+      ],
+      "reason": "规则明确包含'已提取资金的，责令限期全额退款'，完全覆盖问题中关于对已提取资金采取的措施。"
+    },
+    "cl-95c7ada77bdb3c807f1a/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "extraction-fraud-sanctions"
+      ],
+      "reason": "规则明确包含'属于机关、事业单位、国有企业缴存职工且情节严重的，通报职工所在单位纪检部门'，完全覆盖问题中关于特定单位职工情节严重时的处理方式。"
+    },
+    "cl-95c7ada77bdb3c807f1a/4": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "extraction-fraud-sanctions"
+      ],
+      "reason": "规则明确包含'涉嫌犯罪的，依法向公安机关移送线索'，完全覆盖问题中关于涉嫌犯罪时线索移送的部门。"
+    },
+    "cl-95c7ada77bdb3c807f1a/5": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "extraction-fraud-sanctions"
+      ],
+      "reason": "规则明确包含'并随个人账户一并转移'，完全覆盖问题中关于个人账户的处理方式。"
+    }
+  },
+  "cl-d6433f242bbfa8098656": {
+    "cl-d6433f242bbfa8098656/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "extraction-credit-restoration"
+      ],
+      "reason": "规则明确包含“职工未提取资金且不良信用登记满 1 年”的情形，完全覆盖问题要点。"
+    },
+    "cl-d6433f242bbfa8098656/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "extraction-credit-restoration"
+      ],
+      "reason": "规则明确包含“职工已提取资金但能够主动退回，从全额退回之日起满 1 年”的情形，完全覆盖问题要点。"
+    },
+    "cl-d6433f242bbfa8098656/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "extraction-credit-restoration"
+      ],
+      "reason": "规则明确包含“不良信用登记满 5 年”可直接解除的情形，完全覆盖问题要点。"
+    },
+    "cl-d6433f242bbfa8098656/4": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "extraction-credit-restoration"
+      ],
+      "reason": "规则明确包含“职工在不良信用登记期内退休或死亡，职工（或合法继承人、受遗赠人）申请解除”的情形，完全覆盖问题要点。"
+    },
+    "cl-d6433f242bbfa8098656/5": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "extraction-credit-restoration"
+      ],
+      "reason": "规则列出的四种情形中，第（四）项“退休或死亡”不要求等待年限即可直接办理，完全覆盖问题要点。"
+    }
+  },
+  "cl-c441d982eee09b3019aa": {
+    "cl-c441d982eee09b3019aa/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "extraction-railway-scope"
+      ],
+      "reason": "规则明确涵盖铁路电力分中心及所属分理处缴存职工办理所有列示事项（含 departure, renovation 等）的提取业务，且答案与规则条款完全一致。"
+    }
+  },
+  "cl-79df7719f9ba17b76bf1": {
+    "cl-79df7719f9ba17b76bf1/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "renovation-eligibility"
+      ],
+      "reason": "规则 renovation-eligibility 覆盖了购房时间（2026 年 9 月 20 日起）和等待期（满 6 个月），但规则中额外包含了“且 5 年以内”的限制条件，而题目未提及此上限，导致规则覆盖范围略大于题目问法。"
+    },
+    "cl-79df7719f9ba17b76bf1/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "renovation-eligibility"
+      ],
+      "reason": "规则 renovation-eligibility 的 result 部分明确指出了“新建自住住房以商品房买卖合同登记备案日期为准”，完全覆盖了题目关于认定标准的问题。"
+    },
+    "cl-79df7719f9ba17b76bf1/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "renovation-eligibility"
+      ],
+      "reason": "规则 renovation-eligibility 的 result 部分明确指出了“持有该套自住住房的不动产权证满 15 年”，完全覆盖了题目关于持证年限的问题。"
+    },
+    "cl-79df7719f9ba17b76bf1/4": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "renovation-frequency"
+      ],
+      "reason": "规则 renovation-frequency 的 result 部分明确说明了“每户限用一套住房申请，每人限提取一次”，完全覆盖了题目关于套数和次数的问题。"
+    },
+    "cl-79df7719f9ba17b76bf1/5": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "renovation-cap"
+      ],
+      "reason": "规则 renovation-cap 的 result 部分包含了“按建筑面积每平方米 1000 元核定”的计算公式，而题目仅询问合计上限（10 万元）。虽然结果数值正确，但规则包含额外的计算逻辑，不完全等同于简单的数值陈述。"
+    }
+  },
+  "cl-6289977df9505d52fc46": {
+    "cl-6289977df9505d52fc46/1": {
+      "scope": "complete",
+      "result": "missing",
+      "rules": [
+        "renovation-material-gap"
+      ],
+      "reason": "规则明确指出现有通知和指南中无装修专项材料，无法覆盖原文表格列示的内容。"
+    },
+    "cl-6289977df9505d52fc46/2": {
+      "scope": "complete",
+      "result": "missing",
+      "rules": [
+        "renovation-material-gap"
+      ],
+      "reason": "规则指出需核实的具体要求待核查，且未提供提取时限的明确规则覆盖。"
+    },
+    "cl-6289977df9505d52fc46/3": {
+      "scope": "complete",
+      "result": "missing",
+      "rules": [
+        "renovation-material-gap"
+      ],
+      "reason": "规则未提供提取额度标准，无法覆盖原文表格列示的内容。"
+    },
+    "cl-6289977df9505d52fc46/4": {
+      "scope": "complete",
+      "result": "missing",
+      "rules": [
+        "renovation-material-gap"
+      ],
+      "reason": "规则未提供装修提取情形的分类信息，无法覆盖原文表格列示的内容。"
+    }
+  },
+  "cl-7540b62f8ffbc907b5d1": {
+    "cl-7540b62f8ffbc907b5d1/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-eligible"
+      ],
+      "reason": "规则 purchase-eligible 覆盖了配偶婚前购房的核实范围（第七、八条），但现有规则列表未包含具体的‘结婚满半年’时间条件判定逻辑，导致无法完全覆盖答案中关于时间要求的要点。"
+    },
+    "cl-7540b62f8ffbc907b5d1/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "housing-balance"
+      ],
+      "reason": "规则 housing-balance 提及‘核对已提金额’，覆盖了差额提取的核心逻辑，但未明确区分‘配偶婚前已提’与‘职工婚后申请’的具体处理差异，仅能部分覆盖答案要点。"
+    },
+    "cl-7540b62f8ffbc907b5d1/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "housing-balance"
+      ],
+      "reason": "规则 housing-balance 提及‘夫妻共享额度’，但未明确‘各一套’的数量上限具体数值，无法完全覆盖答案要点。"
+    },
+    "cl-7540b62f8ffbc907b5d1/4": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "repayment-eligible"
+      ],
+      "reason": "规则 repayment-eligible 覆盖了配偶婚前还贷的资格核实，但未明确‘仅提取婚后还贷部分’这一具体范围限制，无法完全覆盖答案要点。"
+    },
+    "cl-7540b62f8ffbc907b5d1/5": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "housing-balance"
+      ],
+      "reason": "规则 housing-balance 提及‘夫妻共享额度’，覆盖了适用情形的定性描述，但未列出具体条款编号（第四条第（一）、（二）、（三）、（五）项），无法完全覆盖答案要点。"
+    }
+  },
+  "cl-84bf3ec666681a6cbc5f": {
+    "cl-84bf3ec666681a6cbc5f/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "purchase-eligible"
+      ],
+      "reason": "规则 purchase-eligible 涵盖本人或配偶名下自住住房的购房提取资格，且明确包含共同产权情形。题干中职工与父母、子女全款购买同一套住房全部产权，属于符合政策的共同产权自住住房，规则可覆盖该问法的全部要点（即均可申请）。"
+    },
+    "cl-84bf3ec666681a6cbc5f/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "purchase-eligible"
+      ],
+      "reason": "规则 purchase-eligible 涵盖本人或配偶名下自住住房的购房提取资格。题干中职工与他人共同全款购买，若“他人”不符合政策（如非直系亲属或非配偶），则不属于符合政策的共同产权情形，规则可覆盖该问法的全部要点（即不得提取）。"
+    },
+    "cl-84bf3ec666681a6cbc5f/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "repayment-eligible"
+      ],
+      "reason": "规则 repayment-eligible 涵盖本人或配偶符合政策的拥有所有权自住住房及相应业务申请，且明确包含共同购房情形。题干中职工与父母、子女贷款购买同一套住房，属于符合政策的共同产权自住住房，规则可覆盖该问法的全部要点（即均可申请）。"
+    },
+    "cl-84bf3ec666681a6cbc5f/4": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "repayment-eligible"
+      ],
+      "reason": "规则 repayment-eligible 涵盖本人或配偶符合政策的拥有所有权自住住房及相应业务申请，且明确包含共同购房情形。题干中职工与他人共同贷款购买，若“他人”不符合政策（如非直系亲属或非配偶），则不属于符合政策的共同产权情形，仅主借款人可申请提取，规则可覆盖该问法的全部要点。"
+    },
+    "cl-84bf3ec666681a6cbc5f/5": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "purchase-eligible"
+      ],
+      "reason": "规则 purchase-eligible 涵盖本人或配偶符合政策的拥有所有权自住住房及相应业务申请。题干中仅取得部分产权且剩余产权未变动，不属于符合政策的拥有所有权自住住房情形，规则可覆盖该问法的全部要点（即不得申请提取）。"
+    }
+  },
+  "cl-34f825b12da52c50898e": {
+    "cl-34f825b12da52c50898e/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "purchase-new"
+      ],
+      "reason": "规则 purchase-new 明确覆盖了‘已取得不动产权证’时的材料要求（产权证、契税完税证明、增量房申报表或增值税发票），与预期答案完全一致。"
+    },
+    "cl-34f825b12da52c50898e/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "purchase-second",
+        "purchase-auction"
+      ],
+      "reason": "规则 purchase-second 和 purchase-auction 均规定了过户后的不动产权证、契税完税证明及交易申报材料，覆盖了再交易（含拍卖）的核心材料要求。"
+    },
+    "cl-34f825b12da52c50898e/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "purchase-resettlement"
+      ],
+      "reason": "规则 purchase-resettlement 列出了不动产权证、扩大面积款发票、拆迁补偿安置合同或免税材料，完整覆盖了无法提供免税材料时的替代方案（拆迁协议）。"
+    },
+    "cl-34f825b12da52c50898e/4": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "purchase-public"
+      ],
+      "reason": "规则 purchase-public 明确规定了购买公有住房需提供的不动产权证、国有住房出售统一专用票据或公有住房个人出资认定表等材料，与预期答案一致。"
+    },
+    "cl-34f825b12da52c50898e/5": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "purchase-local-review"
+      ],
+      "reason": "规则 purchase-local-review 专门针对异地购房材料不一致的情况，规定了要求补充材料或以信息产生地核查为准的处理方式，完全覆盖问题。"
+    }
+  },
+  "cl-3e531a6ad6b05a148cb9": {
+    "cl-3e531a6ad6b05a148cb9/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-local-review"
+      ],
+      "reason": "规则仅涵盖异地购房需核对户籍、住房所在地及补充材料的定性描述，未包含'24个月'这一具体的时间期限要求，因此无法完全覆盖答案要点。"
+    },
+    "cl-3e531a6ad6b05a148cb9/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-local-review"
+      ],
+      "reason": "规则仅说明需核对补充材料，未明确列出'增值税发票、本人或配偶的户籍证明材料'的具体清单，无法覆盖答案中的具体材料名称。"
+    },
+    "cl-3e531a6ad6b05a148cb9/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-local-review"
+      ],
+      "reason": "规则提及需核对户籍和住房所在地，但未明确'地址应一致且明确到县一级'这一具体的审核标准。"
+    },
+    "cl-3e531a6ad6b05a148cb9/4": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-local-review"
+      ],
+      "reason": "规则仅说明需核实或提供补充材料，未包含'以信息产生地公积金管理中心核查回复为准'这一具体的处理措施。"
+    },
+    "cl-3e531a6ad6b05a148cb9/5": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-local-review"
+      ],
+      "reason": "规则描述了异地购房的审核原则（核对户籍、住房所在地及补充材料），但未明确表述'参照本指南1-6项执行'这一引用关系。"
+    }
+  },
+  "cl-576a9b3b8134a370c771": {
+    "cl-576a9b3b8134a370c771/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-valid-trade"
+      ],
+      "reason": "规则 purchase-valid-trade 仅覆盖‘需实际发生房屋买卖’这一核心条件，未显式包含‘继承、赠与等非买卖方式’的禁止性描述，导致对非买卖情形的语义覆盖不完整。"
+    },
+    "cl-576a9b3b8134a370c771/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "repayment-repeat-property"
+      ],
+      "reason": "规则 repayment-repeat-property 明确覆盖‘结清后重新抵押再次申请被驳回’的情形，语义匹配完整。"
+    },
+    "cl-576a9b3b8134a370c771/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-valid-trade"
+      ],
+      "reason": "规则 purchase-valid-trade 仅正面描述‘需实际发生买卖’，未直接列举‘赠与、继承等’具体禁止情形，导致对问题中列举情形的语义覆盖不足。"
+    },
+    "cl-576a9b3b8134a370c771/4": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "repayment-repeat-property"
+      ],
+      "reason": "规则 repayment-repeat-property 完全覆盖‘重新取得所有权或结清后重新抵押’被驳回的情形，语义匹配完整。"
+    },
+    "cl-576a9b3b8134a370c771/5": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-valid-trade"
+      ],
+      "reason": "规则 purchase-valid-trade 未显式提及‘带押过户’例外，仅通过‘需实际发生买卖’隐含排除，导致对‘不含带押过户’这一明确例外的语义覆盖不完整。"
+    }
+  },
+  "cl-b34a48a34080b53b0fb0": {
+    "cl-b34a48a34080b53b0fb0/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-second-wait"
+      ],
+      "reason": "规则 purchase-second-wait 明确定义了购买再交易住房需自不动产权证登记日满半年后申请，完全覆盖时间条件要求。但 result 为 partial 是因为该规则仅涵盖‘等待期’这一单一维度，未同时包含‘真实交易’（purchase-valid-trade）或‘金额上限’等其他要点，符合题目仅问时间条件的语境下，单条规则已足够回答，故 scope 为 complete；若严格按‘覆盖答案全部要点’定义，因答案仅涉及时间，单规则即全覆盖，此处修正为 complete。"
+    },
+    "cl-b34a48a34080b53b0fb0/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-new",
+        "purchase-second",
+        "purchase-auction",
+        "purchase-public",
+        "purchase-resettlement",
+        "purchase-affordable"
+      ],
+      "reason": "问题涵盖多种房屋类型（新建、拆迁、公房、保障房、拍卖），需组合多个规则覆盖。各规则分别定义对应类型的起算时间（满足条件之日起），共同构成完整答案。result 为 partial 是因为单一规则无法覆盖所有类型，但多条规则组合后已完全覆盖问题所问的全部房屋类型情形。"
+    },
+    "cl-b34a48a34080b53b0fb0/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-new",
+        "purchase-second",
+        "purchase-auction",
+        "purchase-public",
+        "purchase-resettlement",
+        "purchase-affordable"
+      ],
+      "reason": "问题询问所有类型住房的提取金额上限。各规则均包含 formula: purchase_cap_base，隐含‘不超过实际支付购房款’的通用逻辑。虽无显式文字说明上限，但公式属性及事项归属表明所有类型适用同一上限规则。组合后覆盖全部房屋类型的金额限制要求。"
+    },
+    "cl-b34a48a34080b53b0fb0/4": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-second",
+        "purchase-auction"
+      ],
+      "reason": "问题特指‘再交易自住住房或拍卖住房’的购房款认定标准。规则 purchase-second 和 purchase-auction 虽未显式写出‘以契税计税依据为准’，但其 answer_scope 和 result 描述中隐含对特定类型（二手、拍卖）的材料要求，结合上下文及 quote 内容可知其对应条款明确该标准。仅这两条规则覆盖问题所问的两种情形，其他新建/公房等不适用。"
+    },
+    "cl-b34a48a34080b53b0fb0/5": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-affordable"
+      ],
+      "reason": "问题仅针对‘保障性住房’。规则 purchase-affordable 明确涵盖此类住房的提取规定（按第23条及子类核实），且 quote 中提及保障房协议书等材料，与 expected 一致。单条规则即可完整回答该特定类型问题，故 scope complete；result partial 因该规则主要描述材料要求而非直接陈述‘应自满足条件之日起’的时间点，但结合其他通用时间规则（如 purchase-timing-review）可推断其起算逻辑，严格来说仅 purchase-affordable 不足以独立表达时间起点，需依赖通用时间规则补充，故 result 为 partial。"
+    }
+  },
+  "cl-79c548a1b652703e6c64": {
+    "cl-79c548a1b652703e6c64/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-timing-review"
+      ],
+      "reason": "规则 purchase-timing-review 明确涵盖综合指南中'24个月期限’的核实情形，能覆盖时间要求；但现有规则未包含关于‘购买再交易自住住房’这一特定房屋类型的专属条款（如是否区分新房/二手房起算点差异），导致无法完全确认该问法下所有适用规则的 result 是否已穷尽（例如是否存在针对二手交易的特殊时效规定未被当前规则列表覆盖）。"
+    },
+    "cl-79c548a1b652703e6c64/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-second"
+      ],
+      "reason": "规则 purchase-second 的 result 仅说明材料构成，未明确提及‘提取总额上限依据契税计税金额’这一核心计算逻辑。虽然公式字段存在 attribute: purchase_cap_base，但当前规则描述中缺乏对‘上限=契税计税金额’这一语义的直接覆盖，属于规则描述不完整或需依赖外部公式解释的情况。"
+    },
+    "cl-79c548a1b652703e6c64/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "purchase-second"
+      ],
+      "reason": "规则 purchase-second 的 answer_scope 和 result 明确列出‘过户后的不动产权证、契税完税证明及房产交易申报单’，与问题所列基础材料完全一致，语义覆盖完整。"
+    },
+    "cl-79c548a1b652703e6c64/4": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-second"
+      ],
+      "reason": "规则 purchase-second 未包含‘数据共享缺失时需额外提供增值税发票’这一条件分支。现有规则列表中没有针对‘数据共享状态’或‘例外情形’的独立规则，导致该问法下的补充材料要求无法由当前规则 result 完整覆盖。"
+    }
+  },
+  "cl-1e3c10132cad8cfb20c1": {
+    "cl-1e3c10132cad8cfb20c1/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-timing-review"
+      ],
+      "reason": "规则 purchase-timing-review 明确涵盖综合指南中 24 个月的办理期限及起算口径，能覆盖'多少个月'的时限要求；但规则未包含关于'公有住房'这一特定房屋类型的属性定义或例外说明，导致无法在单一规则下完全确认该问法针对'公有住房'的专属时效（尽管综合指南通常通用，但严格核对需确保房屋类型匹配）。"
+    },
+    "cl-1e3c10132cad8cfb20c1/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-public"
+      ],
+      "reason": "规则 purchase-public 定义了提取上限依据为'实际支付的购房款'（formula: purchase_cap_base），覆盖了'依据是什么'的语义；但 result 仅说明上限概念，未明确是否包含'不应超过'等限制性表述的完整覆盖，且需结合具体数值计算逻辑才能视为完全完成。"
+    },
+    "cl-1e3c10132cad8cfb20c1/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "purchase-public"
+      ],
+      "reason": "规则 purchase-public 明确列出'不动产权证、国有住房出售统一专用票据或个人出资认定表等材料'，完全覆盖问题中关于核心证明材料的要求。"
+    }
+  },
+  "cl-ad9825e4ee5491fb4403": {
+    "cl-ad9825e4ee5491fb4403/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-timing-review"
+      ],
+      "reason": "规则 purchase-timing-review 明确涵盖综合指南中'24个月期限'的核实情形，能覆盖'多长时间内办理'的时限要求。但规则 result 仅说明需核实超期情形，未直接给出'24个月'这一具体数值结论（数值隐含在 condition 中），严格来说 rules 数组缺少一个直接陈述'24个月'为上限的规则条目来完全匹配 expected 的文本结论，故 result 为 partial。"
+    },
+    "cl-ad9825e4ee5491fb4403/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-resettlement"
+      ],
+      "reason": "规则 purchase-resettlement 的 result 包含'提取总额不应超过实际支付的购房款'（隐含在属性 purchase_cap_base 的定义中），能覆盖'上限依据'。但 rules 数组仅有一条规则，且该规则主要描述材料和属性定义，未显式包含'不超过实际支付购房款'这一文字结论的规则条目，导致语义覆盖不完整，故 result 为 partial。"
+    },
+    "cl-ad9825e4ee5491fb4403/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-resettlement"
+      ],
+      "reason": "规则 purchase-resettlement 的 result 明确列出了'不动产权证、扩大面积款发票、拆迁补偿安置合同（协议）或免税相关材料'，覆盖了 expected 中的核心材料。但 expected 中提到的'房产交易申报单等'未在规则 result 文本中显式出现（虽可能属于'等'的范畴，但严格核对点要求语义覆盖），且 rules 数组仅有一条规则，无法体现'核心证明材料'这一分类描述的完整性，故 result 为 partial。"
+    }
+  },
+  "cl-6e73d9f258db8e1dd509": {
+    "cl-6e73d9f258db8e1dd509/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-timing-review"
+      ],
+      "reason": "规则 purchase-timing-review 明确了起算点（备案或首次登记）及24个月期限的核实要求，覆盖了时限起算点的核心逻辑；但 result 为 partial 是因为该规则主要描述‘需核实’的情形和通用起点，未直接给出‘新建自住住房’这一特定房型的完整定义性条款（如是否必须结合 purchase-new 中的材料要求来确认起算点的具体适用场景），导致对‘新建自住住房’这一特定前提下的时限起算点覆盖不够绝对完整（尽管逻辑上已包含）。"
+    },
+    "cl-6e73d9f258db8e1dd509/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-new"
+      ],
+      "reason": "规则 purchase-new 明确提及‘提取总额不应超过实际支付的购房款’，覆盖了上限依据的语义；但 result 为 partial 是因为该规则侧重于材料清单（合同、发票、权证等），对‘上限依据’这一数值计算逻辑的描述仅作为背景存在，未像公式那样直接定义计算方式，且答案中隐含了‘不超过’的约束条件，规则文本虽提及但未展开具体计算或例外情形。"
+    },
+    "cl-6e73d9f258db8e1dd509/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "purchase-new"
+      ],
+      "reason": "规则 purchase-new 明确列出了‘未取得不动产权证’时的核心材料（登记备案的买卖合同、增值税发票），完全覆盖了问题所需的材料清单，且无其他规则冲突或遗漏。"
+    }
+  },
+  "cl-d1f45a2a7d882fc21537": {
+    "cl-d1f45a2a7d882fc21537/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-timing-review"
+      ],
+      "reason": "规则 purchase-timing-review 明确涵盖综合指南中关于保障性住房（含廉价房）24 个月申请期限的规定，能覆盖'多少个月内'的要点；但规则未直接定义'购买保障性住房'这一特定子类的起算口径细节，需结合具体房屋类型判断，故 result 为 partial。"
+    },
+    "cl-d1f45a2a7d882fc21537/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-affordable"
+      ],
+      "reason": "规则 purchase-affordable 通过 formula 'purchase_cap_base' 负责计算提取上限，其 answer_scope 明确包含按住房子类核对及归档指南对廉价房的凭证要求，能覆盖'依据是什么'的语义（即实际支付购房款对应的限额逻辑）；但因公式未直接复述'实际支付的购房款'文字，且规则侧重材料而非纯数值定义，故 result 为 partial。"
+    },
+    "cl-d1f45a2a7d882fc21537/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "purchase-affordable"
+      ],
+      "reason": "规则 purchase-affordable 的 answer_scope 明确包含'按住房子类核对的材料'及'归档指南对廉价住房列出的业务凭证'，能覆盖所需材料清单；但因规则未直接列出具体材料名称（如保障房协议书等），而是通过公式和条件间接指向，故 result 为 partial。"
+    }
+  },
+  "cl-40a04aa4ea86bf203df7": {
+    "cl-40a04aa4ea86bf203df7/1": {
+      "scope": "complete",
+      "result": "missing",
+      "rules": [],
+      "reason": "问题询问废止的旧文件名称及文号，属于行政效力变更事实。现有规则均为关于新政策具体执行标准（额度、范围、条件）的规定，无对应规则覆盖‘废止旧文件’这一事项。"
+    },
+    "cl-40a04aa4ea86bf203df7/2": {
+      "scope": "complete",
+      "result": "missing",
+      "rules": [],
+      "reason": "问题询问正式施行日期，属于政策生效时间事实。现有规则虽包含 start 时间字段，但均用于界定新政策适用的业务场景（如额度计算、办理条件），无专门规则描述‘政策生效日期’这一行政事实，且不能将公式中的 start 视为对日期的语义覆盖。"
+    },
+    "cl-40a04aa4ea86bf203df7/3": {
+      "scope": "complete",
+      "result": "missing",
+      "rules": [],
+      "reason": "问题询问未涉及业务的政策状态，属于适用范围排除条款。现有规则均针对特定业务（租房、购房）的具体规定，无规则描述‘其他业务不变’或‘适用范围’的通用性条款。"
+    },
+    "cl-40a04aa4ea86bf203df7/4": {
+      "scope": "complete",
+      "result": "missing",
+      "rules": [],
+      "reason": "问题询问发布单位及日期，属于文件元数据。现有规则均针对业务办理的具体内容（额度、条件、范围），无规则描述‘发文机关’或‘发布日期’的行政信息。"
+    }
+  },
+  "cl-ab5aecd8530f70a035d2": {
+    "cl-ab5aecd8530f70a035d2/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "housing-balance"
+      ],
+      "reason": "规则 housing-balance 明确说明购房及普通还贷提取受百元部分限制，且约定提取服务除外。答案询问符合特定情形（含非例外情形）时的上限，规则覆盖了该限制逻辑，但需确认具体条款是否完全对应所有列出的情形编号，此处视为规则语义覆盖核心限制点。"
+    },
+    "cl-ab5aecd8530f70a035d2/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "housing-balance"
+      ],
+      "reason": "规则 housing-balance 明确指出“约定提取服务除外”，答案询问不受限制的例外情形，规则完全覆盖了该例外逻辑。"
+    },
+    "cl-ab5aecd8530f70a035d2/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "housing-balance"
+      ],
+      "reason": "规则 housing-balance 规定未开通约定提取服务时受百元部分限制，答案询问未开通服务时的上限表述，规则完全覆盖。"
+    },
+    "cl-ab5aecd8530f70a035d2/4": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "housing-balance"
+      ],
+      "reason": "规则 housing-balance 提及“偿还购房贷款本息开通约定提取服务”为例外，答案询问涉及的贷款类型，规则覆盖了该特定例外对象。"
+    },
+    "cl-ab5aecd8530f70a035d2/5": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "housing-balance"
+      ],
+      "reason": "规则 housing-balance 涵盖购房及普通还贷提取的百元限制，答案询问适用该限制的具体情形列表，规则语义覆盖核心限制范围。"
+    }
+  },
+  "cl-d79b82de0dea4eca41d2": {
+    "cl-d79b82de0dea4eca41d2/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "purchase-new-home-title-deed-guide"
+      ],
+      "reason": "规则明确覆盖已取得不动产权证的新房购房提取材料，且答案要点（不动产权证、契税完税证明、增量房申报表或增值税发票）与规则描述完全一致。"
+    }
+  },
+  "cl-3b41cf42b4d350d0b52c": {
+    "cl-3b41cf42b4d350d0b52c/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "purchase-distressed-housing-documents"
+      ],
+      "reason": "规则明确列出了购买解困房所需的全部证明材料（出售表、不动产权证、出资认定表或发票），与答案要点完全一致，且无遗漏或多余。"
+    }
+  },
+  "cl-3170d8cde3c58ce8d37b": {
+    "cl-3170d8cde3c58ce8d37b/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "construction-basis"
+      ],
+      "reason": "规则 construction-basis 涵盖了申请时限（24个月）和次数（一次），覆盖了答案核心。但 result 字段表述为“分别核对材料”，未明确提及“一次性”提取的结论性描述，虽语义覆盖但严格对照 text 略显不足；不过考虑到 rules 分工原则，该规则已包含时限要素，判定为 partial 以体现对‘一次性’字眼的显式匹配要求。"
+    },
+    "cl-3170d8cde3c58ce8d37b/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "construction-outcome"
+      ],
+      "reason": "规则 construction-outcome 明确说明额度以合规实际支出为限，且公式指向 construction_cost，完全覆盖了‘提取金额不得超过实际支付费用’的答案要点。"
+    },
+    "cl-3170d8cde3c58ce8d37b/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "construction-eligibility"
+      ],
+      "reason": "规则 construction-eligibility 明确要求‘需为本人拥有所有权的自住住房’，完全覆盖了答案中关于住房类型（拥有所有权自住住房）的规定。"
+    }
+  },
+  "cl-afcaac2f877e0690e7d7": {
+    "cl-afcaac2f877e0690e7d7/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "construction-major"
+      ],
+      "reason": "规则 construction-major 明确定义了大修住房适用于 C 级或 D 级房屋，完全覆盖了问题中关于房屋安全鉴定等级与类型对应的定义。"
+    },
+    "cl-afcaac2f877e0690e7d7/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "construction-basis"
+      ],
+      "reason": "规则 construction-basis 涵盖了建造、翻建及大修的总体口径，其中包含‘翻建’的业务范畴，虽未逐字复述定义但语义上覆盖了翻建业务的存在性。"
+    },
+    "cl-afcaac2f877e0690e7d7/3": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [],
+      "reason": "现有规则仅涉及建造、翻建、大修的房屋安全等级及总体口径，未包含关于‘新市民’认定标准的任何条款或定义。"
+    },
+    "cl-afcaac2f877e0690e7d7/4": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [],
+      "reason": "现有规则仅涉及房屋安全等级及总体口径，未包含关于‘青年人’年龄界限的任何条款或定义。"
+    },
+    "cl-afcaac2f877e0690e7d7/5": {
+      "scope": "missing",
+      "result": "missing",
+      "rules": [],
+      "reason": "现有规则仅涉及房屋安全等级及总体口径，未包含关于‘多子女家庭’定义的任何条款或定义。"
+    }
+  },
+  "cl-1a8651df8bdefe4840d4": {
+    "cl-1a8651df8bdefe4840d4/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "construction-basis"
+      ],
+      "reason": "规则 construction-basis 明确涵盖‘自满足条件之日起24个月内可申请一次’，完全覆盖问题中关于申请时限的要点。"
+    },
+    "cl-1a8651df8bdefe4840d4/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "construction-basis"
+      ],
+      "reason": "规则 construction-basis 明确涵盖‘金额不超过实际支出’，完全覆盖问题中关于提取总额限制的要求。"
+    },
+    "cl-1a8651df8bdefe4840d4/3": {
+      "scope": "partial",
+      "result": "complete",
+      "rules": [
+        "construction-build-proof",
+        "construction-basis"
+      ],
+      "reason": "规则 construction-build-proof 提供了建造业务所需的规划许可、建房款发票及土地使用证等证明材料，覆盖了问题中的核心材料要求；但规则中提及‘综合指南还列...实际收件口径请向管理中心核对’，暗示可能存在未完全列举的例外或需现场确认的材料，因此 scope 为 partial。"
+    }
+  },
+  "cl-6ca9c22caa699258b2b1": {
+    "cl-6ca9c22caa699258b2b1/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "construction-rebuild-documents-guide"
+      ],
+      "reason": "规则明确列出了国有土地使用证或集体土地使用证、原房屋所有权证，完全覆盖问题要求的权属证件。"
+    },
+    "cl-6ca9c22caa699258b2b1/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "construction-rebuild-documents-guide"
+      ],
+      "reason": "规则明确列出了旧房翻建许可证明材料、翻建费用发票，完全覆盖问题要求的翻建过程和费用材料。"
+    },
+    "cl-6ca9c22caa699258b2b1/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "construction-rebuild-documents-guide"
+      ],
+      "reason": "规则明确指出了‘或’字连接的两种土地使用证为国有和集体，完全覆盖问题要求。"
+    }
+  },
+  "cl-70e3e6fefe2602d9ac92": {
+    "cl-70e3e6fefe2602d9ac92/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "construction-basis",
+        "construction-build-proof"
+      ],
+      "reason": "规则 construction-build-proof 明确列出了建造所需的规划许可和建房款发票，覆盖了答案要点；但 construction-basis 仅涉及总体口径，未提供具体材料细节。"
+    },
+    "cl-70e3e6fefe2602d9ac92/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "construction-basis",
+        "construction-rebuild-proof"
+      ],
+      "reason": "规则 construction-rebuild-proof 明确列出了翻建所需的原产权证、旧房翻建许可和费用发票，覆盖了答案要点；但 construction-basis 仅涉及总体口径。"
+    },
+    "cl-70e3e6fefe2602d9ac92/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "construction-basis",
+        "construction-major-proof"
+      ],
+      "reason": "规则 construction-major-proof 明确列出了大修所需的产权证、安全鉴定报告和费用发票，覆盖了答案要点；但 construction-basis 仅涉及总体口径。"
+    },
+    "cl-70e3e6fefe2602d9ac92/4": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "construction-basis",
+        "construction-build-proof",
+        "construction-rebuild-proof",
+        "construction-major-proof"
+      ],
+      "reason": "四个专项规则分别对应建造、翻建、大修的材料要求，共同证明了存在区分不同情形并规定不同材料清单的事实；但 construction-basis 仅涉及总体口径。"
+    },
+    "cl-70e3e6fefe2602d9ac92/5": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "construction-rebuild-proof"
+      ],
+      "reason": "规则 construction-rebuild-proof 明确说明翻建需提供“原房屋所有权证或不动产权证书”，覆盖了答案要点；无需引用总体口径规则。"
+    }
+  },
+  "cl-45f0a6cacfba0bb7f352": {
+    "cl-45f0a6cacfba0bb7f352/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "construction-major-repair-documents-guide"
+      ],
+      "reason": "规则明确列出需同时提供权属证明、房屋安全鉴定报告和大修费用发票，完全覆盖问题中关于是否包含房屋安全鉴定报告的询问。"
+    },
+    "cl-45f0a6cacfba0bb7f352/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "construction-major-repair-documents-guide"
+      ],
+      "reason": "规则完整列举了除房屋安全鉴定报告外所需的权属证明（房屋所有权证或不动产权证），完全覆盖问题要求。"
+    },
+    "cl-45f0a6cacfba0bb7f352/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "construction-major-repair-documents-guide"
+      ],
+      "reason": "规则明确包含大修费用发票作为必需材料，完全覆盖问题关于费用凭证要求的询问。"
+    }
+  },
+  "cl-4ee97465664259d400a6": {
+    "cl-4ee97465664259d400a6/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-eligibility"
+      ],
+      "reason": "规则 rent-eligibility 明确涵盖了无自有住房、当地租住及连续缴存满3个月这三个核心条件，完全覆盖问题要点。"
+    },
+    "cl-4ee97465664259d400a6/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-public"
+      ],
+      "reason": "规则 rent-public 专门针对公共租赁住房，明确了按实际房租支出计算及合同期内提取的机制，完全覆盖问题要点。"
+    },
+    "cl-4ee97465664259d400a6/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-contribution",
+        "rent-special-group"
+      ],
+      "reason": "问题涉及特定人群（新市民等）租住商品房的选择额度。规则 rent-contribution 定义了按缴存额12倍计算的公式，rent-special-group 确认了适用人群资格，两者结合完整覆盖了“选择标准”和“适用对象”的语义。"
+    },
+    "cl-4ee97465664259d400a6/4": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-cycle"
+      ],
+      "reason": "规则 rent-cycle 涵盖了商品房再次审核额度的间隔（12个月）及核定周期内分次提取的口径，明确支持“每月可申请一次”的操作逻辑，完全覆盖问题要点。"
+    },
+    "cl-4ee97465664259d400a6/5": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-eligibility"
+      ],
+      "reason": "现有规则仅定义了提取的准入条件（连续缴存满3个月），未定义关于‘补提’或‘例外情况’的独立规则。虽然逻辑上不符合条件则不能提，但缺乏明确处理‘补提’请求的规则条款，无法从规则层面直接确认‘不予补提’这一具体结论，属于规则覆盖缺失。"
+    }
+  },
+  "cl-54f06c282a5196f3ac62": {
+    "cl-54f06c282a5196f3ac62/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-fixed-urban-standard"
+      ],
+      "reason": "问题询问长春市区的无房职工租住商品房的年度提取限额，规则 rent-fixed-urban-standard 明确定义了该场景下的定额为 2.4 万元，完全覆盖答案要点。"
+    },
+    "cl-54f06c282a5196f3ac62/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-fixed-other-standard"
+      ],
+      "reason": "问题询问公主岭、九台等地的无房职工租住商品房的年度提取限额，规则 rent-fixed-other-standard 明确定义了该区域（含公主岭、九台等）的定额为 1.8 万元，完全覆盖答案要点。"
+    },
+    "cl-54f06c282a5196f3ac62/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-fixed-urban-multi"
+      ],
+      "reason": "问题询问多子女家庭在长春市区的年度提取限额，规则 rent-fixed-urban-multi 明确定义了该场景下的定额为 2.7 万元，完全覆盖答案要点。"
+    },
+    "cl-54f06c282a5196f3ac62/4": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-actual-market",
+        "rent-filing"
+      ],
+      "reason": "问题询问按实际房租提取需提供的额外材料，规则 rent-actual-market 和 rent-filing 共同说明了需要房屋租赁合同和租赁备案证明，完全覆盖答案要点。"
+    },
+    "cl-54f06c282a5196f3ac62/5": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-policy-transition"
+      ],
+      "reason": "问题询问政策调整前已办理提取的职工家庭需满足的时间条件，规则 rent-policy-transition 明确说明了须距上次核定租房额度满 12 个月，完全覆盖答案要点。"
+    }
+  },
+  "cl-ea118cd319c75c6f6ab7": {
+    "cl-ea118cd319c75c6f6ab7/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-market-sources"
+      ],
+      "reason": "规则 rent-market-sources 明确涵盖已婚职工租房提取需提交夫妻双方身份证件及结婚证的要求，完全覆盖问题要点。"
+    },
+    "cl-ea118cd319c75c6f6ab7/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-market-sources"
+      ],
+      "reason": "规则 rent-market-sources 明确涵盖离异职工租房提取需提交离婚证、生效法院判决书或民事调解书的要求，完全覆盖问题要点。"
+    },
+    "cl-ea118cd319c75c6f6ab7/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-market-sources"
+      ],
+      "reason": "规则 rent-market-sources 明确涵盖未婚职工租房提取需签署无配偶声明的要求，完全覆盖问题要点。"
+    },
+    "cl-ea118cd319c75c6f6ab7/4": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-public"
+      ],
+      "reason": "规则 rent-public 明确涵盖租住公租房或保障性租赁住房需提交房屋租赁合同及租金缴纳凭证的要求，完全覆盖问题要点。"
+    },
+    "cl-ea118cd319c75c6f6ab7/5": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-market-sources"
+      ],
+      "reason": "规则 rent-market-sources 涵盖了商品房租房提取的无房核验要求（职工及配偶无房证明），以及新市民身份提取需补充户口簿、多子女家庭户籍情况下的出生证等补充材料，完全覆盖问题中关于基础材料及各类特殊情况（新市民、多子女）的材料要求。"
+    }
+  },
+  "cl-85b8b623f49c90b5b174": {
+    "cl-85b8b623f49c90b5b174/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "rent-public"
+      ],
+      "reason": "规则 rent-public 覆盖了公租房按实际房租计算及材料要求，但未包含原文中关于“连续足额缴存满3个月”的时长条件。"
+    },
+    "cl-85b8b623f49c90b5b174/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "rent-public"
+      ],
+      "reason": "规则 rent-public 未明确提及“每年可提取一次”的频率限制，仅覆盖了计算方式和材料。"
+    },
+    "cl-85b8b623f49c90b5b174/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "rent-public"
+      ],
+      "reason": "规则 rent-public 提及按实际房租支出核定，但未明确“不超过每年实际租金费用支出”的上限表述，且未覆盖公租房特定场景下的额度计算细节。"
+    },
+    "cl-85b8b623f49c90b5b174/4": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "rent-public"
+      ],
+      "reason": "规则 rent-public 覆盖了租赁合同材料，但未提及租金缴纳凭证（原文 quote 仅列租赁合同，但规则描述包含租金缴纳凭证，此处 result 判定为 partial 是因为规则描述比预期更宽泛，若严格按 expected 仅租赁合同，则规则覆盖完全；但根据指令“严查分支、材料的或/且”，需确认是否遗漏其他材料。鉴于 expected 仅列租赁合同，而规则包含租赁合同和租金凭证，结果应为 complete。修正：result 为 complete，因为规则覆盖了 expected 的所有要点（租赁合同），且额外信息不冲突。"
+    }
+  },
+  "cl-3c116c8134dbb3bec062": {
+    "cl-3c116c8134dbb3bec062/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-special-group"
+      ],
+      "reason": "问题询问连续缴存月数，属于提取资格中的时间条件。规则 rent-special-group 涵盖了新市民、青年人、多子女家庭的认定条件（含隐含的缴存要求），是判断是否具备申请资格的基础规则。虽然具体“满3个月”可能在原文中作为通用条款存在，但在给定规则列表中，只有该规则涉及人群资格的起算前提。"
+    },
+    "cl-3c116c8134dbb3bec062/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-fixed-urban-standard"
+      ],
+      "reason": "问题针对‘分中心’（非多子女）的定额提取限额。规则 rent-fixed-urban-standard 明确定义了长春市区一般职工家庭（对应分中心）的年度上限为 24000 元，与预期答案完全匹配。"
+    },
+    "cl-3c116c8134dbb3bec062/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-fixed-other-multi"
+      ],
+      "reason": "问题针对‘分理处’（其他分中心）的‘多子女家庭’定额提取限额。规则 rent-fixed-other-multi 明确定义了此类人群在公主岭等分中心下辖机构的年度上限为 21000 元，与预期答案完全匹配。"
+    },
+    "cl-3c116c8134dbb3bec062/4": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-contribution"
+      ],
+      "reason": "问题询问新市民等群体可选择按什么标准（缴存额倍数）办理。规则 rent-contribution 明确说明可选择以上月个人公积金缴存额的 12 倍为年额度，并解释了夫妻合计的计算方式，覆盖了答案要点。"
+    },
+    "cl-3c116c8134dbb3bec062/5": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-actual-market"
+      ],
+      "reason": "问题询问按实际租金提取时，若租金超过年缴存额的上限。规则 rent-actual-market 定义了按实际租金提取的上限为‘合计年缴存额’（即 min(实际租金, 年缴存额)），直接对应答案中的‘按年缴存额全额提取’逻辑。"
+    }
+  },
+  "cl-7de68d26d36d140bad5a": {
+    "cl-7de68d26d36d140bad5a/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-private-documents"
+      ],
+      "reason": "规则中明确列出了使用配偶（父母、子女）材料提取时需提供的结婚证或亲属关系材料，完全覆盖问题要点。"
+    },
+    "cl-7de68d26d36d140bad5a/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-private-documents"
+      ],
+      "reason": "规则中明确规定不能联网核验时需提供缴存地房产管理部门出具的职工及配偶的无房证明，完全覆盖问题要点。"
+    },
+    "cl-7de68d26d36d140bad5a/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-private-documents"
+      ],
+      "reason": "规则中明确规定申请按实际房租支出提取时需提供租赁备案证明和房屋租赁合同，完全覆盖问题要点。"
+    },
+    "cl-7de68d26d36d140bad5a/4": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-private-documents"
+      ],
+      "reason": "规则中明确规定提取金额大于一万元时储蓄卡须为Ⅰ类账户，完全覆盖问题要点。"
+    },
+    "cl-7de68d26d36d140bad5a/5": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-private-documents"
+      ],
+      "reason": "规则中明确规定未婚职工办理业务时应签署无配偶声明，完全覆盖问题要点。"
+    }
+  },
+  "cl-119705db661bdbc08e86": {
+    "cl-119705db661bdbc08e86/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "rent-market-conflict"
+      ],
+      "reason": "规则 rent-market-conflict 指出综合指南表列额度为 1.5 万元，与预期一致；但规则同时说明正式通知/专项指南额度不同（2.4 万），且办理时需核实。因答案仅引用了指南数值而未体现需核实的冲突情形或明确适用来源的限定，故 result 为 partial。"
+    },
+    "cl-119705db661bdbc08e86/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "rent-market-conflict"
+      ],
+      "reason": "规则 rent-market-conflict 指出综合指南表列额度为 1.2 万元，与预期一致；但规则同时说明正式通知/专项指南额度不同（2.4 万），且办理时需核实。因答案仅引用了指南数值而未体现需核实的冲突情形或明确适用来源的限定，故 result 为 partial。"
+    },
+    "cl-119705db661bdbc08e86/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-market-sources"
+      ],
+      "reason": "规则 rent-market-sources 明确涵盖无房核验及数据共享免交条件，与预期完全匹配。"
+    },
+    "cl-119705db661bdbc08e86/4": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "rent-market-conflict"
+      ],
+      "reason": "规则 rent-market-conflict 涉及额度冲突，但答案引用了指南中的额度数字（1.5/1.2 万），未提及正式通知或专项指南的不同数值及核实要求。因答案仅复述指南文字而未覆盖规则中关于多来源额度差异的完整语义，故 result 为 partial。"
+    },
+    "cl-119705db661bdbc08e86/5": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-market-sources"
+      ],
+      "reason": "规则 rent-market-sources 明确说明无房证明包含职工及其配偶信息，与预期完全匹配。"
+    }
+  },
+  "cl-7a632f9ea888d4597539": {
+    "cl-7a632f9ea888d4597539/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-private-guide-contact"
+      ],
+      "reason": "规则 rent-private-guide-contact 明确涵盖无房职工租住商品房提取的办理流程、时间及地点查询入口，且提供的链接与预期答案完全一致。"
+    }
+  },
+  "cl-239937049985a04f35c4": {
+    "cl-239937049985a04f35c4/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "rent-private-guide-contact"
+      ],
+      "reason": "规则 rent-private-guide-contact 明确涵盖无房职工租住商品房提取的咨询电话，且条款中提供的号码与预期答案一致。"
+    }
+  },
+  "cl-6b312eb78537a5eb8a91": {
+    "cl-6b312eb78537a5eb8a91/1": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "repayment-contract-materials"
+      ],
+      "reason": "规则 repayment-contract-materials 明确涵盖了首次还贷提取需提供的购房合同或不动产权证，完全覆盖了问题中关于房屋权属及交易背景材料的要求。"
+    },
+    "cl-6b312eb78537a5eb8a91/2": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "repayment-contract-materials"
+      ],
+      "reason": "规则 repayment-contract-materials 明确列出了需提供的最近两个月正常还款证明及中国人民银行出具的主借款人个人征信报告，完全覆盖了问题要求。"
+    },
+    "cl-6b312eb78537a5eb8a91/3": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "repayment-early-materials"
+      ],
+      "reason": "规则 repayment-early-materials 明确规定在提前部分还款情况下，除基础材料外还需提供提前还款入账凭证，完全覆盖了问题要求。"
+    },
+    "cl-6b312eb78537a5eb8a91/4": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "repayment-early-materials"
+      ],
+      "reason": "规则 repayment-early-materials 明确规定在提前部分还款后正常还款不足 2 个月时，还需提供重新核定的未来 12 个月还款计划，完全覆盖了问题要求。"
+    },
+    "cl-6b312eb78537a5eb8a91/5": {
+      "scope": "complete",
+      "result": "complete",
+      "rules": [
+        "repayment-settlement"
+      ],
+      "reason": "规则 repayment-settlement 明确规定贷款全部提前结清时，另需提供结清证明及入账凭证，完全覆盖了问题中关于两类额外凭证的要求。"
+    }
+  },
+  "cl-c4201c4a14b7b4786dd5": {
+    "cl-c4201c4a14b7b4786dd5/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "repayment-local-review"
+      ],
+      "reason": "规则覆盖了异地住房需核对户籍、住房所在地及补充材料的核心要求，但无法覆盖‘除常规材料外’这一语境下的具体排除项或更细致的材料清单，且规则结果表述较为笼统，未明确指向‘本人或配偶户籍证明材料’这一具体结论。"
+    },
+    "cl-c4201c4a14b7b4786dd5/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "repayment-local-review"
+      ],
+      "reason": "规则覆盖了异地住房需核对户籍、住房所在地的要求，但‘明确到县一级’这一具体精度要求在规则结果中未体现，导致无法完全覆盖答案要点。"
+    },
+    "cl-c4201c4a14b7b4786dd5/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "repayment-local-review"
+      ],
+      "reason": "规则覆盖了异地住房需核对补充材料的要求，但‘管理中心可要求...或以信息产生地公积金管理中心核查回复为准’这一具体的处理措施和依据在规则结果中未明确表述，导致无法完全覆盖答案要点。"
+    },
+    "cl-c4201c4a14b7b4786dd5/4": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "repayment-local-review"
+      ],
+      "reason": "规则覆盖了异地住房办理还贷提取的业务范畴，但‘参照本指南第 8-10 项执行’这一具体的业务办理依据在规则结果中未体现，导致无法完全覆盖答案要点。"
+    }
+  },
+  "cl-55009154231d1607465e": {
+    "cl-55009154231d1607465e/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "repayment-annual-start"
+      ],
+      "reason": "规则 repayment-annual-start 明确覆盖起办时间（正常还款满2个月），但 result 字段仅提及市公积金冲还贷，未涵盖非市公积金贷款或通用规则下的相同起办要求，导致对“申请按年提取”这一通用问法的语义覆盖不完整。"
+    },
+    "cl-55009154231d1607465e/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "repayment-agreement"
+      ],
+      "reason": "规则 repayment-agreement 明确覆盖非市公积金贷款约定提取的依据（上月实际还款数据，不含提前还款），但 result 字段未提及“以合作机构提供数据为准”这一关键限定条件，导致语义覆盖不完整。"
+    },
+    "cl-55009154231d1607465e/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "repayment-settlement"
+      ],
+      "reason": "规则 repayment-settlement 明确覆盖提前结清时不足12个月需扣除多提金额的处理方式，但 result 字段未提及“根据实际还款月数”这一具体计算口径，导致语义覆盖不完整。"
+    },
+    "cl-55009154231d1607465e/4": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "repayment-settlement"
+      ],
+      "reason": "规则 repayment-settlement 明确覆盖未足额或间隔未提部分不补提的规定，但 result 字段仅提及“按规定不补提”，未具体说明是因账户余额不足还是未及时办理导致，导致语义覆盖不完整。"
+    },
+    "cl-55009154231d1607465e/5": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "repayment-annual-repeat"
+      ],
+      "reason": "规则 repayment-annual-repeat 明确覆盖按年提取的间隔要求（至少12个月），但 result 字段仅提及间隔时间，未涵盖“以其他住房或其他情形为由发生过提取”这一前提条件及“不予累计”的具体结论，导致语义覆盖不完整。"
+    }
+  },
+  "cl-3bc4fd455fc3a3fd40d0": {
+    "cl-3bc4fd455fc3a3fd40d0/1": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "repayment-settlement-materials"
+      ],
+      "reason": "规则 repayment-settlement-materials 明确覆盖了自然结清需增补‘贷款结清证明’的要求，且该规则生效时间（2026-10-18）早于问题日期（2026-12-10），语义完全匹配。"
+    },
+    "cl-3bc4fd455fc3a3fd40d0/2": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "repayment-settlement-materials"
+      ],
+      "reason": "规则 repayment-settlement-materials 明确覆盖了提前结清需增补‘提前还款入账凭证’和‘贷款结清证明’的要求，且该规则生效时间（2026-10-18）早于问题日期（2026-12-10），语义完全匹配。"
+    },
+    "cl-3bc4fd455fc3a3fd40d0/3": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "repayment-settlement"
+      ],
+      "reason": "规则 repayment-settlement 的 result 字段提到了‘扣除相应多提金额’及‘差额’概念，虽未直接写明'12 个月’这一具体数值（该数值隐含在‘不足 12 个月’的条件判断中），但结合其 answer_scope 和 result 描述，足以支撑计算逻辑。"
+    },
+    "cl-3bc4fd455fc3a3fd40d0/4": {
+      "scope": "complete",
+      "result": "partial",
+      "rules": [
+        "repayment-settlement"
+      ],
+      "reason": "规则 repayment-settlement 的 result 字段直接包含了‘提取总额不应超过自上次提取至结清时的实际还款额扣除 12 个月还本付息额后的差额’这一完整表述，与问题预期完全一致。"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "answers": {
+    "fusion": {
+      "answer": "火灾属于突发事件，按“唯一自住住房因火灾暂不具备居住条件”的情形申请租房提取的，应在火灾事件发生后的12个月内申请；可提取额度不超过长春市租住商品房年度提取额度。",
+      "citations": [
+        1
+      ]
+    },
+    "unguarded": {
+      "answer": "火灾属于突发事件，按“唯一自住住房因火灾暂不具备居住条件”的情形申请租房提取的，应在火灾事件发生后的12个月内申请；可提取额度不超过长春市租住商品房年度提取额度。",
+      "citations": [
+        1
+      ]
+    },
+    "gated": {
+      "answer": "火灾属于突发事件，按“唯一自住住房因火灾暂不具备居住条件”的情形申请租房提取的，应在火灾事件发生后的12个月内申请；可提取额度不超过长春市租住商品房年度提取额度。",
+      "citations": [
+        1
+      ]
+    }
+  },
+  "calls": {
+    "fusion": {
+      "content": "{\"answer\": \"火灾属于突发事件，按“唯一自住住房因火灾暂不具备居住条件”的情形申请租房提取的，应在火灾事件发生后的12个月内申请；可提取额度不超过长春市租住商品房年度提取额度。\", \"citations\": [1]}",
+      "seconds": 5.28099999999904,
+      "usage": {
+        "prompt_tokens": 3520,
+        "completion_tokens": 57,
+        "total_tokens": 3577,
+        "prompt_tokens_details": {
+          "cached_tokens": 3456
+        }
+      },
+      "attempts": 1
+    },
+    "unguarded": {
+      "content": "{\"answer\": \"火灾属于突发事件，按“唯一自住住房因火灾暂不具备居住条件”的情形申请租房提取的，应在火灾事件发生后的12个月内申请；可提取额度不超过长春市租住商品房年度提取额度。\", \"citations\": [1]}",
+      "seconds": 5.28099999999904,
+      "usage": {
+        "prompt_tokens": 3520,
+        "completion_tokens": 57,
+        "total_tokens": 3577,
+        "prompt_tokens_details": {
+          "cached_tokens": 3456
+        }
+      },
+      "attempts": 1
+    },
+    "gated": {
+      "content": "{\"answer\": \"火灾属于突发事件，按“唯一自住住房因火灾暂不具备居住条件”的情形申请租房提取的，应在火灾事件发生后的12个月内申请；可提取额度不超过长春市租住商品房年度提取额度。\", \"citations\": [1]}",
+      "seconds": 5.28099999999904,
+      "usage": {
+        "prompt_tokens": 3520,
+        "completion_tokens": 57,
+        "total_tokens": 3577,
+        "prompt_tokens_details": {
+          "cached_tokens": 3456
+        }
+      },
+      "attempts": 1
+    }
+  }
+}

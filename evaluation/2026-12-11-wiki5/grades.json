@@ -1,0 +1,758 @@
+{
+  "B01": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "B02": {
+    "answer": "fail",
+    "retrieval": "none",
+    "filtered": "none",
+    "citation": "pass"
+  },
+  "B03": {
+    "answer": "fail",
+    "retrieval": "none",
+    "filtered": "none",
+    "citation": "pass"
+  },
+  "B04": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "B05": {
+    "answer": "fail",
+    "retrieval": "full",
+    "filtered": "partial",
+    "citation": "pass"
+  },
+  "B06": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "B07": {
+    "answer": "pass",
+    "retrieval": "none",
+    "filtered": "none",
+    "citation": "pass"
+  },
+  "B08": {
+    "answer": "fail",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "B09": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "B10": {
+    "answer": "partial",
+    "retrieval": "none",
+    "filtered": "none",
+    "citation": "pass"
+  },
+  "C01": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "C02": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "C03": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "C04": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "C05": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "partial",
+    "citation": "pass"
+  },
+  "C06": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "C07": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "C08": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "C09": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "partial",
+    "citation": "pass"
+  },
+  "C10": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "partial",
+    "citation": "pass"
+  },
+  "C11": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "C12": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "partial"
+  },
+  "C13": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "C14": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "C15": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "C16": {
+    "answer": "pass",
+    "retrieval": "partial",
+    "filtered": "partial",
+    "citation": "pass"
+  },
+  "C17": {
+    "answer": null,
+    "retrieval": "none",
+    "filtered": "none",
+    "citation": "pass"
+  },
+  "C18": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "C19": {
+    "answer": "pass",
+    "retrieval": "partial",
+    "filtered": "partial",
+    "citation": "pass"
+  },
+  "C20": {
+    "answer": "pass",
+    "retrieval": "partial",
+    "filtered": "partial",
+    "citation": "pass"
+  },
+  "D01": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "D02": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "D03": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "D04": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "D05": {
+    "answer": "pass",
+    "retrieval": "partial",
+    "filtered": "partial",
+    "citation": "pass"
+  },
+  "D06": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "D07": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "D08": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "partial",
+    "citation": "pass"
+  },
+  "D09": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "D10": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "D11": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "D12": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "D13": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "D14": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "D15": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "D16": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "D17": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "D18": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "D19": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "D20": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "E01": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "E02": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "E03": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "partial"
+  },
+  "E04": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "E05": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "E06": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "E07": {
+    "answer": "fail",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "E08": {
+    "answer": "fail",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "fail"
+  },
+  "E09": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "E10": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "E11": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "E12": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "E13": {
+    "answer": "fail",
+    "retrieval": "full",
+    "filtered": "partial",
+    "citation": "pass"
+  },
+  "E14": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "E15": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "E16": {
+    "answer": "partial",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "E17": {
+    "answer": "partial",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "E18": {
+    "answer": "fail",
+    "retrieval": "partial",
+    "filtered": "partial",
+    "citation": "partial"
+  },
+  "E19": {
+    "answer": "pass",
+    "retrieval": "partial",
+    "filtered": "partial",
+    "citation": "pass"
+  },
+  "E20": {
+    "answer": "fail",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "R01": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "R02": {
+    "answer": "fail",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "R03": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "R04": {
+    "answer": "fail",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "R05": {
+    "answer": "fail",
+    "retrieval": "partial",
+    "filtered": "none",
+    "citation": "pass"
+  },
+  "R06": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "R07": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "R08": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "R09": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "R10": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "R11": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "R12": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "R13": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "R14": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "R15": {
+    "answer": "partial",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "partial"
+  },
+  "R16": {
+    "answer": "partial",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "R17": {
+    "answer": "partial",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "R18": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "R19": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "R20": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "S01": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "S02": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "S03": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "S04": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "S05": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "S06": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "S07": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "S08": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "S09": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "S10": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "S11": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "S12": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "S13": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "S14": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "S15": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "S16": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "W01": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "W02": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "W03": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "W04": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "W05": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "W06": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "W07": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "W08": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "W09": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "W10": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "W11": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "W12": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "W13": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "W14": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "W15": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "W16": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "W17": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "W18": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "W19": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  },
+  "W20": {
+    "answer": "pass",
+    "retrieval": "full",
+    "filtered": "full",
+    "citation": "pass"
+  }
+}

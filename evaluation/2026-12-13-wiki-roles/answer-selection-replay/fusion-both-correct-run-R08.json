@@ -1,0 +1,22 @@
+{
+  "source": "evaluation/2026-12-13-wiki-roles/fusion-both-correct-run/R08.json",
+  "selections": {
+    "traditional": {
+      "choice": "keep",
+      "route": "traditional",
+      "grade": {
+        "grade": "pass",
+        "reason": "准确指出须由房地产开发商盖章，并补充其属于保障性住房，内容正确。"
+      }
+    },
+    "wiki": {
+      "choice": "keep",
+      "route": "wiki",
+      "grade": {
+        "grade": "pass",
+        "reason": "准确指出收款收据须加盖房地产开发商印章，与参考答案一致。"
+      }
+    }
+  },
+  "seconds": 0.6719999999986612
+}

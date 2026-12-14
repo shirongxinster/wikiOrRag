@@ -1,0 +1,518 @@
+{
+  "cl-0cfe483dfe541a4e12e7/3": {
+    "grade": "fail",
+    "reason": "未选到能给出政策答复的规则。"
+  },
+  "cl-0e031c55a7031158b084/3": {
+    "grade": "fail",
+    "reason": "未选到能给出政策答复的规则。"
+  },
+  "cl-09f53b3e6dd3c008d410/3": {
+    "grade": "fail",
+    "reason": "未选到能给出政策答复的规则。"
+  },
+  "cl-09f53b3e6dd3c008d410/2": {
+    "grade": "partial",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-0e031c55a7031158b084/2": {
+    "grade": "fail",
+    "reason": "未选到能给出政策答复的规则。"
+  },
+  "cl-0e932b4ba835cddfe709/2": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-0cfe483dfe541a4e12e7/4": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-09f53b3e6dd3c008d410/1": {
+    "grade": "partial",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-0e932b4ba835cddfe709/1": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-0e031c55a7031158b084/1": {
+    "grade": "fail",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-119705db661bdbc08e86/1": {
+    "grade": "partial",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-119705db661bdbc08e86/4": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-1e3c10132cad8cfb20c1/2": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-1a8651df8bdefe4840d4/3": {
+    "grade": "partial",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-1e3c10132cad8cfb20c1/1": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-119705db661bdbc08e86/2": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-3bc4fd455fc3a3fd40d0/3": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-3bc4fd455fc3a3fd40d0/4": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-40a04aa4ea86bf203df7/4": {
+    "grade": "fail",
+    "reason": "未选定事项，结构化链路返回补问。"
+  },
+  "cl-44526d940057b3b171d4/1": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-44526d940057b3b171d4/3": {
+    "grade": "partial",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-40a04aa4ea86bf203df7/1": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-3c116c8134dbb3bec062/2": {
+    "grade": "partial",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-40a04aa4ea86bf203df7/3": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-53295dd4f92cf7399b27/2": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-53295dd4f92cf7399b27/4": {
+    "grade": "fail",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-539ca388b935205c6d83/1": {
+    "grade": "partial",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-55009154231d1607465e/1": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-55009154231d1607465e/3": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-53b511448dbaaa740ab5/1": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-55009154231d1607465e/5": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-567ebcae7be387785336/3": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-567ebcae7be387785336/1": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-567ebcae7be387785336/4": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-567ebcae7be387785336/2": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-576a9b3b8134a370c771/5": {
+    "grade": "fail",
+    "reason": "未选定事项，结构化链路返回补问。"
+  },
+  "cl-567ebcae7be387785336/5": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-576a9b3b8134a370c771/1": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-6289977df9505d52fc46/4": {
+    "grade": "fail",
+    "reason": "未选到能给出政策答复的规则。"
+  },
+  "cl-576a9b3b8134a370c771/2": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-576a9b3b8134a370c771/3": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-576a9b3b8134a370c771/4": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-6289977df9505d52fc46/1": {
+    "grade": "fail",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-59e0d0e9f41153dd4c5a/1": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-6e73d9f258db8e1dd509/2": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-6e73d9f258db8e1dd509/1": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-7540b62f8ffbc907b5d1/1": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-7540b62f8ffbc907b5d1/4": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-7540b62f8ffbc907b5d1/2": {
+    "grade": "partial",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-7540b62f8ffbc907b5d1/3": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-797a517fb71a4aff07cd/1": {
+    "grade": "partial",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-7540b62f8ffbc907b5d1/5": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-79c548a1b652703e6c64/1": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-79c548a1b652703e6c64/2": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-79df7719f9ba17b76bf1/2": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-79c548a1b652703e6c64/4": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-84a883146054b8db9dda/2": {
+    "grade": "fail",
+    "reason": "未选到能给出政策答复的规则。"
+  },
+  "cl-7d3998538d0162d98642/1": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-7d3998538d0162d98642/3": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-7d3998538d0162d98642/2": {
+    "grade": "partial",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-84a883146054b8db9dda/1": {
+    "grade": "fail",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-84a883146054b8db9dda/3": {
+    "grade": "fail",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-84a883146054b8db9dda/4": {
+    "grade": "partial",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-84bf3ec666681a6cbc5f/1": {
+    "grade": "partial",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-84bf3ec666681a6cbc5f/2": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-84a883146054b8db9dda/5": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-84bf3ec666681a6cbc5f/3": {
+    "grade": "fail",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-84bf3ec666681a6cbc5f/4": {
+    "grade": "partial",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-84bf3ec666681a6cbc5f/5": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-85b8b623f49c90b5b174/3": {
+    "grade": "fail",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-8d883c3fa56127931fca/3": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-85b8b623f49c90b5b174/4": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-8893e17e9b0ac36cc0e2/2": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-8893e17e9b0ac36cc0e2/4": {
+    "grade": "partial",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-8d883c3fa56127931fca/4": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-966261346054dc7986c6/2": {
+    "grade": "partial",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-966261346054dc7986c6/4": {
+    "grade": "partial",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-966261346054dc7986c6/5": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-8d883c3fa56127931fca/5": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-966261346054dc7986c6/3": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-a7943d454f67bcc68e9c/1": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-a7943d454f67bcc68e9c/2": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-97268b414c7f17175aa2/5": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-ad6e88d15afdf3102b58/3": {
+    "grade": "partial",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-ab5aecd8530f70a035d2/5": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-a7943d454f67bcc68e9c/3": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-ad9825e4ee5491fb4403/3": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-ad9825e4ee5491fb4403/1": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-ad9825e4ee5491fb4403/2": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-afcaac2f877e0690e7d7/2": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-afcaac2f877e0690e7d7/3": {
+    "grade": "partial",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-afcaac2f877e0690e7d7/5": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-b34a48a34080b53b0fb0/5": {
+    "grade": "fail",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-b34a48a34080b53b0fb0/4": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-b34a48a34080b53b0fb0/3": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-b34a48a34080b53b0fb0/2": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-c4201c4a14b7b4786dd5/4": {
+    "grade": "partial",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-b7be5814618885eaeb7c/3": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-cea0bfd847262d2ed1d9/1": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-c6670bdb007475a6d72c/1": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-cea0bfd847262d2ed1d9/2": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-cea0bfd847262d2ed1d9/3": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-c1a6e7552e35859ddfcf/4": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-cea0bfd847262d2ed1d9/4": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-cea0bfd847262d2ed1d9/5": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-e15db15a5d5be1ebee52/1": {
+    "grade": "fail",
+    "reason": "未选定事项，结构化链路返回补问。"
+  },
+  "cl-d1f45a2a7d882fc21537/2": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-d1f45a2a7d882fc21537/3": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-afcaac2f877e0690e7d7/4": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-d976f6dbbb71d954d038/1": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-d976f6dbbb71d954d038/4": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-d976f6dbbb71d954d038/3": {
+    "grade": "partial",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-e15db15a5d5be1ebee52/2": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-e15db15a5d5be1ebee52/3": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-e4c19a573cf6daedb1ed/1": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-e4c19a573cf6daedb1ed/5": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-e90aab339a5b90dca1dd/1": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-e90aab339a5b90dca1dd/2": {
+    "grade": "fail",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-e90aab339a5b90dca1dd/3": {
+    "grade": "partial",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-e90aab339a5b90dca1dd/5": {
+    "grade": "partial",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-f22d48340a903ade050c/1": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-e90aab339a5b90dca1dd/4": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-f700b085175ca98834f6/3": {
+    "grade": "fail",
+    "reason": "未选到能给出政策答复的规则。"
+  },
+  "cl-f22d48340a903ade050c/4": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-f22d48340a903ade050c/3": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-f4e2eb174af69018a662/4": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-f4e2eb174af69018a662/3": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-f4e2eb174af69018a662/5": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  },
+  "cl-fc53d6327400444247b9/1": {
+    "grade": "pass",
+    "reason": "Jev 原文答复核对"
+  }
+}

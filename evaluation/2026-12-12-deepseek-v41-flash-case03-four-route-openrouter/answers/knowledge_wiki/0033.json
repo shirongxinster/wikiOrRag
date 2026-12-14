@@ -1,0 +1,14 @@
+{
+  "answer": "房屋权属证明材料为：房屋所有权证或不动产权证。",
+  "citations": [
+    1,
+    2,
+    3
+  ],
+  "generation_s": [
+    3.8209
+  ],
+  "api_attempts": 1,
+  "wall_s": 3.821,
+  "errors": []
+}

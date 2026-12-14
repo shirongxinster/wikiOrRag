@@ -1,0 +1,29 @@
+检索阶段用时 55.9 秒
+开始 DeepSeek 作答 200
+作答 10 / 200
+作答重试 0004 traditional_jev 1 生成答复为空或引用编号超出证据范围
+作答 20 / 200
+作答 30 / 200
+作答 40 / 200
+作答 50 / 200
+作答 60 / 200
+作答 70 / 200
+作答 80 / 200
+作答 90 / 200
+作答 100 / 200
+作答 110 / 200
+作答 120 / 200
+作答 130 / 200
+作答 140 / 200
+作答 150 / 200
+作答 160 / 200
+作答 170 / 200
+作答 180 / 200
+作答 190 / 200
+作答 200 / 200
+Jev 评分 10 / 50
+Jev 评分 20 / 50
+Jev 评分 30 / 50
+Jev 评分 40 / 50
+Jev 评分 50 / 50
+全部完成 {"model": "deepseek-v4.1-flash", "judge_model": "typesafe/jev-1.13", "reasoning_effort": "low", "judge_provider": "openrouter", "evidence_jev_provider": "openrouter", "evidence_jev_model": "typesafe/jev-1.13", "questions": 50, "answers": 200, "phase_s": {"retrieval": 55.881, "generation": 796.132, "grade_deepseek": 8.163}, "new_evaluation_s": 860.176, "api_calls": 201, "api_median_s": 6.427, "generation_failures": 0, "grades": {"deepseek": {"source_wiki": {"pass": 48, "fail": 1, "partial": 1}, "knowledge_wiki": {"pass": 49, "fail": 1}, "traditional": {"pass": 48, "fail": 2}, "traditional_jev": {"pass": 48, "fail": 1, "partial": 1}}}}

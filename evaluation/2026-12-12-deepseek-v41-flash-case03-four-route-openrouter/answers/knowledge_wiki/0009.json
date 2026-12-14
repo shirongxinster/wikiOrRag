@@ -1,0 +1,13 @@
+{
+  "answer": "还需实地调查核实楼盘、栋号与申报材料是否相符。",
+  "citations": [
+    1,
+    2
+  ],
+  "generation_s": [
+    3.1829
+  ],
+  "api_attempts": 1,
+  "wall_s": 3.183,
+  "errors": []
+}

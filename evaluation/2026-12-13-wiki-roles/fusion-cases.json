@@ -1,0 +1,134 @@
+{
+  "W01": {
+    "replay": "current/P02.json",
+    "case_id": null,
+    "wiki": "wiki",
+    "category": "wiki-win"
+  },
+  "W02": {
+    "replay": "../2026-12-11-five-route-27b-48/comparison.json",
+    "case_id": "E08",
+    "wiki": "wiki",
+    "category": "wiki-win"
+  },
+  "W03": {
+    "replay": "../2026-12-11-five-route-27b-48/comparison.json",
+    "case_id": "E20",
+    "wiki": "wiki",
+    "category": "wiki-win"
+  },
+  "W04": {
+    "replay": "../2026-12-11-five-route-40/comparison.json",
+    "case_id": "E11",
+    "wiki": "wiki",
+    "category": "wiki-win"
+  },
+  "W05": {
+    "replay": "../2026-12-11-five-route-27b-48/comparison.json",
+    "case_id": "D03",
+    "wiki": "wiki",
+    "category": "wiki-win"
+  },
+  "W06": {
+    "replay": "../2026-12-11-five-route-27b-493/comparison.json",
+    "case_id": "cl-34f825b12da52c50898e/3",
+    "wiki": "wiki",
+    "category": "wiki-win"
+  },
+  "W07": {
+    "replay": "current/C08.json",
+    "case_id": null,
+    "wiki": "wiki",
+    "category": "wiki-win"
+  },
+  "W08": {
+    "replay": "confirmed/C02.json",
+    "case_id": null,
+    "wiki": "wiki",
+    "category": "wiki-win"
+  },
+  "W09": {
+    "replay": "run/C07.json",
+    "case_id": null,
+    "wiki": "wiki",
+    "category": "wiki-win"
+  },
+  "W10": {
+    "replay": "../2026-12-11-five-route-27b-48/comparison.json",
+    "case_id": "E17",
+    "wiki": "wiki",
+    "category": "wiki-win"
+  },
+  "R01": {
+    "replay": "rag-advantage-run/R01.json",
+    "case_id": null,
+    "wiki": "wiki",
+    "category": "rag-over-item"
+  },
+  "R02": {
+    "replay": "rag-advantage-run/R02.json",
+    "case_id": null,
+    "wiki": "wiki",
+    "category": "rag-over-item"
+  },
+  "R05": {
+    "replay": "rag-advantage-run/R05.json",
+    "case_id": null,
+    "wiki": "wiki",
+    "category": "rag-over-item"
+  },
+  "R06": {
+    "replay": "rag-advantage-run/R06.json",
+    "case_id": null,
+    "wiki": "wiki",
+    "category": "rag-over-item"
+  },
+  "R13": {
+    "replay": "current/C05.json",
+    "case_id": null,
+    "wiki": "wiki",
+    "category": "rag-over-item"
+  },
+  "R14": {
+    "replay": "../2026-12-11-five-route-27b-split-01/comparison.json",
+    "case_id": "cl-fea8de5e7a5e56a4e121/4",
+    "wiki": "wiki",
+    "category": "rag-over-item"
+  },
+  "S01": {
+    "replay": "confirmed/C01.json",
+    "case_id": null,
+    "wiki": "source",
+    "category": "rag-over-source"
+  },
+  "S02": {
+    "replay": "../2026-12-11-five-route-27b-48/comparison.json",
+    "case_id": "E18",
+    "wiki": "source",
+    "category": "rag-over-source"
+  },
+  "S03": {
+    "replay": "../2026-12-12-deepseek-v41-flash-case06-four-route/comparison.json",
+    "case_id": "cl-ceca51abeaafc9598502/1",
+    "wiki": "source",
+    "category": "rag-over-source"
+  },
+  "S04": {
+    "replay": "../2026-12-11-five-route-27b-493/comparison.json",
+    "case_id": "cl-ea118cd319c75c6f6ab7/1",
+    "wiki": "source",
+    "category": "rag-over-source"
+  },
+  "S05": {
+    "replay": "../2026-12-11-five-route-40/comparison.json",
+    "case_id": "D03",
+    "wiki": "source",
+    "category": "rag-over-source"
+  },
+  "S06": {
+    "replay": "current/E2054.json",
+    "case_id": null,
+    "wiki": "source",
+    "category": "rag-over-source"
+  }
+}

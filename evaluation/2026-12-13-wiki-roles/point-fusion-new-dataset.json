@@ -1,0 +1,38 @@
+{
+  "N01": {
+    "replay": "point-fusion-new-cases.json",
+    "case_id": "N01",
+    "wiki": "wiki",
+    "category": "new"
+  },
+  "N02": {
+    "replay": "point-fusion-new-cases.json",
+    "case_id": "N02",
+    "wiki": "wiki",
+    "category": "new"
+  },
+  "N03": {
+    "replay": "point-fusion-new-cases.json",
+    "case_id": "N03",
+    "wiki": "wiki",
+    "category": "new"
+  },
+  "N04": {
+    "replay": "point-fusion-new-cases.json",
+    "case_id": "N04",
+    "wiki": "wiki",
+    "category": "new"
+  },
+  "N05": {
+    "replay": "point-fusion-new-cases.json",
+    "case_id": "N05",
+    "wiki": "wiki",
+    "category": "new"
+  },
+  "N06": {
+    "replay": "point-fusion-new-cases.json",
+    "case_id": "N06",
+    "wiki": "wiki",
+    "category": "new"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "choice": "keep",
+  "selected": "baseline",
+  "seconds": 0.8280000000004293,
+  "grade": {
+    "grade": "pass",
+    "reason": "结论与参考答案一致，准予提取并即时办结，且正确限定适用条件。"
+  },
+  "baseline": {
+    "grade": "pass",
+    "reason": "结论与参考答案一致，准予提取并即时办结，且正确限定适用条件。"
+  }
+}

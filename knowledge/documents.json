@@ -1,0 +1,386 @@
+[
+  {
+    "id": "gold_sources/GJJ-001_长春市住房公积金提取管理办法_2025-03-13",
+    "title": "长春市住房公积金提取管理办法",
+    "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+    "sha256": "7acaf010217566577af4d1572336c1369b9c37a1ce634afc2b615f5f26d66847",
+    "published_at": "2025-03-13",
+    "doc_number": "长住金管规字〔2025〕1号",
+    "publisher": "长春市住房公积金管理委员会",
+    "source_url": null,
+    "metadata": {},
+    "warnings": [
+      "包含外部附件，未抽取：./P020250507393826502524.pdf"
+    ],
+    "effective_at": "2025-03-17",
+    "effective_until": null,
+    "links": [
+      {
+        "href": "http://zwgk.changchun.gov.cn/zcbm/szfgjj/gjjxxgkml/202503/t20250313_3386606.html",
+        "title": ""
+      },
+      {
+        "href": "http://zwgk.changchun.gov.cn/zcbm/szfgjj/gjjxxgkml/202503/t20250313_3386609.html",
+        "title": ""
+      },
+      {
+        "href": "./P020250507393826502524.pdf",
+        "title": ""
+      }
+    ]
+  },
+  {
+    "id": "gold_sources/GJJ-002_住房公积金新建商品房个人住房贷款业务指南_2024-09-04",
+    "title": "住房公积金新建商品房个人住房贷款业务指南",
+    "source": "raw/gold_sources/公积金/GJJ-002_住房公积金新建商品房个人住房贷款业务指南_2024-09-04.html",
+    "sha256": "37c672c2ffc5237e51e2bd94c90fb86f8f9bd8df9dc6375753ae01db3c9390af",
+    "published_at": "2024-09-04",
+    "doc_number": null,
+    "publisher": "长春市住房公积金管理中心",
+    "source_url": null,
+    "metadata": {},
+    "warnings": [],
+    "effective_at": null,
+    "effective_until": null,
+    "links": [
+      {
+        "href": "http://zfgjj.changchun.gov.cn/xxfb/zcfg/zcwj/202212/t20221231_3101214.html",
+        "title": ""
+      },
+      {
+        "href": "http://zfgjj.changchun.gov.cn/xxfb/zcfg/zcwj/202309/t20230915_3227435.html",
+        "title": ""
+      },
+      {
+        "href": "http://zfgjj.changchun.gov.cn/xxfb/zcfg/zcwj/202309/t20230915_3227426.html",
+        "title": ""
+      },
+      {
+        "href": "http://zfgjj.changchun.gov.cn/xxfb/zcfg/zcwj/202402/t20240227_3284307.html",
+        "title": ""
+      },
+      {
+        "href": "http://zfgjj.changchun.gov.cn/xxfb/zcfg/zcwj/202407/t20240725_3328331.html",
+        "title": ""
+      },
+      {
+        "href": "http://zfgjj.changchun.gov.cn/xxfb/zcfg/zcwj/202509/t20250928_3430867.html",
+        "title": ""
+      },
+      {
+        "href": "http://zfgjj.changchun.gov.cn/xxfb/zcfg/zcwj/202512/t20251217_3448064.html",
+        "title": ""
+      },
+      {
+        "href": "http://zfgjj.changchun.gov.cn/xxfb/zcfg/zcwj/202606/t20260605_3491734.html",
+        "title": ""
+      },
+      {
+        "href": "http://zfgjj.changchun.gov.cn/xxfb/zcfg/zcwj/202610/t20261012_3518116.html",
+        "title": ""
+      },
+      {
+        "href": "http://zfgjj.changchun.gov.cn/xxfb/zwgk/gzlc/202405/t20240515_3308213.html",
+        "title": ""
+      },
+      {
+        "href": "http://zfgjj.changchun.gov.cn/wsfw/bgxz_60199/",
+        "title": ""
+      }
+    ]
+  },
+  {
+    "id": "gold_sources/GJJ-003_职工异地贷款如何开具缴存证明材料_2021-07-06",
+    "title": "职工异地贷款如何开具缴存证明材料",
+    "source": "raw/gold_sources/公积金/GJJ-003_职工异地贷款如何开具缴存证明材料_2021-07-06.html",
+    "sha256": "7ee3fa70c28c876a3281469f3ffad8888916bd38c0b4bf2558ae130146462efd",
+    "published_at": "2021-07-06",
+    "doc_number": null,
+    "publisher": "长春市住房公积金管理中心",
+    "source_url": null,
+    "metadata": {},
+    "warnings": [],
+    "effective_at": null,
+    "effective_until": null,
+    "links": []
+  },
+  {
+    "id": "gold_sources/GJJ-006_离休退休提取住房公积金_2025-03-17",
+    "title": "离休退休提取住房公积金",
+    "source": "raw/gold_sources/公积金/GJJ-006_离休退休提取住房公积金_2025-03-17.html",
+    "sha256": "206abdcc4178c8631048871fe76180d2cd65b80a4f3f5a96aad4550d28e66f3d",
+    "published_at": "2025-03-17",
+    "doc_number": null,
+    "publisher": "长春市住房公积金管理中心",
+    "source_url": null,
+    "metadata": {},
+    "warnings": [],
+    "effective_at": null,
+    "effective_until": null,
+    "links": [
+      {
+        "href": "http://zfgjj.changchun.gov.cn/jdhy/cjwt/202503/t20250317_3386906.html",
+        "title": ""
+      },
+      {
+        "href": "http://zfgjj.changchun.gov.cn/xxfb/zcfg/zcwj/202503/t20250313_3386608.html",
+        "title": ""
+      },
+      {
+        "href": "http://zfgjj.changchun.gov.cn/xxfb/zwgk/gzlc/202404/t20240408_3296297.html",
+        "title": ""
+      }
+    ]
+  },
+  {
+    "id": "gold_sources/GJJ-007_无房职工租住商品房提取住房公积金_2025-05-06",
+    "title": "无房职工租住商品房提取住房公积金",
+    "source": "raw/gold_sources/公积金/GJJ-007_无房职工租住商品房提取住房公积金_2025-05-06.html",
+    "sha256": "e66def2dbd722dbc26cf42ae9f9f6d9ecbf0d15fd938118f1ae5c7364d5372c7",
+    "published_at": "2025-05-06",
+    "doc_number": null,
+    "publisher": "长春市住房公积金管理中心",
+    "source_url": null,
+    "metadata": {},
+    "warnings": [],
+    "effective_at": null,
+    "effective_until": null,
+    "links": [
+      {
+        "href": "http://zfgjj.changchun.gov.cn/jdhy/cjwt/202503/t20250317_3386906.html",
+        "title": ""
+      },
+      {
+        "href": "http://zfgjj.changchun.gov.cn/xxfb/zcfg/zcwj/202503/t20250313_3386608.html",
+        "title": ""
+      },
+      {
+        "href": "http://zfgjj.changchun.gov.cn/xxfb/zcfg/zcwj/202505/t20250506_3398071.html",
+        "title": ""
+      },
+      {
+        "href": "http://zfgjj.changchun.gov.cn/xxfb/zwgk/gzlc/202404/t20240408_3296297.html",
+        "title": ""
+      }
+    ]
+  },
+  {
+    "id": "gold_sources/GJJ-008_关于优化调整部分住房公积金使用政策的通知_2025-05-06",
+    "title": "关于优化调整部分住房公积金使用政策的通知",
+    "source": "raw/gold_sources/公积金/GJJ-008_关于优化调整部分住房公积金使用政策的通知_2025-05-06.html",
+    "sha256": "95b0fea3c209d7281845b307ac45850a3daa9255346902274525fd6899bb3738",
+    "published_at": "2025-05-06",
+    "doc_number": "长住金管规字〔2025〕5号",
+    "publisher": "长春市住房公积金管理委员会",
+    "source_url": null,
+    "metadata": {},
+    "warnings": [
+      "包含外部附件，未抽取：./P020250506611561688299.pdf"
+    ],
+    "effective_at": "2025-05-07",
+    "effective_until": null,
+    "links": [
+      {
+        "href": "http://zwgk.changchun.gov.cn/zcbm/szfgjj/gjjxxgkml/202505/t20250506_3398075.html",
+        "title": ""
+      },
+      {
+        "href": "http://zwgk.changchun.gov.cn/zcbm/szfgjj/gjjxxgkml/202505/t20250506_3398082.html",
+        "title": ""
+      },
+      {
+        "href": "./P020250506611561688299.pdf",
+        "title": ""
+      }
+    ]
+  },
+  {
+    "id": "gold_sources_batch2/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15",
+    "title": "长春市住房公积金个人住房贷款管理办法实施细则",
+    "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html",
+    "sha256": "fb23e75674fa139f03377e5fc087927ab86edda9d56811915fd91cea168c0086",
+    "published_at": "2023-09-15",
+    "doc_number": "长住金管规字〔2023〕2号",
+    "publisher": "长春市住房公积金管理委员会",
+    "source_url": null,
+    "metadata": {},
+    "warnings": [
+      "包含外部附件，未抽取：./P020230915612485400297.pdf"
+    ],
+    "effective_at": "2023-09-15",
+    "effective_until": null,
+    "links": [
+      {
+        "href": "http://zfgjj.changchun.gov.cn/jdhy/zcjd/202309/t20230915_3227440.html",
+        "title": ""
+      },
+      {
+        "href": "./P020230915612485400297.pdf",
+        "title": ""
+      }
+    ]
+  },
+  {
+    "id": "gold_sources_batch2/GJJ-004_住房公积金提取业务指南_2026-10-18",
+    "title": "住房公积金提取业务指南",
+    "source": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+    "sha256": "0876489f957f34634406d194b479ad282f9d3ff0babd3f854537289f38ed77ed",
+    "published_at": "2026-10-18",
+    "doc_number": null,
+    "publisher": "长春市住房公积金管理中心",
+    "source_url": null,
+    "metadata": {},
+    "warnings": [],
+    "effective_at": null,
+    "effective_until": null,
+    "links": [
+      {
+        "href": "http://zfgjj.changchun.gov.cn/",
+        "title": ""
+      },
+      {
+        "href": "http://www.cczfgjj.gov.cn/bgtq/index.jhtml",
+        "title": ""
+      }
+    ]
+  },
+  {
+    "id": "gold_sources_batch2/GJJ-005_偿还商业银行个人住房贷款本息提取指南_2024-05-17",
+    "title": "偿还商业银行个人住房贷款本息提取指南",
+    "source": "raw/gold_sources_batch2/公积金/GJJ-005_偿还商业银行个人住房贷款本息提取指南_2024-05-17.html",
+    "sha256": "aad1158f79fb43260bad737ab9220462fbfa21126f336857b16e6ec93897d7e8",
+    "published_at": "2024-05-17",
+    "doc_number": null,
+    "publisher": "长春市住房公积金管理中心",
+    "source_url": null,
+    "metadata": {},
+    "warnings": [],
+    "effective_at": null,
+    "effective_until": null,
+    "links": [
+      {
+        "href": "http://zfgjj.changchun.gov.cn/xxfb/zcfg/zcwj/202103/t20210315_2770906.html",
+        "title": ""
+      },
+      {
+        "href": "http://zfgjj.changchun.gov.cn/xxfb/zcfg/zcwj/202104/t20210422_2802425.html",
+        "title": ""
+      },
+      {
+        "href": "http://zfgjj.changchun.gov.cn/xxfb/zcfg/zcwj/202309/t20230928_3232918.html",
+        "title": ""
+      },
+      {
+        "href": "http://zfgjj.changchun.gov.cn/shouye/tzgg/202405/t20240506_3305051.html",
+        "title": ""
+      },
+      {
+        "href": "http://zfgjj.changchun.gov.cn/xxfb/zwgk/gzlc/202404/t20240408_3296297.html",
+        "title": ""
+      }
+    ]
+  },
+  {
+    "id": "gold_sources_batch2/GJJ-009_偿还商业银行住房贷款提取材料常见问题_2026-07-30",
+    "title": "偿还商业银行住房贷款提取材料常见问题",
+    "source": "raw/gold_sources_batch2/公积金/GJJ-009_偿还商业银行住房贷款提取材料常见问题_2026-07-30.html",
+    "sha256": "030c9e8f5d025cf7b2cdd865a79aa01f80742f3eb63217a4dfe4b0a67d335b6f",
+    "published_at": "2026-07-30",
+    "doc_number": null,
+    "publisher": "长春市住房公积金管理中心",
+    "source_url": null,
+    "metadata": {},
+    "warnings": [],
+    "effective_at": null,
+    "effective_until": null,
+    "links": []
+  },
+  {
+    "id": "gold_sources_batch2/GJJ-2026-3_关于调整住房公积金使用政策的通知_2026-10-12",
+    "title": "关于调整住房公积金使用政策的通知",
+    "source": "raw/gold_sources_batch2/公积金/GJJ-2026-3_关于调整住房公积金使用政策的通知_2026-10-12.html",
+    "sha256": "6695286b4ccc0329c9582518e28dad05173b707f9760f44f03027dca6f1925dd",
+    "published_at": "2026-10-12",
+    "doc_number": "长住金管规字〔2026〕3号",
+    "publisher": "长春市住房公积金管理委员会",
+    "source_url": null,
+    "metadata": {},
+    "warnings": [],
+    "effective_at": "2026-10-12",
+    "effective_until": null,
+    "links": [
+      {
+        "href": "http://zfgjj.changchun.gov.cn/jdhy/zcjd/202610/t20261012_3518139.html",
+        "title": ""
+      },
+      {
+        "href": "http://zfgjj.changchun.gov.cn/jdhy/zcjd/202610/t20261012_3518142.html",
+        "title": ""
+      }
+    ]
+  },
+  {
+    "id": "official_collection/GJJ-C01_单位缴存比例调整_2023-06-14",
+    "title": "单位缴存比例调整",
+    "source": "raw/official_collection/公积金/GJJ-C01_单位缴存比例调整_2023-06-14.html",
+    "sha256": "d55519e0eaca6b75470f1a5c5d4b5a272b7bd548a693a084798d549c7da3d94b",
+    "published_at": "2023-06-14",
+    "doc_number": null,
+    "publisher": "长春市住房公积金管理中心",
+    "source_url": "https://bsfw.zfgjj.changchun.gov.cn/ywjc/1241.jhtml",
+    "metadata": {
+      "source_url": "https://bsfw.zfgjj.changchun.gov.cn/ywjc/1241.jhtml",
+      "publisher": "长春市住房公积金管理中心",
+      "source_type": "官方办事指南",
+      "archival_form": "按办事要点整理的摘要",
+      "checked_at": "2026-12-13"
+    },
+    "warnings": [],
+    "effective_at": null,
+    "effective_until": null,
+    "links": []
+  },
+  {
+    "id": "official_collection/GJJ-C02_异地转入柜台材料_2020-12-04",
+    "title": "异地转入柜台材料",
+    "source": "raw/official_collection/公积金/GJJ-C02_异地转入柜台材料_2020-12-04.html",
+    "sha256": "3bb21afd37958ec9c8e956d16466d5dd9cea068f5a2d6de395a767da42d78243",
+    "published_at": "2020-12-04",
+    "doc_number": null,
+    "publisher": "长春市住房公积金管理中心",
+    "source_url": "https://bsfw.zfgjj.changchun.gov.cn/gzlc/598.jhtml",
+    "metadata": {
+      "source_url": "https://bsfw.zfgjj.changchun.gov.cn/gzlc/598.jhtml",
+      "publisher": "长春市住房公积金管理中心",
+      "source_type": "官方归集业务办理流程",
+      "archival_form": "按办理主体整理的摘要",
+      "checked_at": "2026-12-13"
+    },
+    "warnings": [],
+    "effective_at": null,
+    "effective_until": null,
+    "links": []
+  },
+  {
+    "id": "official_collection/GJJ-C03_异地转入条件与线上渠道_2026-05-18",
+    "title": "异地转入条件与线上渠道",
+    "source": "raw/official_collection/公积金/GJJ-C03_异地转入条件与线上渠道_2026-05-18.html",
+    "sha256": "2b5b900753ea935d17c51b9aecffb7ca539c1df1e0faba609dfdd8e76ccedb66",
+    "published_at": "2026-05-19",
+    "doc_number": null,
+    "publisher": "长春市住房公积金管理中心",
+    "source_url": "https://bsfw.zfgjj.changchun.gov.cn/lyb_17.jhtml?ctgid=61",
+    "metadata": {
+      "source_url": "https://bsfw.zfgjj.changchun.gov.cn/lyb_17.jhtml?ctgid=61",
+      "publisher": "长春市住房公积金管理中心",
+      "source_type": "官方公开咨询答复",
+      "published_at": "2026-05-19",
+      "archival_form": "仅摘述普通跨中心转入的答复，文件名日期为提问日期，公布日期为中心答复日期",
+      "checked_at": "2026-12-13"
+    },
+    "warnings": [],
+    "effective_at": null,
+    "effective_until": null,
+    "links": []
+  }
+]

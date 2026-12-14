@@ -1,0 +1,4930 @@
+{
+  "questions": 492,
+  "hits": {
+    "fusion10": 489,
+    "fusion_jev": 491,
+    "union_jev": 491
+  },
+  "rows": {
+    "cases-01-0001": {
+      "question": "若申请事项符合规定条件且材料真实完整，管理中心将在受理后多少个工作日内做出准予提取的决定？",
+      "target": "cl-01e93a52d2c7e337d3c1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0002": {
+      "question": "按2026年10月12日起施行的政策，长春市公积金个人住房贷款到期时，男性和女性借款人的最高年龄各是多少？实际退休晚于法定退休时能否延长？",
+      "target": "cl-8d883c3fa56127931fca",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0003": {
+      "question": "申请“突发事件困难提取”时，若管理中心决定进行现场踏查，职工需要做什么？",
+      "target": "cl-0e932b4ba835cddfe709",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0004": {
+      "question": "按2025年5月7日起施行的政策，缴存地适用分理处标准的无房职工家庭租住商品房，一般家庭和多子女家庭的年度定额提取限额分别是多少？",
+      "target": "cl-54f06c282a5196f3ac62",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-01-0005": {
+      "question": "租房提取业务指南中提到的无房证明是否包含配偶信息？",
+      "target": "cl-119705db661bdbc08e86",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 6,
+        "fusion_jev": 6,
+        "union_jev": 7
+      }
+    },
+    "cases-01-0006": {
+      "question": "办理建造、翻建、大修自住住房提取业务时，提取总额有何限制？",
+      "target": "cl-1a8651df8bdefe4840d4",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0007": {
+      "question": "符合完全丧失劳动能力提取条件的前提之一是与单位存在何种关系状态？",
+      "target": "cl-1bf8abba7d1cc6fd059d",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0008": {
+      "question": "在长春市办理既有住宅加装电梯提取时，既有住宅应位于职工的住房公积金缴存地吗？",
+      "target": "cl-242eb45cb3b45021e052",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0009": {
+      "question": "购买再交易自住住房（含拍卖住房）时，必须提供的核心材料有哪些？",
+      "target": "cl-34f825b12da52c50898e",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 3,
+        "fusion_jev": 3,
+        "union_jev": 3
+      }
+    },
+    "cases-01-0010": {
+      "question": "该业务须知中提到的职工身份证复印件要求是正反面几份？",
+      "target": "cl-3579cf71f2b8a7953112",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0011": {
+      "question": "申请购买解困房提取住房公积金时，需要提交哪些证明材料？",
+      "target": "cl-3b41cf42b4d350d0b52c",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0012": {
+      "question": "按综合提取指南的商贷条目，贷款自然或提前结清时，计算提取上限要从实际还款额扣除几个月的还本付息额？",
+      "target": "cl-3bc4fd455fc3a3fd40d0",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0013": {
+      "question": "分理处缴存的多子女家庭职工家庭每年定额提取限额是多少万元？",
+      "target": "cl-3c116c8134dbb3bec062",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0014": {
+      "question": "因违规提取住房公积金被管理中心纳入失信行为登记且在限制贷款期限内，是否可以申请公积金贷款？",
+      "target": "cl-45c074aaff3ba06ba20a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0015": {
+      "question": "申请大修自住住房提取时，需要提供的材料中是否包含房屋安全鉴定报告？",
+      "target": "cl-45f0a6cacfba0bb7f352",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-01-0016": {
+      "question": "根据《长春市住房公积金个人住房贷款管理办法实施细则》（2023 年版），公积金贷款额度与抵押物价值的关系是什么？",
+      "target": "cl-462926f4f400bf063084",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0017": {
+      "question": "受委托贷款银行跟踪管理的目的是什么？",
+      "target": "cl-471d2f42b241e038d9da",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0018": {
+      "question": "哪些机构负责受理和审批长春市的住房公积金提取业务？",
+      "target": "cl-4a4b0f6b252ce341a97e",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0019": {
+      "question": "商业银行住房贷款提前部分还款后尚未正常还款满2个月，申请提取通常要补交什么材料？什么情况下可以免交？",
+      "target": "cl-539ca388b935205c6d83",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0020": {
+      "question": "若职工通过接受赠与、继承、交换或析产（不含带押过户）等非实际买卖方式取得住房所有权并申请提取，管理中心会如何处理？",
+      "target": "cl-576a9b3b8134a370c771",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0021": {
+      "question": "通常办理死亡继承提取时，可以用哪些文件证明继承权或受遗赠权？",
+      "target": "cl-67badea708ba83e12467",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-01-0022": {
+      "question": "如果您想查阅该细则的正式文件，附件中提供的文件名是什么？",
+      "target": "cl-6aecbcc86ba5b439ba60",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0023": {
+      "question": "按《长春市住房公积金提取管理办法》第二十四条，翻建自住住房提取时，除费用发票外应提交什么权属及许可材料？",
+      "target": "cl-70e3e6fefe2602d9ac92",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0024": {
+      "question": "办理购买再交易自住住房提取业务，必须提供哪些基础证明材料？",
+      "target": "cl-79c548a1b652703e6c64",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0025": {
+      "question": "缴存人及配偶合计提取住房公积金用于支付自住住房装修费用的上限是多少万元？",
+      "target": "cl-79df7719f9ba17b76bf1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0026": {
+      "question": "长春市住房公积金个人住房贷款的抵押权人是谁？",
+      "target": "cl-7a351573d9d733e845bd",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0027": {
+      "question": "职工与他人共同贷款购买住房时，谁可以申请提取？",
+      "target": "cl-84bf3ec666681a6cbc5f",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0028": {
+      "question": "职工骗提行为被认定后，如果个人住房公积金账户转移，不良信用记录如何处理？",
+      "target": "cl-95c7ada77bdb3c807f1a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0029": {
+      "question": "异地住房提取时，除常规材料外还需提供什么证明材料？",
+      "target": "cl-aa53f20773c44f0bea5d",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 8,
+        "fusion_jev": 8,
+        "union_jev": 5
+      }
+    },
+    "cases-01-0030": {
+      "question": "购买拥有所有权的自住住房时，提取金额上限如何确定？购买再交易或拍卖住房时以什么金额为准？",
+      "target": "cl-b34a48a34080b53b0fb0",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0031": {
+      "question": "申请长春市住房公积金个人住房贷款，对所购住房的产权状态有何要求？",
+      "target": "cl-b51b3346cf44e0e7d2b3",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0032": {
+      "question": "长春市住房公积金个人住房贷款管理办法实施细则中，关于借款人主体变更的条款编号是多少？",
+      "target": "cl-b56451bb33e2d7f98646",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-01-0033": {
+      "question": "根据《长春市住房公积金提取管理办法》第十八条，低保人员申请提取时，其提取金额的上限是如何规定的？",
+      "target": "cl-b6f16092198ef9ba6c13",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-01-0034": {
+      "question": "铁路分中心及各分理处缴存职工应在哪里办理提取业务？",
+      "target": "cl-b7be5814618885eaeb7c",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-01-0035": {
+      "question": "在借款人协议离婚情形下，提交的离婚协议或公证书必须载明哪些关键内容？",
+      "target": "cl-be7e4439741d5685716e",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0036": {
+      "question": "申请新建商品住房公积金贷款时，个人信用报告需在多长时间内出具？",
+      "target": "cl-c1a6e7552e35859ddfcf",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 4,
+        "fusion_jev": 4,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0037": {
+      "question": "根据《长春市住房公积金提取管理办法》（2025 年版），职工与单位终止劳动关系后，满足哪些条件可申请离职提取？",
+      "target": "cl-c6670bdb007475a6d72c",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 4,
+        "fusion_jev": 4,
+        "union_jev": 9
+      }
+    },
+    "cases-01-0038": {
+      "question": "管理中心授权的分支机构在确定担保落实后，除了通知银行划拨资金外，还需要向合同当事人交付哪些材料？",
+      "target": "cl-d11c238ee3e522ff4c09",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0039": {
+      "question": "根据《长春市住房公积金提取管理办法》（2025 年版），离休退休、完全丧失劳动能力并与单位终止劳动关系、出境定居的人员，在住房公积金账户封存后，可以申请什么操作？",
+      "target": "cl-d3f33aec95e9f95de48d",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0040": {
+      "question": "根据《长春市住房公积金提取管理办法》（2025 年版），解除不良信用登记的四种情形中，哪一种不要求等待满一定年限即可直接办理？",
+      "target": "cl-d6433f242bbfa8098656",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0041": {
+      "question": "申请住房公积金个人住房贷款时，购买新建商品住房需满足什么条件？",
+      "target": "cl-d7b6f87160781d830a5d",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0042": {
+      "question": "使用住房公积金账户余额偿还长春市住房公积金个人住房贷款，按哪类提取处理？",
+      "target": "cl-e3b4c0e44fda9f5f5146",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0043": {
+      "question": "在长春市缴存地无自有住房且租房自住租住公共租赁住房（含保障性租赁住房）时，除基础材料外还需提供什么材料？",
+      "target": "cl-ea118cd319c75c6f6ab7",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0044": {
+      "question": "请问该《实施细则》的适用范围是否包含对住房公积金贷款的审批、担保、发放及贷后管理？",
+      "target": "cl-ed006967e08bb97f6019",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0045": {
+      "question": "累计提取总额的上限是如何规定的？是否包含因逾期产生的罚息？",
+      "target": "cl-f3d2a0a0d698047af4f3",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 4,
+        "fusion_jev": 4,
+        "union_jev": 7
+      }
+    },
+    "cases-01-0046": {
+      "question": "提取申请人提取本人住房公积金账户余额时，应提供什么材料？",
+      "target": "cl-f4e2eb174af69018a662",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-01-0047": {
+      "question": "长住金管规字〔2026〕3号通知对哪两类缴存人申请公积金贷款规定了10%的单笔最高额度上浮？",
+      "target": "cl-f700b085175ca98834f6",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0048": {
+      "question": "对于经查属实的住房公积金提取业务中的违法违规行为，将如何处理？",
+      "target": "cl-fa1126bbec7f50b932a9",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0049": {
+      "question": "住房公积金新建商品房个人住房贷款的审核环节由谁代借款人提交材料？公积金中心进行几级审批？",
+      "target": "cl-fcf4173c7ccac93a3e2d",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-01-0050": {
+      "question": "首次申请偿还商业银行贷款购买再交易自住住房的本息提取时，未适用联网免交和适用联网免交分别要提交哪些材料？",
+      "target": "cl-fea8de5e7a5e56a4e121",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-02-0001": {
+      "question": "无房职工租住商品房提取住房公积金政策中，对申请人婚姻状况证明材料的要求是什么？",
+      "target": "cl-7de68d26d36d140bad5a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-02-0002": {
+      "question": "职工使用现金方式提前结清长春市住房公积金个人住房贷款后，可在多长时间内申请提取一次？",
+      "target": "cl-0cfe483dfe541a4e12e7",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0003": {
+      "question": "在长春市主城区或开发区（不含双阳、九台），生育抚养二孩及以上的家庭购买有一星级及以上绿色建筑标识的新建毛坯商品房，按可叠加政策计算，单笔贷款最高额度最多可上浮多少？",
+      "target": "cl-0e031c55a7031158b084",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0004": {
+      "question": "申请购买公有住房提取业务需要提交哪些核心证明材料？",
+      "target": "cl-1e3c10132cad8cfb20c1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0005": {
+      "question": "同一加装电梯项目已有职工提取过公积金时，其他符合条件的职工申请提取需要提交哪些专项材料？通用材料是否仍需提供？",
+      "target": "cl-27df38e736cbe7732bde",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0006": {
+      "question": "长春市住房公积金个人住房贷款的单笔最高额度由哪个机构确定？",
+      "target": "cl-2a4b19007feeb8a5cbe5",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0007": {
+      "question": "长春市住房公积金提取管理办法中，关于建造、翻建、大修自住住房的提取金额上限是如何规定的？",
+      "target": "cl-3170d8cde3c58ce8d37b",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0008": {
+      "question": "申请个人住房贷款时，若信用卡账户状态显示为“止付”“冻结”“呆账”等非正常状态，是否会影响贷款审批？",
+      "target": "cl-364089d83056f5cbb94b",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-02-0009": {
+      "question": "办理住房公积金提取时，职工应当提供哪种银行卡作为提取资金的收款账户？",
+      "target": "cl-38e634462e2dd5f24804",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0010": {
+      "question": "分中心缴存的职工家庭（非多子女）每年定额提取限额是多少万元？",
+      "target": "cl-3c116c8134dbb3bec062",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0011": {
+      "question": "按综合提取指南，购买、建造、翻建或大修符合条件的异地自住住房后，一次性提取的申请期限是多久？",
+      "target": "cl-3e531a6ad6b05a148cb9",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0012": {
+      "question": "依据《长春市住房公积金提取管理办法》第三十一条，出境定居提取需要哪类业务证明？",
+      "target": "cl-fc53d6327400444247b9",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0013": {
+      "question": "按《长春市住房公积金个人住房贷款管理办法实施细则》，哪两类情况会触发银行处置抵押物或要求保证人承担连带保证责任？",
+      "target": "cl-4d6b9895f57fd5779454",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0014": {
+      "question": "租住公共租赁住房（含保障性租赁住房）时，提取金额的计算依据和提取频率是怎样的？",
+      "target": "cl-4ee97465664259d400a6",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0015": {
+      "question": "按《长春市住房公积金提取管理办法》第十三条，就提前部分偿还贷款单独办理提取时，提取额上限如何计算？",
+      "target": "cl-55009154231d1607465e",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-02-0016": {
+      "question": "缴存地为长春市区的多子女家庭租住商品房，每年定额提取限额为多少？",
+      "target": "cl-54f06c282a5196f3ac62",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-02-0017": {
+      "question": "若由他人受托代办公积金提取业务，且受托人既非配偶、父母子女也非单位经办人，需提交何种授权文件？",
+      "target": "cl-59e0d0e9f41153dd4c5a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0018": {
+      "question": "按长住金管规字〔2026〕3号通知，装修提取按建筑面积如何核定？家庭、个人和夫妻合计分别有哪些限制？",
+      "target": "cl-79df7719f9ba17b76bf1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0019": {
+      "question": "职工在吉林省内或省外申请异地住房贷款时，公积金中心可以配合出具哪些具体证明材料？",
+      "target": "cl-6762ffea7ca7744f8715",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0020": {
+      "question": "职工因完全丧失劳动能力申请全额提取并销户，还需满足哪些条件？",
+      "target": "cl-6a8561adf73a8c6c152e",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-02-0021": {
+      "question": "申请大修自住住房提取公积金时，除了费用发票外，还需提供哪两类证明？",
+      "target": "cl-70e3e6fefe2602d9ac92",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 3,
+        "fusion_jev": 3,
+        "union_jev": 4
+      }
+    },
+    "cases-02-0022": {
+      "question": "若需办理住房公积金贷款借款人或抵押人变更，在管理中心授权的分支机构同意后，受委托贷款银行与相关当事人签订的补充合同何时生效？",
+      "target": "cl-7aa55238bac8a6ee3a99",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0023": {
+      "question": "对于第二次使用公积金贷款且生育抚养二孩及以上的家庭，单笔贷款最高额度可上浮多少比例？",
+      "target": "cl-7d3998538d0162d98642",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0024": {
+      "question": "借款人及共同借款人申请贷款时，个人信用报告的出具时间要求是多少天内？",
+      "target": "cl-c1a6e7552e35859ddfcf",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 5,
+        "fusion_jev": 5,
+        "union_jev": 4
+      }
+    },
+    "cases-02-0025": {
+      "question": "申请存量住房贷款时，贷款期限与所购住房房龄之和的上限是多少年？",
+      "target": "cl-3bd79b54934016d9ca18",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0026": {
+      "question": "职工与父母、子女以贷款方式共同购买同一套住房时，谁可以申请提取？",
+      "target": "cl-84bf3ec666681a6cbc5f",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0027": {
+      "question": "申请住房公积金个人住房贷款，对借款人的收入、信用及还款能力有何要求？",
+      "target": "cl-8893e17e9b0ac36cc0e2",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 4
+      }
+    },
+    "cases-02-0028": {
+      "question": "如果职工的骗提行为涉嫌犯罪，管理中心会将线索移送给哪个部门？",
+      "target": "cl-95c7ada77bdb3c807f1a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0029": {
+      "question": "按商业住房贷款本息提取指南，提前部分还款和自然或提前结清分别可在何时申请提取？指南对哪一种明确免除12个月的提取间隔？",
+      "target": "cl-966261346054dc7986c6",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 4,
+        "fusion_jev": 4,
+        "union_jev": 2
+      }
+    },
+    "cases-02-0030": {
+      "question": "当部门间实时联网核查未通过时，管理中心应如何处理？",
+      "target": "cl-9b3a7b98971fb2a59571",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0031": {
+      "question": "办理住房公积金提取时，申请人是否需要签署承诺书并对材料真实性负责？",
+      "target": "cl-a7943d454f67bcc68e9c",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0032": {
+      "question": "职工及配偶在缴存城市的唯一自住住房因地震、火灾等灾害暂不具备居住条件时，可在事件发生后的多长时间内申请提取住房公积金用于租赁住房？",
+      "target": "cl-a986ff8c69df592f7a35",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0033": {
+      "question": "商业银行贷款购买新建自住住房申请首次提取时，除借款合同外一般要交哪些材料？长春市区购房和联网核查有何例外？",
+      "target": "cl-aa53f20773c44f0bea5d",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0034": {
+      "question": "根据《长春市住房公积金提取管理办法》（2025 年版），哪些情形申请提取时适用“最多提取到百元部分”的限制？",
+      "target": "cl-ab5aecd8530f70a035d2",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0035": {
+      "question": "首次就既有住宅加装电梯项目申请提取时，需要什么特种设备证件的复印件？",
+      "target": "cl-ad6e88d15afdf3102b58",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0036": {
+      "question": "按综合提取指南，购买拆迁安置住房的公积金提取期限从什么时间起算，期限多久？",
+      "target": "cl-ad9825e4ee5491fb4403",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-02-0037": {
+      "question": "购买保障性住房符合提取条件后，按管理办法何时可以申请？综合提取指南列出多长的办理期？",
+      "target": "cl-b34a48a34080b53b0fb0",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 3
+      }
+    },
+    "cases-02-0038": {
+      "question": "申请长春市住房公积金个人住房贷款，对缴存时间有何具体要求？",
+      "target": "cl-b51b3346cf44e0e7d2b3",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-02-0039": {
+      "question": "变更借款人（抵押人）后，新核定的贷款额度是否受住房公积金账户余额倍数限制？",
+      "target": "cl-b56451bb33e2d7f98646",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0040": {
+      "question": "以商业银行贷款购买经济适用住房，首次申请提取且未适用联网免交时，需提供哪些业务证明？",
+      "target": "cl-b75bbc9db0c5deebe19b",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 4,
+        "fusion_jev": 4,
+        "union_jev": 2
+      }
+    },
+    "cases-02-0041": {
+      "question": "曾在其他管理中心办理过住房公积金贷款且已结清的，申请新贷款时需额外提供什么证明？",
+      "target": "cl-c1a6e7552e35859ddfcf",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-02-0042": {
+      "question": "根据《长春市住房公积金提取管理办法》（2025 年版），职工在何种情形下可以申请提取住房公积金账户内的存储余额？",
+      "target": "cl-c6670bdb007475a6d72c",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 4
+      }
+    },
+    "cases-02-0043": {
+      "question": "依据《长春市住房公积金提取管理办法》（2025 年版），离休退休、完全丧失劳动能力并与单位终止劳动关系、出境定居的申请人，其住房公积金账户需处于何种状态方可申请提取？",
+      "target": "cl-d3f33aec95e9f95de48d",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0044": {
+      "question": "若抵押物在抵押期间被依法拆迁，抵押人应在知悉之日起多少个工作日内通知受委托贷款银行？",
+      "target": "cl-d64d0d010cbba235ce8a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0045": {
+      "question": "申请人为港澳台或外籍职工办理提取业务时，应提供何种证件？",
+      "target": "cl-d976f6dbbb71d954d038",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0046": {
+      "question": "申请职工死亡继承提取时，可接受的死亡证明材料包括哪些？",
+      "target": "cl-e4c19a573cf6daedb1ed",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 3
+      }
+    },
+    "cases-02-0047": {
+      "question": "借款人结清首次住房公积金贷款后，是否可以直接再次申请？",
+      "target": "cl-f11f797c0a81f10130fd",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0048": {
+      "question": "住房公积金贷款利率是按照放款当日的什么标准执行的？",
+      "target": "cl-f22d48340a903ade050c",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-02-0049": {
+      "question": "提取申请人为监护人时，除监护人身份证件外还需提供什么材料？",
+      "target": "cl-f4e2eb174af69018a662",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-02-0050": {
+      "question": "申请人办理偿还商业银行住房贷款提取时，若证件已到期，该证件是否有效？",
+      "target": "cl-fea8de5e7a5e56a4e121",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-03-0001": {
+      "question": "若需向相关部门调查核实且无法立即做出审批结论，审核时限是否可以延长？延长的时间是否计入受理时限？",
+      "target": "cl-01e93a52d2c7e337d3c1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0002": {
+      "question": "受委托贷款银行在整理和归档住房公积金贷款档案时，应遵循哪些基本原则？",
+      "target": "cl-0239b46504687ceff6c1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0003": {
+      "question": "按2025年5月7日起施行的政策，缴存地为长春市区的无房职工家庭租住商品房，一般家庭和多子女家庭的年度定额提取限额分别是多少？",
+      "target": "cl-54f06c282a5196f3ac62",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0004": {
+      "question": "在长春市住房公积金提取管理办法中，‘完全丧失劳动能力’的认定依据是什么文件？",
+      "target": "cl-1bf8abba7d1cc6fd059d",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0005": {
+      "question": "申请既有住宅加装电梯费用提取的时限是从哪个证件下发之日起算？",
+      "target": "cl-27df38e736cbe7732bde",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-03-0006": {
+      "question": "按《长春市住房公积金个人住房贷款管理办法实施细则》第七条，确定个人住房公积金贷款额度主要考虑哪些因素？还有什么单笔上限？",
+      "target": "cl-2a4b19007feeb8a5cbe5",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0007": {
+      "question": "异地购房所取得的材料与本市不一致时，管理中心可依据什么进行处理？",
+      "target": "cl-34f825b12da52c50898e",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 5,
+        "fusion_jev": 5,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0008": {
+      "question": "以商业银行住房贷款自然结清申请提取时，一般应补交什么证明？满足什么联网条件可免交？",
+      "target": "cl-3bc4fd455fc3a3fd40d0",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0009": {
+      "question": "管理中心授权分支机构收到申请后，除了审核材料，还需进行哪项实地调查？",
+      "target": "cl-3c4f34631ce4194e03bf",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0010": {
+      "question": "申请公积金贷款时，若信用卡账户状态显示为“止付”“冻结”“呆账”等非正常状态，是否会影响贷款审批？",
+      "target": "cl-45c074aaff3ba06ba20a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0011": {
+      "question": "若因账户余额不足或未及时处理导致未提足额度，是否允许补提？",
+      "target": "cl-4ee97465664259d400a6",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": null,
+        "fusion_jev": 12,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0012": {
+      "question": "在长春市办理离职提取时，若与单位解除或终止劳动关系且未在异地继续缴存，需满足什么关于账户封存时间的条件？",
+      "target": "cl-53295dd4f92cf7399b27",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0013": {
+      "question": "若职工曾以其他住房或其他情形为由发生过提取，该已发生提取的年度是否可累计？",
+      "target": "cl-55009154231d1607465e",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0014": {
+      "question": "在《长春市住房公积金提取管理办法》（2025 年版）中，哪些情形属于‘未实际发生买卖行为’从而可能导致提取申请被驳回？",
+      "target": "cl-576a9b3b8134a370c771",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0015": {
+      "question": "根据长春市住房公积金管理中心异地贷款缴存证明须知，在吉林省内和省外异地申请住房贷款的职工，中心都可配合出具证明吗？",
+      "target": "cl-6762ffea7ca7744f8715",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0016": {
+      "question": "办理死亡继承提取时，必须提供的核心证明材料包括哪些？",
+      "target": "cl-67badea708ba83e12467",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 3,
+        "fusion_jev": 3,
+        "union_jev": 2
+      }
+    },
+    "cases-03-0017": {
+      "question": "关于该细则的具体解读，是否有单独发布的政策解读文件？",
+      "target": "cl-6aecbcc86ba5b439ba60",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-03-0018": {
+      "question": "在翻建自住住房提取业务中，‘或’字连接的土地使用证具体指哪两种？",
+      "target": "cl-6ca9c22caa699258b2b1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-03-0019": {
+      "question": "对于职工配偶婚前发生的偿还住房贷款情形，职工可申请提取的范围是什么？",
+      "target": "cl-7540b62f8ffbc907b5d1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0020": {
+      "question": "符合离休退休提取条件的职工，其住房公积金账户余额将如何处理？",
+      "target": "cl-797a517fb71a4aff07cd",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0021": {
+      "question": "若缴存地尚未实现数据共享，办理购买再交易自住住房提取业务还需额外提供什么材料？",
+      "target": "cl-79c548a1b652703e6c64",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0022": {
+      "question": "若缴存人及配偶持有的自住住房持有不动产权证满多少年，符合提取住房公积金用于装修的条件之一？",
+      "target": "cl-79df7719f9ba17b76bf1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0023": {
+      "question": "对于未婚职工办理无房职工租房提取业务，在婚姻证明材料环节应签署何种声明？",
+      "target": "cl-7de68d26d36d140bad5a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0024": {
+      "question": "首次以商业银行贷款购买再交易自住住房申请提取时，一般须提交多长时间的正常还款证明？何时可以免交？",
+      "target": "cl-8094dfe5a274b4d0250b",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 4,
+        "fusion_jev": 4,
+        "union_jev": 2
+      }
+    },
+    "cases-03-0025": {
+      "question": "《长春市住房公积金提取管理办法》哪一条专门规定灵活就业人员销户提取？其贷款和账户封存条件是什么？",
+      "target": "cl-84dadd3c7a4c88b565f2",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0026": {
+      "question": "无房职工租住公租房（含保障性租赁住房）申请提取时，除通用材料外，应提交哪两项租赁证明？",
+      "target": "cl-ea118cd319c75c6f6ab7",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0027": {
+      "question": "在其他住房公积金中心缴存的职工或在部队缴存公积金的现役军人，在什么购房地点条件下可向长春市住房公积金管理中心申请公积金贷款？",
+      "target": "cl-8893e17e9b0ac36cc0e2",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0028": {
+      "question": "按长住金管规字〔2026〕3号通知，女性借款人的个人住房公积金贷款到期日对应的最高年龄是多少？",
+      "target": "cl-8d883c3fa56127931fca",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0029": {
+      "question": "按商业银行个人住房贷款本息提取指南，贷款自然结清或提前结清时的提取金额上限如何计算？",
+      "target": "cl-966261346054dc7986c6",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 3,
+        "fusion_jev": 3,
+        "union_jev": 2
+      }
+    },
+    "cases-03-0030": {
+      "question": "职工离休或退休后，在满足什么账户状态条件下可以提取全部余额并注销个人住房公积金账户？",
+      "target": "cl-97268b414c7f17175aa2",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 3,
+        "fusion_jev": 3,
+        "union_jev": 3
+      }
+    },
+    "cases-03-0031": {
+      "question": "商业银行贷款提前部分还款后尚未正常还款满2个月，通常还需提交什么材料？何时可免交？",
+      "target": "cl-aa53f20773c44f0bea5d",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 5,
+        "fusion_jev": 5,
+        "union_jev": 6
+      }
+    },
+    "cases-03-0032": {
+      "question": "在《长春市住房公积金提取管理办法》第二十条所列事项中，未适用还贷约定提取例外时，账户余额层面的提取上限是多少？",
+      "target": "cl-ab5aecd8530f70a035d2",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0033": {
+      "question": "申请既有住宅加装电梯提取住房公积金时，需要提交哪些关于房屋权属的证明材料？",
+      "target": "cl-ad6e88d15afdf3102b58",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0034": {
+      "question": "在《长春市住房公积金提取管理办法》（2025 年版）中，‘多子女家庭’是指养育几个及以上子女的家庭？",
+      "target": "cl-afcaac2f877e0690e7d7",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 4,
+        "fusion_jev": 4,
+        "union_jev": 3
+      }
+    },
+    "cases-03-0035": {
+      "question": "按《长春市住房公积金提取管理办法》第十一条，购买再交易自住住房申请提取，须自不动产权证登记多久后才能申请？",
+      "target": "cl-b34a48a34080b53b0fb0",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0036": {
+      "question": "若借款人因工作调动断缴未超过2个月，且已补缴并恢复逐月缴存，该断缴期间是否可视同连续缴存？",
+      "target": "cl-b51b3346cf44e0e7d2b3",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0037": {
+      "question": "在离婚或死亡导致主体变更后重新核定贷款额度时，若新核定的额度高于原贷款余额，如何处理？",
+      "target": "cl-b56451bb33e2d7f98646",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0038": {
+      "question": "2025年3月17日施行的管理办法适用期间，某职工符合低保提取条件，申请时可用余额为3万元，该笔最多可提多少？",
+      "target": "cl-b6f16092198ef9ba6c13",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 4,
+        "fusion_jev": 4,
+        "union_jev": 2
+      }
+    },
+    "cases-03-0039": {
+      "question": "综合提取指南列出了长春市哪些分中心可柜面通兑办理大部分提取业务？",
+      "target": "cl-b7be5814618885eaeb7c",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0040": {
+      "question": "申请存量住房公积金贷款时，个人信用报告需在多长时间内出具？",
+      "target": "cl-c1a6e7552e35859ddfcf",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0041": {
+      "question": "根据《长春市住房公积金提取管理办法》（2025 年版），职工完全丧失劳动能力后，还需满足什么条件方可申请提取住房公积金？",
+      "target": "cl-c6670bdb007475a6d72c",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 6
+      }
+    },
+    "cases-03-0042": {
+      "question": "长春市住房公积金提取管理办法中，关于不同贷款或不同情形申请提取的时间间隔要求是什么？",
+      "target": "cl-cea0bfd847262d2ed1d9",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0043": {
+      "question": "根据《长春市住房公积金个人住房贷款管理办法实施细则》（2023 年版），住房公积金贷款资金可以划拨到哪些账户？",
+      "target": "cl-d11c238ee3e522ff4c09",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0044": {
+      "question": "购买保障性住房时，提取总额的上限依据是什么？",
+      "target": "cl-d1f45a2a7d882fc21537",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-03-0045": {
+      "question": "涉及异地住房（指长春市区及榆树、农安、德惠、九台、双阳、公主岭以外地区）提取时，应提供何种证明材料？",
+      "target": "cl-d976f6dbbb71d954d038",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0046": {
+      "question": "长住金管规字〔2026〕3号通知自哪一天施行？",
+      "target": "cl-e15db15a5d5be1ebee52",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0047": {
+      "question": "提前部分还款可选择哪几种方式处理贷款期限和月还款额的关系？",
+      "target": "cl-eef1ef5982c0ce17f136",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0048": {
+      "question": "借款人可以通过哪些渠道查询或打印住房公积金贷款还款明细及结清证明？",
+      "target": "cl-fb9577bfcc118c0274e3",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0049": {
+      "question": "申请出境定居提取住房公积金时，需要提交哪些核心证明材料？",
+      "target": "cl-fc53d6327400444247b9",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-03-0050": {
+      "question": "长春市住房公积金管理中心贷款经办中心商品房一科负责办理哪个地区的新建商品房个人住房贷款业务？",
+      "target": "cl-fcf4173c7ccac93a3e2d",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0001": {
+      "question": "对于申请事项符合规定条件但材料有瑕疵的情况，管理中心在做出准予提取决定前会进行什么操作？",
+      "target": "cl-01e93a52d2c7e337d3c1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0002": {
+      "question": "长春市住房公积金提取业务的日常管理工作由管理中心的哪些机构具体负责？",
+      "target": "cl-099b15a64650203b45fb",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0003": {
+      "question": "申请“突发事件困难提取”时，职工提供的材料必须满足什么要求？",
+      "target": "cl-0e932b4ba835cddfe709",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0004": {
+      "question": "购买公有住房后，申请人应在不动产权证首次登记之日起多少个月内申请一次性提取？",
+      "target": "cl-1e3c10132cad8cfb20c1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0005": {
+      "question": "既有住宅加装电梯费用的提取总额上限是如何规定的？",
+      "target": "cl-27df38e736cbe7732bde",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 3,
+        "fusion_jev": 3,
+        "union_jev": 3
+      }
+    },
+    "cases-04-0006": {
+      "question": "购买公有住房提取公积金时，除了不动产权证书，还需提供什么票据？",
+      "target": "cl-34f825b12da52c50898e",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0007": {
+      "question": "配偶代办职工异地贷款缴存证明材料时，除了代办人身份证外，还需要提供哪些材料？",
+      "target": "cl-3579cf71f2b8a7953112",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0008": {
+      "question": "根据《关于调整住房公积金使用政策的通知》（2026 年），个人住房公积金贷款的最长期限调整为多少年？",
+      "target": "cl-3bd79b54934016d9ca18",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0009": {
+      "question": "异地住房提取业务在材料审核上遵循什么基本原则？",
+      "target": "cl-3e531a6ad6b05a148cb9",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-04-0010": {
+      "question": "申请公积金贷款时，若个人信用报告中存在贷款逾期记录，近 2 年内连续超过多少期或多账户累计超过多少期将不予贷款？",
+      "target": "cl-45c074aaff3ba06ba20a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0011": {
+      "question": "申请大修自住住房提取时，关于费用凭证的要求是什么？",
+      "target": "cl-45f0a6cacfba0bb7f352",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-04-0012": {
+      "question": "办理个人住房贷款时，受委托贷款银行与借款人及配偶需要填写什么文件？",
+      "target": "cl-45f4ccf5ef40ce9e0d3b",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0013": {
+      "question": "当借款人出现死亡、失踪或丧失民事行为能力等情况时，若存在继承人、受遗赠人或监护人，但对方采取何种态度会触发银行处置抵押物或要求保证人承担责任？",
+      "target": "cl-4d6b9895f57fd5779454",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0014": {
+      "question": "租住商品房且核定年提取额度后，在审核通过后的12个月内最多可以每月申请几次提取？",
+      "target": "cl-4ee97465664259d400a6",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-04-0015": {
+      "question": "长春市住房公积金提取管理办法中关于离职提取的条款编号是多少？",
+      "target": "cl-53295dd4f92cf7399b27",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-04-0016": {
+      "question": "根据《长春市住房公积金提取管理办法》（2025 年版），提取申请人可以通过哪些渠道办理提取业务？",
+      "target": "cl-53b511448dbaaa740ab5",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0017": {
+      "question": "缴存地为长春市区的无房职工家庭租住商品房，一般家庭与多子女家庭的年度定额提取限额各是多少？",
+      "target": "cl-54f06c282a5196f3ac62",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-04-0018": {
+      "question": "按《长春市住房公积金提取管理办法》第十三条，已按年提取还贷本息且不足12个月办理提前结清提取的，怎么扣除多提金额？",
+      "target": "cl-55009154231d1607465e",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0019": {
+      "question": "哪些特定情形下，提取资金可以不划转至提取申请人本人名下的储蓄卡？",
+      "target": "cl-567ebcae7be387785336",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0020": {
+      "question": "死亡职工的配偶、父母或子女申请提取且能提供死者名下有效社保卡或储蓄卡时，还需提交哪些证明？资金可以划到哪里？",
+      "target": "cl-67badea708ba83e12467",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0021": {
+      "question": "申请完全丧失劳动能力提取住房公积金，职工需要取得哪些关键证明材料？",
+      "target": "cl-6a8561adf73a8c6c152e",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-04-0022": {
+      "question": "请问《长春市住房公积金个人住房贷款管理办法实施细则》的施行日期是哪一天？",
+      "target": "cl-6aecbcc86ba5b439ba60",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0023": {
+      "question": "申请偿还商业银行住房贷款本息提取时，自然结清与提前结清分别需要补充哪些凭证？在什么条件下可免交？",
+      "target": "cl-6b312eb78537a5eb8a91",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 6,
+        "fusion_jev": 6,
+        "union_jev": 5
+      }
+    },
+    "cases-04-0024": {
+      "question": "该《长春市住房公积金提取管理办法》中关于夫妻共享提取额度的规定适用于哪些情形？",
+      "target": "cl-7540b62f8ffbc907b5d1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0025": {
+      "question": "职工申请离休退休提取住房公积金时，需要满足哪些前置条件？",
+      "target": "cl-797a517fb71a4aff07cd",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0026": {
+      "question": "对于新建自住住房，申请提取住房公积金用于装修时，以什么日期作为购房日期的认定标准？",
+      "target": "cl-79df7719f9ba17b76bf1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0027": {
+      "question": "申请长春市住房公积金个人住房贷款时，必须提供哪种形式的贷款担保？",
+      "target": "cl-7a351573d9d733e845bd",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-04-0028": {
+      "question": "若提取申请人使用配偶（父母、子女）材料提取住房公积金账户余额，除提供双方身份证件外，还需提供哪些证明婚姻或亲属关系的材料？",
+      "target": "cl-7de68d26d36d140bad5a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 3,
+        "fusion_jev": 3,
+        "union_jev": 2
+      }
+    },
+    "cases-04-0029": {
+      "question": "自2026年10月12日起，公积金贷款到期日对应的最高年龄按什么标准执行？实际退休晚于法定退休时如何办理？",
+      "target": "cl-8d883c3fa56127931fca",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0030": {
+      "question": "若借款人实际退休年龄晚于法定退休年龄，办理贷款时需提供什么材料？",
+      "target": "cl-84a883146054b8db9dda",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-04-0031": {
+      "question": "无房职工租住公租房时，租赁合同期限内每隔多久可办理一次租房提取？",
+      "target": "cl-85b8b623f49c90b5b174",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0032": {
+      "question": "申请住房公积金个人住房贷款，对缴存时间有何具体要求？若因工作调动断缴未超过 2 个月且已补缴，是否影响连续缴存认定？",
+      "target": "cl-8893e17e9b0ac36cc0e2",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-04-0033": {
+      "question": "按商业住房贷款本息提取指南，职工正常还款多久后可申请按年提取？两次正常提取至少间隔多久？",
+      "target": "cl-966261346054dc7986c6",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0034": {
+      "question": "对于申请事项不符合规定条件的情况，管理中心应如何处理？",
+      "target": "cl-9b3a7b98971fb2a59571",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0035": {
+      "question": "申请低保提取住房公积金时，需要提交哪些核心证明材料？",
+      "target": "cl-a443797feedd240ba840",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0036": {
+      "question": "在《长春市住房公积金提取管理办法》（2025 年版）中，‘翻建住房’的具体定义是什么？",
+      "target": "cl-afcaac2f877e0690e7d7",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 5,
+        "fusion_jev": 5,
+        "union_jev": 6
+      }
+    },
+    "cases-04-0037": {
+      "question": "在长春市住房公积金管理中，享受城镇最低生活保障的人员是否可随时申请提取公积金？",
+      "target": "cl-b6f16092198ef9ba6c13",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0038": {
+      "question": "若借款人经人民法院判决或民事调解离婚并申请变更，必须提交哪类法律文书及何种证明？",
+      "target": "cl-be7e4439741d5685716e",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0039": {
+      "question": "当异地购房材料与本市规定不一致时，管理中心可采取哪些措施？",
+      "target": "cl-c4201c4a14b7b4786dd5",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 4,
+        "fusion_jev": 4,
+        "union_jev": 5
+      }
+    },
+    "cases-04-0040": {
+      "question": "在计算长春市住房公积金个人住房贷款的月缴存基数时，依据的是多长时间的缴存数据？",
+      "target": "cl-ceca51abeaafc9598502",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0041": {
+      "question": "在个人住房贷款业务中，管理中心授权的分支机构收到不动产登记证明并确定担保落实后，下一步需要通知受委托贷款银行做什么？",
+      "target": "cl-d11c238ee3e522ff4c09",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0042": {
+      "question": "根据《长春市住房公积金提取管理办法》（2025 年版），完全丧失劳动能力并与单位终止劳动关系的人员，是否属于可申请一次性提取全部存储余额的情形？",
+      "target": "cl-d3f33aec95e9f95de48d",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0043": {
+      "question": "无论是否提取过资金或是否退回，不良信用登记满多少年可直接解除不良信用登记？",
+      "target": "cl-d6433f242bbfa8098656",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0044": {
+      "question": "抵押物在抵押期间被依法拆迁时，拆迁补偿款应优先用于什么？",
+      "target": "cl-d64d0d010cbba235ce8a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0045": {
+      "question": "长春市住房公积金管理中心授权的分支机构在个人住房贷款业务中承担什么职责？",
+      "target": "cl-e1e90f0f6d0f907d7a4a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-04-0046": {
+      "question": "申请职工死亡继承提取时，可接受的合法继承权或受遗赠权证明材料包括哪些？",
+      "target": "cl-e4c19a573cf6daedb1ed",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0047": {
+      "question": "根据《关于优化调整部分住房公积金使用政策的通知》（2025 年），原购房地范围是哪里，现调整为哪里？",
+      "target": "cl-e90aab339a5b90dca1dd",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 3,
+        "fusion_jev": 3,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0048": {
+      "question": "按离休退休专项指南，中心无法直接确认资格时，可以使用哪些类型的退休证明？",
+      "target": "cl-f4e2eb174af69018a662",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0049": {
+      "question": "住房公积金新建商品房个人住房贷款的放款环节在什么条件下由受托银行组织放款？",
+      "target": "cl-fcf4173c7ccac93a3e2d",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-04-0050": {
+      "question": "提取金额大于一万元时，储蓄卡须为何类账户？",
+      "target": "cl-fea8de5e7a5e56a4e121",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 4,
+        "fusion_jev": 4,
+        "union_jev": 10
+      }
+    },
+    "cases-05-0001": {
+      "question": "当申请事项不符合规定条件或实时联网核查未通过时，管理中心会做出什么决定并告知职工什么内容？",
+      "target": "cl-01e93a52d2c7e337d3c1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0002": {
+      "question": "无房职工租住商品房申请提取住房公积金时，需要提交哪些核心证明材料？",
+      "target": "cl-7de68d26d36d140bad5a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-05-0003": {
+      "question": "无房职工租住商品房提取住房公积金政策依据的文件名称及文号分别是什么？",
+      "target": "cl-09f53b3e6dd3c008d410",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0004": {
+      "question": "职工用现金提前结清长春市住房公积金个人住房贷款，能够提取多少？距上次按年提取不足12个月时如何扣减？",
+      "target": "cl-0cfe483dfe541a4e12e7",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0005": {
+      "question": "申请建造自住住房提取公积金时，需要提供哪些证明材料？",
+      "target": "cl-70e3e6fefe2602d9ac92",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 8,
+        "fusion_jev": 8,
+        "union_jev": 6
+      }
+    },
+    "cases-05-0006": {
+      "question": "长春市既有住宅加装电梯提取中，提取金额的上限依据是什么？",
+      "target": "cl-242eb45cb3b45021e052",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0007": {
+      "question": "根据长春市住房公积金提取管理办法，哪些类型的住房可以申请建造、翻建或大修的公积金提取？",
+      "target": "cl-3170d8cde3c58ce8d37b",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 3
+      }
+    },
+    "cases-05-0008": {
+      "question": "依据2025年《长春市住房公积金提取管理办法》第二十三条，购买拆迁安置住房申请提取时，可以提交什么替代免税相关材料？",
+      "target": "cl-34f825b12da52c50898e",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0009": {
+      "question": "若由单位经办人代办异地贷款缴存证明材料，除了常规材料外，还需提供什么特定文件？",
+      "target": "cl-3579cf71f2b8a7953112",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0010": {
+      "question": "若住房公积金账户被人民法院冻结，是否满足个人住房贷款的申请条件？",
+      "target": "cl-364089d83056f5cbb94b",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-05-0011": {
+      "question": "以商业银行住房贷款提前结清申请提取时，一般应补交什么凭证？满足什么联网条件可免交？",
+      "target": "cl-3bc4fd455fc3a3fd40d0",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 4,
+        "fusion_jev": 4,
+        "union_jev": 4
+      }
+    },
+    "cases-05-0012": {
+      "question": "房地产开发企业申请住房公积金贷款合作时，需要提交哪些核心材料？",
+      "target": "cl-3c4f34631ce4194e03bf",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0013": {
+      "question": "在异地住房提取业务中，本人或配偶的户籍证明材料需满足什么地址一致性要求？",
+      "target": "cl-3e531a6ad6b05a148cb9",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0014": {
+      "question": "对于长住金管规字〔2025〕5号通知未涉及的住房公积金政策，如何执行？",
+      "target": "cl-40a04aa4ea86bf203df7",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 3
+      }
+    },
+    "cases-05-0015": {
+      "question": "申请个人住房贷款时，若所购住房为存量住房，公积金中心如何认定抵押物价值？",
+      "target": "cl-462926f4f400bf063084",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0016": {
+      "question": "受委托贷款银行发现逾期贷款时，应当采取什么措施？",
+      "target": "cl-471d2f42b241e038d9da",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0017": {
+      "question": "本办法适用于哪类业务的办理？",
+      "target": "cl-4a4b0f6b252ce341a97e",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0018": {
+      "question": "除逾期外，借款人在还款期限内出现哪些情形，且没有相应继承人、受遗赠人或监护人，或者相关人员拒绝履约时，银行应按细则处置抵押物或要求保证人承担责任？",
+      "target": "cl-4d6b9895f57fd5779454",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0019": {
+      "question": "长住金管规字〔2025〕5号通知施行前12个月内按原租房政策办理过提取的家庭，应距上次核定租房额度满多久才能按新政策申请？",
+      "target": "cl-54f06c282a5196f3ac62",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 4,
+        "fusion_jev": 4,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0020": {
+      "question": "使用非市公积金贷款并开通约定提取服务后，管理中心每月自动办理还贷提取的依据是什么？",
+      "target": "cl-55009154231d1607465e",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0021": {
+      "question": "除死亡提取外，何种约定情况下可对提取资金的划转账户进行特殊处理？",
+      "target": "cl-567ebcae7be387785336",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0022": {
+      "question": "职工及配偶已提取过住房公积金的住房，在重新取得其所有权或结清后重新抵押再次使用该住房申请提取时，管理中心会如何处理？",
+      "target": "cl-576a9b3b8134a370c771",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0023": {
+      "question": "长春市住房公积金提取管理办法（2025 年版）中，对于配偶代办的情况，除双方身份证外，还要求提供什么材料？",
+      "target": "cl-59e0d0e9f41153dd4c5a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0024": {
+      "question": "按长住金管规字〔2026〕3号通知，缴存人及配偶在吉林省内拥有自住住房且无未结清公积金贷款时，该住房须符合哪两类条件之一才能申请装修提取？",
+      "target": "cl-79df7719f9ba17b76bf1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0025": {
+      "question": "死亡继承提取中，哪些亲属申请并提供哪些证明时，可以把资金划入死亡职工本人账户？可以划入什么账户？",
+      "target": "cl-67badea708ba83e12467",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-05-0026": {
+      "question": "按《长春市住房公积金提取管理办法》第二十五条的一般规定，偿还自住住房购房贷款本息申请提取时，凭什么材料证明房屋权属或交易？",
+      "target": "cl-6b312eb78537a5eb8a91",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0027": {
+      "question": "购买新建自住住房时，住房公积金提取总额的上限依据是什么？",
+      "target": "cl-6e73d9f258db8e1dd509",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-05-0028": {
+      "question": "若借款人为现役军人且在部队缴存住房公积金，除了军人证件外，还需提供哪些由部队出具的材料？",
+      "target": "cl-8270a5ae44f5d60d1a40",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0029": {
+      "question": "职工与他人共同全款购买住房时，是否允许申请提取？",
+      "target": "cl-84bf3ec666681a6cbc5f",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0030": {
+      "question": "申请住房公积金个人住房贷款，对借款人的民事行为能力、所购住房产权及自筹资金有何要求？",
+      "target": "cl-8893e17e9b0ac36cc0e2",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-05-0031": {
+      "question": "按长住金管规字〔2026〕3号通知，男性借款人的个人住房公积金贷款到期日对应的最高年龄是多少？",
+      "target": "cl-8d883c3fa56127931fca",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0032": {
+      "question": "申请人是否需授权管理中心核实其提交的信息？",
+      "target": "cl-a7943d454f67bcc68e9c",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0033": {
+      "question": "因突发事件导致家庭生活严重困难并获得政府临时救助的，职工可在获得临时救助后的多长时间内申请提取一次住房公积金？",
+      "target": "cl-a986ff8c69df592f7a35",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0034": {
+      "question": "根据《长春市住房公积金提取管理办法》（2025 年版），符合第四条第（一）至（五）、（十）、（十一）项情形申请提取时，职工最多可提取到账户余额的多少部分？",
+      "target": "cl-ab5aecd8530f70a035d2",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0035": {
+      "question": "购买拆迁安置住房时，住房公积金提取总额的上限依据是什么？",
+      "target": "cl-ad9825e4ee5491fb4403",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-05-0036": {
+      "question": "借款人发生离婚或死亡导致主体变更时，申请变更借款人（抵押人）需满足哪些核心前提条件？",
+      "target": "cl-b56451bb33e2d7f98646",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0037": {
+      "question": "若借款人或配偶为异地缴存住房公积金，除《异地贷款职工住房公积金缴存使用证明》外，还需提供至少多长时间的缴存明细？",
+      "target": "cl-c1a6e7552e35859ddfcf",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 3,
+        "fusion_jev": 3,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0038": {
+      "question": "贷款购买异地住房的业务办理依据是什么？",
+      "target": "cl-c4201c4a14b7b4786dd5",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 4,
+        "fusion_jev": 4,
+        "union_jev": 4
+      }
+    },
+    "cases-05-0039": {
+      "question": "依据本办法第四条第（六）至（十一）项情形申请提取和管理中心另有规定的，是否受第六条中关于时间间隔不少于 12 个月的限制？",
+      "target": "cl-cea0bfd847262d2ed1d9",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0040": {
+      "question": "办理离休退休提取住房公积金时，如需咨询具体业务问题，应拨打哪个联系电话？",
+      "target": "cl-d47ac8cd899ae88a9d5a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0041": {
+      "question": "提取金额大于一万元时，储蓄卡须为何类账户？",
+      "target": "cl-d976f6dbbb71d954d038",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 6
+      }
+    },
+    "cases-05-0042": {
+      "question": "在住房公积金贷款期间，若借款人的还款账户、联系方式等个人信息发生变化，应当及时前往何处办理变更手续？",
+      "target": "cl-e6e13a08c21791f0a22a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0043": {
+      "question": "在长春市缴存地无自有住房且租房自住申请提取时，离异职工需要提交哪些基础身份及婚姻状况证明材料？",
+      "target": "cl-ea118cd319c75c6f6ab7",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0044": {
+      "question": "借款人有逾期未还的情况下，进行提前还款处理时应遵循的偿还顺序是什么？",
+      "target": "cl-eef1ef5982c0ce17f136",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0045": {
+      "question": "以家庭为单位累计申请住房公积金贷款的次数上限是多少？",
+      "target": "cl-f11f797c0a81f10130fd",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0046": {
+      "question": "按离休退休专项指南，什么情况下可免交退休材料？中心无法确认资格时应提供哪些类型的证明？",
+      "target": "cl-f4e2eb174af69018a662",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0047": {
+      "question": "以商业银行贷款购买新建自住住房，首次申请提取且未适用联网免交时，应提交哪些主要业务材料？",
+      "target": "cl-f3d2a0a0d698047af4f3",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": null,
+        "fusion_jev": 11,
+        "union_jev": 18
+      }
+    },
+    "cases-05-0048": {
+      "question": "按长住金管规字〔2026〕3号通知，普通高校、职业院校毕业生须毕业未满多少年才符合这一贷款额度上浮条件？",
+      "target": "cl-f700b085175ca98834f6",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0049": {
+      "question": "若申请人曾有国家助学贷款等政策性贷款逾期记录，但在申请公积金贷款前已还清全部逾期款项，该逾期记录是否会影响公积金贷款资格？",
+      "target": "cl-f86d6c870c59fb56199d",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-05-0050": {
+      "question": "申请住房公积金新建商品房个人住房贷款时，借款人需向售（建）房单位提交哪些前置动作？",
+      "target": "cl-fcf4173c7ccac93a3e2d",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0001": {
+      "question": "离休退休提取住房公积金事项属于哪个文件规定的设定依据？",
+      "target": "cl-06cdb20c392c5329f76d",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0002": {
+      "question": "长春市住房公积金个人住房贷款应怎样办理冲还贷？现金结清后申请提取是否须另行补签冲还贷协议？",
+      "target": "cl-0cfe483dfe541a4e12e7",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0003": {
+      "question": "在“突发事件困难提取”业务中，管理中心可以采取哪两种核实方式？",
+      "target": "cl-0e932b4ba835cddfe709",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-06-0004": {
+      "question": "《住房公积金提取业务指南》租房提取表第14项适用于哪一类住房？",
+      "target": "cl-119705db661bdbc08e86",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0005": {
+      "question": "在长春市办理既有住宅加装电梯的公积金提取时，哪些费用不计入提取额度？",
+      "target": "cl-242eb45cb3b45021e052",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0006": {
+      "question": "对于按月还款的未结清商业性贷款，在测算借款人月还款能力时应如何处理？",
+      "target": "cl-2a4b19007feeb8a5cbe5",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0007": {
+      "question": "购买新建自住住房（含保障性住房）且已取得不动产权证的，除不动产权证书外，还需提供哪些材料？",
+      "target": "cl-34f825b12da52c50898e",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0008": {
+      "question": "职工本人办理异地贷款缴存证明材料时，需要携带什么证件原件？",
+      "target": "cl-3579cf71f2b8a7953112",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0009": {
+      "question": "因违规提取住房公积金被管理中心纳入失信行为登记且在限制贷款期限内，是否可以申请个人住房贷款？",
+      "target": "cl-364089d83056f5cbb94b",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-06-0010": {
+      "question": "在处置组合贷款的抵押物时，住房公积金贷款与商业性个人住房贷款的受偿顺序是怎样的？",
+      "target": "cl-3703ef4c1e5ffa3dbe56",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0011": {
+      "question": "新市民、青年人、多子女家庭符合租房提取条件时，可选择按什么标准作为年度提取额度办理？",
+      "target": "cl-3c116c8134dbb3bec062",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-06-0012": {
+      "question": "房地产开发企业与管理中心签订住房公积金贷款合作协议的前提条件是什么？",
+      "target": "cl-3c4f34631ce4194e03bf",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0013": {
+      "question": "长住金管规字〔2025〕5号通知何时施行？",
+      "target": "cl-40a04aa4ea86bf203df7",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0014": {
+      "question": "借款人被人民法院列入失信被执行人名单后，能否申请公积金贷款？",
+      "target": "cl-45c074aaff3ba06ba20a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0015": {
+      "question": "在个人住房贷款业务中，受委托贷款银行与借款人及配偶进行面谈时，主要告知哪些内容？",
+      "target": "cl-45f4ccf5ef40ce9e0d3b",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0016": {
+      "question": "申请个人住房贷款时，若所购住房为新建商品住房，公积金中心如何认定抵押物价值？",
+      "target": "cl-462926f4f400bf063084",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0017": {
+      "question": "在长春市办理离职提取时，若与单位解除或终止劳动关系且未在异地继续缴存，满足时间条件后可申请提取什么内容？",
+      "target": "cl-53295dd4f92cf7399b27",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0018": {
+      "question": "新市民、青年人或多子女家庭申请按实际房租支出提取时，需要提供哪些额外材料？",
+      "target": "cl-54f06c282a5196f3ac62",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 4,
+        "fusion_jev": 4,
+        "union_jev": 2
+      }
+    },
+    "cases-06-0019": {
+      "question": "在偿还住房贷款期间，因账户余额不足或未及时处理导致未提取部分，是否允许补提？",
+      "target": "cl-55009154231d1607465e",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0020": {
+      "question": "当提取申请人为监护人时，除监护人身份证件外，必须额外提交什么材料？",
+      "target": "cl-59e0d0e9f41153dd4c5a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0021": {
+      "question": "按长住金管规字〔2026〕3号通知，使用公积金支付自住住房装修费用，住房须位于哪里，缴存人及配偶须符合什么公积金贷款条件？",
+      "target": "cl-79df7719f9ba17b76bf1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0022": {
+      "question": "符合完全丧失劳动能力提取条件的职工，其住房公积金账户余额将如何处理？",
+      "target": "cl-6a8561adf73a8c6c152e",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-06-0023": {
+      "question": "在长春市住房公积金提取管理办法中，针对建造、翻建、大修自有住房，是否区分了不同情形并规定了不同的材料清单？",
+      "target": "cl-70e3e6fefe2602d9ac92",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0024": {
+      "question": "若职工配偶符合购房或偿还贷款等情形，但尚未办理过提取，夫妻共享提取额度时，对职工配偶婚前发生的购房情形有何时间要求？",
+      "target": "cl-7540b62f8ffbc907b5d1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0025": {
+      "question": "购买再交易自住住房时，住房公积金提取总额的上限依据是什么金额确定？",
+      "target": "cl-79c548a1b652703e6c64",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 3
+      }
+    },
+    "cases-06-0026": {
+      "question": "若选择抵押方式作为担保，借款人应将所购住房的多少价值用于贷款抵押？",
+      "target": "cl-7a351573d9d733e845bd",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0027": {
+      "question": "申请按实际房租支出提取住房公积金时，除《长春市住房公积金提取管理办法》规定材料外，还必须提供哪两类租赁类材料？",
+      "target": "cl-7de68d26d36d140bad5a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-06-0028": {
+      "question": "当共同借款人委托他人办理贷款手续时，受委托人需要额外提供哪些材料？主借款人能否委托他人办理？",
+      "target": "cl-8270a5ae44f5d60d1a40",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0029": {
+      "question": "灵活就业人员申请销户提取住房公积金，需要满足哪些关于公积金贷款的先行条件？",
+      "target": "cl-84dadd3c7a4c88b565f2",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0030": {
+      "question": "无房职工租住公租房申请租房提取，需满足的缴存时长要求是什么？",
+      "target": "cl-85b8b623f49c90b5b174",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0031": {
+      "question": "若职工通过欺骗手段提取住房公积金被认定后，其不良信用记录会保留多久？在此期间是否还能申请贷款或提取公积金？",
+      "target": "cl-95c7ada77bdb3c807f1a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0032": {
+      "question": "按离休退休专项指南，中心无法根据账户封存原因确认退休提取资格时，需要补交哪些类型的退休证明？",
+      "target": "cl-97268b414c7f17175aa2",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-06-0033": {
+      "question": "申请离职提取时，若未在异地继续缴存，账户封存需满足什么时长要求？",
+      "target": "cl-9910f3307885ad6fe72c",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0034": {
+      "question": "若根据已有材料不能作出审批结论，需向相关部门调查核实，审核时限如何处理？",
+      "target": "cl-9b3a7b98971fb2a59571",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0035": {
+      "question": "按《长春市住房公积金提取管理办法》，对经鉴定为C级或D级的房屋进行什么处理属于大修？",
+      "target": "cl-afcaac2f877e0690e7d7",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 3
+      }
+    },
+    "cases-06-0036": {
+      "question": "申请长春市住房公积金个人住房贷款时，借款人的配偶是否需要作为共同借款人？",
+      "target": "cl-b51b3346cf44e0e7d2b3",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-06-0037": {
+      "question": "部分提取业务可以通过什么渠道线上申请办理？",
+      "target": "cl-b7be5814618885eaeb7c",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0038": {
+      "question": "哪些单位的缴存职工在办理住房公积金提取业务时，需参照《长春市住房公积金提取管理办法》执行？",
+      "target": "cl-c441d982eee09b3019aa",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0039": {
+      "question": "职工有多套住房符合提取情形且没有未结清的市公积金贷款的，可自由选择一套房源申请提取，但使用不同住房提取的时间间隔不得少于几个月？",
+      "target": "cl-cea0bfd847262d2ed1d9",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0040": {
+      "question": "截至2026年12月10日，长春市新建商品房公积金贷款月均还款额如何测算？阶段性比例上限是多少、有效至何时？",
+      "target": "cl-0e031c55a7031158b084",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0041": {
+      "question": "依据《长春市住房公积金提取管理办法》（2025 年版），出境定居人员申请提取住房公积金的前提条件是什么？",
+      "target": "cl-d3f33aec95e9f95de48d",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-06-0042": {
+      "question": "个人住房贷款审核中提到的“历史贷款情况”是否包含异地住房公积金贷款？",
+      "target": "cl-e1e90f0f6d0f907d7a4a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0043": {
+      "question": "若职工在长春市有未结清的公积金贷款，办理公积金提取时是否允许直接提取现金用于其他消费？",
+      "target": "cl-e3b4c0e44fda9f5f5146",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 3,
+        "fusion_jev": 3,
+        "union_jev": 2
+      }
+    },
+    "cases-06-0044": {
+      "question": "职工死亡或被宣告死亡后，谁可以凭相关材料申请提取其住房公积金账户全部余额并注销个人账户？",
+      "target": "cl-e4c19a573cf6daedb1ed",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 3,
+        "fusion_jev": 3,
+        "union_jev": 3
+      }
+    },
+    "cases-06-0045": {
+      "question": "根据《关于优化调整部分住房公积金使用政策的通知》（2025 年），职工申请提取住房公积金余额支付新建商品住房购房首付款时，购房地范围由长春市行政区域内调整为哪个省级行政区域？",
+      "target": "cl-e90aab339a5b90dca1dd",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0046": {
+      "question": "借款人在遇利率调整后，可以通过哪些渠道查询或打印新的住房公积金贷款还款计划？",
+      "target": "cl-f22d48340a903ade050c",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0047": {
+      "question": "按综合提取指南，职工申请按年提取偿还商业银行个人住房贷款本息，正常还款满几个月后可申请？",
+      "target": "cl-f3d2a0a0d698047af4f3",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 8,
+        "fusion_jev": 8,
+        "union_jev": 5
+      }
+    },
+    "cases-06-0048": {
+      "question": "享受公积金贷款额度上浮政策的“落户未满 5 年”是指缴存人在哪个地点的落户时间？",
+      "target": "cl-f700b085175ca98834f6",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0049": {
+      "question": "关于偿还商业银行个人住房贷款本息提取的具体办理流程及办理时间、地点，应查阅哪个官方链接？",
+      "target": "cl-f9fbdd2b5a04358960d1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-06-0050": {
+      "question": "申请人为港澳台或外籍职工办理提取业务时，应提供哪些身份材料？",
+      "target": "cl-fea8de5e7a5e56a4e121",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 3
+      }
+    },
+    "cases-07-0001": {
+      "question": "当申请材料提供不完整或不正确时，管理中心会如何处理职工的补正时间？",
+      "target": "cl-01e93a52d2c7e337d3c1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0002": {
+      "question": "申请按实际房租支出提取住房公积金时，须提供哪两项租赁材料？归档政策是否规定两项材料必须为近一年内？",
+      "target": "cl-7de68d26d36d140bad5a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 3
+      }
+    },
+    "cases-07-0003": {
+      "question": "符合毕业未满5年上浮条件的普通高校毕业生以灵活就业人员身份在双阳区或公主岭市购买新建商品房，有共同借款人时，单笔贷款的政策上限是多少？实际额度还受哪些限制？",
+      "target": "cl-0e031c55a7031158b084",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0004": {
+      "question": "申请“突发事件困难提取”时，若管理中心选择向相关部门核实，职工需要做什么？",
+      "target": "cl-0e932b4ba835cddfe709",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0005": {
+      "question": "申请完全丧失劳动能力提取住房公积金时，需要提交哪些核心证明材料？",
+      "target": "cl-1bf8abba7d1cc6fd059d",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0006": {
+      "question": "在办理个人住房贷款时，若需确定借款人及配偶的住房公积金账户余额及缴存基数，且涉及补缴情况，应以哪一方的单位补缴数据为准？",
+      "target": "cl-233023457c6cfd7f1a45",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0007": {
+      "question": "长春市既有住宅加装电梯的公积金提取，申请时间最晚可在特种设备使用登记证下发之日起多久内？",
+      "target": "cl-242eb45cb3b45021e052",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0008": {
+      "question": "其他人员（含单位经办人）代办职工异地贷款缴存证明材料时，需要提供的材料有哪些？",
+      "target": "cl-3579cf71f2b8a7953112",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0009": {
+      "question": "按综合提取指南的商贷条目，贷款自然或提前结清时，提取金额上限如何计算？",
+      "target": "cl-3bc4fd455fc3a3fd40d0",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0010": {
+      "question": "当异地住房所取得的材料与本市不一致时，公积金管理中心可采取什么措施？",
+      "target": "cl-3e531a6ad6b05a148cb9",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0011": {
+      "question": "长住金管规字〔2025〕5号通知废止了哪份文件？请说明文件名和文号。",
+      "target": "cl-40a04aa4ea86bf203df7",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0012": {
+      "question": "根据《长春市住房公积金个人住房贷款管理办法实施细则》，借款人申请贷款时可选的两种还款方式分别是什么？",
+      "target": "cl-4355917d2dfab3be59dd",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0013": {
+      "question": "按《长春市住房公积金提取管理办法》第十六条，职工出境定居提取对账户状态有什么要求？",
+      "target": "cl-d3f33aec95e9f95de48d",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0014": {
+      "question": "办理大修自住住房提取业务，除了房屋安全鉴定报告外，还需要提供哪些权属证明？",
+      "target": "cl-45f0a6cacfba0bb7f352",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-07-0015": {
+      "question": "借款人出现何种还款逾期情况时，受委托贷款银行应启动处置抵押物或要求保证人承担责任的程序？",
+      "target": "cl-4d6b9895f57fd5779454",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0016": {
+      "question": "在住房公积金提取业务中，提前部分还款后“尚未正常还款满”的具体时间阈值是多少？",
+      "target": "cl-539ca388b935205c6d83",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-07-0017": {
+      "question": "缴存地为公主岭、九台等长住金管规字〔2025〕5号通知列明地区的无房职工家庭租住商品房，一般家庭与多子女家庭的年度定额提取限额各是多少？",
+      "target": "cl-54f06c282a5196f3ac62",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0018": {
+      "question": "在长春市住房公积金提取业务中，准予提取的资金原则上应划转至哪个账户？",
+      "target": "cl-567ebcae7be387785336",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0020": {
+      "question": "首次申请偿还商业银行住房贷款本息提取时，一般需要哪个时间段的还贷明细及谁的征信报告？何时可免交？",
+      "target": "cl-6b312eb78537a5eb8a91",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-07-0021": {
+      "question": "按《长春市住房公积金提取管理办法》第二十四条，翻建自住住房提取时，需提交哪些原房屋权属、许可及费用证明？",
+      "target": "cl-70e3e6fefe2602d9ac92",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0022": {
+      "question": "若购买新建自住住房且未取得不动产权证，办理提取业务需提供的核心材料有哪些？",
+      "target": "cl-6e73d9f258db8e1dd509",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0023": {
+      "question": "配偶在哪种缴存和既往提取情况下，职工就同一套住房申请提取时只能提取未提足差额？",
+      "target": "cl-7540b62f8ffbc907b5d1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0024": {
+      "question": "在吉林省行政区域内，若缴存人及配偶拥有自住住房且无未结清公积金贷款，自2026年9月20日起购买的住房，最早可在购房之日满几个月后申请提取住房公积金用于装修？",
+      "target": "cl-79df7719f9ba17b76bf1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0025": {
+      "question": "无房职工租住商品房提取住房公积金的办理流程及办理时间、地点在哪里查询？",
+      "target": "cl-7a632f9ea888d4597539",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0026": {
+      "question": "申请新建商品房个人住房贷款时，单身声明须提交原件还是复印件？需要几份？",
+      "target": "cl-8270a5ae44f5d60d1a40",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0027": {
+      "question": "职工与父母、子女以全款方式共同购买同一套住房全部产权时，谁可以申请提取？",
+      "target": "cl-84bf3ec666681a6cbc5f",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0028": {
+      "question": "《关于调整住房公积金使用政策的通知》中提到的“到期日对应的借款人最高年龄”这一指标，在 2026 年 10 月 12 日发布后，女性由多少周岁调整为多少周岁？",
+      "target": "cl-8d883c3fa56127931fca",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0029": {
+      "question": "对于机关、事业单位、国有企业的职工，若其骗提行为情节严重，管理中心会如何处理？",
+      "target": "cl-95c7ada77bdb3c807f1a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0030": {
+      "question": "与单位终止劳动关系后，申请离职提取应提供哪类材料？",
+      "target": "cl-9910f3307885ad6fe72c",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0031": {
+      "question": "提取金额大于一万元时，储蓄卡须为何类账户？",
+      "target": "cl-aa53f20773c44f0bea5d",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 7,
+        "fusion_jev": 7,
+        "union_jev": 8
+      }
+    },
+    "cases-07-0032": {
+      "question": "办理既有住宅加装电梯提取业务时，必须提供的出资证明是什么？",
+      "target": "cl-ad6e88d15afdf3102b58",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0033": {
+      "question": "办理购买拆迁安置住房提取业务，需要提交哪些核心证明材料？",
+      "target": "cl-34f825b12da52c50898e",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-07-0034": {
+      "question": "购买再交易自住住房或拍卖住房时，购房款金额以什么为准？",
+      "target": "cl-b34a48a34080b53b0fb0",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0035": {
+      "question": "在离婚或死亡导致主体变更后重新核定贷款额度时，若新核定的额度低于原贷款余额，差额部分应如何处理？",
+      "target": "cl-b56451bb33e2d7f98646",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0036": {
+      "question": "当借款人死亡或被宣告死亡需办理贷款借款人变更时，可接受的证明材料包括哪些？",
+      "target": "cl-be7e4439741d5685716e",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0037": {
+      "question": "买、卖双方如委托他人办理公积金贷款手续，需要提供什么公证文件？",
+      "target": "cl-c1a6e7552e35859ddfcf",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-07-0038": {
+      "question": "申请住房公积金个人住房贷款时，购买存量住房应在何时申请办理？",
+      "target": "cl-d7b6f87160781d830a5d",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0039": {
+      "question": "婚姻证明材料包括哪些？",
+      "target": "cl-d976f6dbbb71d954d038",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 3
+      }
+    },
+    "cases-07-0040": {
+      "question": "长住金管规字〔2026〕3号通知未涉及的事项按什么规定执行？",
+      "target": "cl-e15db15a5d5be1ebee52",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0041": {
+      "question": "职工有未结清的长春市住房公积金个人住房贷款时，提取资金应优先用于什么？",
+      "target": "cl-e3b4c0e44fda9f5f5146",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0042": {
+      "question": "办理职工死亡继承提取业务前，该职工的个人住房公积金账户必须处于什么状态？",
+      "target": "cl-e4c19a573cf6daedb1ed",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 3
+      }
+    },
+    "cases-07-0043": {
+      "question": "当借款人需要变更还款账户时，除了去管理中心授权的分支机构外，还必须同时前往哪里办理什么手续？",
+      "target": "cl-e6e13a08c21791f0a22a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0044": {
+      "question": "在长春市缴存地无自有住房且租房自住申请提取时，已婚职工需要提交哪些基础身份及婚姻证明材料？",
+      "target": "cl-ea118cd319c75c6f6ab7",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0045": {
+      "question": "办理提前部分还款时，每次还款金额最低为人民币多少元？",
+      "target": "cl-eef1ef5982c0ce17f136",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0046": {
+      "question": "若借款合同签订后遇中国人民银行调整法定利率导致每期还款金额变化，管理中心和受委托贷款银行是否需要另行通知借款人？",
+      "target": "cl-f22d48340a903ade050c",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0047": {
+      "question": "按综合提取指南，商业银行个人住房贷款自然或提前结清后，多久内可申请一次提取？是否受两次提取至少间隔12个月的限制？",
+      "target": "cl-f3d2a0a0d698047af4f3",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 7,
+        "fusion_jev": 7,
+        "union_jev": 8
+      }
+    },
+    "cases-07-0048": {
+      "question": "申请人本人名下储蓄卡提取金额大于一万元时，对账户类型有何要求？",
+      "target": "cl-f4e2eb174af69018a662",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 6,
+        "fusion_jev": 6,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0049": {
+      "question": "按《长春市住房公积金提取管理办法》第三十九条，职工发现提取业务中有关单位或个人存在违法违规行为时，有什么权利？",
+      "target": "cl-fa1126bbec7f50b932a9",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-07-0050": {
+      "question": "若借款人未按照借款合同约定偿还公积金贷款本息，其逾期记录将如何处理？",
+      "target": "cl-fe139b5bf7a21d4f8064",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0001": {
+      "question": "受委托贷款银行对住房公积金贷款档案进行整理和归档的时间要求是什么？",
+      "target": "cl-0239b46504687ceff6c1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0002": {
+      "question": "长春市住房公积金提取业务的管理与监督职责归属于哪个部门？",
+      "target": "cl-099b15a64650203b45fb",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0003": {
+      "question": "无房职工租住商品房提取住房公积金的适用条件中，对房屋产权状态有何具体要求？",
+      "target": "cl-3c116c8134dbb3bec062",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-08-0004": {
+      "question": "职工用现金提前结清长春市住房公积金个人住房贷款后，申请提取时是否需要补交业务证明材料？",
+      "target": "cl-0cfe483dfe541a4e12e7",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0005": {
+      "question": "对于在长春市主城区及开发区（不含双阳区、九台区）首次使用公积金贷款购买新建商品住房的家庭，其首付款比例最低是多少？",
+      "target": "cl-0e031c55a7031158b084",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0006": {
+      "question": "“突发事件困难提取”适用的前提条件是什么？",
+      "target": "cl-0e932b4ba835cddfe709",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0007": {
+      "question": "申请租房提取时，关于无房证明的提供要求是什么？",
+      "target": "cl-119705db661bdbc08e86",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 8,
+        "fusion_jev": 8,
+        "union_jev": 11
+      }
+    },
+    "cases-08-0008": {
+      "question": "申请既有住宅加装电梯费用提取时，首次申请人通常需要提交哪些核心材料？",
+      "target": "cl-27df38e736cbe7732bde",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 3,
+        "fusion_jev": 3,
+        "union_jev": 3
+      }
+    },
+    "cases-08-0009": {
+      "question": "在长春市办理建造、翻建或大修自住住房的公积金提取时，对申请时限有何具体要求？",
+      "target": "cl-3170d8cde3c58ce8d37b",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-08-0010": {
+      "question": "借款人或配偶被人民法院列入失信被执行人名单，且以中国执行信息公开网查询结果为准时，能否申请住房公积金贷款？",
+      "target": "cl-364089d83056f5cbb94b",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-08-0011": {
+      "question": "办理偿还商业银行个人住房贷款本息提取业务时，如需咨询具体政策细节或遇到特殊情况，应拨打哪个官方联系电话？",
+      "target": "cl-3772c42592c2e3047fac",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0012": {
+      "question": "办理购买、建造、翻建或大修异地自住住房提取业务时，除参照指南1-6项提供的材料外，还必须提供哪些额外材料？",
+      "target": "cl-3e531a6ad6b05a148cb9",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0013": {
+      "question": "在《长春市住房公积金个人住房贷款管理办法实施细则》中，借款人申请贷款时是否可以在等额本息和等额本金之间任选一种？",
+      "target": "cl-4355917d2dfab3be59dd",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0014": {
+      "question": "符合出境定居条件的职工，办理提取业务后可获得什么结果并伴随什么操作？",
+      "target": "cl-44526d940057b3b171d4",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0015": {
+      "question": "在签订借款合同和抵押合同后，下一步需要按照哪个部门的规定办理手续？",
+      "target": "cl-45f4ccf5ef40ce9e0d3b",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0016": {
+      "question": "根据《长春市住房公积金个人住房贷款管理办法实施细则》（2023 年版），当借款人出现连续 3 个月或累计 6 个月未按时偿还本息，或发生死亡、失踪等特定情形且无继承人等情况时，受委托贷款银行应采取何种法律措施？",
+      "target": "cl-4d6b9895f57fd5779454",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0017": {
+      "question": "租住商品房时，新市民、青年人、多子女家庭可以选择的年度提取额度标准是什么？",
+      "target": "cl-4ee97465664259d400a6",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0018": {
+      "question": "在长春市办理离职提取时，若与单位解除或终止劳动关系且未在异地继续缴存，满足时间条件并提取后，对个人住房公积金账户的处理结果是什么？",
+      "target": "cl-53295dd4f92cf7399b27",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0019": {
+      "question": "长春市住房公积金管理办法中，关于资金划转的默认规则是什么？",
+      "target": "cl-567ebcae7be387785336",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0020": {
+      "question": "《长春市住房公积金提取管理办法》第十条第一项列举的析产驳回情形是否包含带押过户？",
+      "target": "cl-576a9b3b8134a370c771",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0021": {
+      "question": "单位经办人集中代办职工公积金提取，应提交哪些身份证件和承诺书？印章应盖在什么文件上？",
+      "target": "cl-59e0d0e9f41153dd4c5a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0022": {
+      "question": "若死亡职工的配偶、父母、子女申请提取，且能提供死亡职工名下有效社保卡或储蓄卡的，还需额外提供哪些材料？",
+      "target": "cl-67badea708ba83e12467",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0023": {
+      "question": "商业银行住房贷款提前部分还款后尚未正常还款满2个月时，申请提取通常要补交什么材料？何时可免交？",
+      "target": "cl-6b312eb78537a5eb8a91",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 3,
+        "fusion_jev": 3,
+        "union_jev": 4
+      }
+    },
+    "cases-08-0024": {
+      "question": "按《长春市住房公积金提取管理办法》第二十四条，建造自住住房提取时，需提交哪两项业务材料？",
+      "target": "cl-70e3e6fefe2602d9ac92",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0025": {
+      "question": "根据综合提取指南，购买再交易自住住房应在什么时间内申请提取？管理办法另规定了怎样的申请起点？",
+      "target": "cl-79c548a1b652703e6c64",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 3
+      }
+    },
+    "cases-08-0026": {
+      "question": "使用住房公积金提取支付住房装修费用时，每个家庭限使用几套住房申请提取？每人限提取几次？",
+      "target": "cl-79df7719f9ba17b76bf1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0027": {
+      "question": "按长住金管规字〔2025〕5号通知，此次多子女家庭贷款最高额度上浮调整要求生育抚养几个子女？",
+      "target": "cl-7d3998538d0162d98642",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0028": {
+      "question": "当不能联网核验相关信息时，办理无房职工租房提取需额外提供哪类房产管理部门出具的证明？",
+      "target": "cl-7de68d26d36d140bad5a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0029": {
+      "question": "以商业银行贷款购买再交易自住住房，首次提取且未适用联网免交时，需提供哪些主要材料？",
+      "target": "cl-8094dfe5a274b4d0250b",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 8,
+        "fusion_jev": 8,
+        "union_jev": 8
+      }
+    },
+    "cases-08-0030": {
+      "question": "在《关于调整住房公积金使用政策的通知》（2026 年）中，若借款人实际退休年龄晚于法定退休年龄，申请贷款时可凭何种材料延长贷款期限？",
+      "target": "cl-8d883c3fa56127931fca",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0031": {
+      "question": "职工以欺骗手段提取住房公积金后，管理中心会对其已提取的资金采取什么措施？",
+      "target": "cl-95c7ada77bdb3c807f1a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0032": {
+      "question": "职工已经离休或退休且账户已封存，提取时账户余额和账户分别如何处理？",
+      "target": "cl-97268b414c7f17175aa2",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 3,
+        "fusion_jev": 3,
+        "union_jev": 3
+      }
+    },
+    "cases-08-0033": {
+      "question": "港澳台或外籍职工办理偿还商业银行个人住房贷款本息提取时，可按身份提供哪些身份证件？",
+      "target": "cl-aa53f20773c44f0bea5d",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0034": {
+      "question": "首次就既有住宅加装电梯项目申请提取时，应提交街道办事处哪类文件？文件应包含什么？",
+      "target": "cl-ad6e88d15afdf3102b58",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0035": {
+      "question": "若借款人未按借款合同约定的实际还款计划按月偿还贷款本息，逾期部分将如何处理？",
+      "target": "cl-b42b2c09542d14d99185",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0036": {
+      "question": "申请长春市住房公积金个人住房贷款，对借款人的民事行为能力有何要求？",
+      "target": "cl-b51b3346cf44e0e7d2b3",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-08-0037": {
+      "question": "长春市住房公积金提取管理办法中，针对低保提取的适用条件是什么？",
+      "target": "cl-b6f16092198ef9ba6c13",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 10,
+        "fusion_jev": 10,
+        "union_jev": 5
+      }
+    },
+    "cases-08-0038": {
+      "question": "长春市住房公积金个人住房贷款管理办法实施细则中，关于借款人变更材料要求的规定出自哪一条款？",
+      "target": "cl-be7e4439741d5685716e",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-08-0039": {
+      "question": "职工使用不同贷款或不同情形申请提取时，时间间隔不得少于几个月？",
+      "target": "cl-cea0bfd847262d2ed1d9",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0040": {
+      "question": "申请购买廉价房提取住房公积金时，需要提供哪些材料？",
+      "target": "cl-d1f45a2a7d882fc21537",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0041": {
+      "question": "在《长春市住房公积金提取管理办法》（2025 年版）中，离休退休、完全丧失劳动能力并与单位终止劳动关系、出境定居三类情形下，申请人除提取余额外还需办理什么手续？",
+      "target": "cl-d3f33aec95e9f95de48d",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0042": {
+      "question": "在不良信用登记期内，职工因退休或死亡申请解除不良信用登记的，申请人可以是哪些人？",
+      "target": "cl-d6433f242bbfa8098656",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0043": {
+      "question": "住房公积金管理中心授权分支机构应综合审核借款人及其配偶的哪些情况？",
+      "target": "cl-e1e90f0f6d0f907d7a4a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0044": {
+      "question": "按长住金管规字〔2025〕5号通知调整后的口径，铁路电力缴存职工提取公积金支付阶段性新房首付款，购房地范围是什么？",
+      "target": "cl-e90aab339a5b90dca1dd",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0045": {
+      "question": "异地贷款职工需要开具缴存证明时，是否必须前往原缴存机构办理？",
+      "target": "cl-e9d4dca021bfd96b4ace",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0046": {
+      "question": "提前部分还款时，还款额以什么单位计算？",
+      "target": "cl-eef1ef5982c0ce17f136",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0047": {
+      "question": "职工个人住房公积金账户因退休封存，申请办理销户提取业务时，是否需要提供退休材料？",
+      "target": "cl-f4e2eb174af69018a662",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0048": {
+      "question": "哪些特定群体的毕业生或新落户缴存人在申请公积金贷款时，其单笔贷款最高额度可享受上浮政策？",
+      "target": "cl-f700b085175ca98834f6",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0049": {
+      "question": "新建商品房公积金贷款业务的夏季、冬季工作日办理时间各是什么？各分理处标注的工作日办理时间是什么？",
+      "target": "cl-fcf4173c7ccac93a3e2d",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-08-0050": {
+      "question": "首次提取业务中，如职工的贷款发放机构已与管理中心实现数据共享且职工授权核查，哪些材料可不提供？",
+      "target": "cl-fea8de5e7a5e56a4e121",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0001": {
+      "question": "离休退休提取住房公积金的政策依据是哪份文件？",
+      "target": "cl-06cdb20c392c5329f76d",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0002": {
+      "question": "办理购买公有住房提取业务时，提取总额的上限依据是什么？",
+      "target": "cl-1e3c10132cad8cfb20c1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-09-0003": {
+      "question": "在既有住宅加装电梯提取业务中，若同一项目已有职工提取过，其他职工可不再提供的材料类型是什么？",
+      "target": "cl-27df38e736cbe7732bde",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0004": {
+      "question": "若借款人或配偶有尚未结清的商业性贷款，在确定公积金贷款额度时应如何处理？",
+      "target": "cl-2a4b19007feeb8a5cbe5",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0005": {
+      "question": "借款人结清住房公积金贷款后，由谁负责配合办理抵押登记注销等相关手续？",
+      "target": "cl-2a99bbc9395116afe4b9",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0006": {
+      "question": "办理组合贷款时，住房公积金贷款与商业性个人住房贷款的担保方式及抵押物设定有何要求？",
+      "target": "cl-3703ef4c1e5ffa3dbe56",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0007": {
+      "question": "职工与配偶在缴存城市无自有住房且租赁住房，需连续足额缴存住房公积金满几个月方可申请提取？",
+      "target": "cl-3c116c8134dbb3bec062",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-09-0008": {
+      "question": "根据《长春市住房公积金个人住房贷款管理办法实施细则》，贷款发放后借款合同中的还款方式能否变更？",
+      "target": "cl-4355917d2dfab3be59dd",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0009": {
+      "question": "《长春市住房公积金提取管理办法》第十三条对按年提取规定了什么正常还款时长？市公积金贷款按什么方式冲还贷？",
+      "target": "cl-55009154231d1607465e",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-09-0010": {
+      "question": "职工使用配偶、父母或子女的材料提取本人公积金账户余额时，除相应身份证件外，还需提供什么关系证明？",
+      "target": "cl-59e0d0e9f41153dd4c5a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0011": {
+      "question": "按长住金管规字〔2026〕3号通知，自2026年9月20日起购买的自住住房，装修提取可在何时申请？购房日如何认定？持证满15年的自住住房适用什么条件？",
+      "target": "cl-79df7719f9ba17b76bf1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0012": {
+      "question": "职工死亡或被宣告死亡后，由谁申请提取其住房公积金账户内的全部存储余额？",
+      "target": "cl-67badea708ba83e12467",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0013": {
+      "question": "办理完全丧失劳动能力提取业务前，职工的个人住房公积金账户必须处于什么状态？",
+      "target": "cl-6a8561adf73a8c6c152e",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0014": {
+      "question": "在 2023 年 9 月 15 日施行的新细则发布前，哪份旧版实施细则同时废止？",
+      "target": "cl-6aecbcc86ba5b439ba60",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0015": {
+      "question": "商业银行住房贷款提前部分还款申请提取时，通常要补交什么凭证？何时可免交？",
+      "target": "cl-6b312eb78537a5eb8a91",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 3,
+        "fusion_jev": 3,
+        "union_jev": 4
+      }
+    },
+    "cases-09-0016": {
+      "question": "办理翻建自住住房提取业务，除了权属证明外，还需要提供哪些关于翻建过程和费用的材料？",
+      "target": "cl-6ca9c22caa699258b2b1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 3,
+        "fusion_jev": 3,
+        "union_jev": 3
+      }
+    },
+    "cases-09-0017": {
+      "question": "翻建住房提取时，所需权属凭证应对应原房屋还是翻建后的新房？",
+      "target": "cl-70e3e6fefe2602d9ac92",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-09-0018": {
+      "question": "当职工及配偶均无未结清的市公积金贷款时，各自可选择的符合提取情形的住房数量上限是多少？",
+      "target": "cl-7540b62f8ffbc907b5d1",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0019": {
+      "question": "在住房公积金贷款中，若采用保证担保方式，保证人承担何种责任？",
+      "target": "cl-7a351573d9d733e845bd",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0020": {
+      "question": "长住金管规字〔2025〕5号通知此次调整适用第几次使用住房公积金贷款的多子女家庭？",
+      "target": "cl-7d3998538d0162d98642",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0021": {
+      "question": "办理无房职工租房提取时，申请人本人名下的储蓄卡若用于接收大于一万元的提取金额，必须属于哪一类账户？",
+      "target": "cl-7de68d26d36d140bad5a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-09-0022": {
+      "question": "若借款人在异地缴存住房公积金，需要提供哪些额外材料来证明缴存情况？",
+      "target": "cl-8270a5ae44f5d60d1a40",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0023": {
+      "question": "住房公积金个人住房贷款的最长期限是多少年？",
+      "target": "cl-3bd79b54934016d9ca18",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0024": {
+      "question": "仅取得住房部分产权且剩余产权未变动时，是否允许申请提取？",
+      "target": "cl-84bf3ec666681a6cbc5f",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0025": {
+      "question": "无房职工家庭租住公租房时，提取金额按什么确定？",
+      "target": "cl-85b8b623f49c90b5b174",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0026": {
+      "question": "《关于调整住房公积金使用政策的通知》中提到的“到期日对应的借款人最高年龄”这一指标，在 2026 年 10 月 12 日发布后，男性由多少周岁调整为多少周岁？",
+      "target": "cl-8d883c3fa56127931fca",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0027": {
+      "question": "按商业银行个人住房贷款本息提取指南，提前部分还款的提取金额上限如何计算？",
+      "target": "cl-966261346054dc7986c6",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-09-0028": {
+      "question": "综合提取指南和离休退休专项指南分别如何规定退休业务证明材料的免交条件？",
+      "target": "cl-97268b414c7f17175aa2",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-09-0029": {
+      "question": "提取申请符合规定且材料真实、完整时，管理中心应作出什么决定，何时办结？",
+      "target": "cl-9b3a7b98971fb2a59571",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-09-0030": {
+      "question": "职工及配偶在缴存城市的唯一自住住房因地震、火灾或洪涝暂不具备居住条件时，能否提取公积金用于租房？无房条件和申请时限如何适用？",
+      "target": "cl-a986ff8c69df592f7a35",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0031": {
+      "question": "《长春市住房公积金提取管理办法》（2025 年版）第二十条规定的例外情形中，涉及哪类贷款本息的约定提取服务？",
+      "target": "cl-ab5aecd8530f70a035d2",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0032": {
+      "question": "根据《长春市住房公积金提取管理办法》（2025 年版），‘青年人’的年龄界限是多少周岁？",
+      "target": "cl-afcaac2f877e0690e7d7",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 5,
+        "fusion_jev": 5,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0033": {
+      "question": "按《长春市住房公积金提取管理办法》第十一条，购买新建、拆迁安置、公有、保障性或拍卖住房，何时可以申请一次性提取？",
+      "target": "cl-b34a48a34080b53b0fb0",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0034": {
+      "question": "职工在申请住房公积金提取时，若发现账户处于限制期间，是否会被受理？",
+      "target": "cl-b500abea3d086125616e",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0035": {
+      "question": "在偿还住房贷款提取业务中，关于征信报告的要求，应由哪个机构出具？",
+      "target": "cl-b75bbc9db0c5deebe19b",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 6,
+        "fusion_jev": 6,
+        "union_jev": 5
+      }
+    },
+    "cases-09-0036": {
+      "question": "办理贷款借款人变更时，双方协议离婚应提交哪类离婚材料？协议或公证书须说明什么归属？",
+      "target": "cl-be7e4439741d5685716e",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0037": {
+      "question": "偿还异地自住住房购房贷款申请提取时，指南对身份证、户籍地和购房地地址的一致性有什么要求？",
+      "target": "cl-c4201c4a14b7b4786dd5",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0038": {
+      "question": "职工死亡或被宣告死亡后，谁可以提取其住房公积金账户内的存储余额？",
+      "target": "cl-c6670bdb007475a6d72c",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 3,
+        "fusion_jev": 3,
+        "union_jev": 2
+      }
+    },
+    "cases-09-0039": {
+      "question": "职工在涉及不良信用登记的骗提事项中未取得资金，登记满多少年可按规定解除？",
+      "target": "cl-d6433f242bbfa8098656",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0040": {
+      "question": "当拆迁补偿款不足以偿还住房公积金贷款时，借款人需要如何处理不足部分？",
+      "target": "cl-d64d0d010cbba235ce8a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0041": {
+      "question": "以购买新建自住住房申请提取，已经取得不动产权证的，应提交哪些购房业务证明？",
+      "target": "cl-d79b82de0dea4eca41d2",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-09-0042": {
+      "question": "父母或子女代办提取业务时，除双方适用的身份证件外，应提交什么亲属关系证明？",
+      "target": "cl-d976f6dbbb71d954d038",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 3
+      }
+    },
+    "cases-09-0043": {
+      "question": "此前有关规定与长住金管规字〔2026〕3号通知不一致时，以哪个文件为准？",
+      "target": "cl-e15db15a5d5be1ebee52",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0044": {
+      "question": "申请个人住房贷款时，管理中心授权的分支机构会对借款人的哪些情况进行综合审核？",
+      "target": "cl-e1e90f0f6d0f907d7a4a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0045": {
+      "question": "使用住房公积金账户余额直接冲抵市公积金贷款本息，在业务分类中视同于哪种提取类型？",
+      "target": "cl-e3b4c0e44fda9f5f5146",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0046": {
+      "question": "长住金管规字〔2025〕5号通知将阶段性新房首付款提取的购房地范围由原规定调整到哪里？调整前对铁路电力缴存职工有什么要求？",
+      "target": "cl-e90aab339a5b90dca1dd",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0047": {
+      "question": "在长春市缴存地无自有住房且租房自住申请提取时，未婚职工需要提交什么材料？",
+      "target": "cl-ea118cd319c75c6f6ab7",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0048": {
+      "question": "在贷款期间，借款人若申请提前偿还部分或全部住房公积金贷款，关于缩短贷款期限后的利率执行标准是什么？",
+      "target": "cl-eef1ef5982c0ce17f136",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0049": {
+      "question": "如遇法定利率调整，新的住房公积金贷款利率从哪一天开始执行？",
+      "target": "cl-f22d48340a903ade050c",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-09-0050": {
+      "question": "在发生提前部分还款的情况下，职工可在还款后的多长时间内申请提取一次？",
+      "target": "cl-f3d2a0a0d698047af4f3",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 8,
+        "fusion_jev": 8,
+        "union_jev": 11
+      }
+    },
+    "cases-10-0001": {
+      "question": "若 2026 年 3 月 1 日起新发放的第二套住房公积金个人住房贷款，在发放之日起一年内抵押住房被确认为家庭名下当地唯一住房，贷款利率如何调整？",
+      "target": "cl-0e031c55a7031158b084",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0002": {
+      "question": "办理离休退休提取住房公积金，应通过哪个官方渠道查询具体的办理流程及时间地点？",
+      "target": "cl-175f3047b328d2cfb7f3",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0003": {
+      "question": "申请建造、翻建或大修自住住房提取公积金时，应在具备提取条件之日起多少个月内提出申请？",
+      "target": "cl-1a8651df8bdefe4840d4",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0004": {
+      "question": "关于无房职工租住商品房提取住房公积金的具体咨询，应拨打哪个联系电话？",
+      "target": "cl-239937049985a04f35c4",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0005": {
+      "question": "申请既有住宅加装电梯提取时，既有住宅产权人与缴存职工可以是什么关系？谁提出提取申请？",
+      "target": "cl-242eb45cb3b45021e052",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0006": {
+      "question": "对于非按月还款的未结清商业性贷款，在确定公积金贷款额度时应如何处理？",
+      "target": "cl-2a4b19007feeb8a5cbe5",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0007": {
+      "question": "在什么情况下借款合同会终止？",
+      "target": "cl-2a99bbc9395116afe4b9",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0008": {
+      "question": "申请个人住房贷款时，若个人信用报告中存在贷款逾期记录，近 2 年内连续超过多少期或多账户累计超过多少期将不予贷款？",
+      "target": "cl-364089d83056f5cbb94b",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-10-0009": {
+      "question": "使用住房公积金贷款购买存量住房时，贷款期限与所购住房房龄之和的上限调整为多少年？",
+      "target": "cl-3bd79b54934016d9ca18",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0010": {
+      "question": "新市民、青年人、多子女家庭按实际租金提取时，若实际租金超过年缴存额，按什么金额全额提取？",
+      "target": "cl-3c116c8134dbb3bec062",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0011": {
+      "question": "长住金管规字〔2025〕5号通知由哪个单位发布？发布日期是哪天？",
+      "target": "cl-40a04aa4ea86bf203df7",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 8,
+        "fusion_jev": 8,
+        "union_jev": 10
+      }
+    },
+    "cases-10-0012": {
+      "question": "住房公积金账户被人民法院冻结的情况下，是否允许办理个人住房贷款？",
+      "target": "cl-45c074aaff3ba06ba20a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0013": {
+      "question": "受委托贷款银行在发放个人住房贷款后，应当对借款人的哪方面情况进行跟踪管理？",
+      "target": "cl-471d2f42b241e038d9da",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0014": {
+      "question": "职工与配偶在长春市无自有住房且租赁住房，需满足什么缴存条件方可申请提取支付房租？",
+      "target": "cl-4ee97465664259d400a6",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0015": {
+      "question": "以商业银行住房贷款提前部分还款申请提取时，一般要补交什么凭证？什么情况下可以免交？",
+      "target": "cl-539ca388b935205c6d83",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-10-0016": {
+      "question": "根据《长春市住房公积金提取管理办法》（2025 年版），职工及配偶已提取过住房公积金的住房，在何种情况下再次申请提取会被驳回？",
+      "target": "cl-576a9b3b8134a370c771",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0017": {
+      "question": "购买新建自住住房申请住房公积金提取的时限起算点是什么？",
+      "target": "cl-6e73d9f258db8e1dd509",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0018": {
+      "question": "若选择保证方式作为担保，应由谁作为保证人？",
+      "target": "cl-7a351573d9d733e845bd",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0019": {
+      "question": "商业银行贷款购买再交易自住住房首次申请提取时，不动产权证一般应标有什么抵押字样？没有该字样时如何补充证明？",
+      "target": "cl-8094dfe5a274b4d0250b",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 6,
+        "fusion_jev": 6,
+        "union_jev": 2
+      }
+    },
+    "cases-10-0020": {
+      "question": "该《长春市住房公积金个人住房贷款管理办法实施细则》的发布日期是哪一天？",
+      "target": "cl-84a883146054b8db9dda",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": null,
+        "fusion_jev": null,
+        "union_jev": null
+      }
+    },
+    "cases-10-0021": {
+      "question": "灵活就业人员在满足贷款条件后，账户封存满多久可以申请销户提取？",
+      "target": "cl-84dadd3c7a4c88b565f2",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0022": {
+      "question": "申请住房公积金个人住房贷款时，借款人的配偶需要承担什么责任？",
+      "target": "cl-8893e17e9b0ac36cc0e2",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 6
+      }
+    },
+    "cases-10-0023": {
+      "question": "累计提取总额的上限是如何规定的？哪些金额不予累计提取？",
+      "target": "cl-966261346054dc7986c6",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 3,
+        "fusion_jev": 3,
+        "union_jev": 8
+      }
+    },
+    "cases-10-0024": {
+      "question": "综合提取指南列出的退休业务证明免交年龄是多少？退休专项指南列出的免交条件是什么？",
+      "target": "cl-97268b414c7f17175aa2",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0025": {
+      "question": "管理中心受理住房公积金提取申请后，通常应在几个工作日内作出决定？调查核实所用时间是否计入？",
+      "target": "cl-9b3a7b98971fb2a59571",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0026": {
+      "question": "管理中心核实提取业务相关信息时，可以通过哪些方式？",
+      "target": "cl-a7943d454f67bcc68e9c",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0027": {
+      "question": "对于因突发事件导致家庭生活严重困难并获得政府临时救助的，同一事项提取金额的上限是如何规定的？",
+      "target": "cl-a986ff8c69df592f7a35",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0028": {
+      "question": "在《长春市住房公积金提取管理办法》（2025 年版）中，哪种情形下职工可以不受“最多提取到百元部分”的限制？",
+      "target": "cl-ab5aecd8530f70a035d2",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0029": {
+      "question": "依据《长春市住房公积金提取管理办法》（2025 年版），‘新市民’的认定标准是什么？",
+      "target": "cl-afcaac2f877e0690e7d7",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 2
+      }
+    },
+    "cases-10-0030": {
+      "question": "首次以商业银行贷款购买经济适用住房申请提取时，一般须提交多长时间的正常还款证明？什么情况下可免交？",
+      "target": "cl-b75bbc9db0c5deebe19b",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-10-0031": {
+      "question": "贷款购买异地住房时，除常规材料外还需提供什么特定证明？",
+      "target": "cl-c4201c4a14b7b4786dd5",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 7,
+        "fusion_jev": 7,
+        "union_jev": 10
+      }
+    },
+    "cases-10-0032": {
+      "question": "根据《长春市住房公积金提取管理办法》（2025 年版），职工住房公积金账户内的存储余额在什么情况下会纳入管理中心增值收益？",
+      "target": "cl-c6670bdb007475a6d72c",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0033": {
+      "question": "若职工有多套住房符合提取情形，但存在未结清的市公积金贷款，是否可自由选择一套房源申请提取？",
+      "target": "cl-cea0bfd847262d2ed1d9",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0034": {
+      "question": "购买保障性住房后，应在具备提取条件之日起多少个月内申请一次性提取？",
+      "target": "cl-d1f45a2a7d882fc21537",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0035": {
+      "question": "若职工已提取过公积金资金但能主动退回，从全额退回之日起需满足多少年方可申请解除不良信用登记？",
+      "target": "cl-d6433f242bbfa8098656",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0036": {
+      "question": "在个人住房贷款审核中，是否包含对借款人配偶相关情况的核查？",
+      "target": "cl-e1e90f0f6d0f907d7a4a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0037": {
+      "question": "当职工同时存在未结清贷款和符合其他提取条件（如租房、退休）时，资金使用的法定优先顺序是什么？",
+      "target": "cl-e3b4c0e44fda9f5f5146",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0038": {
+      "question": "职工死亡或被宣告死亡后，提取住房公积金账户余额并注销个人账户的前提条件是什么？",
+      "target": "cl-e4c19a573cf6daedb1ed",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 2,
+        "fusion_jev": 2,
+        "union_jev": 2
+      }
+    },
+    "cases-10-0039": {
+      "question": "根据《长春市住房公积金个人住房贷款管理办法实施细则》（2023 年版），在贷款期间，借款人个人信息发生变化时的核心义务是什么？",
+      "target": "cl-e6e13a08c21791f0a22a",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0040": {
+      "question": "依据《关于优化调整部分住房公积金使用政策的通知》（2025 年），哪些类型的住房可以申请提取住房公积金余额支付购房首付款？",
+      "target": "cl-e90aab339a5b90dca1dd",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0041": {
+      "question": "在长春市，异地贷款职工可以前往哪些地点申请办理缴存证明？",
+      "target": "cl-e9d4dca021bfd96b4ace",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0042": {
+      "question": "在长春市缴存地无自有住房且租房自住租住商品房时，除基础材料外还需提供什么材料？若选择按新市民身份提取或涉及多子女家庭户籍情况，分别需补充什么材料？",
+      "target": "cl-ea118cd319c75c6f6ab7",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    },
+    "cases-10-0043": {
+      "question": "根据《关于调整住房公积金使用政策的通知》（2026 年），符合条件的特定群体申请公积金贷款时，单笔贷款最高额度最高可上浮多少比例？",
+      "target": "cl-f700b085175ca98834f6",
+      "in_knowledge": true,
+      "ranks": {
+        "fusion10": 1,
+        "fusion_jev": 1,
+        "union_jev": 1
+      }
+    }
+  }
+}

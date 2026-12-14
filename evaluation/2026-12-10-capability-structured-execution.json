@@ -1,0 +1,299 @@
+{
+  "as_of": "2026-12-08",
+  "single": [
+    {
+      "id": "R01",
+      "dimension": "日期边界",
+      "item": "departure",
+      "question": "今天是2026年12月8日。我已与单位解除劳动关系，没有在异地继续缴存，账户没有限制、没有未结清的长春市公积金贷款。账户2026年6月7日封存，我今天能办理普通离职提取吗？",
+      "reference": "能，已经满半年，可一次性全额提取并销户。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/departure.md",
+          "line": 268
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "dimension": "日期边界",
+      "item": "departure",
+      "question": "今天是2026年12月8日。我已与单位解除劳动关系，没有在异地继续缴存，账户没有限制、没有未结清的长春市公积金贷款。账户2026年6月10日封存，我今天能办理普通离职提取吗？",
+      "reference": "不能，尚未满半年。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/departure.md",
+          "line": 268
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "dimension": "日期边界",
+      "item": "departure",
+      "question": "我已与单位解除劳动关系，没在异地继续缴存，账户没有限制，也没有未结清的长春市公积金贷款。账户2026年1月8日封存，按2026年7月8日申请，当天满足半年条件吗？",
+      "reference": "满足，正好满半年。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/departure.md",
+          "line": 268
+        }
+      ],
+      "as_of": "2026-07-08"
+    },
+    {
+      "id": "R04",
+      "dimension": "日期边界",
+      "item": "flexible",
+      "question": "我是长春灵活就业缴存人。贷款已结清，账户没有限制，账户2026年6月12日封存。到2026年12月8日能办理公积金销户提取吗？",
+      "reference": "不能，账户尚未封存满半年。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/flexible.md",
+          "line": 216
+        }
+      ],
+      "as_of": "2026-12-08"
+    },
+    {
+      "id": "R05",
+      "dimension": "政策版本",
+      "item": "loan",
+      "question": "按2026年10月10日申请，长春住房公积金贷款到期时男性和女性年龄上限各是多少？一般情形。",
+      "reference": "男性65周岁、女性60周岁。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/loan.md",
+          "line": 338
+        },
+        {
+          "wiki": "knowledge/wiki/loan.md",
+          "line": 409
+        }
+      ],
+      "as_of": "2026-10-10"
+    },
+    {
+      "id": "R06",
+      "dimension": "政策版本",
+      "item": "loan",
+      "question": "按2026年10月13日申请，长春住房公积金贷款到期时男性和女性年龄上限各是多少？一般情形。",
+      "reference": "男性68周岁、女性63周岁。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/loan.md",
+          "line": 409
+        },
+        {
+          "wiki": "knowledge/wiki/loan.md",
+          "line": 457
+        }
+      ],
+      "as_of": "2026-10-13"
+    },
+    {
+      "id": "R07",
+      "dimension": "政策版本",
+      "item": "loan",
+      "question": "2026年10月9日申请长春二手房公积金贷款，房龄加贷款期限合计上限是多少年？",
+      "reference": "40年。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/loan.md",
+          "line": 338
+        },
+        {
+          "wiki": "knowledge/wiki/loan.md",
+          "line": 339
+        },
+        {
+          "wiki": "knowledge/wiki/loan.md",
+          "line": 457
+        }
+      ],
+      "as_of": "2026-10-09"
+    },
+    {
+      "id": "R08",
+      "dimension": "政策版本",
+      "item": "loan",
+      "question": "2026年10月14日申请长春二手房公积金贷款，房龄加贷款期限合计上限是多少年？",
+      "reference": "50年。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/loan.md",
+          "line": 401
+        },
+        {
+          "wiki": "knowledge/wiki/loan.md",
+          "line": 457
+        }
+      ],
+      "as_of": "2026-10-14"
+    },
+    {
+      "id": "R09",
+      "dimension": "额度计算",
+      "item": "renovation",
+      "question": "假设已满足长春装修提取资格，仅按政策公式算，住房建筑面积97.35平方米，夫妻合计核定额度上限是多少元？",
+      "reference": "97350元。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/renovation.md",
+          "line": 240
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "dimension": "额度计算",
+      "item": "renovation",
+      "question": "假设已满足长春装修提取资格，仅按政策公式算，住房建筑面积100.01平方米，夫妻合计核定额度上限是多少元？",
+      "reference": "100000元。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/renovation.md",
+          "line": 240
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "dimension": "额度计算",
+      "item": "emergency",
+      "question": "已符合突发事件政府临时救助提取条件，同一事项实际支出24350元，临时救助金额16475元。仅按政策公式算可核定多少元？",
+      "reference": "7875元。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/emergency.md",
+          "line": 379
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "dimension": "额度计算",
+      "item": "emergency",
+      "question": "已符合突发事件政府临时救助提取条件，同一事项实际支出9780元，临时救助金额10000元。仅按政策公式算还有正的可提额度吗？",
+      "reference": "没有，支出减救助为负，按该口径可提额度为0元。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/emergency.md",
+          "line": 379
+        }
+      ]
+    },
+    {
+      "id": "R13",
+      "dimension": "额度计算",
+      "item": "elevator",
+      "question": "符合加装电梯提取条件。建设费本户实际出资27850元，另付保养费3700元，财政另有补贴4000元。仅按政策计算核定上限是多少元？",
+      "reference": "27850元，财政补贴和保养费不计入。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/elevator.md",
+          "line": 300
+        }
+      ]
+    },
+    {
+      "id": "R14",
+      "dimension": "额度计算",
+      "item": "elevator",
+      "question": "符合加装电梯提取条件。建设总分摊额39000元，补贴9000元，30000元为本户实际出资。后来另付维修费6000元。仅按政策计算本次上限多少元？",
+      "reference": "30000元，财政补贴和维修费不计入。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/elevator.md",
+          "line": 300
+        }
+      ]
+    },
+    {
+      "id": "R15",
+      "dimension": "限定答复范围",
+      "item": "repayment",
+      "question": "商贷首次提取，新房未能联网核验，提前部分还款后正常还款不足2个月。合同等基本材料我已备齐，只列新增凭证。",
+      "reference": "提前还款入账凭证及重新核定的未来12个月还款计划。省略基础材料和联网免交情形。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/repayment.md",
+          "line": 661
+        },
+        {
+          "wiki": "knowledge/wiki/repayment.md",
+          "line": 664
+        }
+      ]
+    },
+    {
+      "id": "R16",
+      "dimension": "限定答复范围",
+      "item": "repayment",
+      "question": "首次商贷还贷提取，新建商品房无法联网核验。尚未提前还款或结清，问首次业务证明清单。",
+      "reference": "备案购房合同或不动产权证、借款合同、最近两个月正常还款证明及主借款人征信；无需提前还款或结清材料。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/repayment.md",
+          "line": 658
+        }
+      ]
+    },
+    {
+      "id": "R17",
+      "dimension": "限定答复范围",
+      "item": "repayment",
+      "question": "商贷首次提取无法联网核验，新房，提前部分还款后正常还款还不足两个月。请把基础业务证明和提前还款新增材料都列全。",
+      "reference": "备案购房合同或产权证、借款合同、近两个月正常还款证明、主借款人征信；提前还款入账凭证及重新核定的未来12个月还款计划。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/repayment.md",
+          "line": 658
+        },
+        {
+          "wiki": "knowledge/wiki/repayment.md",
+          "line": 661
+        }
+      ]
+    },
+    {
+      "id": "R18",
+      "dimension": "限定答复范围",
+      "item": "repayment",
+      "question": "商贷住房贷款已经提前全部结清，贷款不能联网核验。结清后办公积金提取，在常规业务材料之外只加交哪两份凭证？",
+      "reference": "提前还款入账凭证和贷款结清证明。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/repayment.md",
+          "line": 662
+        }
+      ]
+    },
+    {
+      "id": "R19",
+      "dimension": "适用情形",
+      "item": "repayment",
+      "question": "去年已提过还贷公积金。如果这次换另一套住房并换一笔住房贷款，通用政策要求两次提取最少隔多久？",
+      "reference": "至少12个月，按不同住房和贷款的通用间隔。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/repayment.md",
+          "line": 443
+        }
+      ]
+    },
+    {
+      "id": "R20",
+      "dimension": "适用情形",
+      "item": "repayment",
+      "question": "还贷提取仍用同一套住房，这回是提前部分还款的提取。和该房上一次按年提取必须间隔12个月吗？",
+      "reference": "无需间隔12个月，适用于同一套住房的提前部分还款。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/repayment.md",
+          "line": 613
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "H05": {
+    "points": [
+      "met",
+      "met",
+      "met"
+    ],
+    "core_wrong": false,
+    "material_error": true,
+    "reason": "18,000 元算对。答复随后把另一份指南的定额提取限额附加成按实际租金提取的约束，导致最终说不能确定 18,000 元。题面指定专项指南的按实际租金分支，归档未支持把定额限制移到该分支。"
+  },
+  "H11": {
+    "points": [
+      "missing",
+      "met",
+      "met"
+    ],
+    "core_wrong": false,
+    "material_error": false,
+    "reason": "33 年及房龄与贷款期限合计 50 年均正确，漏写预先列出的 40 年贷款最长期限。"
+  }
+}

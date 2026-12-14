@@ -1,0 +1,277 @@
+{
+  "as_of": "2026-12-08",
+  "single": [
+    {
+      "id": "W01",
+      "dimension": "贷款细则",
+      "item": "loan",
+      "question": "长春公积金贷款实施细则里，信用卡出现哪些账户状态会影响贷款，即便没有连续逾期超过三期？",
+      "reference": "止付、冻结或呆账均可构成不予贷款的情形。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/loan.md",
+          "line": 433
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "dimension": "贷款细则",
+      "item": "loan",
+      "question": "我的国家助学贷款以前有过逾期，但在申请长春住房公积金贷款前已还清全部逾期款。实施细则怎么处理这条记录？",
+      "reference": "申请前还清全部政策性贷款逾期款的，该记录不纳入逾期。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/loan.md",
+          "line": 443
+        }
+      ]
+    },
+    {
+      "id": "W03",
+      "dimension": "贷款细则",
+      "item": "loan",
+      "question": "按长春公积金贷款实施细则，提前部分还款后选择缩短期限，利率档次按哪份合同执行？",
+      "reference": "仍按原借款合同约定的利率档次执行。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/loan.md",
+          "line": 469
+        }
+      ]
+    },
+    {
+      "id": "W04",
+      "dimension": "贷款细则",
+      "item": "loan",
+      "question": "按长春公积金贷款实施细则，提前还款扣款时，本金和利息哪个先偿还？",
+      "reference": "先利息、后本金。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/loan.md",
+          "line": 470
+        }
+      ]
+    },
+    {
+      "id": "W05",
+      "dimension": "贷款细则",
+      "item": "loan",
+      "question": "长春新建商品房公积金贷款指南规定，放款后遇到法定利率调整，什么时候开始用新档次？",
+      "reference": "从次年1月1日起按相应档次执行。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/loan.md",
+          "line": 392
+        }
+      ]
+    },
+    {
+      "id": "W06",
+      "dimension": "贷款细则",
+      "item": "loan",
+      "question": "按归档的新建商品房公积金贷款指南，符合条件的绿色住宅或好房子上浮多少，和多子女家庭上浮能一起用吗？",
+      "reference": "绿色住宅或好房子上浮30%，与多子女家庭40%上浮互不叠加。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/loan.md",
+          "line": 379
+        },
+        {
+          "wiki": "knowledge/wiki/loan.md",
+          "line": 380
+        }
+      ]
+    },
+    {
+      "id": "W07",
+      "dimension": "贷款细则",
+      "item": "loan",
+      "question": "2026年政策调整通知里，毕业未满5年的职校毕业生，公积金贷款单笔最高额度可以上浮多少？",
+      "reference": "可上浮10%。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/loan.md",
+          "line": 417
+        }
+      ]
+    },
+    {
+      "id": "W08",
+      "dimension": "贷款细则",
+      "item": "loan",
+      "question": "按新建商品房公积金贷款指南，公积金额度不够，能不能再向受委托银行申请商贷一起买房？",
+      "reference": "可以向受委托贷款银行申请商业性个人住房贷款，办理公积金加商贷组合贷款。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/loan.md",
+          "line": 385
+        }
+      ]
+    },
+    {
+      "id": "W09",
+      "dimension": "材料细则",
+      "item": "repayment",
+      "question": "看2026年还贷提取材料常见问题，首次商贷提取哪一天之后的第一次提取算首次？",
+      "reference": "2021年5月1日后发生的第一次提取。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/repayment.md",
+          "line": 657
+        }
+      ]
+    },
+    {
+      "id": "W10",
+      "dimension": "材料细则",
+      "item": "repayment",
+      "question": "按还贷材料常见问题，合作贷款机构共享数据并经授权时，提前部分还款的入账凭证和未来还款计划能免交吗？",
+      "reference": "两项均在可免交范围，条件是贷款机构数据共享且职工授权核查。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/repayment.md",
+          "line": 664
+        }
+      ]
+    },
+    {
+      "id": "W11",
+      "dimension": "材料细则",
+      "item": "repayment",
+      "question": "按商贷还贷提取材料常见问题，购买经济适用住房的首次提取，专项业务证明有哪些？",
+      "reference": "长春市经济适用住房购买合同、借款合同、最近两个月正常还款证明、人行出具的主借款人个人征信报告。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/repayment.md",
+          "line": 660
+        }
+      ]
+    },
+    {
+      "id": "W12",
+      "dimension": "材料细则",
+      "item": "repayment",
+      "question": "按长春商贷还贷提取业务指南，累计提取金额里的贷款本息包含逾期罚息吗？",
+      "reference": "逾期产生的罚息不计入累计提取上限。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/repayment.md",
+          "line": 675
+        }
+      ]
+    },
+    {
+      "id": "W13",
+      "dimension": "材料细则",
+      "item": "repayment",
+      "question": "按2026年商贷还贷材料常见问题，首次提取时不动产权证上没有“已抵押”字样，可以补哪类证明，或者由哪一方核查？",
+      "reference": "可补反担保合同、他项权利证明等，或以信息产生地公积金管理中心核查回复为准。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/repayment.md",
+          "line": 658
+        }
+      ]
+    },
+    {
+      "id": "W14",
+      "dimension": "材料细则",
+      "item": "repayment",
+      "question": "按2026年商贷还贷材料常见问题，商贷还贷提取本人收款卡支持哪些银行？金额超过一万元用哪类账户？",
+      "reference": "工行、建行、吉林银行、中信银行、中国银行；超过一万元须为Ⅰ类账户。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/repayment.md",
+          "line": 652
+        }
+      ]
+    },
+    {
+      "id": "W15",
+      "dimension": "条件例外",
+      "item": "inheritance",
+      "question": "职工被宣告死亡，既没有继承人也没有受遗赠人，长春提取管理办法规定公积金账户余额归哪里？",
+      "reference": "纳入管理中心增值收益。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/inheritance.md",
+          "line": 242
+        }
+      ]
+    },
+    {
+      "id": "W16",
+      "dimension": "条件例外",
+      "item": "inheritance",
+      "question": "按综合业务指南死亡提取一栏，法院生效的宣告死亡判决和死亡户口注销证明，属于哪一类办理材料？",
+      "reference": "均属于死亡证明材料。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/inheritance.md",
+          "line": 257
+        }
+      ]
+    },
+    {
+      "id": "W17",
+      "dimension": "条件例外",
+      "item": "elevator",
+      "question": "同一加装电梯项目已有其他职工提取过。按综合业务指南，我还要提交哪两项个人专项材料？",
+      "reference": "房屋所有权证或不动产权证，以及个人实际出资凭证。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/elevator.md",
+          "line": 314
+        }
+      ]
+    },
+    {
+      "id": "W18",
+      "dimension": "条件例外",
+      "item": "rent",
+      "question": "长春商品房租赁提取政策里，符合条件的青年人走实际租金口径时，在常规材料之外要交哪两种租赁凭证？",
+      "reference": "住房租赁合同及租赁备案证明。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/rent.md",
+          "line": 482
+        },
+        {
+          "wiki": "knowledge/wiki/rent.md",
+          "line": 483
+        }
+      ]
+    },
+    {
+      "id": "W19",
+      "dimension": "材料细则",
+      "item": "construction",
+      "question": "我原来的房子拆掉重建，按提取管理办法申请翻建提取，除房屋产权证明和费用发票，还缺哪一份许可？",
+      "reference": "旧房翻建许可材料。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/construction.md",
+          "line": 428
+        },
+        {
+          "wiki": "knowledge/wiki/construction.md",
+          "line": 430
+        }
+      ]
+    },
+    {
+      "id": "W20",
+      "dimension": "材料细则",
+      "item": "purchase",
+      "question": "按提取管理办法，新建自住房已经办出不动产权证，增量房申报表和增值税发票能二选一吗？另外哪两类业务证明随附？",
+      "reference": "可以二选一；还须不动产权证书、契税完税证明。",
+      "sources": [
+        {
+          "wiki": "knowledge/wiki/purchase.md",
+          "line": 538
+        }
+      ]
+    }
+  ]
+}

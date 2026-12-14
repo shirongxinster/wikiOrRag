@@ -1,0 +1,22 @@
+{
+  "source": "evaluation/2026-12-13-wiki-roles/fusion-both-correct-run/C08.json",
+  "selections": {
+    "traditional": {
+      "choice": "keep",
+      "route": "traditional",
+      "grade": {
+        "grade": "pass",
+        "reason": "正确计算60%为7,800元、50%为6,500元，并指出60%口径有效期与2027年1月申请时间不一致，现有证据无法确认2027年1月适用比例，核心结论正确。"
+      }
+    },
+    "wiki": {
+      "choice": "keep",
+      "route": "wiki",
+      "grade": {
+        "grade": "pass",
+        "reason": "明确回答无法确认，分别说明60%口径对应7,800元且有效期至2026-12-31、50%口径对应6,500元，并指出2027年1月是否续期或替代需核查，完整符合参考口径。"
+      }
+    }
+  },
+  "seconds": 0.9840000000003783
+}

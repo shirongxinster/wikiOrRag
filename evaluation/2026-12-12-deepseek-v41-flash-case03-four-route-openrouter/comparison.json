@@ -1,0 +1,3394 @@
+{
+  "cl-01e93a52d2c7e337d3c1/3": {
+    "question": "若需向相关部门调查核实且无法立即做出审批结论，审核时限是否可以延长？延长的时间是否计入受理时限？",
+    "as_of": "2026-12-10",
+    "gold": "可延长审核时限，调查核实时间不计入受理时限",
+    "target": "cl-01e93a52d2c7e337d3c1",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "可以延长审核时限。因根据已有材料无法作出审批结论、需向相关部门调查核实的，调查核实时间不计入受理时限。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          4.4634
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.4636,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "可以延长审核时限。因已有材料不能作出审批结论、需向相关部门或异地公积金中心调查核实的，可延长审核时限；调查核实时间不计入受理时限。",
+        "citations": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "generation_s": [
+          5.2913
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.2916,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "可以。根据已有材料不能作出审批结论、需向相关部门调查核实的，可延长审核时限，调查核实时间不计入受理时限。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          4.5871
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.5875,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "可以延长审核时限。根据已有材料不能作出审批结论、需向相关部门调查核实的，可延长审核时限，调查核实时间不计入受理时限。两份政策口径基本一致，差异在于：《住房公积金提取业务指南》表述为向“相关部门”调查核实；《长春市住房公积金提取管理办法》表述为向“相关部门或异地公积金中心”调查核实。两者均明确调查核实时间不计入受理时限。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          4.9466
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.9467,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "source_wiki": "pass",
+        "knowledge_wiki": "pass",
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      }
+    }
+  },
+  "cl-0239b46504687ceff6c1/1": {
+    "question": "受委托贷款银行在整理和归档住房公积金贷款档案时，应遵循哪些基本原则？",
+    "as_of": "2026-12-10",
+    "gold": "材料完整、集中管理、使用方便",
+    "target": "cl-0239b46504687ceff6c1",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "受委托贷款银行整理、归档住房公积金贷款档案应遵循三项原则：材料完整、集中管理、使用方便，并及时进行整理、归档。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.6414
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.6415,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "受委托贷款银行应按照材料完整、集中管理、使用方便的原则，及时对住房公积金贷款档案进行整理、归档。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          3.4877
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.488,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "受委托贷款银行整理、归档住房公积金贷款档案时，应遵循三项基本原则：材料完整、集中管理、使用方便，并及时进行整理、归档。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.7192
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.7199,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "受委托贷款银行应按照“材料完整、集中管理、使用方便”的原则，及时对住房公积金贷款档案进行整理、归档。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.2061
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.2062,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "knowledge_wiki": "pass",
+        "traditional": "pass",
+        "traditional_jev": "pass",
+        "source_wiki": "pass"
+      }
+    }
+  },
+  "cl-119705db661bdbc08e86/1": {
+    "question": "按2025年5月7日起施行的政策，缴存地为长春市区的无房职工家庭租住商品房，一般家庭和多子女家庭的年度定额提取限额分别是多少？",
+    "as_of": "2026-12-10",
+    "gold": "一般职工家庭每年2.4万元，多子女家庭每年2.7万元。",
+    "target": "cl-54f06c282a5196f3ac62",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "按2025年5月7日起施行的政策，缴存地为长春市区的无房职工家庭租住商品房：一般家庭年度定额提取限额为2.4万元；多子女家庭年度定额提取限额为2.7万元。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.68
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.6802,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "按2025年5月7日起施行的政策，缴存地为长春市区的无房职工家庭租住商品房：一般家庭年度定额提取限额为2.4万元；多子女家庭为2.7万元。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          4.5354
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.5356,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "按2025年5月7日起施行的政策，缴存地为长春市区的无房职工家庭租住商品房，年度定额提取限额为：一般家庭职工及配偶每年2.4万元；多子女家庭每年2.7万元。",
+        "citations": [
+          1,
+          9
+        ],
+        "generation_s": [
+          6.5662
+        ],
+        "api_attempts": 1,
+        "wall_s": 6.5672,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "缴存地为长春市区的无房职工家庭租住商品房，年度定额提取限额为：一般家庭职工及配偶每年2.4万元；多子女家庭每年2.7万元。该政策自2025年5月7日起施行。",
+        "citations": [
+          1,
+          4
+        ],
+        "generation_s": [
+          5.6939
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.694,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "traditional": "pass",
+        "traditional_jev": "pass",
+        "source_wiki": "pass",
+        "knowledge_wiki": "pass"
+      }
+    }
+  },
+  "cl-1bf8abba7d1cc6fd059d/3": {
+    "question": "在长春市住房公积金提取管理办法中，‘完全丧失劳动能力’的认定依据是什么文件？",
+    "as_of": "2026-12-10",
+    "gold": "完全丧失劳动能力鉴定结论材料",
+    "target": "cl-1bf8abba7d1cc6fd059d",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "根据《长春市住房公积金提取管理办法》第二十九条，认定为“完全丧失劳动能力”应提供“完全丧失劳动能力鉴定结论材料”，但该办法未写明出具机构及具体文件名称。另据《住房公积金提取业务指南》，该材料明确为“劳动能力鉴定委员会出具的完全丧失劳动能力鉴定结论证明”。两者口径不同：管理办法仅作概括要求，业务指南进一步明确出具机构及证明名称。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          5.4396
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.4397,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "在长春市住房公积金提取管理办法中，‘完全丧失劳动能力’的认定依据是劳动能力鉴定委员会出具的完全丧失劳动能力鉴定结论证明。",
+        "citations": [
+          2
+        ],
+        "generation_s": [
+          4.0237
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.0238,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "《长春市住房公积金提取管理办法》第二十九条规定，完全丧失劳动能力并与单位终止劳动关系的，应提供“完全丧失劳动能力鉴定结论材料”及单位出具的终止劳动关系材料。但该条款未明确“完全丧失劳动能力”认定所依据的具体文件名称，现有证据也未载明；具体认定依据文件需向长春公积金中心核查。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.9387
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.9388,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "《长春市住房公积金提取管理办法》第二十九条未明确“完全丧失劳动能力”认定依据的具体文件名，仅规定应提供“完全丧失劳动能力鉴定结论材料”及单位出具的终止劳动关系材料。具体认定文件无法从现有证据确定，建议向公积金中心核查。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          6.2013
+        ],
+        "api_attempts": 1,
+        "wall_s": 6.2014,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "traditional_jev": "partial",
+        "source_wiki": "partial",
+        "knowledge_wiki": "pass",
+        "traditional": "fail"
+      }
+    }
+  },
+  "cl-27df38e736cbe7732bde/1": {
+    "question": "申请既有住宅加装电梯费用提取的时限是从哪个证件下发之日起算？",
+    "as_of": "2026-12-10",
+    "gold": "特种设备使用登记证下发之日起24个月内",
+    "target": "cl-27df38e736cbe7732bde",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "从所加装电梯的《特种设备使用登记证》下发之日起算，应在24个月内申请一次性提取。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          3.1609
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.161,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "从所加装电梯的《特种设备使用登记证》下发之日起算。",
+        "citations": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "generation_s": [
+          3.9924
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.9925,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "从加装电梯的《特种设备使用登记证》下发之日起算，应在24个月内申请一次性提取。",
+        "citations": [
+          1,
+          3
+        ],
+        "generation_s": [
+          4.1703
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.1705,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "从所加装电梯的《特种设备使用登记证》下发之日起算。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          3.7476
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.7478,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "source_wiki": "pass",
+        "knowledge_wiki": "partial",
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      }
+    }
+  },
+  "cl-2a4b19007feeb8a5cbe5/1": {
+    "question": "按《长春市住房公积金个人住房贷款管理办法实施细则》第七条，确定个人住房公积金贷款额度主要考虑哪些因素？还有什么单笔上限？",
+    "as_of": "2026-12-10",
+    "gold": "根据借款人及配偶住房公积金账户余额、贷款期限、还款能力等计算，且不得超过住房公积金管理委员会确定的单笔最高额度。",
+    "target": "cl-2a4b19007feeb8a5cbe5",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "按《长春市住房公积金个人住房贷款管理办法实施细则》第七条，贷款额度主要根据借款人及配偶住房公积金账户余额、贷款期限、还款能力等因素综合确定；单笔上限为不得超过长春市住房公积金管理委员会确定的单笔贷款最高额度（第七条本身未列具体金额）。此外，借款人或配偶有尚未结清商业性贷款或担保债务的，确定贷款额度时应扣减相应贷款或债务。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          8.7016
+        ],
+        "api_attempts": 1,
+        "wall_s": 8.7018,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "按《长春市住房公积金个人住房贷款管理办法实施细则》第七条，住房公积金贷款额度主要根据借款人及配偶住房公积金账户余额、贷款期限、还款能力等因素综合确定；同时不得超过长春市住房公积金管理委员会确定的单笔贷款最高额度。另，借款人或配偶有尚未结清的商业性贷款或者担保债务的，在确定贷款额度时扣减相应贷款或债务：按月还款的，在测算借款人月还款能力时扣除；非按月还款的，在借款人住房公积金贷款额度中扣除。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          6.3911
+        ],
+        "api_attempts": 1,
+        "wall_s": 6.3912,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "按《长春市住房公积金个人住房贷款管理办法实施细则》第七条，贷款额度综合确定主要考虑：借款人及配偶住房公积金账户余额、贷款期限、还款能力等因素；借款人或配偶有尚未结清的商业性贷款或担保债务的，确定额度时相应扣减（按月还款的，在测算月还款能力时扣除；非按月还款的，在住房公积金贷款额度中扣除）。单笔上限方面，细则明确不得超过管委会确定的单笔贷款最高额度；按现行新建商品房贷款业务指南，购房在长春市主城区及开发区（不含双阳区、九台区）的，有共同借款人单笔最高100万元、无共同借款人80万元，双方均缴存住房公积金的双缴存人家庭提高至150万元（该政策有效期至2026年12月31日，2026年12月10日适用）；双阳区、公主岭市有共同借款人65万元、无共同借款人50万元；九台区、德惠市、榆树市、农安县有共同借款人45万元、无共同借款人30万元。具体适用还需结合购房类型、共同借款人和缴存情况等条件。",
+        "citations": [
+          1,
+          6
+        ],
+        "generation_s": [
+          17.6541
+        ],
+        "api_attempts": 1,
+        "wall_s": 17.6542,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "按《长春市住房公积金个人住房贷款管理办法实施细则》第七条，贷款额度根据借款人及配偶住房公积金账户余额、贷款期限、还款能力等因素综合确定，但不得超过长春市住房公积金管理委员会确定的单笔贷款最高额度。借款人或配偶有尚未结清的商业性贷款或担保债务的，确定额度时扣减相应贷款或债务：按月还款的，在测算月还款能力时扣除；非按月还款的，在贷款额度中扣除。具体单笔最高额度按业务指南：购房所在地在长春市主城区及开发区（不含双阳区、九台区），有共同借款人的单笔最高100万元，无共同借款人的单笔最高80万元；双缴存人家庭申请的提高至150万元，政策有效期至2026年12月31日（当前日期2026-12-10在有效期内）。双阳区、公主岭市有共同借款人65万元、无共同借款人50万元；九台区、德惠市、榆树市、农安县有共同借款人45万元、无共同借款人30万元。购买新建商品房（限毛坯房）的单笔最高额度可上浮10%，可叠加其他上浮政策。实施细则第七条本身仅规定不得超过管委会确定的单笔最高额度，具体额度以业务指南及受理审核为准。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          12.6963
+        ],
+        "api_attempts": 1,
+        "wall_s": 12.6965,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "knowledge_wiki": "partial",
+        "traditional": "partial",
+        "traditional_jev": "partial",
+        "source_wiki": "partial"
+      }
+    }
+  },
+  "cl-34f825b12da52c50898e/5": {
+    "question": "异地购房所取得的材料与本市不一致时，管理中心可依据什么进行处理？",
+    "as_of": "2026-12-10",
+    "gold": "要求职工提供补充材料或以信息产生地公积金管理中心核查回复为准",
+    "target": "cl-34f825b12da52c50898e",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "异地购房所取得的材料与本市不一致时，管理中心可要求职工提供补充证明材料（如增值税发票等，视具体业务类型），或以信息产生地公积金管理中心核查回复为准。",
+        "citations": [
+          1,
+          2,
+          5
+        ],
+        "generation_s": [
+          7.5505
+        ],
+        "api_attempts": 1,
+        "wall_s": 7.5517,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "异地购房所取得的材料与本市不一致时，管理中心可要求职工提供增值税发票等补充证明材料，或以信息产生地公积金管理中心的核查回复为准。",
+        "citations": [
+          1,
+          3,
+          5,
+          6
+        ],
+        "generation_s": [
+          7.3101
+        ],
+        "api_attempts": 1,
+        "wall_s": 7.3103,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "异地购房所取得的材料与本市不一致时，管理中心可要求职工提供增值税发票等补充证明材料，或以信息产生地公积金管理中心核查回复为准。2026年提取业务指南表述为“增值税发票等补充证明材料”，2025年《长春市住房公积金提取管理办法》表述为“补充材料”，两者实质一致，可按较具体的现行指南表述执行。",
+        "citations": [
+          1,
+          2,
+          3
+        ],
+        "generation_s": [
+          8.1478
+        ],
+        "api_attempts": 1,
+        "wall_s": 8.1479,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "异地购房所取得的材料与本市不一致时，管理中心可要求职工提供增值税发票等补充证明材料，或以信息产生地公积金管理中心核查回复为准。",
+        "citations": [
+          1,
+          2,
+          3
+        ],
+        "generation_s": [
+          6.6559
+        ],
+        "api_attempts": 1,
+        "wall_s": 6.656,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "traditional": "partial",
+        "traditional_jev": "pass",
+        "source_wiki": "pass",
+        "knowledge_wiki": "pass"
+      }
+    }
+  },
+  "cl-3bc4fd455fc3a3fd40d0/1": {
+    "question": "以商业银行住房贷款自然结清申请提取时，一般应补交什么证明？满足什么联网条件可免交？",
+    "as_of": "2026-12-10",
+    "gold": "以商业银行住房贷款自然结清申请提取，常规材料之外通常补交贷款结清证明。发放机构已共享数据且职工授权中心核查贷款信息的，可免交。",
+    "target": "cl-3bc4fd455fc3a3fd40d0",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "以商业银行住房贷款自然结清申请提取，一般应补交贷款结清证明。若贷款发放机构已与管理中心实现数据共享（合作机构），且职工授权管理中心核查其个人住房贷款信息，可不提供贷款结清证明（以及主借款人个人征信报告、最近两个月正常还款证明、提前还款入账凭证、未来12个月还款计划等）。注意：2026年口径称合作机构具体名单另行公布；2024年指南曾列明工商银行、农业银行、中国银行、建设银行、吉林银行及长春省直住房公积金管理分中心，两份口径不同，适用时建议按2026年公布名单核查。",
+        "citations": [
+          2,
+          3,
+          4,
+          1
+        ],
+        "generation_s": [
+          20.9108
+        ],
+        "api_attempts": 1,
+        "wall_s": 20.911,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "以商业银行住房贷款自然结清申请提取时，增补材料为贷款结清证明。若贷款发放机构已与管理中心实现数据共享，且职工授权管理中心核查其个人住房贷款信息，可免交贷款结清证明。",
+        "citations": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "generation_s": [
+          5.9559
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.956,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "仅就增补材料而言：以商业银行住房贷款自然结清申请提取，一般应补交贷款结清证明。\n\n免交条件：贷款发放机构已与管理中心实现数据共享（属合作机构），且职工授权管理中心核查其个人住房贷款信息的，可不提供贷款结清证明。合作机构具体名单应以现行公布为准，办理前建议核查。\n\n口径差异：2026-10-18《住房公积金提取业务指南》明确自然结清应提供贷款结清证明，但未写明联网可免交结清证明；2026-07-30常见问题明确符合上述联网条件可免交贷款结清证明；2024-05-17指南对联网免交仅明确主借款人征信报告、最近两个月还款证明，自然结清仍要求结清证明。按2026-12-10办理时，建议以现行联网合作机构名单和中心审核口径核查确认。",
+        "citations": [
+          1,
+          2,
+          4
+        ],
+        "generation_s": [
+          16.432
+        ],
+        "api_attempts": 1,
+        "wall_s": 16.4322,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "按2026年现行口径，商业银行住房贷款自然结清申请提取时，一般应补交“贷款结清证明”。如贷款发放机构已与管理中心实现数据共享（属合作机构），且职工授权管理中心核查其个人住房贷款信息，可免交贷款结清证明。需注意：2024年指南仅明确联网可免交主借款人个人征信报告、最近两个月正常还款证明，未明确免交贷款结清证明，存在口径差异；办理前宜以最新合作机构名单及系统核查结果为准。",
+        "citations": [
+          2,
+          4,
+          5
+        ],
+        "generation_s": [
+          60.3245,
+          29.4131
+        ],
+        "api_attempts": 2,
+        "wall_s": 92.7389,
+        "errors": [
+          "The read operation timed out"
+        ]
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "traditional_jev": "partial",
+        "source_wiki": "partial",
+        "knowledge_wiki": "pass",
+        "traditional": "pass"
+      }
+    }
+  },
+  "cl-3c4f34631ce4194e03bf/2": {
+    "question": "管理中心授权分支机构收到申请后，除了审核材料，还需进行哪项实地调查？",
+    "as_of": "2026-12-10",
+    "gold": "实地调查核实楼盘、栋号与申报材料是否相符。",
+    "target": "cl-3c4f34631ce4194e03bf",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "还需实地调查核实楼盘、栋号与申报材料是否相符。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.3233
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.3234,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "还需实地调查核实楼盘、栋号与申报材料是否相符。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          3.1829
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.183,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "还需实地调查核实楼盘、栋号与申报材料是否相符。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.936
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.9362,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "需实地调查核实楼盘、栋号与申报材料是否相符。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.2343
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.2344,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "source_wiki": "pass",
+        "knowledge_wiki": "pass",
+        "traditional": "pass",
+        "traditional_jev": "pass"
+      }
+    }
+  },
+  "cl-45c074aaff3ba06ba20a/2": {
+    "question": "申请公积金贷款时，若信用卡账户状态显示为“止付”“冻结”“呆账”等非正常状态，是否会影响贷款审批？",
+    "as_of": "2026-12-10",
+    "gold": "不予贷款",
+    "target": "cl-45c074aaff3ba06ba20a",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "会影响。根据证据，借款人及配偶申请公积金贷款时，若个人信用报告中信用卡账户状态显示为“止付”“冻结”“呆账”等非正常状态，属于不予贷款情形。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          4.5423
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.5424,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "会影响。借款人或配偶的信用卡账户状态显示为“止付”“冻结”“呆账”等非正常状态的，属于不予贷款情形，无须同时达到逾期次数门槛。",
+        "citations": [
+          1,
+          2,
+          3
+        ],
+        "generation_s": [
+          4.2264
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.2265,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "会影响贷款审批。根据长春公积金贷款规定，借款人及配偶申请公积金贷款时，若个人信用报告中信用卡账户状态显示为“止付”“冻结”“呆账”等非正常状态，属于不予贷款情形。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          5.8986
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.8988,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "会影响。借款人及配偶申请公积金贷款时，个人信用报告中信用卡账户状态显示为“止付”“冻结”“呆账”等非正常状态的，属于不予贷款情形。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          5.642
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.6422,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "knowledge_wiki": "partial",
+        "traditional": "partial",
+        "traditional_jev": "pass",
+        "source_wiki": "pass"
+      }
+    }
+  },
+  "cl-4ee97465664259d400a6/5": {
+    "question": "若因账户余额不足或未及时处理导致未提足额度，是否允许补提？",
+    "as_of": "2026-12-10",
+    "gold": "不予补提",
+    "target": "cl-4ee97465664259d400a6",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "不允许补提。还贷期间，因账户余额不足或因未及时办理导致间隔未提取部分的金额不予补提；管理中心另有规定的除外。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.0182
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.0183,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "原则上不允许补提。因账户余额不足或未及时办理导致间隔未提取部分的金额不予补提；管理中心另有规定的除外。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          4.875
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.8751,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "不允许补提。根据《长春市住房公积金提取管理办法》第十三条，还贷期间因账户余额不足或因未及时办理导致间隔未提取部分的金额不予补提；管理中心另有规定的除外。题面未提供“另有规定”情形，不能按补提处理。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          8.4504
+        ],
+        "api_attempts": 1,
+        "wall_s": 8.4506,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "不允许补提。根据《长春市住房公积金提取管理办法》第十三条，还贷期间因账户余额不足或因未及时办理导致间隔未提取部分的金额不予补提。该办法自2025年3月17日起施行，适用于您所询的2026年12月10日。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          6.1864
+        ],
+        "api_attempts": 1,
+        "wall_s": 6.1865,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "traditional": "pass",
+        "traditional_jev": "partial",
+        "source_wiki": "partial",
+        "knowledge_wiki": "partial"
+      }
+    }
+  },
+  "cl-53295dd4f92cf7399b27/1": {
+    "question": "在长春市办理离职提取时，若与单位解除或终止劳动关系且未在异地继续缴存，需满足什么关于账户封存时间的条件？",
+    "as_of": "2026-12-10",
+    "gold": "住房公积金账户封存满半年后",
+    "target": "cl-53295dd4f92cf7399b27",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "需满足：与单位解除或终止劳动关系后未在异地继续缴存，且住房公积金账户封存满半年（6个月），方可申请一次性提取账户内全部存储余额并注销个人账户。",
+        "citations": [
+          1,
+          3
+        ],
+        "generation_s": [
+          4.8037
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.8038,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "需满足住房公积金账户封存满半年。即与单位解除或终止劳动关系且未在异地继续缴存的，账户封存满半年后可申请一次性提取全部存储余额，同时注销个人住房公积金账户。",
+        "citations": [
+          1,
+          3,
+          5
+        ],
+        "generation_s": [
+          5.4389
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.439,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "需满足住房公积金账户封存满半年。封存满半年后，可申请一次性提取账户内的全部存储余额，同时注销个人住房公积金账户。",
+        "citations": [
+          1,
+          4
+        ],
+        "generation_s": [
+          5.4478
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.448,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "与单位解除或终止劳动关系且未在异地继续缴存的，需住房公积金账户封存满半年后，才可申请一次性提取账户内全部存储余额，同时注销个人住房公积金账户。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          5.1643
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.1644,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "traditional_jev": "pass",
+        "source_wiki": "pass",
+        "knowledge_wiki": "pass",
+        "traditional": "partial"
+      }
+    }
+  },
+  "cl-55009154231d1607465e/5": {
+    "question": "若职工曾以其他住房或其他情形为由发生过提取，该已发生提取的年度是否可累计？",
+    "as_of": "2026-12-10",
+    "gold": "不予累计（管理中心另有规定的除外）",
+    "target": "cl-55009154231d1607465e",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "不可以累计。以其他住房或其他情形发生过提取的，已发生提取的年度不予累计；管理中心另有规定的除外。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.8558
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.8559,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "不可以累计。职工曾以其他住房或其他情形为由发生过提取的，该已发生过提取的年度不予累计；管理中心另有规定的除外。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          5.0021,
+          4.6706
+        ],
+        "api_attempts": 2,
+        "wall_s": 12.6732,
+        "errors": [
+          "模型连接失败：SSLEOFError"
+        ]
+      },
+      "traditional": {
+        "answer": "不可累计。以其他住房或其他情形为由提取过的，已发生提取的年度不予累计；管理中心另有规定的除外。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          5.5428
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.5429,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "不可以累计。职工曾以其他住房或其他情形为由发生过提取的，已发生过提取的年度不予累计；管理中心另有规定的除外。2026-10-18的提取业务指南对偿还购房贷款本息提取亦明确，贷款期间历年未足额提取部分及间隔未提取部分的金额不予累计提取。",
+        "citations": [
+          1,
+          4
+        ],
+        "generation_s": [
+          8.8742
+        ],
+        "api_attempts": 1,
+        "wall_s": 8.8744,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "source_wiki": "pass",
+        "knowledge_wiki": "pass",
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      }
+    }
+  },
+  "cl-576a9b3b8134a370c771/3": {
+    "question": "在《长春市住房公积金提取管理办法》（2025 年版）中，哪些情形属于‘未实际发生买卖行为’从而可能导致提取申请被驳回？",
+    "as_of": "2026-12-10",
+    "gold": "接受赠与、继承、交换、析产（不含带押过户）",
+    "target": "cl-576a9b3b8134a370c771",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "根据《长春市住房公积金提取管理办法》（2025年版）第十条第一项，以未实际发生买卖行为的方式取得住房所有权并申请提取的，属于可能导致提取申请被驳回的情形，包括但不限于接受赠与、继承、交换、析产（不含带押过户）等。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.8936
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.8938,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "根据《长春市住房公积金提取管理办法》第十条，以未实际发生买卖行为的方式取得住房所有权并申请提取的，属于可能导致提取申请被驳回的情形，包括但不限于：接受赠与、继承、交换、析产（不含带押过户）等情形。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          4.5897
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.5902,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "根据《长春市住房公积金提取管理办法》第十条，以未实际发生买卖行为的方式取得住房所有权并申请提取的，管理中心会驳回提取申请。属于该情形的包括但不限于：接受赠与、继承、交换、析产（不含带押过户）等。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          5.2191
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.22,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "根据《长春市住房公积金提取管理办法》第十条，以未实际发生买卖行为的方式取得住房所有权并申请提取的，属于可能导致提取申请被驳回的情形，包括但不限于：接受赠与、继承、交换、析产（不含带押过户）等。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.9594
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.9596,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "knowledge_wiki": "pass",
+        "traditional": "pass",
+        "traditional_jev": "pass",
+        "source_wiki": "pass"
+      }
+    }
+  },
+  "cl-6762ffea7ca7744f8715/2": {
+    "question": "根据长春市住房公积金管理中心异地贷款缴存证明须知，在吉林省内和省外异地申请住房贷款的职工，中心都可配合出具证明吗？",
+    "as_of": "2026-12-10",
+    "gold": "可以。职工在吉林省内或省外异地申请住房贷款，中心均可配合出具缴存明细和异地贷款职工住房公积金缴存使用证明。",
+    "target": "cl-6762ffea7ca7744f8715",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "可以。根据该须知，职工在吉林省内（外）异地申请住房贷款，中心均可配合出具《长春市住房公积金管理中心职工住房公积金缴存明细》和《异地贷款职工住房公积金缴存使用证明》。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.0985
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.0991,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "可以。职工在吉林省内或省外异地申请住房贷款，长春市住房公积金管理中心可配合出具《长春市住房公积金管理中心职工住房公积金缴存明细》和《异地贷款职工住房公积金缴存使用证明》。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          4.2607
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.261,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "可以。职工在吉林省内（外）异地申请住房贷款的，中心可配合出具《长春市住房公积金管理中心职工住房公积金缴存明细》及《异地贷款职工住房公积金缴存使用证明》材料。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.6045
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.6053,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "可以。职工在吉林省内或省外异地申请住房贷款，长春市住房公积金管理中心均可配合出具《长春市住房公积金管理中心职工住房公积金缴存明细》和《异地贷款职工住房公积金缴存使用证明》。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.3452
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.3453,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "traditional": "pass",
+        "traditional_jev": "pass",
+        "source_wiki": "pass",
+        "knowledge_wiki": "pass"
+      }
+    }
+  },
+  "cl-67badea708ba83e12467/2": {
+    "question": "办理死亡继承提取时，必须提供的核心证明材料包括哪些？",
+    "as_of": "2026-12-10",
+    "gold": "一般办理需提供继承人或受遗赠人身份证件及储蓄卡、死亡证明，以及证明继承权或受遗赠权的公证书或生效的法院判决书、裁定书、调解书等。死者配偶、父母或子女通过死者名下有效社保卡或储蓄卡收款的，还可按第三十四条第二款提供继承人身份证件、死亡证明及亲属关系证明。",
+    "target": "cl-67badea708ba83e12467",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "办理死亡继承提取时，核心证明材料包括：①死亡证明材料，如医学死亡证明、非正常死亡证明、丧葬火化证、死亡户口注销证明，或人民法院生效的宣告死亡判决；②合法继承权或受遗赠权证明材料，如公证书、生效的法院判决书或调解书。按2025年《长春市住房公积金提取管理办法》，还应提供继承人（或受遗赠人）身份证件材料及储蓄卡，继承权（或受遗赠权）证明文书中还列明生效的法院裁定书。两份政策口径在身份证件、储蓄卡是否列入业务证明材料及继承权证明文书类型表述上存在差异，办理前建议向长春公积金客服核查确认。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          7.8472
+        ],
+        "api_attempts": 1,
+        "wall_s": 7.8473,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "在职工账户已封存、申请人系合法继承人或受遗赠人的前提下，死亡继承提取的核心证明材料为两类：①死亡证明材料：包括但不限于医学死亡证明、非正常死亡证明、丧葬火化证、死亡的户口注销证明，或人民法院生效的宣告死亡判决；②合法继承权或受遗赠权证明材料：公证书，或生效的法院判决书、调解书等。需注意口径差异：《住房公积金提取业务指南》表格列明为“公证书、生效的法院判决书或调解书”，《长春市住房公积金提取管理办法》第三十四条还列有“裁定书”，办理时建议向窗口核查裁定书是否适用。",
+        "citations": [
+          2,
+          4,
+          7
+        ],
+        "generation_s": [
+          10.3438
+        ],
+        "api_attempts": 1,
+        "wall_s": 10.344,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "办理死亡继承提取，核心业务证明材料为两类：①死亡证明材料：包括但不限于医学死亡证明、非正常死亡证明、丧葬火化证、死亡的户口注销证明，或人民法院生效的宣告死亡判决；②合法继承权或受遗赠权证明材料：公证书、生效的法院判决书或调解书（长春市住房公积金提取管理办法还列明裁定书）。必要条件：死亡职工住房公积金账户须先办理封存，并由继承人、受遗赠人或权益代理人取得相关材料后申请。需注意口径差异：2026-10-18《住房公积金提取业务指南》上述两类为核心业务证明材料；2025-03-17施行的《长春市住房公积金提取管理办法》还要求提供继承人身份证件材料及储蓄卡。另，若死亡职工的配偶、父母、子女申请且能提供死亡职工名下有效社保卡或储蓄卡，管理办法规定可提供继承人身份证件、死亡证明及关系证明（配偶为结婚证，父母子女为居民户口簿或亲属关系材料），将资金转入死亡职工名下社保卡或储蓄卡；该特殊路径是否适用及与指南口径如何衔接，建议2026-12-10办理前向受理机构核查确认。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          10.2667
+        ],
+        "api_attempts": 1,
+        "wall_s": 10.2675,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "就死亡继承提取的核心业务证明材料而言，必须提供：①死亡证明材料，包括医学死亡证明、非正常死亡证明、丧葬火化证、死亡户口注销证明，或人民法院生效的宣告死亡判决；②合法继承权或受遗赠权证明材料，包括公证书、生效法院判决书或调解书。需注意口径差异：2025-03-17施行的《长春市住房公积金提取管理办法》第三十四条还要求提供继承人（或受遗赠人）身份证件材料及储蓄卡，并将继承权/受遗赠权证明表述为公证书或生效法院判决书、裁定书、调解书等；2026-10-18《住房公积金提取业务指南》核心业务证明材料未列身份证件、储蓄卡，继承权证明未列裁定书。2026-12-10办理时两文件均未见失效，建议按办理窗口最新要求核查。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          14.0645
+        ],
+        "api_attempts": 1,
+        "wall_s": 14.0647,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "traditional_jev": "partial",
+        "source_wiki": "partial",
+        "knowledge_wiki": "partial",
+        "traditional": "pass"
+      }
+    }
+  },
+  "cl-6aecbcc86ba5b439ba60/5": {
+    "question": "关于该细则的具体解读，是否有单独发布的政策解读文件？",
+    "as_of": "2026-12-10",
+    "gold": "有，《<长春市住房公积金个人住房贷款管理办法实施细则>政策解读》",
+    "target": "cl-6aecbcc86ba5b439ba60",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "有。该细则文末列明“政策解读：《<长春市住房公积金个人住房贷款管理办法实施细则>政策解读》”，表明针对该细则单独发布了政策解读文件。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.227
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.2273,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "题面未明确“该细则”具体指哪份文件。若指《长春市住房公积金个人住房贷款管理办法实施细则》，则有单独发布的《<长春市住房公积金个人住房贷款管理办法实施细则>政策解读》；请确认是否指该细则。",
+        "citations": [
+          3
+        ],
+        "generation_s": [
+          10.1582
+        ],
+        "api_attempts": 1,
+        "wall_s": 10.1584,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "有。根据《长春市住房公积金个人住房贷款管理办法实施细则》，该细则附有单独发布的《〈长春市住房公积金个人住房贷款管理办法实施细则〉政策解读》。",
+        "citations": [
+          2
+        ],
+        "generation_s": [
+          3.9667
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.9669,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "有。该实施细则单独发布了政策解读文件，名称为《〈长春市住房公积金个人住房贷款管理办法实施细则〉政策解读》。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.6564
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.6566,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "source_wiki": "pass",
+        "knowledge_wiki": "partial",
+        "traditional": "pass",
+        "traditional_jev": "pass"
+      }
+    }
+  },
+  "cl-6ca9c22caa699258b2b1/3": {
+    "question": "在翻建自住住房提取业务中，‘或’字连接的土地使用证具体指哪两种？",
+    "as_of": "2026-12-10",
+    "gold": "国有土地使用证、集体土地使用证",
+    "target": "cl-6ca9c22caa699258b2b1",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "“或”字连接的是：国有土地使用证、集体土地使用证。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.6795
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.6796,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "“或”字连接的土地使用证具体指：国有土地使用证、集体土地使用证。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          3.796
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.7962,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "指“国有土地使用证”和“集体土地使用证”两种，即翻建自住住房材料中的“国有土地使用证或集体土地使用证”二者之一。按2026-10-18《住房公积金提取业务指南》口径；2025-03-17施行的《长春市住房公积金提取管理办法》第二十四条翻建材料未列土地使用证，实际办理以现行指南及窗口核查为准。",
+        "citations": [
+          1,
+          3
+        ],
+        "generation_s": [
+          9.4339
+        ],
+        "api_attempts": 1,
+        "wall_s": 9.4346,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "指国有土地使用证或集体土地使用证两种。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.2908
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.2909,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "knowledge_wiki": "pass",
+        "traditional": "partial",
+        "traditional_jev": "pass",
+        "source_wiki": "pass"
+      }
+    }
+  },
+  "cl-7540b62f8ffbc907b5d1/4": {
+    "question": "对于职工配偶婚前发生的偿还住房贷款情形，职工可申请提取的范围是什么？",
+    "as_of": "2026-12-10",
+    "gold": "婚后还贷部分",
+    "target": "cl-7540b62f8ffbc907b5d1",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "职工配偶婚前发生偿还住房贷款情形的，职工可就该套住房的婚后还贷部分申请提取；婚前还贷部分不在可申请提取范围内。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          5.3861
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.3862,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "职工配偶婚前发生偿还购房贷款本息情形的，职工可就该笔贷款的婚后还贷部分申请提取，夫妻共享提取额度。",
+        "citations": [
+          2,
+          1
+        ],
+        "generation_s": [
+          4.1028
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.1029,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "职工配偶婚前发生偿还拥有所有权自住住房购房贷款本息情形的，职工可就该套住房的婚后还贷部分申请提取，夫妻共享提取额度；婚前还贷部分不属于可申请提取范围。",
+        "citations": [
+          1,
+          8
+        ],
+        "generation_s": [
+          6.7992
+        ],
+        "api_attempts": 1,
+        "wall_s": 6.7993,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "职工配偶婚前发生偿还拥有所有权自住住房购房贷款本息情形的，职工可申请提取，夫妻共享提取额度；但就该套住房，职工仅可就婚后还贷部分申请提取。",
+        "citations": [
+          1,
+          4
+        ],
+        "generation_s": [
+          5.5335
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.5336,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "traditional": "pass",
+        "traditional_jev": "pass",
+        "source_wiki": "pass",
+        "knowledge_wiki": "partial"
+      }
+    }
+  },
+  "cl-797a517fb71a4aff07cd/2": {
+    "question": "符合离休退休提取条件的职工，其住房公积金账户余额将如何处理？",
+    "as_of": "2026-12-10",
+    "gold": "提取全部余额并注销个人住房公积金账户",
+    "target": "cl-797a517fb71a4aff07cd",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "符合离休、退休提取条件且住房公积金账户已办理封存手续的，可一次性提取职工住房公积金账户内的全部存储余额，并同时注销个人住房公积金账户。",
+        "citations": [
+          1,
+          2,
+          3
+        ],
+        "generation_s": [
+          5.3494
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.3496,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "符合离休退休提取条件的职工，在住房公积金账户封存后，可一次性提取账户内的全部存储余额，同时注销个人住房公积金账户。",
+        "citations": [
+          1,
+          2,
+          3
+        ],
+        "generation_s": [
+          5.0012
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.0018,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "符合离休、退休提取条件的职工，在住房公积金账户封存后，可一次性提取账户内的全部存储余额，同时注销个人住房公积金账户。",
+        "citations": [
+          1,
+          3,
+          4
+        ],
+        "generation_s": [
+          6.3944
+        ],
+        "api_attempts": 1,
+        "wall_s": 6.3946,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "符合离休退休提取条件且住房公积金账户已封存的职工，可申请一次性提取账户内的全部存储余额，同时注销个人住房公积金账户。",
+        "citations": [
+          3,
+          1
+        ],
+        "generation_s": [
+          4.641
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.6412,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "traditional_jev": "partial",
+        "source_wiki": "partial",
+        "knowledge_wiki": "pass",
+        "traditional": "pass"
+      }
+    }
+  },
+  "cl-79c548a1b652703e6c64/4": {
+    "question": "若缴存地尚未实现数据共享，办理购买再交易自住住房提取业务还需额外提供什么材料？",
+    "as_of": "2026-12-10",
+    "gold": "增值税发票等相关证明材料",
+    "target": "cl-79c548a1b652703e6c64",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "缴存地尚未实现数据共享的，办理购买再交易自住住房提取业务还需额外提供：增值税发票等相关证明材料。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.9918
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.9919,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "增补材料：增值税发票等相关证明材料。适用条件：办理购买再交易自住住房提取，且缴存地尚未实现数据共享。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          9.0958
+        ],
+        "api_attempts": 1,
+        "wall_s": 9.0959,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "缴存地尚未实现数据共享的，办理购买再交易自住住房提取业务还需额外提供：增值税发票等相关证明材料。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.649
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.6492,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "缴存地尚未实现数据共享的，办理购买再交易自住住房提取业务还需额外提供增值税发票等相关证明材料。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          5.3081
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.3083,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "source_wiki": "pass",
+        "knowledge_wiki": "pass",
+        "traditional": "pass",
+        "traditional_jev": "pass"
+      }
+    }
+  },
+  "cl-79df7719f9ba17b76bf1/3": {
+    "question": "若缴存人及配偶持有的自住住房持有不动产权证满多少年，符合提取住房公积金用于装修的条件之一？",
+    "as_of": "2026-12-10",
+    "gold": "15年",
+    "target": "cl-79df7719f9ba17b76bf1",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "持有不动产权证满15年的自住住房，属于提取住房公积金用于装修的条件之一。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.3035
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.3036,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "持有不动产权证满15年。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          3.5541
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.5542,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "持有不动产权证满15年。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.0214
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.0217,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "持有不动产权证满15年，属于提取住房公积金用于装修自住住房的条件之一。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          5.2087
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.2093,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "knowledge_wiki": "pass",
+        "traditional": "pass",
+        "traditional_jev": "pass",
+        "source_wiki": "pass"
+      }
+    }
+  },
+  "cl-7de68d26d36d140bad5a/5": {
+    "question": "对于未婚职工办理无房职工租房提取业务，在婚姻证明材料环节应签署何种声明？",
+    "as_of": "2026-12-10",
+    "gold": "无配偶声明",
+    "target": "cl-7de68d26d36d140bad5a",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "未婚职工办理无房职工租房提取业务，在婚姻证明材料环节应签署无配偶声明。",
+        "citations": [
+          1,
+          2,
+          3
+        ],
+        "generation_s": [
+          5.9095
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.91,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "未婚职工办理无房职工租房提取业务，在婚姻证明材料环节应签署无配偶声明。",
+        "citations": [
+          2,
+          3
+        ],
+        "generation_s": [
+          5.3474
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.3475,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "未婚职工办理无房职工租房提取业务，在婚姻证明材料环节应签署无配偶声明。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          4.5571
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.5573,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "未婚职工办理无房职工租房提取时，在婚姻证明材料环节应签署“无配偶声明”。",
+        "citations": [
+          1,
+          2,
+          4
+        ],
+        "generation_s": [
+          3.9956
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.9957,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "traditional": "pass",
+        "traditional_jev": "pass",
+        "source_wiki": "pass",
+        "knowledge_wiki": "pass"
+      }
+    }
+  },
+  "cl-8094dfe5a274b4d0250b/2": {
+    "question": "首次以商业银行贷款购买再交易自住住房申请提取时，一般须提交多长时间的正常还款证明？何时可以免交？",
+    "as_of": "2026-12-10",
+    "gold": "通常提交最近两个月正常还款证明。发放机构已共享数据且职工授权核查贷款信息的，可免交。",
+    "target": "cl-8094dfe5a274b4d0250b",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "首次以商业银行贷款购买再交易自住住房申请提取时，一般须提交最近两个月正常还款证明。可以免交的情形：职工的贷款发放机构已与管理中心实现数据共享（即合作机构，具体名单另行公布），且职工授权管理中心核查其个人住房贷款信息时，可不提供最近两个月正常还款证明。差异提示：2024-05-17指南曾表述为经借款人授权、中心能联网查询到贷款数据即可免交主借款人个人征信报告和最近两个月还款证明；但如因联网数据推送延迟、不完整、不一致等影响审核，或职工对联网数据有异议，仍需提供。2026年口径按“合作机构+授权核查”判断免交。",
+        "citations": [
+          2,
+          3,
+          5
+        ],
+        "generation_s": [
+          13.0032
+        ],
+        "api_attempts": 1,
+        "wall_s": 13.0033,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "首次以商业银行贷款购买再交易自住住房申请提取时，一般须提交最近两个月的正常还款证明。免交条件：贷款发放机构与管理中心实现数据共享（合作机构具体名单另行公布），且职工授权管理中心核查其个人住房贷款信息的，可免交最近两个月正常还款证明；经借款人授权，管理中心能够联网查询到贷款数据的，也无需提供最近两个月还款证明。但如因联网数据推送延迟、不完整、不一致等原因影响业务审核，或职工对联网数据有异议的，仍需提供该证明。",
+        "citations": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "generation_s": [
+          8.6321
+        ],
+        "api_attempts": 1,
+        "wall_s": 8.6322,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "一般须提交最近两个月正常还款证明。免交条件：如该笔贷款的发放机构已与管理中心实现数据共享（属合作机构，具体名单另行公布），且职工授权管理中心核查其个人住房贷款信息，可不提供最近两个月正常还款证明。另按2024年指南口径，经借款人授权、中心能够联网查询到贷款数据的，也可无需提供最近两个月还款证明；但如联网数据推送延迟、不完整、不一致等原因影响业务审核，或职工对联网数据有异议，仍需提供。两份口径在免交前提及例外上存在差异，办理前宜按2026年最新指南及合作机构名单核查。",
+        "citations": [
+          1,
+          4,
+          5
+        ],
+        "generation_s": [
+          9.5416
+        ],
+        "api_attempts": 1,
+        "wall_s": 9.5418,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "首次以商业银行贷款购买再交易自住住房申请提取时，一般须提交最近两个月正常还款证明。免交条件为：贷款发放机构已与管理中心实现数据共享（属合作机构，具体名单另行公布），且职工授权管理中心核查其个人住房贷款信息，此时可不提供最近两个月正常还款证明。",
+        "citations": [
+          1,
+          4
+        ],
+        "generation_s": [
+          8.7501
+        ],
+        "api_attempts": 1,
+        "wall_s": 8.7502,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "traditional_jev": "pass",
+        "source_wiki": "partial",
+        "knowledge_wiki": "fail",
+        "traditional": "partial"
+      }
+    }
+  },
+  "cl-84dadd3c7a4c88b565f2/3": {
+    "question": "《长春市住房公积金提取管理办法》哪一条专门规定灵活就业人员销户提取？其贷款和账户封存条件是什么？",
+    "as_of": "2026-12-10",
+    "gold": "第四十三条。缴存期间未申请长春市住房公积金个人住房贷款，或所申请的贷款已结清，且住房公积金账户封存满半年，方可申请。",
+    "target": "cl-84dadd3c7a4c88b565f2",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "《长春市住房公积金提取管理办法》第四十三条规定灵活就业人员销户提取：灵活就业人员参照第四条情形申请提取；贷款条件为缴存期间未申请市公积金贷款或贷款已结清；账户封存满半年后可申请销户提取。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.5795
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.5796,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "《长春市住房公积金提取管理办法》第四十三条专门规定灵活就业人员销户提取。其贷款条件为：缴存期间未申请市公积金贷款或市公积金贷款已结清；账户条件为：账户封存满半年后，方可申请销户提取。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.4661
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.4663,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "《长春市住房公积金提取管理办法》第四十三条专门规定灵活就业人员销户提取。条件是：灵活就业人员参照该办法第四条情形申请提取；贷款方面，缴存期间未申请市公积金贷款或贷款已结清；账户方面，账户封存满半年后，可申请销户提取。该办法2025年3月13日公布、2025年3月17日施行，截至2026年12月10日未见失效。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          5.7396
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.7398,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "《长春市住房公积金提取管理办法》第四十三条专门规定灵活就业人员销户提取。其贷款条件为：缴存期间未申请市公积金贷款，或市公积金贷款已结清；账户封存条件为：账户封存满半年后，可申请销户提取。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          5.6054
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.6056,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "source_wiki": "pass",
+        "knowledge_wiki": "pass",
+        "traditional": "partial",
+        "traditional_jev": "pass"
+      }
+    }
+  },
+  "cl-85b8b623f49c90b5b174/4": {
+    "question": "无房职工租住公租房（含保障性租赁住房）申请提取时，除通用材料外，应提交哪两项租赁证明？",
+    "as_of": "2026-12-10",
+    "gold": "租住公租房（含保障性租赁住房）的，应提供房屋租赁合同和租金缴纳凭证。基本材料及婚姻材料仍按规定准备。",
+    "target": "cl-ea118cd319c75c6f6ab7",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "按《长春市住房公积金提取管理办法》（2025-03-17施行），无房职工租住公共租赁住房（含保障性租赁住房）提取，除通用材料外应提交两项：1.房屋租赁合同；2.租金缴纳凭证。另需注意：2026-10-18《住房公积金提取业务指南》表格中“租住公租房”业务证明材料仅列“租赁合同”，未列“租金缴纳凭证”，两份政策口径不一致，建议按最新经办要求核查。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          5.5032
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.5034,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "租住公共租赁住房（含保障性租赁住房）的，除通用材料外，应提交两项租赁证明：1. 房屋租赁合同；2. 租金缴纳凭证。注意：部分综合指南或业务指南表格仅列“租赁合同”，与《提取管理办法》第二十六条及额度条款要求的“租赁合同及租金缴纳凭证”不一致；办理前建议向长春公积金核查确认。",
+        "citations": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "generation_s": [
+          9.851
+        ],
+        "api_attempts": 1,
+        "wall_s": 9.8511,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "应提交的两项租赁证明为：1.房屋租赁合同；2.租金缴纳凭证。依据《长春市住房公积金提取管理办法》第二十六条，租住公共租赁住房（含保障性租赁住房）应提供上述两项。另需注意：2026-10-18《住房公积金提取业务指南》表格中仅列“租赁合同”，与上述办法列明两项存在口径差异，建议以受理窗口核查为准。",
+        "citations": [
+          2,
+          1
+        ],
+        "generation_s": [
+          9.1972
+        ],
+        "api_attempts": 1,
+        "wall_s": 9.1975,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "按《长春市住房公积金提取管理办法》第二十六条，租住公共租赁住房（含保障性租赁住房）的，除通用材料外应提交两项租赁证明：1. 房屋租赁合同；2. 租金缴纳凭证。另需注意：所给《住房公积金提取业务指南》对应行仅列“租赁合同”，未列“租金缴纳凭证”，两份政策口径不一致；因该指南公布于2026-10-18但未载施行日期，建议办理前向长春公积金核查确认。",
+        "citations": [
+          2,
+          1
+        ],
+        "generation_s": [
+          6.6536
+        ],
+        "api_attempts": 1,
+        "wall_s": 6.6537,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "knowledge_wiki": "partial",
+        "traditional": "partial",
+        "traditional_jev": "partial",
+        "source_wiki": "partial"
+      }
+    }
+  },
+  "cl-8893e17e9b0ac36cc0e2/2": {
+    "question": "在其他住房公积金中心缴存的职工或在部队缴存公积金的现役军人，在什么购房地点条件下可向长春市住房公积金管理中心申请公积金贷款？",
+    "as_of": "2026-12-10",
+    "gold": "在长春市住房公积金管理中心管辖行政区域内购买自住住房。",
+    "target": "cl-8893e17e9b0ac36cc0e2",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "在其他住房公积金管理中心缴存的职工或在部队缴存住房公积金的现役军人，需在长春市住房公积金管理中心管辖行政区域内购买自住住房，才可向长春市住房公积金管理中心申请住房公积金贷款。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.911
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.9111,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "在长春市住房公积金管理中心管辖行政区域内购买自住住房的，可申请住房公积金贷款。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          4.3799
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.3801,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "在其他住房公积金管理中心缴存住房公积金的职工，或在部队缴存住房公积金的现役军人，需在长春市住房公积金管理中心管辖行政区域内购买自住住房，方可向长春市住房公积金管理中心申请住房公积金贷款。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.004
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.0048,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "在长春市住房公积金管理中心管辖行政区域内购买自住住房的，可申请住房公积金贷款。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.168
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.1681,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "traditional": "pass",
+        "traditional_jev": "partial",
+        "source_wiki": "pass",
+        "knowledge_wiki": "partial"
+      }
+    }
+  },
+  "cl-8d883c3fa56127931fca/2": {
+    "question": "按长住金管规字〔2026〕3号通知，女性借款人的个人住房公积金贷款到期日对应的最高年龄是多少？",
+    "as_of": "2026-12-10",
+    "gold": "女性借款人在个人住房公积金贷款到期日对应的最高年龄为63周岁。",
+    "target": "cl-8d883c3fa56127931fca",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "按长住金管规字〔2026〕3号通知，女性借款人的个人住房公积金贷款到期日对应的最高年龄为63周岁。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.9212
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.9213,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "女性借款人的个人住房公积金贷款到期日对应的最高年龄为63周岁。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          6.0061
+        ],
+        "api_attempts": 1,
+        "wall_s": 6.0062,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "女性借款人的个人住房公积金贷款到期日对应的最高年龄为63周岁。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.8565
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.8567,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "女性借款人的个人住房公积金贷款到期日对应的最高年龄为63周岁。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          5.6857
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.6859,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "traditional_jev": "pass",
+        "source_wiki": "pass",
+        "knowledge_wiki": "pass",
+        "traditional": "pass"
+      }
+    }
+  },
+  "cl-966261346054dc7986c6/5": {
+    "question": "按商业银行个人住房贷款本息提取指南，贷款自然结清或提前结清时的提取金额上限如何计算？",
+    "as_of": "2026-12-10",
+    "gold": "按商业银行个人住房贷款本息提取指南所列业务口径，上限为自上次提取至结清时的实际还款额扣除12个月还本付息额后的差额。",
+    "target": "cl-966261346054dc7986c6",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "贷款自然结清或提前结清的，提取金额上限为：自上次提取至结清时的实际还款额，扣除12个月还本付息额后的差额；提取总额不应超过该差额。两份指南对该计算口径一致。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          6.2901
+        ],
+        "api_attempts": 1,
+        "wall_s": 6.2903,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "按商业银行个人住房贷款本息提取指南口径，贷款自然结清或提前结清的提取总额上限均为：自上次提取至结清时的实际还款额，扣除12个月还本付息额后的差额；同时累计提取总额不超过已偿还贷款本息总额（不含逾期罚息），历年未足额提取或间隔未提取部分不累计。需注意：管理办法对提前结清另列“以现金实际支付额为上限”，已按年提取后不足12个月提前结清的，还需按实际还款月数扣除相应多提金额；与指南列示口径存在差异，实际适用口径请向管理中心核实。",
+        "citations": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "generation_s": [
+          11.3069
+        ],
+        "api_attempts": 1,
+        "wall_s": 11.3076,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "按《偿还商业银行个人住房贷款本息提取指南》，贷款自然结清或提前结清时，提取总额上限为：自上次提取至结清时的实际还款额，扣除12个月还本付息额后的差额；提取总额不应超过该差额。自然结清与提前结清在提取金额上限上采用同一计算口径。",
+        "citations": [
+          2,
+          1
+        ],
+        "generation_s": [
+          6.4272
+        ],
+        "api_attempts": 1,
+        "wall_s": 6.4274,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "贷款自然结清或提前结清时，提取总额不应超过“自上次提取至结清时的实际还款额”扣除“12个月还本付息额”后的差额。",
+        "citations": [
+          2
+        ],
+        "generation_s": [
+          4.5656
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.5662,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "source_wiki": "partial",
+        "knowledge_wiki": "partial",
+        "traditional": "pass",
+        "traditional_jev": "pass"
+      }
+    }
+  },
+  "cl-97268b414c7f17175aa2/1": {
+    "question": "职工离休或退休后，在满足什么账户状态条件下可以提取全部余额并注销个人住房公积金账户？",
+    "as_of": "2026-12-10",
+    "gold": "已取得相关材料且账户办理封存手续后",
+    "target": "cl-97268b414c7f17175aa2",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "职工离休或退休后，个人住房公积金账户须已办理封存手续（处于封存状态），方可一次性提取账户全部余额并注销个人住房公积金账户。",
+        "citations": [
+          1,
+          2,
+          3
+        ],
+        "generation_s": [
+          5.2443
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.2446,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "职工离休或退休后，住房公积金账户需已办理封存手续，方可提取账户全部余额并注销个人住房公积金账户。",
+        "citations": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "generation_s": [
+          3.5328
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.533,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "职工离休或退休后，个人住房公积金账户须已办理封存手续（账户处于封存状态），方可提取账户全部余额并注销个人住房公积金账户。",
+        "citations": [
+          1,
+          2,
+          3
+        ],
+        "generation_s": [
+          5.0614
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.0616,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "职工离休或退休后，需在个人住房公积金账户已办理封存手续（账户处于封存状态）的条件下，方可申请提取账户全部余额并注销个人住房公积金账户。",
+        "citations": [
+          1,
+          2,
+          3
+        ],
+        "generation_s": [
+          6.2613
+        ],
+        "api_attempts": 1,
+        "wall_s": 6.2615,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "knowledge_wiki": "partial",
+        "traditional": "partial",
+        "traditional_jev": "partial",
+        "source_wiki": "partial"
+      }
+    }
+  },
+  "cl-aa53f20773c44f0bea5d/4": {
+    "question": "商业银行贷款提前部分还款后尚未正常还款满2个月，通常还需提交什么材料？何时可免交？",
+    "as_of": "2026-12-10",
+    "gold": "一般应提供重新核定后未来12个月的还款计划。贷款机构已与中心实现数据共享且职工授权核查的，可以免交。",
+    "target": "cl-aa53f20773c44f0bea5d",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "增补材料：发生提前部分还款的，应提供提前还款入账凭证；提前部分还款后尚未正常还款满2个月的，还应提供重新核定后未来12个月的还款计划。免交条件：如贷款发放机构已与管理中心实现数据共享（属合作机构），且职工授权管理中心核查其个人住房贷款信息，可不提供提前还款入账凭证、未来12个月还款计划；否则仍需提供。合作机构具体名单按2026年口径另行公布，2024年指南曾列明工商银行、农业银行、中国银行、建设银行、吉林银行及长春省直住房公积金管理分中心，办理前需核查名单及授权状态。另，若已在合作机构办理个人住房贷款并在偿还期间选择开通按年约定提取服务，按再次提取口径可不再提供业务证明材料，但需确认是否符合该办理分支。",
+        "citations": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "generation_s": [
+          21.8728
+        ],
+        "api_attempts": 1,
+        "wall_s": 21.8729,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "通常需增补提交：提前还款入账凭证，以及重新核定后未来12个月的还款计划。可免交的条件是：贷款发放机构已与管理中心实现数据共享（属合作机构，具体名单另行公布），且职工授权管理中心核查其个人住房贷款信息；满足后，可免交提前还款入账凭证和未来12个月还款计划。",
+        "citations": [
+          1,
+          3,
+          4
+        ],
+        "generation_s": [
+          7.1754
+        ],
+        "api_attempts": 1,
+        "wall_s": 7.1756,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "按2026-12-10口径：商业银行贷款提前部分还款后尚未正常还款满2个月的，增补材料为：①提前还款入账凭证；②重新核定后未来12个月还款计划。其中，未来12个月还款计划仅因“尚未正常还款满2个月”而需要，正常还款满2个月后该项可不再提供；提前还款入账凭证不因满2个月而免。另，如贷款发放机构已与管理中心实现数据共享（属合作机构），且职工授权管理中心核查其个人住房贷款信息，可免交提前还款入账凭证、未来12个月还款计划等材料；合作机构具体名单以中心最新公布为准，请确认贷款发放机构及授权情况。",
+        "citations": [
+          1,
+          2,
+          4
+        ],
+        "generation_s": [
+          22.7648
+        ],
+        "api_attempts": 1,
+        "wall_s": 22.765,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "提前部分还款后尚未正常还款满2个月的，增补材料通常为：提前还款入账凭证；重新核定后未来12个月的还款计划。若贷款发放机构已与管理中心实现数据共享（合作机构，具体名单另行公布），且职工授权管理中心核查其个人住房贷款信息，则可不提供提前还款入账凭证、未来12个月还款计划等相应证明材料。",
+        "citations": [
+          1,
+          4
+        ],
+        "generation_s": [
+          11.1094
+        ],
+        "api_attempts": 1,
+        "wall_s": 11.1097,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "traditional": "fail",
+        "traditional_jev": "partial",
+        "source_wiki": "partial",
+        "knowledge_wiki": "partial"
+      }
+    }
+  },
+  "cl-ab5aecd8530f70a035d2/3": {
+    "question": "在《长春市住房公积金提取管理办法》第二十条所列事项中，未适用还贷约定提取例外时，账户余额层面的提取上限是多少？",
+    "as_of": "2026-12-10",
+    "gold": "对于第二十条所列第四条第（一）至（五）、第（十）、第（十一）项情形，未适用还贷约定提取例外的，最多可提取到住房公积金账户余额的百元部分，且还须遵守具体事项的额度限制。",
+    "target": "cl-ab5aecd8530f70a035d2",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "未适用还贷约定提取例外时，提取上限为最多可提取到住房公积金账户余额的百元部分。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.8553
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.8559,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "未适用偿还购房贷款本息约定提取服务例外时，最多可提取到住房公积金账户余额的百元部分。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.3555
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.3557,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "最多可提取到住房公积金账户余额的百元部分。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.0271
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.0278,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "未适用还贷约定提取例外时，最多可提取到住房公积金账户余额的百元部分。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.7253
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.7254,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "traditional_jev": "partial",
+        "source_wiki": "partial",
+        "knowledge_wiki": "partial",
+        "traditional": "partial"
+      }
+    }
+  },
+  "cl-ad6e88d15afdf3102b58/1": {
+    "question": "申请既有住宅加装电梯提取住房公积金时，需要提交哪些关于房屋权属的证明材料？",
+    "as_of": "2026-12-10",
+    "gold": "房屋所有权证或不动产权证",
+    "target": "cl-ad6e88d15afdf3102b58",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "需提交房屋所有权证或不动产权证（提供其中之一即可）。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          4.2767
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.2769,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "房屋权属证明材料为：房屋所有权证或不动产权证。",
+        "citations": [
+          1,
+          2,
+          3
+        ],
+        "generation_s": [
+          3.8209
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.821,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "申请既有住宅加装电梯提取住房公积金，房屋权属证明材料为：房屋所有权证或不动产权证；提取材料应为原件。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          6.2432
+        ],
+        "api_attempts": 1,
+        "wall_s": 6.2435,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "申请既有住宅加装电梯提取住房公积金时，房屋权属证明材料为：房屋所有权证或不动产权证（提供其一）。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          5.1963
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.1966,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "source_wiki": "pass",
+        "knowledge_wiki": "pass",
+        "traditional": "partial",
+        "traditional_jev": "pass"
+      }
+    }
+  },
+  "cl-afcaac2f877e0690e7d7/5": {
+    "question": "在《长春市住房公积金提取管理办法》（2025 年版）中，‘多子女家庭’是指养育几个及以上子女的家庭？",
+    "as_of": "2026-12-10",
+    "gold": "两个及以上",
+    "target": "cl-afcaac2f877e0690e7d7",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "《长春市住房公积金提取管理办法》（2025年版）第四十二条规定，多子女家庭是指养育两个及以上子女的家庭。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.2794
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.2795,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "《长春市住房公积金提取管理办法》（2025年版）中，“多子女家庭”是指养育两个及以上子女的家庭。",
+        "citations": [
+          2
+        ],
+        "generation_s": [
+          4.2074
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.2076,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "《长春市住房公积金提取管理办法》（2025年版）第四十二条规定，“多子女家庭”是指养育两个及以上子女的家庭。",
+        "citations": [
+          7
+        ],
+        "generation_s": [
+          3.9614
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.9616,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "“多子女家庭”是指养育两个及以上子女的家庭。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.1528
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.1531,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "knowledge_wiki": "pass",
+        "traditional": "pass",
+        "traditional_jev": "partial",
+        "source_wiki": "pass"
+      }
+    }
+  },
+  "cl-b34a48a34080b53b0fb0/1": {
+    "question": "按《长春市住房公积金提取管理办法》第十一条，购买再交易自住住房申请提取，须自不动产权证登记多久后才能申请？",
+    "as_of": "2026-12-10",
+    "gold": "自不动产权证登记日期满半年后，可申请一次性提取。",
+    "target": "cl-b34a48a34080b53b0fb0",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "按《长春市住房公积金提取管理办法》第十一条，购买再交易自住住房申请提取的，应自不动产权证登记日期满半年后申请一次性提取。另需注意：2026-10-18《住房公积金提取业务指南》表述为“自不动产权证首次登记之日起24个月内申请一次性提取”，与上述办法口径不同，办理时请按现行有效口径核查。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          6.0939
+        ],
+        "api_attempts": 1,
+        "wall_s": 6.0945,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "按《长春市住房公积金提取管理办法》第十一条，购买再交易自住住房申请提取，应自不动产权证登记日期满半年后申请一次性提取。另需注意：业务指南表格载明“自不动产权证首次登记之日起24个月内申请”，与办法第十一条“满半年后”的口径不同，办理时应按现行有效口径核查。",
+        "citations": [
+          1,
+          2,
+          3
+        ],
+        "generation_s": [
+          6.5352
+        ],
+        "api_attempts": 1,
+        "wall_s": 6.5357,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "按《长春市住房公积金提取管理办法》第十一条，购买再交易自住住房申请提取的，应自不动产权证登记日期满半年后申请一次性提取。另需注意，《住房公积金提取业务指南》规定应自不动产权证首次登记之日起24个月内申请一次性提取；两者可并读为：满半年后，且在首次登记之日起24个月内申请。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          7.7737
+        ],
+        "api_attempts": 1,
+        "wall_s": 7.7739,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "按《长春市住房公积金提取管理办法》第十一条，购买再交易自住住房申请提取的，应自不动产权证登记日期满半年后申请一次性提取。另《住房公积金提取业务指南》表述为“自不动产权证首次登记之日起24个月内申请一次性提取”，两份材料口径不一致，建议按现行有效口径进一步核查。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          4.7106
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.7108,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "traditional": "partial",
+        "traditional_jev": "partial",
+        "source_wiki": "partial",
+        "knowledge_wiki": "partial"
+      }
+    }
+  },
+  "cl-b51b3346cf44e0e7d2b3/2": {
+    "question": "若借款人因工作调动断缴未超过2个月，且已补缴并恢复逐月缴存，该断缴期间是否可视同连续缴存？",
+    "as_of": "2026-12-10",
+    "gold": "是，原则上可视同连续缴存",
+    "target": "cl-b51b3346cf44e0e7d2b3",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "可以。借款人因工作调动断缴未超过2个月（含），申请时已补缴欠缴的住房公积金并恢复逐月缴存的，该断缴期间原则上可视同连续缴存。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          3.911
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.9111,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "是。借款人因工作调动断缴未超过2个月（含），申请时已补缴欠缴的住房公积金并恢复逐月缴存的，该断缴期间原则上可视同连续缴存。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          4.9985
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.9986,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "可以。借款人因工作调动断缴未超过2个月（含），在申请时已补缴欠缴的住房公积金并恢复逐月缴存的，该断缴期间原则上可视同连续缴存。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          5.8166
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.8168,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "可以，原则上可视同连续缴存。需同时满足：因工作调动断缴未超过2个月（含），且申请时已补缴欠缴的住房公积金并恢复逐月缴存。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          4.1671
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.1672,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "traditional_jev": "pass",
+        "source_wiki": "pass",
+        "knowledge_wiki": "pass",
+        "traditional": "pass"
+      }
+    }
+  },
+  "cl-b56451bb33e2d7f98646/2": {
+    "question": "在离婚或死亡导致主体变更后重新核定贷款额度时，若新核定的额度高于原贷款余额，如何处理？",
+    "as_of": "2026-12-10",
+    "gold": "按原贷款余额执行。",
+    "target": "cl-b56451bb33e2d7f98646",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "新核定的贷款额度高于原贷款余额的，按原贷款余额执行。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.9836
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.9837,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "新核定的贷款额度高于原贷款余额的，按原贷款余额执行。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.585
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.5851,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "离婚或死亡导致借款人（抵押人）变更后重新核定贷款额度时，若新核定的贷款额度高于原贷款余额，按原贷款余额执行，不因重新核定而增加贷款额度。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          5.8963
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.8964,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "新核定的贷款额度高于原贷款余额时，不按新核定额度执行，仍按原贷款余额执行。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.4824
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.4825,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "source_wiki": "pass",
+        "knowledge_wiki": "pass",
+        "traditional": "pass",
+        "traditional_jev": "pass"
+      }
+    }
+  },
+  "cl-b6f16092198ef9ba6c13/3": {
+    "question": "2025年3月17日施行的管理办法适用期间，某职工符合低保提取条件，申请时可用余额为3万元，该笔最多可提多少？",
+    "as_of": "2026-12-10",
+    "gold": "按自2025年3月17日起施行的办法，在符合低保提取条件、可用余额恰为3万元的情况下，账户余额已是整百，单笔最多可提取3万元。",
+    "target": "cl-b6f16092198ef9ba6c13",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "按2025年3月17日施行的《长春市住房公积金提取管理办法》第十八条，享受城镇最低生活保障的可随时申请提取，提取金额不得超过申请时的住房公积金账户余额。申请时可用余额为3万元，因此该笔最多可提3万元。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          5.7381
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.7382,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "最多可提30,000元。按2025年3月17日施行的《长春市住房公积金提取管理办法》，低保提取最多可提取到账户余额的百元部分，且不得超过申请时账户余额；3万元已是百元整数，故该笔最多提30,000元。",
+        "citations": [
+          2,
+          3,
+          5
+        ],
+        "generation_s": [
+          9.6366
+        ],
+        "api_attempts": 1,
+        "wall_s": 9.6367,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "最多可提取3万元。享受城镇最低生活保障的，提取金额不得超过申请时的住房公积金账户余额；题面申请时可用余额为3万元。",
+        "citations": [
+          7
+        ],
+        "generation_s": [
+          9.1679
+        ],
+        "api_attempts": 1,
+        "wall_s": 9.1682,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "最多可提取3万元。享受城镇最低生活保障的，提取金额不得超过申请时的住房公积金账户余额，申请时可用余额为3万元，因此该笔最多可提3万元。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.372
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.3725,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "knowledge_wiki": "pass",
+        "traditional": "partial",
+        "traditional_jev": "partial",
+        "source_wiki": "pass"
+      }
+    }
+  },
+  "cl-b7be5814618885eaeb7c/1": {
+    "question": "综合提取指南列出了长春市哪些分中心可柜面通兑办理大部分提取业务？",
+    "as_of": "2026-12-10",
+    "gold": "朝阳、南关、经开、绿园、高新分中心。",
+    "target": "cl-b7be5814618885eaeb7c",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "综合提取指南列出的可柜面通兑办理的分中心为：朝阳、南关、经开、绿园、高新分中心。上述适用于长春市缴存职工；铁路分中心及各分理处缴存职工应在缴存机构柜面办理。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.574
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.5741,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理大部分提取业务；铁路分中心及各分理处缴存职工应在缴存机构柜面办理。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          3.3935
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.3937,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "综合提取指南列出：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.8341
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.8343,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          2.7741
+        ],
+        "api_attempts": 1,
+        "wall_s": 2.7742,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "traditional": "partial",
+        "traditional_jev": "partial",
+        "source_wiki": "partial",
+        "knowledge_wiki": "partial"
+      }
+    }
+  },
+  "cl-c1a6e7552e35859ddfcf/2": {
+    "question": "申请存量住房公积金贷款时，个人信用报告需在多长时间内出具？",
+    "as_of": "2026-12-10",
+    "gold": "30日内",
+    "target": "cl-c1a6e7552e35859ddfcf",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "申请存量住房公积金贷款时，个人信用报告需在30日内出具。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.2525
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.2527,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "申请存量房（二手房）住房公积金贷款时，个人信用报告需为30日内出具。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.6951
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.6952,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "申请存量住房公积金贷款，个人信用报告需在30日内出具。",
+        "citations": [
+          2
+        ],
+        "generation_s": [
+          3.8345
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.8346,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "申请存量住房公积金贷款时，个人信用报告需为30日内出具。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.6116
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.6117,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "traditional_jev": "pass",
+        "source_wiki": "pass",
+        "knowledge_wiki": "pass",
+        "traditional": "pass"
+      }
+    }
+  },
+  "cl-c6670bdb007475a6d72c/4": {
+    "question": "根据《长春市住房公积金提取管理办法》（2025 年版），职工完全丧失劳动能力后，还需满足什么条件方可申请提取住房公积金？",
+    "as_of": "2026-12-10",
+    "gold": "还需与单位终止劳动关系。实际办理时，须等住房公积金账户封存后，方可一次性全额提取并销户。",
+    "target": "cl-c6670bdb007475a6d72c",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "根据《长春市住房公积金提取管理办法》（2025年版），职工完全丧失劳动能力后，还须同时满足：与单位终止劳动关系；住房公积金账户已封存。满足后可申请一次性提取账户内全部存储余额，并注销个人住房公积金账户。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          6.1046
+        ],
+        "api_attempts": 1,
+        "wall_s": 6.1047,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "职工完全丧失劳动能力后，还需与单位终止劳动关系，并在住房公积金账户封存后，方可申请提取；可一次性提取账户内全部存储余额并注销个人住房公积金账户。",
+        "citations": [
+          1,
+          3
+        ],
+        "generation_s": [
+          6.7793
+        ],
+        "api_attempts": 1,
+        "wall_s": 6.7795,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "职工完全丧失劳动能力后，还需满足：与单位终止劳动关系；住房公积金账户封存后，可申请一次性提取账户内全部存储余额，并注销个人住房公积金账户。申请时应提供完全丧失劳动能力鉴定结论材料及单位出具的终止劳动关系材料。",
+        "citations": [
+          2,
+          3,
+          1
+        ],
+        "generation_s": [
+          30.7212
+        ],
+        "api_attempts": 1,
+        "wall_s": 30.7214,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "完全丧失劳动能力后，还须与单位终止劳动关系，并在住房公积金账户封存后，方可申请一次性提取账户内全部存储余额，同时注销个人住房公积金账户。",
+        "citations": [
+          2,
+          3
+        ],
+        "generation_s": [
+          5.6171
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.6177,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "source_wiki": "pass",
+        "knowledge_wiki": "pass",
+        "traditional": "partial",
+        "traditional_jev": "pass"
+      }
+    }
+  },
+  "cl-cea0bfd847262d2ed1d9/5": {
+    "question": "长春市住房公积金提取管理办法中，关于不同贷款或不同情形申请提取的时间间隔要求是什么？",
+    "as_of": "2026-12-10",
+    "gold": "使用不同贷款或不同情形申请提取，原则上至少间隔12个月。第四条第（六）至（十一）项提取和管理中心另有规定的情形除外。",
+    "target": "cl-cea0bfd847262d2ed1d9",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "按《长春市住房公积金提取管理办法》（2025-03-17施行）：\n1. 职工使用不同贷款或不同情形申请提取的，时间间隔不得少于12个月。\n2. 职工有多套住房符合提取情形且没有未结清的市公积金贷款的，可自由选择一套房源申请提取；使用不同住房提取的时间间隔不得少于12个月。\n3. 上述间隔要求的例外：依据该办法第四条第（六）至（十一）项情形申请提取，以及管理中心另有规定的除外。\n4. 还贷按年提取的，须在正常还款2个月后提出申请，两次提取时间间隔不少于12个月；提前部分还款的，还贷期间每提前部分还款一次可申请提取一次；提前结清的，结清后可申请提取一次；与同一套住房的还贷本息额提取无需间隔12个月。\n5. 以其他住房或其他情形为由提取过的，已发生过提取的年度不予累计，管理中心另有规定的除外。",
+        "citations": [
+          1,
+          5,
+          9
+        ],
+        "generation_s": [
+          13.2616
+        ],
+        "api_attempts": 1,
+        "wall_s": 13.2618,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "使用不同贷款或不同情形申请提取的，时间间隔不得少于12个月。职工有多套住房符合提取情形且没有未结清市公积金贷款的，可自由选择一套房源申请提取，但使用不同住房提取的时间间隔也不得少于12个月。依据本办法第四条第（六）至（十一）项情形申请提取，以及管理中心另有规定的，属于例外；其中第四条第（八）项被明确列为第六条的例外，不适用上述通用间隔规定。若存在未结清市公积金贷款，政策答复提示按第五条优先偿还该贷款。",
+        "citations": [
+          1,
+          2,
+          7
+        ],
+        "generation_s": [
+          10.1377
+        ],
+        "api_attempts": 1,
+        "wall_s": 10.1379,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "根据《长春市住房公积金提取管理办法》第六条，职工使用不同贷款或不同情形申请提取的，时间间隔不得少于12个月；职工有多套住房符合提取情形且没有未结清的市公积金贷款的，可自由选择一套房源申请提取，但使用不同住房提取的时间间隔也不得少于12个月。依据该办法第四条第（六）至（十一）项情形申请提取，以及管理中心另有规定的，属于上述间隔要求的例外。另按还贷提取规则：按年提取还贷本息额的，须在正常还款2个月后提出申请，两次提取时间间隔不少于12个月；提前部分还款或提前结清的，可在还款或结清后12个月内申请提取一次，且不受两次提取时间间隔12个月的限制；与同一套住房的还贷本息额提取无需间隔12个月。上述一般规则见2025年3月17日施行的管理办法；还贷提取具体口径在2026年10月18日公布的业务指南中亦有体现，二者不冲突。",
+        "citations": [
+          1,
+          4,
+          2,
+          9
+        ],
+        "generation_s": [
+          28.3471,
+          14.3338
+        ],
+        "api_attempts": 2,
+        "wall_s": 45.6823,
+        "errors": [
+          "接口未输出正式答案，结束原因 length，输出 token 3500"
+        ]
+      },
+      "traditional_jev": {
+        "answer": "《长春市住房公积金提取管理办法》（2025-03-17施行）规定：职工使用不同贷款或不同情形申请提取的，时间间隔不得少于12个月；职工有多套住房符合提取情形且没有未结清的市公积金贷款的，可自由选择一套房源申请提取，但使用不同住房提取的时间间隔也不得少于12个月。上述间隔要求，依据该办法第四条第（六）至（十一）项情形申请提取及管理中心另有规定的除外。就偿还购房贷款本息而言，按年提取还贷本息额的，同一套住房两次提取时间间隔不少于12个月；提前部分还款的，每提前部分还款一次可申请提取一次；提前结清的，结清后可申请提取一次；与同一套住房的还贷本息额提取无需间隔12个月。另需注意：2026-10-18公布的《住房公积金提取业务指南》对商业性个人住房贷款（非市公积金贷款参照执行）载明每年可提取一次、两次间隔不少于12个月，提前部分还款可在还款后12个月内申请一次，提前结清可在结清后12个月内申请一次且不受两次提取间隔12个月限制，与管理办法第六条的一般间隔规则存在口径差异；2026-12-10办理时应核查最新适用操作口径。",
+        "citations": [
+          1,
+          3,
+          5
+        ],
+        "generation_s": [
+          10.0322
+        ],
+        "api_attempts": 1,
+        "wall_s": 10.0324,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "knowledge_wiki": "partial",
+        "traditional": "partial",
+        "traditional_jev": "partial",
+        "source_wiki": "partial"
+      }
+    }
+  },
+  "cl-d11c238ee3e522ff4c09/3": {
+    "question": "根据《长春市住房公积金个人住房贷款管理办法实施细则》（2023 年版），住房公积金贷款资金可以划拨到哪些账户？",
+    "as_of": "2026-12-10",
+    "gold": "房地产开发企业指定的资金监管账户或者卖房人指定的账户",
+    "target": "cl-d11c238ee3e522ff4c09",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "根据《长春市住房公积金个人住房贷款管理办法实施细则》（2023年版）第二十一条，住房公积金贷款资金可以划拨到：房地产开发企业指定的资金监管账户，或者卖房人指定的账户。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.2411
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.2415,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "根据《长春市住房公积金个人住房贷款管理办法实施细则》（2023年版）第二十一条，住房公积金贷款资金可以划拨到：房地产开发企业指定的资金监管账户，或者卖房人指定的账户。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          4.5121
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.5123,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "根据《长春市住房公积金个人住房贷款管理办法实施细则》（2023年版）第二十一条，住房公积金贷款资金可以划拨到：1. 房地产开发企业指定的资金监管账户；2. 卖房人指定的账户。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.3128
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.313,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "住房公积金贷款资金可以划拨到：房地产开发企业指定的资金监管账户，或者卖房人指定的账户。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.6385
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.6386,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "traditional": "pass",
+        "traditional_jev": "pass",
+        "source_wiki": "pass",
+        "knowledge_wiki": "pass"
+      }
+    }
+  },
+  "cl-d1f45a2a7d882fc21537/2": {
+    "question": "购买保障性住房时，提取总额的上限依据是什么？",
+    "as_of": "2026-12-10",
+    "gold": "实际支付的购房款",
+    "target": "cl-d1f45a2a7d882fc21537",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "购买保障性住房的提取总额上限依据是“实际支付的购房款”：提取总额不应超过实际支付的购房款。",
+        "citations": [
+          1,
+          3
+        ],
+        "generation_s": [
+          5.7363
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.7365,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "购买保障性住房的提取总额上限依据为实际支付的购房款，提取总额不应超过实际支付的购房款。",
+        "citations": [
+          1,
+          2,
+          4
+        ],
+        "generation_s": [
+          4.4407
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.441,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "购买保障性住房的提取总额上限依据为实际支付的购房款，提取总额不应超过实际支付的购房款；《长春市住房公积金提取管理办法》第十一条亦规定，购买拥有所有权自住住房的提取金额不得超过实际支付的购房款。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          5.3742
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.3744,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "购买保障性住房提取住房公积金，提取总额上限依据为实际支付的购房款，提取总额不应超过实际支付的购房款。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          5.4418
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.4423,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "traditional_jev": "pass",
+        "source_wiki": "pass",
+        "knowledge_wiki": "pass",
+        "traditional": "partial"
+      }
+    }
+  },
+  "cl-d976f6dbbb71d954d038/4": {
+    "question": "涉及异地住房（指长春市区及榆树、农安、德惠、九台、双阳、公主岭以外地区）提取时，应提供何种证明材料？",
+    "as_of": "2026-12-10",
+    "gold": "应提供本人或配偶的户籍证明材料。按综合指南，该住房还应位于本人或配偶户籍地。",
+    "target": "cl-d976f6dbbb71d954d038",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "前提：该异地住房须为本人或配偶户籍地；否则不能直接按此口径认定，需另行核查。增补材料按提取事由区分：1）涉及异地住房提取，通用增补为职工或其配偶的户籍证明材料：户口簿；集体户口的，提供常住人口登记表或集体户口首页及本人页。2）购买、建造、翻建、大修异地自住住房的，还应提供增值税发票，以及本人或配偶户籍证明（身份证、户籍地、住房所在地地址应一致，明确到县一级）。3）贷款购买异地住房的，应同时提供本人或配偶户籍证明（身份证、户籍地、购房地地址应一致，明确到县一级）；异地取得材料与本市不一致的，管理中心可要求增值税发票等补充证明材料，或以信息产生地公积金管理中心核查回复为准。政策口径差异：2025年《提取管理办法》仅规定异地购房材料与本市不一致时可要求补充材料或核查，未单列户籍证明；2026年提取业务指南明确涉及异地住房须提供户籍证明，应按2026年指南口径执行。请补充具体提取事由（购买/建造/翻建/大修、贷款购买或偿还贷款等），以便锁定增补材料。",
+        "citations": [
+          1,
+          2,
+          5,
+          4,
+          6,
+          7
+        ],
+        "generation_s": [
+          24.1055
+        ],
+        "api_attempts": 1,
+        "wall_s": 24.1057,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "涉及异地住房提取，通用增补材料是户籍证明材料：职工或其配偶的户口簿、集体户口；集体户口职工提供常住人口登记表或集体户口的首页及本人页。必要条件是该异地住房须为本人或配偶户籍地（异地指长春市区及榆树、农安、德惠、九台、双阳、公主岭以外地区）。具体业务不同还有附加要求：①贷款购买异地住房或偿还异地贷款，身份证、户籍地、购房地地址应一致并明确到县一级；材料与本市不一致时，管理中心可要求增值税发票等补充证明，或以信息产生地公积金中心核查回复为准。②购买、建造、翻建、大修异地自住住房，另需增值税发票及本人或配偶户籍证明，身份证、户籍地、住房所在地地址应一致并明确到县一级；材料不一致时同样可要求补充证明或核查回复。题面未给出具体提取事项，需确认属于哪类业务后适用对应增补材料。",
+        "citations": [
+          1,
+          3,
+          2,
+          4,
+          5,
+          6
+        ],
+        "generation_s": [
+          19.2451
+        ],
+        "api_attempts": 1,
+        "wall_s": 19.2453,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "涉及异地住房提取，应提供户籍证明材料：职工或其配偶的户口簿、集体户口；集体户口职工提供常住人口登记表，或集体户口的首页及本人页。适用条件是该异地住房须为本人或配偶户籍地。如属贷款购买异地住房，还需户籍证明材料中身份证、户籍地、购房地地址一致，并明确到县一级；异地购房所取得材料与本市不一致的，管理中心可要求提供增值税发票等补充证明材料，或以信息产生地公积金管理中心核查回复为准。",
+        "citations": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "generation_s": [
+          11.7891
+        ],
+        "api_attempts": 1,
+        "wall_s": 11.7893,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "增补材料：户籍证明材料，包括职工或其配偶的户口簿、集体户口；集体户口职工提供常住人口登记表或集体户口首页及本人页。必要条件：按《住房公积金提取业务指南》，异地住房须为本人或配偶户籍地。若属贷款购买异地住房，除第8—10项材料外，还应同时提供本人或配偶户籍证明材料，且身份证、户籍地、购房地地址应一致并明确到县一级；异地购房所取得的材料与本市不一致的，管理中心可要求提供增值税发票等补充证明材料或以信息产生地公积金管理中心核查回复为准。请确认该住房是否为本人或配偶户籍地、是否属贷款购买异地住房。另：指南明确异地住房需户籍证明；管理办法第二十三条（五）对异地购房材料与本市不一致的情形规定可要求补充材料或核查，未在该条直接列户籍证明，办理时以管理中心核查口径为准。",
+        "citations": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "generation_s": [
+          16.2452
+        ],
+        "api_attempts": 1,
+        "wall_s": 16.2453,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "source_wiki": "pass",
+        "knowledge_wiki": "partial",
+        "traditional": "partial",
+        "traditional_jev": "partial"
+      }
+    }
+  },
+  "cl-e15db15a5d5be1ebee52/1": {
+    "question": "长住金管规字〔2026〕3号通知自哪一天施行？",
+    "as_of": "2026-12-10",
+    "gold": "长住金管规字〔2026〕3号通知自2026年10月12日起施行。",
+    "target": "cl-e15db15a5d5be1ebee52",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "长住金管规字〔2026〕3号通知自2026年10月12日起施行。",
+        "citations": [
+          2
+        ],
+        "generation_s": [
+          2.8823
+        ],
+        "api_attempts": 1,
+        "wall_s": 2.8825,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "该通知自2026年10月12日起施行。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          4.2509
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.2511,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "长住金管规字〔2026〕3号通知自2026年10月12日起施行。",
+        "citations": [
+          2,
+          8
+        ],
+        "generation_s": [
+          4.3919
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.392,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "长住金管规字〔2026〕3号通知自2026年10月12日起施行。",
+        "citations": [
+          2
+        ],
+        "generation_s": [
+          3.0674
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.0675,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "knowledge_wiki": "pass",
+        "traditional": "pass",
+        "traditional_jev": "pass",
+        "source_wiki": "pass"
+      }
+    }
+  },
+  "cl-eef1ef5982c0ce17f136/5": {
+    "question": "提前部分还款可选择哪几种方式处理贷款期限和月还款额的关系？",
+    "as_of": "2026-12-10",
+    "gold": "贷款期限不变、减少月还款额或者月还款额不变、贷款期限缩短",
+    "target": "cl-eef1ef5982c0ce17f136",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "提前部分还款可选择两种方式：一是贷款期限不变、减少月还款额；二是月还款额不变、贷款期限缩短。缩短贷款期限后，利率仍按原借款合同约定利率档次执行。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.0755
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.0757,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "提前部分还款可选择两种方式：1. 贷款期限不变，减少月还款额；2. 月还款额不变，缩短贷款期限。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          3.5153
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.5158,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "提前部分还款有两种选择：一是贷款期限不变、减少月还款额；二是月还款额不变、贷款期限缩短。缩短贷款期限后，利率仍按原借款合同约定利率档次执行。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.9528
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.953,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "提前部分还款可选择两种方式：一是贷款期限不变、减少月还款额；二是月还款额不变、贷款期限缩短。缩短贷款期限后，利率仍按原借款合同约定利率档次执行。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.531
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.5313,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "traditional": "partial",
+        "traditional_jev": "partial",
+        "source_wiki": "partial",
+        "knowledge_wiki": "pass"
+      }
+    }
+  },
+  "cl-fb9577bfcc118c0274e3/1": {
+    "question": "借款人可以通过哪些渠道查询或打印住房公积金贷款还款明细及结清证明？",
+    "as_of": "2026-12-10",
+    "gold": "线上渠道或到管理中心授权的分支机构",
+    "target": "cl-fb9577bfcc118c0274e3",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "借款人可通过线上渠道或到管理中心授权的分支机构查询、打印住房公积金贷款还款明细及结清证明。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.7425
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.7429,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "借款人可通过线上渠道，或到管理中心授权的分支机构，查询、打印住房公积金贷款还款明细或住房公积金贷款结清证明。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          2.8749
+        ],
+        "api_attempts": 1,
+        "wall_s": 2.8751,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "借款人可通过线上渠道，或到管理中心授权的分支机构，查询、打印住房公积金贷款还款明细或住房公积金贷款结清证明。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          4.6718
+        ],
+        "api_attempts": 1,
+        "wall_s": 4.6723,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "借款人可通过线上渠道，或到管理中心授权的分支机构查询、打印住房公积金贷款还款明细或住房公积金贷款结清证明。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          2.8801
+        ],
+        "api_attempts": 1,
+        "wall_s": 2.8802,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "traditional_jev": "pass",
+        "source_wiki": "pass",
+        "knowledge_wiki": "pass",
+        "traditional": "pass"
+      }
+    }
+  },
+  "cl-fc53d6327400444247b9/1": {
+    "question": "申请出境定居提取住房公积金时，需要提交哪些核心证明材料？",
+    "as_of": "2026-12-10",
+    "gold": "按2025年《提取管理办法》第三十一条，应提供出境定居签证或户籍注销材料。综合提取指南另列外国护照或户籍注销证明等材料，现有材料无法确认外国护照可以单独替代出境定居签证。",
+    "target": "cl-fc53d6327400444247b9",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "出境定居提取的核心业务证明材料存在两份口径：2025年《长春市住房公积金提取管理办法》第三十一条要求提供“出境定居签证或户籍注销材料”；2026年《住房公积金提取业务指南》业务证明材料列为“外国护照或户籍注销证明等”。差异在于“出境定居签证”与“外国护照”的表述不同。必要条件方面，2025年办法为住房公积金账户封存后可申请一次性提取；2026年指南为职工已取得相关材料且账户封存满半年后。因日期为2026-12-10，建议按最新业务指南口径核查，并确认账户封存状态及是否满半年。",
+        "citations": [
+          1,
+          2,
+          3
+        ],
+        "generation_s": [
+          6.1456
+        ],
+        "api_attempts": 1,
+        "wall_s": 6.1459,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "核心证明材料存在两种口径：按《长春市住房公积金提取管理办法》第三十一条，应提供出境定居签证或户籍注销材料；按提取业务指南第17项，列明外国护照或户籍注销证明等材料。办理还需满足已出境定居、具备对应定居材料且账户已封存的条件（指南写明账户封存满半年后）。仅持外国护照的收件口径，请向管理中心核查确认。",
+        "citations": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "generation_s": [
+          7.3518
+        ],
+        "api_attempts": 1,
+        "wall_s": 7.3524,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "出境定居提取住房公积金的核心证明材料：按《长春市住房公积金提取管理办法》，应提供出境定居签证或户籍注销材料；按《住房公积金提取业务指南》，业务证明材料为外国护照或户籍注销证明等，且材料应为原件。两份口径对身份证明材料表述不同（“出境定居签证”与“外国护照”），且指南还载明需“已取得相关材料且账户封存满半年后”，办法第十六条仅表述为账户封存后。办理前建议按办理时窗口口径核查，并确认账户封存状态及是否满半年。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          6.7958
+        ],
+        "api_attempts": 1,
+        "wall_s": 6.7959,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "出境定居提取住房公积金的核心证明材料，两份政策口径不完全一致：按《长春市住房公积金提取管理办法》第三十一条，应提供“出境定居签证或户籍注销材料”；按《住房公积金提取业务指南》（公布日期2026-10-18）业务证明材料栏，为“外国护照或户籍注销证明等”，该指南同时载明需“职工已取得相关材料且账户封存满半年后”办理。2026-12-10办理时建议按受理时实际口径核查。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          8.5251
+        ],
+        "api_attempts": 1,
+        "wall_s": 8.5252,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "source_wiki": "partial",
+        "knowledge_wiki": "pass",
+        "traditional": "partial",
+        "traditional_jev": "partial"
+      }
+    }
+  },
+  "cl-fcf4173c7ccac93a3e2d/4": {
+    "question": "长春市住房公积金管理中心贷款经办中心商品房一科负责办理哪个地区的新建商品房个人住房贷款业务？",
+    "as_of": "2026-12-10",
+    "gold": "长春市区。",
+    "target": "cl-fcf4173c7ccac93a3e2d",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "长春市住房公积金管理中心贷款经办中心商品房一科负责办理长春市区的新建商品房个人住房贷款业务。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.1027
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.1029,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "长春市住房公积金管理中心贷款经办中心商品房一科负责办理长春市区的新建商品房个人住房贷款业务。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          5.9419
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.9423,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "长春市住房公积金管理中心贷款经办中心商品房一科负责办理长春市区的新建商品房个人住房贷款业务。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          8.3902
+        ],
+        "api_attempts": 1,
+        "wall_s": 8.3903,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "长春市住房公积金管理中心贷款经办中心商品房一科负责办理长春市区的新建商品房个人住房贷款业务。",
+        "citations": [
+          1
+        ],
+        "generation_s": [
+          3.114
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.1141,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "knowledge_wiki": "pass",
+        "traditional": "pass",
+        "traditional_jev": "pass",
+        "source_wiki": "pass"
+      }
+    }
+  }
+}

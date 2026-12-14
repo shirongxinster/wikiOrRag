@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jev 候选池同预算对照</title>
+<style>
+  :root { color-scheme: light; font-family: "DM Sans", "Microsoft YaHei UI", sans-serif; color: #172337; background: #f4f7fa; }
+  body { margin: 0; }
+  main { max-width: 1050px; margin: auto; padding: clamp(16px, 4vw, 48px); }
+  h1 { font-size: clamp(24px, 4vw, 34px); margin: 0 0 18px; }
+  .filters { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+  .filters label { display: flex; align-items: center; gap: 6px; }
+  .filters span, small { color: #455974; }
+  .table-frame { overflow: auto; max-height: 74vh; background: #fff; border: 1px solid #dce5ee; border-radius: 12px; }
+  table { width: 100%; border-spacing: 0; text-align: center; min-width: 580px; }
+  th, td { padding: 9px 12px; border-bottom: 1px solid #e6edf4; }
+  thead th { background: #eef3f8; position: sticky; top: 0; z-index: 1; }
+  small { display: block; margin-top: 4px; font-weight: normal; }
+  tbody th { width: 90px; font-variant-numeric: tabular-nums; }
+  td { width: 22%; }
+  button { font: inherit; cursor: pointer; }
+  .grade { width: 100%; min-height: 34px; padding: 5px 8px; border: 1px solid transparent; border-radius: 7px; white-space: nowrap; }
+  .grade:hover { border-color: currentColor; }
+  .pass { background: #ddf4e4; color: #205b38; }
+  .partial { background: #fff1bf; color: #715014; }
+  .fail { background: #fbdedf; color: #942e36; }
+  .unrated { background: #ebeff3; color: #475569; }
+  dialog { box-sizing: border-box; width: min(740px, 92vw); padding: 24px; border: 1px solid #dce5ee; border-radius: 12px; color: inherit; }
+  dialog::backdrop { background: #162238a8; }
+  dialog header { display: flex; align-items: start; justify-content: space-between; gap: 16px; }
+  h2 { font-size: 21px; margin: 0; }
+  dialog button { border: 1px solid #dce5ee; background: #f4f7fa; border-radius: 6px; padding: 6px 12px; }
+  dl { margin-bottom: 0; }
+  dt { font-weight: bold; margin-top: 15px; }
+  dd { margin: 5px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.6; }
+</style>
+<main>
+  <h1 id="page-title">四路判分表</h1>
+  <div class="filters">
+    <label><input id="misses" type="checkbox">只看有扣分的题</label>
+    <span id="visible-count" aria-live="polite"></span>
+  </div>
+  <div class="table-frame">
+    <table>
+      <thead><tr><th scope="col">题号</th><th>Fusion 前10<small>2/3</small></th><th>Fusion 前20 + Jev 选10<small>3/3</small></th><th>双路交替去重20 + Jev 选10<small>3/3</small></th></tr></thead>
+      <tbody><tr data-result="correct"><th><a href="cases-03-0011.json">cases-03-0011</a></th><td><button type="button" class="grade pass" data-cell="cases-03-0011-fusion">通过</button></td><td><button type="button" class="grade pass" data-cell="cases-03-0011-fusion_jev">通过</button></td><td><button type="button" class="grade pass" data-cell="cases-03-0011-union_jev">通过</button></td></tr>
+<tr data-result="wrong"><th><a href="cases-05-0047.json">cases-05-0047</a></th><td><button type="button" class="grade partial" data-cell="cases-05-0047-fusion">部分正确</button></td><td><button type="button" class="grade pass" data-cell="cases-05-0047-fusion_jev">通过</button></td><td><button type="button" class="grade pass" data-cell="cases-05-0047-union_jev">通过</button></td></tr>
+<tr data-result="correct"><th><a href="cases-10-0020.json">cases-10-0020</a></th><td><button type="button" class="grade pass" data-cell="cases-10-0020-fusion">通过</button></td><td><button type="button" class="grade pass" data-cell="cases-10-0020-fusion_jev">通过</button></td><td><button type="button" class="grade pass" data-cell="cases-10-0020-union_jev">通过</button></td></tr></tbody>
+    </table>
+  </div>
+</main>
+<dialog id="detail" aria-labelledby="detail-title">
+  <header><h2 id="detail-title"></h2><form method="dialog"><button type="submit" autofocus>关闭</button></form></header>
+  <dl>
+    <dt>题目</dt><dd id="question"></dd>
+    <dt>政策参考日</dt><dd id="date"></dd>
+    <dt>标准答案</dt><dd id="gold"></dd>
+    <dt>该路线答复</dt><dd id="answer"></dd><dt>判分理由</dt><dd id="reason"></dd>
+  </dl>
+</dialog>
+<script id="cell-data" type="application/json">{"cases-03-0011-fusion": {"number": "cases-03-0011", "route": "Fusion 前10", "verdict": "通过", "question": "若因账户余额不足或未及时处理导致未提足额度，是否允许补提？", "gold": "不予补提", "date": "2026-12-10", "answer": "不予补提。依据长春市住房公积金提取管理办法（长住金管规字〔2025〕1号，2025年3月17日施行）：偿还拥有所有权自住住房购房贷款本息，还贷期间因账户余额不足或因未及时办理导致间隔未提取部分的金额不予补提。此外，租房提取同样规定，因账户余额不足或因未及时办理导致未提足的额度不予补提。", "reason": "明确回答不予补提，并正确涵盖偿还购房贷款本息及租房提取两类情形下因账户余额不足或未及时办理导致未提足/间隔未提取部分不予补提的规定，完整正确。"}, "cases-03-0011-fusion_jev": {"number": "cases-03-0011", "route": "Fusion 前20 + Jev 选10", "verdict": "通过", "question": "若因账户余额不足或未及时处理导致未提足额度，是否允许补提？", "gold": "不予补提", "date": "2026-12-10", "answer": "不允许补提。因账户余额不足或未及时办理导致未提足额度的，该未提足部分不予补提。此规则适用于租房提取（含租住公共租赁住房、租住商品房）及偿还购房贷款本息提取（包括还贷期间因账户余额不足或未及时办理导致间隔未提取的部分）等提取情形。", "reason": "明确回答不允许补提，并正确说明该规则适用于租房提取及偿还购房贷款本息提取等情形，核心结论与依据正确。"}, "cases-03-0011-union_jev": {"number": "cases-03-0011", "route": "双路交替去重20 + Jev 选10", "verdict": "通过", "question": "若因账户余额不足或未及时处理导致未提足额度，是否允许补提？", "gold": "不予补提", "date": "2026-12-10", "answer": "不允许补提。根据《长春市住房公积金提取管理办法》（长住金管规字〔2025〕1号，2025年3月17日施行），该办法第十四条第（三）项规定：因账户余额不足或因未及时办理导致未提足的额度不予补提。此条适用于无房职工租赁住房提取住房公积金的情形（含租住公共租赁住房、保障性租赁住房、商品房等），且在租房提取的年度额度核定内，无论是一次性提取还是12个月内多次提取，未提足部分均不予补提。", "reason": "明确回答不允许补提，并正确引用《长春市住房公积金提取管理办法》第十四条第（三）项关于租房提取未提足额度不予补提的规定，核心结论正确。"}, "cases-05-0047-fusion": {"number": "cases-05-0047", "route": "Fusion 前10", "verdict": "部分正确", "question": "以商业银行贷款购买新建自住住房，首次申请提取且未适用联网免交时，应提交哪些主要业务材料？", "gold": "商业银行贷款购买新建自住住房，首次办理且无法联网核验时，通常提供借款合同、已备案商品房买卖合同或不动产权证、最近两个月正常还款证明及中国人民银行出具的主借款人个人征信报告。不动产权证无“已抵押”字样的，可补抵押相关证明或以来源地公积金中心核查回复为准。", "date": "2026-12-10", "answer": "以商业银行贷款购买新建自住住房、首次申请提取（2021年5月1日后发生的第一次提取为首次提取）且未适用联网免交时，适用的业务证明材料为：借款合同；已登记备案的商品房买卖合同或不动产权证（不动产权证如无“已抵押”字样，还应提供反担保合同、他项权利证明等证明材料，或以信息产生地公积金管理中心核查回复为准）；最近两个月正常还款证明；中国人民银行出具的主借款人个人征信报告。另两项免交条件（须同时满足才可不交）：一是长春市区购房的，无需提供已备案商品房买卖合同；二是贷款发放机构属于合作机构（工商银行、农业银行、中国银行、建设银行、吉林银行及长春省直住房公积金管理分中心）且职工授权中心核查其个人住房贷款信息的，可不提供主借款人个人征信报告和最近两个月正常还款证明。因联网数据推送延迟、不完整、不一致等原因影响审核，或职工对联网数据有异议的，仍需提供上述证明材料。", "reason": "核心四项业务材料正确，但额外关于免交条件的表述有误，称“另两项免交条件须同时满足才可不交”，实际长春市区免备案合同与联网核查免征信/还款证明是不同事项，可能误导办理。"}, "cases-05-0047-fusion_jev": {"number": "cases-05-0047", "route": "Fusion 前20 + Jev 选10", "verdict": "通过", "question": "以商业银行贷款购买新建自住住房，首次申请提取且未适用联网免交时，应提交哪些主要业务材料？", "gold": "商业银行贷款购买新建自住住房，首次办理且无法联网核验时，通常提供借款合同、已备案商品房买卖合同或不动产权证、最近两个月正常还款证明及中国人民银行出具的主借款人个人征信报告。不动产权证无“已抵押”字样的，可补抵押相关证明或以来源地公积金中心核查回复为准。", "date": "2026-12-10", "answer": "商业银行贷款购买新建自住住房、首次提取且未适用联网免交的，主要业务证明材料为：借款合同；已登记备案的商品房买卖合同或不动产权证（不动产权证如无“已抵押”字样，还应提供反担保合同、他项权利证明等证明材料，或以信息产生地公积金管理中心核查回复为准）；最近两个月正常还款证明；中国人民银行出具的主借款人个人征信报告。注意：上述“未适用联网免交”是指职工的贷款发放机构未与管理中心实现数据共享，或虽已共享但职工未授权管理中心核查其个人住房贷款信息的情形；如已实现数据共享且职工授权核查，则可不提供主借款人个人征信报告和最近两个月正常还款证明。", "reason": "完整列出借款合同、已登记备案商品房买卖合同或不动产权证、最近两个月正常还款证明、主借款人个人征信报告，并准确说明不动产权证无“已抵押”字样的补充要求及联网免交情形。"}, "cases-05-0047-union_jev": {"number": "cases-05-0047", "route": "双路交替去重20 + Jev 选10", "verdict": "通过", "question": "以商业银行贷款购买新建自住住房，首次申请提取且未适用联网免交时，应提交哪些主要业务材料？", "gold": "商业银行贷款购买新建自住住房，首次办理且无法联网核验时，通常提供借款合同、已备案商品房买卖合同或不动产权证、最近两个月正常还款证明及中国人民银行出具的主借款人个人征信报告。不动产权证无“已抵押”字样的，可补抵押相关证明或以来源地公积金中心核查回复为准。", "date": "2026-12-10", "answer": "贷款购买新建自住住房且首次申请提取商业贷款本息的，业务证明材料应提交：借款合同、已登记备案的商品房买卖合同或不动产权证（不动产权证如无“已抵押”字样，还应提供反担保合同、他项权利证明等证明材料，或以信息产生地公积金管理中心核查回复为准）、最近两个月正常还款证明、中国人民银行出具的主借款人个人征信报告。", "reason": "完整列出借款合同、已登记备案商品房买卖合同或不动产权证（含无“已抵押”字样的补充说明）、最近两个月正常还款证明、主借款人个人征信报告。"}, "cases-10-0020-fusion": {"number": "cases-10-0020", "route": "Fusion 前10", "verdict": "通过", "question": "该《长春市住房公积金个人住房贷款管理办法实施细则》的发布日期是哪一天？", "gold": "2023-09-15", "date": "2026-12-10", "answer": "该《长春市住房公积金个人住房贷款管理办法实施细则》（长住金管规字〔2023〕2号）的发布日期为2023年9月15日，文末落款日期也为2023年9月15日；该细则自公布之日起施行。", "reason": "准确给出发布日期2023年9月15日，与政策原文第三十五条落款及来源公布日期一致，并正确补充施行信息。"}, "cases-10-0020-fusion_jev": {"number": "cases-10-0020", "route": "Fusion 前20 + Jev 选10", "verdict": "通过", "question": "该《长春市住房公积金个人住房贷款管理办法实施细则》的发布日期是哪一天？", "gold": "2023-09-15", "date": "2026-12-10", "answer": "《长春市住房公积金个人住房贷款管理办法实施细则》（长住金管规字〔2023〕2号）的发布日期是2023年9月15日。", "reason": "准确给出发布日期2023年9月15日，与政策原文一致。"}, "cases-10-0020-union_jev": {"number": "cases-10-0020", "route": "双路交替去重20 + Jev 选10", "verdict": "通过", "question": "该《长春市住房公积金个人住房贷款管理办法实施细则》的发布日期是哪一天？", "gold": "2023-09-15", "date": "2026-12-10", "answer": "《长春市住房公积金个人住房贷款管理办法实施细则》（长住金管规字〔2023〕2号）的发布日期为2023年9月15日。", "reason": "准确给出发布日期2023年9月15日，与政策原文一致。"}}</script>
+<script>
+  const cells = JSON.parse(document.querySelector("#cell-data").textContent);
+  const dialog = document.querySelector("#detail");
+  const filter = document.querySelector("#misses");
+  const rows = Array.from(document.querySelectorAll("tbody tr"));
+  document.querySelector("#page-title").textContent = document.title;
+  document.querySelector("table").addEventListener("click", event => {
+    const button = event.target.closest("button[data-cell]");
+    if (!button) return;
+    const cell = cells[button.dataset.cell];
+    document.querySelector("#detail-title").textContent = `第 ${cell.number} 题 · ${cell.route} · ${cell.verdict}`;
+    for (const field of ["question", "date", "gold", "answer", "reason"]) {
+      document.getElementById(field).textContent = cell[field];
+    }
+    dialog.showModal();
+  });
+  function updateRows() {
+    for (const row of rows) row.hidden = filter.checked && row.dataset.result === "correct";
+    document.querySelector("#visible-count").textContent = `显示 ${rows.filter(row => !row.hidden).length} / ${rows.length} 题`;
+  }
+  filter.addEventListener("change", updateRows);
+  updateRows();
+</script>
+</html>

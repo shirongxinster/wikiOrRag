@@ -1,0 +1,22 @@
+{
+  "source": "evaluation/2026-12-13-wiki-roles/confirmed/C06.json",
+  "selections": {
+    "traditional": {
+      "choice": "keep",
+      "route": "traditional",
+      "grade": {
+        "grade": "pass",
+        "reason": "正确说明5月6日普通长春缴存职工在吉林市购房不适用旧范围、5月7日起吉林市新建商品住房属放宽范围，并明确二手房不适用该调整；完整正确。"
+      }
+    },
+    "wiki": {
+      "choice": "keep",
+      "route": "wiki",
+      "grade": {
+        "grade": "pass",
+        "reason": "正确回答施行日期前后口径、吉林市新建商品住房属于放宽范围、二手房不能直接套用；附加办理材料和地点不影响核心结论。"
+      }
+    }
+  },
+  "seconds": 1.3909999999996217
+}

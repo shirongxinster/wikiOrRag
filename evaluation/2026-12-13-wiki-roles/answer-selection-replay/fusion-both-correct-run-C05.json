@@ -1,0 +1,22 @@
+{
+  "source": "evaluation/2026-12-13-wiki-roles/fusion-both-correct-run/C05.json",
+  "selections": {
+    "traditional": {
+      "choice": "keep",
+      "route": "traditional",
+      "grade": {
+        "grade": "fail",
+        "reason": "实际租金缺备案不可走正确，但错误地把实际租金18,000元作为按缴存额和按家庭定额的可提上限；按参考答案，按缴存额应为2,000×12=24,000元，市区一般家庭定额为24,000元，回答给出可提18,000元属于影响结论的误导。"
+      }
+    },
+    "wiki": {
+      "choice": "keep",
+      "route": "wiki",
+      "grade": {
+        "grade": "pass",
+        "reason": "三种口径均正确：实际租金缺备案不可走；按缴存额年度额度为2,000×12=24,000元且未要求备案；市区普通家庭定额24,000元、多子女家庭27,000元。表述为额度/上限并说明实际核定，未影响结论。"
+      }
+    }
+  },
+  "seconds": 1.0779999999977008
+}

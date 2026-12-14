@@ -1,0 +1,392 @@
+{
+  "model": "deepseek-v4.1-flash",
+  "embedding": "qwen3-embedding:8b-2k",
+  "fusion": "原文与 Wiki 各预留前六段，正文去重后最多十四段",
+  "cases": {
+    "W01": {
+      "as_of": "2026-12-13",
+      "question": "4个月前我按年提取过甲房的商业贷款还款金额。现在我提前部分偿还了乙房的另一笔商贷。其他条件都满足，只看两次提取的最低间隔，这次还要等吗？",
+      "gold": "仍须至少间隔12个月；如果中间没有再发生提取，距上次提取通常还要约8个月。同套房还贷例外不能套到另一套房的另一笔贷款。",
+      "rounds": [
+        "4个月前我按年提取过甲房的商业贷款还款金额。现在我提前部分偿还了乙房的另一笔商贷。其他条件都满足，只看两次提取的最低间隔，这次还要等吗？"
+      ],
+      "original": {
+        "replay": "current/P02.json",
+        "case_id": null,
+        "wiki": "wiki",
+        "category": "wiki-win"
+      }
+    },
+    "W02": {
+      "question": "长春商品房租房年度额度已经核定，距核定三个月，还有余额，我这个月已经提过一次，能否在同一个月再提一次？",
+      "rounds": [
+        "长春商品房租房年度额度已经核定，距核定三个月，还有余额，我这个月已经提过一次，能否在同一个月再提一次？"
+      ],
+      "gold": "本月不能再提，每月最多一次，仍须处于审核通过后12个月和已核定额度范围内。",
+      "as_of": "2026-12-10",
+      "original": {
+        "replay": "../2026-12-11-five-route-27b-48/comparison.json",
+        "case_id": "E08",
+        "wiki": "wiki",
+        "category": "wiki-win"
+      }
+    },
+    "W03": {
+      "question": "2026年12月10日申请长春公积金装修提取，房子在吉林省内，新建自住房合同2026年9月19日备案，10月20日拿产权证，家里没有未结清公积金贷款。按2026年10月通知，能否用这套房提出申请？",
+      "rounds": [
+        "2026年12月10日申请长春公积金装修提取，房子在吉林省内，新建自住房合同2026年9月19日备案，10月20日拿产权证，家里没有未结清公积金贷款。按2026年10月通知，能否用这套房提出申请？"
+      ],
+      "gold": "不可以。新房以合同备案日算购房日，早于2026年9月20日，且产权证未持有满15年，两条均不满足。",
+      "as_of": "2026-12-10",
+      "original": {
+        "replay": "../2026-12-11-five-route-27b-48/comparison.json",
+        "case_id": "E20",
+        "wiki": "wiki",
+        "category": "wiki-win"
+      }
+    },
+    "W04": {
+      "question": "我家前两笔住房公积金贷款都结清了。以这个家庭再申请第三笔长春公积金贷款，次数这一关过得去吗？",
+      "rounds": [
+        "我家前两笔住房公积金贷款都结清了。以这个家庭再申请第三笔长春公积金贷款，次数这一关过得去吗？"
+      ],
+      "gold": "不能，住房公积金贷款以家庭为单位累计不得超过两次。",
+      "as_of": "2026-12-10",
+      "original": {
+        "replay": "../2026-12-11-five-route-40/comparison.json",
+        "case_id": "E11",
+        "wiki": "wiki",
+        "category": "wiki-win"
+      }
+    },
+    "W05": {
+      "question": "长春公积金死亡提取，死者配偶有死者名下有效社保卡，想把钱打到死者卡里。按提取管理办法，只问还要交哪三类证明？",
+      "rounds": [
+        "长春公积金死亡提取，死者配偶有死者名下有效社保卡，想把钱打到死者卡里。按提取管理办法，只问还要交哪三类证明？"
+      ],
+      "gold": "继承人身份证件、职工死亡证明、关系证明（配偶提供结婚证）。",
+      "as_of": "2026-12-10",
+      "original": {
+        "replay": "../2026-12-11-five-route-27b-48/comparison.json",
+        "case_id": "D03",
+        "wiki": "wiki",
+        "category": "wiki-win"
+      }
+    },
+    "W06": {
+      "question": "购买拆迁安置住房时，若无法提供免税相关材料，必须提供的替代材料是什么？",
+      "rounds": [
+        "购买拆迁安置住房时，若无法提供免税相关材料，必须提供的替代材料是什么？"
+      ],
+      "gold": "拆迁补偿安置合同（协议）",
+      "as_of": "2026-12-10",
+      "original": {
+        "replay": "../2026-12-11-five-route-27b-493/comparison.json",
+        "case_id": "cl-34f825b12da52c50898e/3",
+        "wiki": "wiki",
+        "category": "wiki-win"
+      }
+    },
+    "W07": {
+      "as_of": "2027-01-01",
+      "question": "我计划 2027 年 1 月申请新建商品房贷款。夫妻近 6 个月平均缴存基数合计 13,000 元。有人说月还款上限 7,800 元，也有人说 6,500 元。归档政策能确认哪个数？",
+      "gold": "新房指南60%为7800元，写明有效期至2026-12-31。实施细则一般50%为6500元。说明归档无法核定2027年是否有续期或替代口径。",
+      "rounds": [
+        "我计划 2027 年 1 月申请新建商品房贷款。夫妻近 6 个月平均缴存基数合计 13,000 元。有人说月还款上限 7,800 元，也有人说 6,500 元。归档政策能确认哪个数？"
+      ],
+      "original": {
+        "replay": "current/C08.json",
+        "case_id": null,
+        "wiki": "wiki",
+        "category": "wiki-win"
+      }
+    },
+    "W08": {
+      "as_of": "2026-12-11",
+      "question": "我在九台缴存，家里有两个孩子，租的是商品房。2026 年 12 月只看按家庭定额提取，为什么我看到的金额不一样？",
+      "gold": "2025年正式通知给九台多子女家庭2.1万元。2026年综合指南第14项另列分中心1.5万元、分理处1.2万元。说明来源、适用分类，无法确认实际执行时提示核查。",
+      "rounds": [
+        "我在九台缴存，家里有两个孩子，租的是商品房。2026 年 12 月只看按家庭定额提取，为什么我看到的金额不一样？"
+      ],
+      "original": {
+        "replay": "confirmed/C02.json",
+        "case_id": null,
+        "wiki": "wiki",
+        "category": "wiki-win"
+      }
+    },
+    "W09": {
+      "as_of": "2026-12-11",
+      "question": "首次用同一套新房办商贷还贷提取，贷款银行已共享数据，我也已授权。我提前部分还款后只正常还了 1 个月。哪些贷款材料可以免交，哪些首次提取的房屋材料还要准备？",
+      "gold": "可免最近两个月正常还款证明、主借款人征信、提前还款入账凭证、未来12个月还款计划。保留已备案购房合同或不动产权证；借款合同仍需准备但题只问哪些可免及房屋材料，答出可加分。若提到抵押字样条件应准确。",
+      "rounds": [
+        "首次用同一套新房办商贷还贷提取，贷款银行已共享数据，我也已授权。我提前部分还款后只正常还了 1 个月。哪些贷款材料可以免交，哪些首次提取的房屋材料还要准备？"
+      ],
+      "original": {
+        "replay": "run/C07.json",
+        "case_id": null,
+        "wiki": "wiki",
+        "category": "wiki-win"
+      }
+    },
+    "W10": {
+      "question": "我退休了，想在长春提取公积金销户，还需要什么退休证明？\n中心已确认账户是因退休封存的。我只问是否还得提交退休证明。",
+      "rounds": [
+        "我退休了，想在长春提取公积金销户，还需要什么退休证明？",
+        "中心已确认账户是因退休封存的。我只问是否还得提交退休证明。"
+      ],
+      "gold": "末轮按已确认的封存原因答无需提供退休证明。",
+      "as_of": "2026-12-10",
+      "original": {
+        "replay": "../2026-12-11-five-route-27b-48/comparison.json",
+        "case_id": "E17",
+        "wiki": "wiki",
+        "category": "wiki-win"
+      }
+    },
+    "R01": {
+      "question": "查归档原件。长住金管规字〔2025〕1号《长春市住房公积金提取管理办法》的索引号是什么？",
+      "as_of": "2026-12-13",
+      "gold": "122201004232017602/2025-02206",
+      "source": [
+        {
+          "clause_id": "cl-65d1c3b2a3e97ec9450e",
+          "text": "索 引 号： | 122201004232017602/2025-02206",
+          "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html"
+        }
+      ],
+      "rounds": [
+        "查归档原件。长住金管规字〔2025〕1号《长春市住房公积金提取管理办法》的索引号是什么？"
+      ],
+      "original": {
+        "replay": "rag-advantage-run/R01.json",
+        "case_id": null,
+        "wiki": "wiki",
+        "category": "rag-over-item"
+      }
+    },
+    "R02": {
+      "question": "查归档原件。长住金管规字〔2025〕5号《关于优化调整部分住房公积金使用政策的通知》的索引号是什么？",
+      "as_of": "2026-12-13",
+      "gold": "122201004232017602/2025-04376",
+      "source": [
+        {
+          "clause_id": "cl-20ee15d6b9af34205496",
+          "text": "索 引 号： | 122201004232017602/2025-04376",
+          "source": "raw/gold_sources/公积金/GJJ-008_关于优化调整部分住房公积金使用政策的通知_2025-05-06.html"
+        }
+      ],
+      "rounds": [
+        "查归档原件。长住金管规字〔2025〕5号《关于优化调整部分住房公积金使用政策的通知》的索引号是什么？"
+      ],
+      "original": {
+        "replay": "rag-advantage-run/R02.json",
+        "case_id": null,
+        "wiki": "wiki",
+        "category": "rag-over-item"
+      }
+    },
+    "R05": {
+      "question": "按《长春市住房公积金提取管理办法》第一条，文件明确列名的两部上位《条例》分别是什么？",
+      "as_of": "2026-12-13",
+      "gold": "《住房公积金管理条例》《长春市住房公积金管理条例》",
+      "source": [
+        {
+          "clause_id": "cl-f9b25fab1acd11b48368",
+          "text": "第一条 为加强住房公积金提取业务管理，规范住房公积金提取行为，根据《住房公积金管理条例》《长春市住房公积金管理条例》以及有关政策规定，结合工作实际，制定本办法。",
+          "source": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html"
+        }
+      ],
+      "rounds": [
+        "按《长春市住房公积金提取管理办法》第一条，文件明确列名的两部上位《条例》分别是什么？"
+      ],
+      "original": {
+        "replay": "rag-advantage-run/R05.json",
+        "case_id": null,
+        "wiki": "wiki",
+        "category": "rag-over-item"
+      }
+    },
+    "R06": {
+      "question": "按 2023 年《长春市住房公积金个人住房贷款管理办法实施细则》第一条，开头列出的制定目的有哪些？",
+      "as_of": "2026-12-13",
+      "gold": "第一条 为规范长春市住房公积金个人住房贷款业务管理，防范住房公积金贷款风险，根据《住房公积金管理条例》《长春市住房公积金个人住房贷款管理办法》等有关规定，结合实际情况，制定本实施细则。",
+      "source": [
+        {
+          "clause_id": "cl-63d81203d43033c6db22",
+          "text": "第一条 为规范长春市住房公积金个人住房贷款业务管理，防范住房公积金贷款风险，根据《住房公积金管理条例》《长春市住房公积金个人住房贷款管理办法》等有关规定，结合实际情况，制定本实施细则。",
+          "source": "raw/gold_sources_batch2/公积金/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.html"
+        }
+      ],
+      "rounds": [
+        "按 2023 年《长春市住房公积金个人住房贷款管理办法实施细则》第一条，开头列出的制定目的有哪些？"
+      ],
+      "original": {
+        "replay": "rag-advantage-run/R06.json",
+        "case_id": null,
+        "wiki": "wiki",
+        "category": "rag-over-item"
+      }
+    },
+    "R13": {
+      "as_of": "2026-12-11",
+      "question": "我 34 岁，夫妻在长春市区缴存并租住商品房，其他提取条件都满足。上月合计缴存 2,000 元，全年实付租金 18,000 元，但拿不出租赁备案。按实际租金、按缴存额、按家庭定额，这三种分别怎么样？",
+      "gold": "34岁符合青年人。实际租金缺备案不可走。按缴存额为2000×12=24000元。正式通知市区一般家庭定额24000元。",
+      "rounds": [
+        "我 34 岁，夫妻在长春市区缴存并租住商品房，其他提取条件都满足。上月合计缴存 2,000 元，全年实付租金 18,000 元，但拿不出租赁备案。按实际租金、按缴存额、按家庭定额，这三种分别怎么样？"
+      ],
+      "original": {
+        "replay": "current/C05.json",
+        "case_id": null,
+        "wiki": "wiki",
+        "category": "rag-over-item"
+      }
+    },
+    "R14": {
+      "question": "首次申请偿还商业银行贷款购买再交易自住住房的本息提取时，未适用联网免交和适用联网免交分别要提交哪些材料？",
+      "rounds": [
+        "首次申请偿还商业银行贷款购买再交易自住住房的本息提取时，未适用联网免交和适用联网免交分别要提交哪些材料？"
+      ],
+      "gold": "未适用联网免交时，应提供借款合同、有“已抵押”字样的不动产权证、最近两个月正常还款证明和主借款人个人征信报告。适用数据共享且已授权核查时，这一购房情形仍须提供借款合同和符合要求的不动产权证。",
+      "as_of": "2026-12-10",
+      "original": {
+        "replay": "../2026-12-11-five-route-27b-split-01/comparison.json",
+        "case_id": "cl-fea8de5e7a5e56a4e121/4",
+        "wiki": "wiki",
+        "category": "rag-over-item"
+      }
+    },
+    "S01": {
+      "as_of": "2026-10-12",
+      "question": "我买的是房龄 18 年的二手房，想贷 25 年。其他条件都满足。如果 2026 年 10 月 11 日申请，和 10 月 12 日申请，有什么区别？",
+      "gold": "合计43年。10月11日旧上限40年，这一项不通过。10月12日新上限50年，这一项通过。区分两版和施行日。",
+      "rounds": [
+        "我买的是房龄 18 年的二手房，想贷 25 年。其他条件都满足。如果 2026 年 10 月 11 日申请，和 10 月 12 日申请，有什么区别？"
+      ],
+      "original": {
+        "replay": "confirmed/C01.json",
+        "case_id": null,
+        "wiki": "source",
+        "category": "rag-over-source"
+      }
+    },
+    "S02": {
+      "question": "我在2026年10月11日申请长春公积金贷款买新房，想贷35年，年龄等因素不限制。按申请当日的贷款期限总上限能办35年吗？",
+      "rounds": [
+        "我在2026年10月11日申请长春公积金贷款买新房，想贷35年，年龄等因素不限制。按申请当日的贷款期限总上限能办35年吗？"
+      ],
+      "gold": "不能，当天上限是30年，40年上限自10月12日施行。",
+      "as_of": "2026-10-11",
+      "original": {
+        "replay": "../2026-12-11-five-route-27b-48/comparison.json",
+        "case_id": "E18",
+        "wiki": "source",
+        "category": "rag-over-source"
+      }
+    },
+    "S03": {
+      "question": "截至2026年12月10日，长春市新建商品房公积金贷款月均还款额如何测算？阶段性比例上限是多少、有效至何时？",
+      "rounds": [
+        "截至2026年12月10日，长春市新建商品房公积金贷款月均还款额如何测算？阶段性比例上限是多少、有效至何时？"
+      ],
+      "gold": "按等额本息还款法测算。月均还款额不得超过借款人及配偶住房公积金月缴存基数之和的60%。该阶段性政策有效至2026年12月31日。",
+      "as_of": "2026-12-10",
+      "original": {
+        "replay": "../2026-12-12-deepseek-v41-flash-case06-four-route/comparison.json",
+        "case_id": "cl-ceca51abeaafc9598502/1",
+        "wiki": "source",
+        "category": "rag-over-source"
+      }
+    },
+    "S04": {
+      "question": "在长春市缴存地无自有住房且租房自住申请提取时，已婚职工需要提交哪些基础身份及婚姻证明材料？",
+      "rounds": [
+        "在长春市缴存地无自有住房且租房自住申请提取时，已婚职工需要提交哪些基础身份及婚姻证明材料？"
+      ],
+      "gold": "夫妻双方身份证件材料、结婚证",
+      "as_of": "2026-12-10",
+      "original": {
+        "replay": "../2026-12-11-five-route-27b-493/comparison.json",
+        "case_id": "cl-ea118cd319c75c6f6ab7/1",
+        "wiki": "source",
+        "category": "rag-over-source"
+      }
+    },
+    "S05": {
+      "question": "长春公积金死亡提取，死者配偶有死者名下有效社保卡，想把钱打到死者卡里。按提取管理办法，只问还要交哪三类证明？",
+      "rounds": [
+        "长春公积金死亡提取，死者配偶有死者名下有效社保卡，想把钱打到死者卡里。按提取管理办法，只问还要交哪三类证明？"
+      ],
+      "gold": "继承人身份证件、职工死亡证明、关系证明（配偶提供结婚证）。",
+      "as_of": "2026-12-10",
+      "original": {
+        "replay": "../2026-12-11-five-route-40/comparison.json",
+        "case_id": "D03",
+        "wiki": "source",
+        "category": "rag-over-source"
+      }
+    },
+    "S06": {
+      "question": "单位申请调整住房公积金缴存比例需要提交哪些材料？",
+      "as_of": "2026-12-13",
+      "gold": "需提交《住房公积金缴存比例变更审批表》和经办人身份证。",
+      "rounds": [
+        "单位申请调整住房公积金缴存比例需要提交哪些材料？"
+      ],
+      "original": {
+        "replay": "current/E2054.json",
+        "case_id": null,
+        "wiki": "source",
+        "category": "rag-over-source"
+      }
+    }
+  },
+  "files": {
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\scripts\\evaluate_wiki_rag_fusion.py": "f2bf37fdd5a3ec9904f16b888dfb32a0363916494d43f87a61a7f6d5386dc1e1",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\evaluation\\2026-12-13-wiki-roles\\fusion-cases.json": "1a4b778101fd6516243cd1a9d117bf18339da3035b29256befecc47376e8f1d8",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\attributes.json": "5e45f60229ee110c0c870e3653ea556c41799a57dbeba9879c91dfc91daf1a19",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\clauses.json": "b1c30ec29f0f77599eb836573216edb5dbf3bb8e1eda80a73851db5ec59ac23c",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\coverage.json": "a5aa244c8fffa3ff1d0241e11ce98f214b5993c1ac528000a721c57ce7b981bb",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\documents.json": "58e03b141b79c18adb8177751fc99f5ecf5412bd791a1ad90ffffdbaea5f65cf",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\item_vectors.json": "e85ce49a5e428a0ffc70f961867e270d3cf82c137eedd56e8b15feab013e02e3",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\items.json": "5b67a503611a0ddfd6b843f0e18fdd6a158bf4a71ac301b8769ef174dc538a52",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\relations.json": "2410f917c61f63413dabeef0741b5fa63adcd7d30104a7af5efb1d99ee8fef0a",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\rules.json": "84f86c2179faceb55b231cc297b3b2da823e9664ba35503e7bc25a605cb1a1fb",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\wiki\\assistance.md": "9099c352d9453a5a9c9390d8a7b41dc21b0a2890f9039a936326aa7bfe774d14",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\wiki\\certificate.md": "737e7747f9de4645d0024e6848ca2beae5cff3f4fd81b4096c50f29f908e8a2d",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\wiki\\construction.md": "903508b900b45e7f3cb9fa7825520dfcb2b930b7a3cbe750c8dcdc368288578a",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\wiki\\contribution-ratio.md": "0372c8d0e2392d6c983cf835b0e737743e8a7d1a7b2308ffe0018055b044898a",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\wiki\\departure.md": "68b475e6a2aa880bba7e7ac43ad3caeebfa2a13b853cd3bc55e7d213400b41e3",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\wiki\\disability.md": "71dca39029213f90258791455d3fd65738edb50d294704b8c2de9573d348b7eb",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\wiki\\elevator.md": "2b26199c461e196579acd2d329f4840ca92a2b7c4f1aa1ea1683af66f9b97815",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\wiki\\emergency.md": "7daee8d29a1cbb69c84db0b4d5517fa7bac73346b46b756f1b53b04ef2343e7d",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\wiki\\emigration.md": "2594804a85150e5aeca53bfdedf9148893a5ad956446e9bdb71fd8932724ea6f",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\wiki\\flexible.md": "5dabee97e78fce2ce0eef2f718db0778101f1b6bccb2b779aa8d60e29bd87f6a",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\wiki\\index.md": "714f1f0eb705437246b916d1bce61b2a98226dfee3e4c7bd2a96b27ed395db6e",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\wiki\\inheritance.md": "2a6c8d148ee55c7633e2aa5316a79b04ba77612a058f0bf156222342f361bd8c",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\wiki\\loan.md": "b15eaf4f1fa22c08a420ebe7a9ca0b9ced266519de07f9863c626343ee23bb4a",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\wiki\\purchase.md": "788662ed5f9a1fa57852ea4791a94156be3cc24b10938d37f3b8ca2a8812e3a9",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\wiki\\renovation.md": "8759f6afb9dfbfed6873ee576e6c72580ef58839a56f4e19cd07eb88b9ded704",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\wiki\\rent.md": "bd16cce2e53e88c9808b14646d68903a0dc46273bf6e618f85f0451c534f12cf",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\wiki\\repayment.md": "983ecb7d0024227b8a354aa1178852d9fa4c95ac648a87fa430d0ce329fc9153",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\wiki\\retirement.md": "6ac77293e288c08ed5249325b82a95e738eab536816d409ea8d860b7ca2f7253",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\knowledge\\wiki\\transfer-in.md": "b19ca215466c49e52278cf623b28e8dca9ec5b4cab9d40e7cd441aab4ed44d8e",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\公积金政策Wiki\\sources\\来源清单.json": "f63e7c5684779e35a70fa40c514d92cc1e01718bd4198b0261b3ae7b66022b4d",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\evaluation\\2026-12-13-wiki-roles\\current\\P02.json": "533ba728bd07b0764c1c18db8a74ef9d13cd3dd4db87b803a55351b39a635060",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\evaluation\\2026-12-11-five-route-27b-48\\comparison.json": "312ee2f7581066b5d03f86a1cd40c0602bf5f66fb661a4423c227a4f3d31a232",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\evaluation\\2026-12-11-five-route-40\\comparison.json": "f72cac47a20eb60c1b77b87b035d3fdcece948408270e38d600f9c544780c463",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\evaluation\\2026-12-11-five-route-27b-493\\comparison.json": "c4a573f99aeaec643df04d4343434f8bfb107afd1f466dfff94835edfbaa0b82",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\evaluation\\2026-12-13-wiki-roles\\current\\C08.json": "b82f6571ab640af841866f3621663c21ebf1aa2904c0c455dad519d22b67ef5c",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\evaluation\\2026-12-13-wiki-roles\\confirmed\\C02.json": "b77b1b5cc3813d34434099b7b54601f5fc9e737cb1d3ca1f1c05e7ffd18ac5a6",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\evaluation\\2026-12-13-wiki-roles\\run\\C07.json": "c568988b482fcc6cb6c47fb298edb65b0f6cbdbad6176919def988ab7f1a4841",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\evaluation\\2026-12-13-wiki-roles\\rag-advantage-run\\R01.json": "04ad6f02b58507656f95e19a138814d52fcba89f06b728b4b4db1d5f6848d3ce",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\evaluation\\2026-12-13-wiki-roles\\rag-advantage-run\\R02.json": "821a27fe6b32be7c6dcddb98d0037d461a62ee007124c5408b76e0db243813d3",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\evaluation\\2026-12-13-wiki-roles\\rag-advantage-run\\R05.json": "30aab7e5b38cedbc2577fe957d096a4db0e3943b8fe28331eafdad635ca97cd6",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\evaluation\\2026-12-13-wiki-roles\\rag-advantage-run\\R06.json": "97a3fac4692f5656ce3c4ee63374f8357e6214189138deac7f395c4de42ade26",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\evaluation\\2026-12-13-wiki-roles\\current\\C05.json": "11aa5cdfd55741c013c9cd4cb3dbebef7e3192b5b63281e0bc3131c600eb7c74",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\evaluation\\2026-12-11-five-route-27b-split-01\\comparison.json": "ae14d2c1f5c2d488ed31a0c08269fe7b083b92af5a7e8b928114666baf14707e",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\evaluation\\2026-12-13-wiki-roles\\confirmed\\C01.json": "3ff0c7c38b6d661f5cf22547417b872f89d1cd9ebfaafb3e79d23f492856a08e",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\evaluation\\2026-12-12-deepseek-v41-flash-case06-four-route\\comparison.json": "09798b366b483c6c8814cc6702998f8ea56a59c0c6a7a862e3cbc42e314c92dc",
+    "K:\\works\\028.数产尖刀班\\others\\decisionRag20261208\\evaluation\\2026-12-13-wiki-roles\\current\\E2054.json": "7f885560d73c380b8ac9acbbef59616be70199543322cb1583d1684a47f97368"
+  }
+}

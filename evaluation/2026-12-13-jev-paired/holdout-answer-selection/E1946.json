@@ -1,0 +1,13 @@
+{
+  "choice": "keep",
+  "selected": "baseline",
+  "seconds": 0.7970000000004802,
+  "grade": {
+    "grade": "pass",
+    "reason": "核心材料完整正确，补充的规章条款和施行日期准确且不改变结论。"
+  },
+  "baseline": {
+    "grade": "pass",
+    "reason": "核心材料完整正确，补充的规章条款和施行日期准确且不改变结论。"
+  }
+}

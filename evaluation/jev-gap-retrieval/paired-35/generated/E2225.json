@@ -1,0 +1,54 @@
+{
+  "answers": {
+    "fusion": {
+      "answer": "因突发事件导致家庭生活严重困难并获得政府临时救助的，应自获得临时救助后12个月内申请提取一次住房公积金。",
+      "citations": [
+        1
+      ]
+    },
+    "unguarded": {
+      "answer": "因突发事件导致家庭生活严重困难并获得政府临时救助的，应自获得临时救助后12个月内申请提取一次住房公积金。",
+      "citations": [
+        1
+      ]
+    },
+    "gated": {
+      "answer": "因突发事件导致家庭生活严重困难并获得政府临时救助的，应自获得临时救助后12个月内申请提取一次住房公积金。",
+      "citations": [
+        1
+      ]
+    }
+  },
+  "calls": {
+    "fusion": {
+      "content": "{\"answer\": \"因突发事件导致家庭生活严重困难并获得政府临时救助的，应自获得临时救助后12个月内申请提取一次住房公积金。\", \"citations\": [1]}",
+      "seconds": 4.811999999999898,
+      "usage": {
+        "prompt_tokens": 2749,
+        "completion_tokens": 287,
+        "total_tokens": 3036
+      },
+      "attempts": 1
+    },
+    "unguarded": {
+      "content": "{\"answer\": \"因突发事件导致家庭生活严重困难并获得政府临时救助的，应自获得临时救助后12个月内申请提取一次住房公积金。\", \"citations\": [1]}",
+      "seconds": 4.811999999999898,
+      "usage": {
+        "prompt_tokens": 2749,
+        "completion_tokens": 287,
+        "total_tokens": 3036
+      },
+      "attempts": 1
+    },
+    "gated": {
+      "content": "{\"answer\": \"因突发事件导致家庭生活严重困难并获得政府临时救助的，应自获得临时救助后12个月内申请提取一次住房公积金。\", \"citations\": [1]}",
+      "seconds": 4.811999999999898,
+      "usage": {
+        "prompt_tokens": 2749,
+        "completion_tokens": 287,
+        "total_tokens": 3036
+      },
+      "attempts": 1
+    }
+  }
+}

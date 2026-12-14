@@ -1,0 +1,57 @@
+{
+  "answers": {
+    "fusion": {
+      "answer": "审批通过后，由受托银行组织借款人签订《住房公积金借款合同》，并办理房屋不动产（预）抵押登记；完成房屋抵押登记后，受托银行才组织放款。",
+      "citations": [
+        1,
+        4
+      ]
+    },
+    "unguarded": {
+      "answer": "审批通过后，由受托银行组织借款人签订《住房公积金借款合同》，并办理房屋不动产（预）抵押登记；完成房屋抵押登记后，受托银行才组织放款。",
+      "citations": [
+        1,
+        4
+      ]
+    },
+    "gated": {
+      "answer": "审批通过后，由受托银行组织借款人签订《住房公积金借款合同》，并办理房屋不动产（预）抵押登记；完成房屋抵押登记后，受托银行才组织放款。",
+      "citations": [
+        1,
+        4
+      ]
+    }
+  },
+  "calls": {
+    "fusion": {
+      "content": "{\"answer\": \"审批通过后，由受托银行组织借款人签订《住房公积金借款合同》，并办理房屋不动产（预）抵押登记；完成房屋抵押登记后，受托银行才组织放款。\", \"citations\": [1, 4]}",
+      "seconds": 4.125,
+      "usage": {
+        "prompt_tokens": 3591,
+        "completion_tokens": 53,
+        "total_tokens": 3644
+      },
+      "attempts": 1
+    },
+    "unguarded": {
+      "content": "{\"answer\": \"审批通过后，由受托银行组织借款人签订《住房公积金借款合同》，并办理房屋不动产（预）抵押登记；完成房屋抵押登记后，受托银行才组织放款。\", \"citations\": [1, 4]}",
+      "seconds": 4.125,
+      "usage": {
+        "prompt_tokens": 3591,
+        "completion_tokens": 53,
+        "total_tokens": 3644
+      },
+      "attempts": 1
+    },
+    "gated": {
+      "content": "{\"answer\": \"审批通过后，由受托银行组织借款人签订《住房公积金借款合同》，并办理房屋不动产（预）抵押登记；完成房屋抵押登记后，受托银行才组织放款。\", \"citations\": [1, 4]}",
+      "seconds": 4.125,
+      "usage": {
+        "prompt_tokens": 3591,
+        "completion_tokens": 53,
+        "total_tokens": 3644
+      },
+      "attempts": 1
+    }
+  }
+}

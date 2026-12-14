@@ -1,0 +1,12 @@
+{
+  "answer": "按综合提取指南的商贷条目，要从实际还款额中扣除12个月的还本付息额。",
+  "citations": [
+    2
+  ],
+  "generation_s": [
+    5.6866
+  ],
+  "api_attempts": 1,
+  "wall_s": 5.6869,
+  "errors": []
+}

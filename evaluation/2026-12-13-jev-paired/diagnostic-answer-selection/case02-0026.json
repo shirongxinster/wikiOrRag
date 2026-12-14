@@ -1,0 +1,13 @@
+{
+  "choice": null,
+  "selected": "baseline",
+  "seconds": 0.0,
+  "grade": {
+    "grade": "pass",
+    "reason": "核心结论正确，且关于“均可”对象及与他人共同贷款仅主借款人可提取的补充与归档条款一致，未影响结论。"
+  },
+  "baseline": {
+    "grade": "pass",
+    "reason": "核心结论正确，且关于“均可”对象及与他人共同贷款仅主借款人可提取的补充与归档条款一致，未影响结论。"
+  }
+}

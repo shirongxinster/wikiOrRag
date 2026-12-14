@@ -1,0 +1,12 @@
+{
+  "answer": "必须为Ⅰ类账户（仅当提取金额大于一万元时）。",
+  "citations": [
+    2
+  ],
+  "generation_s": [
+    8.0651
+  ],
+  "api_attempts": 1,
+  "wall_s": 8.0652,
+  "errors": []
+}

@@ -1,0 +1,148 @@
+{
+  "item_attributes": {
+    "departure": [
+      "terminated",
+      "elsewhere",
+      "sealed_at",
+      "restricted",
+      "local_unpaid"
+    ],
+    "retirement": [
+      "retired",
+      "sealed",
+      "local_unpaid",
+      "restricted"
+    ],
+    "disability": [
+      "disability_proof",
+      "disability_termination_proof",
+      "terminated",
+      "sealed",
+      "restricted",
+      "local_unpaid"
+    ],
+    "purchase": [
+      "purchase_kind",
+      "purchase_paid_trade",
+      "purchase_already_used",
+      "purchase_proof_date",
+      "purchase_cap_base",
+      "housing_eligible",
+      "housing_interval_met",
+      "housing_local"
+    ],
+    "repayment": [
+      "repay_lender",
+      "repay_kind",
+      "repay_months",
+      "repay_first",
+      "repay_previous_date",
+      "repay_period_amount",
+      "repay_event_date",
+      "repay_cash_amount",
+      "repay_event_used",
+      "repay_linked",
+      "repay_overlap",
+      "repay_repledged",
+      "housing_eligible",
+      "housing_interval_met",
+      "housing_local"
+    ],
+    "loan": [
+      "loan_kind",
+      "loan_active",
+      "loan_early_overdue",
+      "loan_early_kind",
+      "loan_early_amount",
+      "loan_disqualified",
+      "loan_history_ok",
+      "loan_capacity",
+      "loan_account_ok",
+      "loan_months",
+      "loan_transfer",
+      "loan_repayment_ok",
+      "loan_down_paid",
+      "loan_term",
+      "loan_home_age",
+      "loan_male",
+      "loan_maturity_age",
+      "loan_late_retirement"
+    ],
+    "rent": [
+      "rent_type",
+      "rent_no_home",
+      "renting_locally",
+      "rent_paid_months",
+      "rent_interval_met",
+      "rent_method",
+      "rent_region",
+      "rent_multi_child",
+      "rent_special",
+      "rent_filed",
+      "rent_actual",
+      "rent_monthly_contribution"
+    ],
+    "renovation": [
+      "home_province",
+      "purchase_date",
+      "deed_start",
+      "self_owned",
+      "household_unpaid",
+      "restricted",
+      "other_home_used",
+      "used_count",
+      "area"
+    ],
+    "construction": [
+      "construction_kind",
+      "construction_owned",
+      "construction_grade",
+      "construction_documents",
+      "construction_ready",
+      "construction_used",
+      "construction_cost",
+      "housing_interval_met",
+      "home_province"
+    ],
+    "emigration": [
+      "emigration_settled",
+      "emigration_proof",
+      "sealed_at"
+    ],
+    "assistance": [
+      "assistance_active",
+      "assistance_proof"
+    ],
+    "inheritance": [
+      "inheritance_death",
+      "inheritance_kind",
+      "inheritance_documents",
+      "sealed"
+    ],
+    "flexible": [
+      "flexible_worker",
+      "sealed_at"
+    ],
+    "elevator": [
+      "elevator_eligible_home",
+      "elevator_used",
+      "elevator_registered",
+      "elevator_cost",
+      "housing_interval_met"
+    ],
+    "emergency": [
+      "emergency_kind",
+      "emergency_hardship",
+      "emergency_home",
+      "emergency_date",
+      "emergency_used",
+      "emergency_cost",
+      "emergency_aid",
+      "housing_interval_met"
+    ],
+    "certificate": [
+      "certificate_local_deposit",
+      "certificate_kind"
+    ]
+  }
+}

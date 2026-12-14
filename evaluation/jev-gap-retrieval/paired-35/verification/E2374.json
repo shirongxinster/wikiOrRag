@@ -1,0 +1,19 @@
+{
+  "scores": {
+    "applicable": 0.24,
+    "adds_evidence": 0.5
+  },
+  "choice": "fusion",
+  "decision_seconds": 0.6873830999993515,
+  "usage": {
+    "input_tokens": 5335,
+    "output_tokens": 41,
+    "cost": 0.00022407,
+    "is_byok": false,
+    "cost_details": {
+      "upstream_inference_cost": 0.00022407,
+      "upstream_inference_prompt_cost": 0.00022407,
+      "upstream_inference_completions_cost": 0
+    }
+  }
+}

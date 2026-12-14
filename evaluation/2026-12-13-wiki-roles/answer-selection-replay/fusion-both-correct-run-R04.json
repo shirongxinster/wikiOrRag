@@ -1,0 +1,22 @@
+{
+  "source": "evaluation/2026-12-13-wiki-roles/fusion-both-correct-run/R04.json",
+  "selections": {
+    "traditional": {
+      "choice": "keep",
+      "route": "traditional",
+      "grade": {
+        "grade": "pass",
+        "reason": "回答明确给出成文日期为2025年5月6日，与参考答案及归档条款字段一致，完整正确。"
+      }
+    },
+    "wiki": {
+      "choice": "keep",
+      "route": "wiki",
+      "grade": {
+        "grade": "pass",
+        "reason": "回答明确给出成文日期为2025年5月6日，与参考答案及归档条款字段一致，完整正确。"
+      }
+    }
+  },
+  "seconds": 1.0
+}

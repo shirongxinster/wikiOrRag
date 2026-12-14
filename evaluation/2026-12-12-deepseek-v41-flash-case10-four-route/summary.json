@@ -1,0 +1,39 @@
+{
+  "model": "deepseek-v4.1-flash",
+  "judge_model": "deepseek-v4.1-flash",
+  "reasoning_effort": "low",
+  "judge_provider": "rayinai",
+  "evidence_jev_provider": "openrouter",
+  "evidence_jev_model": "typesafe/jev-1.13",
+  "questions": 43,
+  "answers": 172,
+  "phase_s": {
+    "retrieval": 98.187,
+    "generation": 743.712,
+    "grade_deepseek": 140.248
+  },
+  "new_evaluation_s": 982.146,
+  "api_calls": 173,
+  "api_median_s": 6.41,
+  "generation_failures": 0,
+  "grades": {
+    "deepseek": {
+      "source_wiki": {
+        "pass": 41,
+        "partial": 2
+      },
+      "knowledge_wiki": {
+        "pass": 41,
+        "partial": 2
+      },
+      "traditional": {
+        "pass": 41,
+        "partial": 2
+      },
+      "traditional_jev": {
+        "pass": 41,
+        "partial": 2
+      }
+    }
+  }
+}

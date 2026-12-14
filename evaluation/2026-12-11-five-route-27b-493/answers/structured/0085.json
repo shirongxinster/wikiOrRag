@@ -1,0 +1,104 @@
+{
+  "answer": "办理偿还商业银行个人住房贷款本息提取业务时，如需咨询具体政策细节或遇到特殊情况，应拨打的官方联系电话是0431-12329。该号码依据《偿还商业银行个人住房贷款本息提取指南》中明确列出的联系电话提供。",
+  "decision": {
+    "status": "政策答复",
+    "answer": "办理偿还商业银行个人住房贷款本息提取业务时，如需咨询具体政策细节或遇到特殊情况，应拨打的官方联系电话是0431-12329。该号码依据《偿还商业银行个人住房贷款本息提取指南》中明确列出的联系电话提供。",
+    "evidence": [
+      {
+        "id": "cl-f9fbdd2b5a04358960d1",
+        "document_id": "gold_sources_batch2/GJJ-005_偿还商业银行个人住房贷款本息提取指南_2024-05-17",
+        "heading": "四、办理流程及办理时间、地点",
+        "text": "四、办理流程及办理时间、地点\nhttp://zfgjj.changchun.gov.cn/xxfb/zwgk/gzlc/202404/t20240408_3296297.html",
+        "source": "raw/gold_sources_batch2/公积金/GJJ-005_偿还商业银行个人住房贷款本息提取指南_2024-05-17.html",
+        "source_spans": [
+          {
+            "start": 8940,
+            "end": 8954
+          },
+          {
+            "start": 9118,
+            "end": 9192
+          }
+        ]
+      },
+      {
+        "id": "cl-3772c42592c2e3047fac",
+        "document_id": "gold_sources_batch2/GJJ-005_偿还商业银行个人住房贷款本息提取指南_2024-05-17",
+        "heading": "五、联系电话",
+        "text": "五、联系电话\n0431-12329",
+        "source": "raw/gold_sources_batch2/公积金/GJJ-005_偿还商业银行个人住房贷款本息提取指南_2024-05-17.html",
+        "source_spans": [
+          {
+            "start": 9274,
+            "end": 9280
+          },
+          {
+            "start": 9359,
+            "end": 9369
+          }
+        ]
+      }
+    ],
+    "policy_rules": [
+      "repayment-guide-contact"
+    ],
+    "item_id": "repayment",
+    "facts": {
+      "as_of": "2026-12-10"
+    },
+    "missing_attributes": [],
+    "candidate_ids": [
+      "repayment",
+      "loan",
+      "construction",
+      "departure",
+      "purchase"
+    ],
+    "route": "evidence"
+  },
+  "generation_input": {
+    "政策参考日": "2026-12-10",
+    "已确认事实": {
+      "as_of": "2026-12-10"
+    },
+    "规则": [
+      {
+        "规则": "repayment-guide-contact",
+        "答复范围": "偿还商业银行个人住房贷款本息提取指南的办理流程查询入口和联系电话。",
+        "摘要": "四、办理流程及办理时间、地点\nhttp://zfgjj.changchun.gov.cn/xxfb/zwgk/gzlc/202404/t20240408_3296297.html\n五、联系电话\n0431-12329",
+        "生效日": "2024-05-17",
+        "有效至": null,
+        "前提": null,
+        "公式": null,
+        "例外对象": null,
+        "依据": [
+          "cl-f9fbdd2b5a04358960d1",
+          "cl-3772c42592c2e3047fac"
+        ]
+      }
+    ],
+    "证据": [
+      {
+        "编号": 1,
+        "条款": "cl-f9fbdd2b5a04358960d1",
+        "出处": "raw/gold_sources_batch2/公积金/GJJ-005_偿还商业银行个人住房贷款本息提取指南_2024-05-17.html",
+        "标题": "四、办理流程及办理时间、地点",
+        "原文": "四、办理流程及办理时间、地点\nhttp://zfgjj.changchun.gov.cn/xxfb/zwgk/gzlc/202404/t20240408_3296297.html",
+        "用途": "参考日适用规则的依据"
+      },
+      {
+        "编号": 2,
+        "条款": "cl-3772c42592c2e3047fac",
+        "出处": "raw/gold_sources_batch2/公积金/GJJ-005_偿还商业银行个人住房贷款本息提取指南_2024-05-17.html",
+        "标题": "五、联系电话",
+        "原文": "五、联系电话\n0431-12329",
+        "用途": "参考日适用规则的依据"
+      }
+    ],
+    "请回答此问题": "办理偿还商业银行个人住房贷款本息提取业务时，如需咨询具体政策细节或遇到特殊情况，应拨打哪个官方联系电话？",
+    "评测上下文": {
+      "num_ctx": 8192,
+      "prompt_eval_count": 732
+    }
+  }
+}

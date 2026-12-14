@@ -1,0 +1,13 @@
+{
+  "answer": "需提交房屋所有权证或不动产权证（提供其中之一即可）。",
+  "citations": [
+    1,
+    2
+  ],
+  "generation_s": [
+    4.2767
+  ],
+  "api_attempts": 1,
+  "wall_s": 4.2769,
+  "errors": []
+}

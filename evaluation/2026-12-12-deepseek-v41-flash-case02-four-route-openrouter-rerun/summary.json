@@ -1,0 +1,67 @@
+{
+  "model": "deepseek-v4.1-flash",
+  "judge_model": "typesafe/jev-1.13",
+  "reasoning_effort": "low",
+  "judge_provider": "openrouter",
+  "evidence_jev_provider": "openrouter",
+  "evidence_jev_model": "typesafe/jev-1.13",
+  "questions": 50,
+  "answers": 200,
+  "phase_s": {
+    "retrieval": 55.881,
+    "generation": 796.132,
+    "grade_deepseek": 8.163
+  },
+  "new_evaluation_s": 860.176,
+  "api_calls": 201,
+  "api_median_s": 6.427,
+  "generation_failures": 0,
+  "grades": {
+    "deepseek": {
+      "source_wiki": {
+        "pass": 49,
+        "fail": 1
+      },
+      "knowledge_wiki": {
+        "pass": 50
+      },
+      "traditional": {
+        "pass": 48,
+        "fail": 2
+      },
+      "traditional_jev": {
+        "pass": 49,
+        "fail": 1
+      }
+    }
+  },
+  "reference_answer_corrections": {
+    "cl-8270a5ae44f5d60d1a40/2": {
+      "previous_gold": "60日",
+      "previous_grades": {
+        "traditional_jev": "pass",
+        "source_wiki": "pass",
+        "knowledge_wiki": "fail",
+        "traditional": "pass"
+      }
+    }
+  },
+  "manual_grade_reviews": {
+    "cl-84a883146054b8db9dda/3": {
+      "previous_grades": {
+        "source_wiki": "partial",
+        "knowledge_wiki": "pass",
+        "traditional": "pass",
+        "traditional_jev": "partial"
+      },
+      "reviewed_grades": {
+        "source_wiki": "pass",
+        "knowledge_wiki": "pass",
+        "traditional": "pass",
+        "traditional_jev": "pass"
+      },
+      "reason": "四条答复都正确给出贷款期限与所购住房房龄之和的50年上限，表述次序和有依据的旧上限补充均不影响结论。",
+      "evidence_clause": "cl-3bd79b54934016d9ca18"
+    }
+  }
+}

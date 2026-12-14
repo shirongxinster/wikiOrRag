@@ -1,0 +1,13 @@
+{
+  "choice": null,
+  "selected": "baseline",
+  "seconds": 0.0,
+  "grade": {
+    "grade": "pass",
+    "reason": "回答与参考答案一致，准确给出施行日期为2025年5月7日。"
+  },
+  "baseline": {
+    "grade": "pass",
+    "reason": "回答与参考答案一致，准确给出施行日期为2025年5月7日。"
+  }
+}

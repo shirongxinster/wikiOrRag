@@ -1,0 +1,22 @@
+{
+  "source": "evaluation/2026-12-13-wiki-roles/fusion-material-checked/R05.json",
+  "selections": {
+    "traditional": {
+      "choice": "keep",
+      "route": "traditional",
+      "grade": {
+        "grade": "pass",
+        "reason": "准确列出《住房公积金管理条例》和《长春市住房公积金管理条例》两部条例，与参考答案及归档条款一致。"
+      }
+    },
+    "wiki": {
+      "choice": "replace",
+      "route": "traditional",
+      "grade": {
+        "grade": "pass",
+        "reason": "准确列出《住房公积金管理条例》和《长春市住房公积金管理条例》两部条例，与参考答案及归档条款一致。"
+      }
+    }
+  },
+  "seconds": 0.7030000000013388
+}

@@ -1,0 +1,71 @@
+{
+  "cl-53295dd4f92cf7399b27/4": {
+    "question": "长春市住房公积金提取管理办法中关于离职提取的条款编号是多少？",
+    "as_of": "2026-12-10",
+    "gold": "第十七条",
+    "target": "cl-53295dd4f92cf7399b27",
+    "deepseek": {
+      "source_wiki": {
+        "answer": "《长春市住房公积金提取管理办法》中，离职提取的申请条件和提取结果规定在第十七条；离职提取应提供单位出具的终止劳动关系材料，规定在第三十条。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          3.6804
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.6806,
+        "errors": []
+      },
+      "knowledge_wiki": {
+        "answer": "《长春市住房公积金提取管理办法》中，离职提取的专项办理材料规定在第三十条；离职提取的申请条件和提取结果规定在第十七条。",
+        "citations": [
+          1,
+          2,
+          3
+        ],
+        "generation_s": [
+          5.5232
+        ],
+        "api_attempts": 1,
+        "wall_s": 7.7186,
+        "errors": []
+      },
+      "traditional": {
+        "answer": "《长春市住房公积金提取管理办法》中，离职提取相关的条款编号为第十七条和第三十条：第十七条规定申请条件和提取结果；第三十条规定专项办理材料（单位出具的终止劳动关系材料）。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          4.3337
+        ],
+        "api_attempts": 1,
+        "wall_s": 5.0531,
+        "errors": []
+      },
+      "traditional_jev": {
+        "answer": "《长春市住房公积金提取管理办法》中关于离职提取的条款编号为：第十七条（规定申请条件及提取结果）和第三十条（规定专项办理材料）。",
+        "citations": [
+          1,
+          2
+        ],
+        "generation_s": [
+          3.9749
+        ],
+        "api_attempts": 1,
+        "wall_s": 3.9751,
+        "errors": []
+      }
+    },
+    "grades": {
+      "deepseek": {
+        "source_wiki": "pass",
+        "knowledge_wiki": "pass",
+        "traditional": "pass",
+        "traditional_jev": "pass"
+      }
+    }
+  }
+}

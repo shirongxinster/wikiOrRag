@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>政策原文 Wiki 与传统 RAG · 六题判分表</title><style>
+:root{color-scheme:light;--ink:#14293b;--muted:#4d6373;--line:#d9e3e9;--paper:#fff;--back:#f3f6f8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--back);color:var(--ink);font:15px/1.65 Inter,"Microsoft YaHei UI","PingFang SC",sans-serif}
+main{max-width:1320px;padding:40px 28px 52px;margin:auto}
+h1{font-size:clamp(24px,4vw,36px);letter-spacing:-.02em;line-height:1.25;margin:0 0 10px}
+.intro{color:var(--muted);margin:0 0 23px;max-width:76ch}
+.frame{background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow-x:auto}
+table{width:100%;table-layout:fixed;border-spacing:0;min-width:660px}
+col.question{width:38%}col.rating{width:31%}
+th,td{vertical-align:top;border-bottom:1px solid var(--line);padding:14px 16px;text-align:left}
+tr:last-child>*{border-bottom:0}
+thead th{font-size:14px;padding-top:12px;padding-bottom:12px;background:#e8eff3}
+tbody th{font-weight:400}
+td{border-left:1px solid var(--line)}
+.topic{display:block;font-weight:750;color:#142f47}
+.answer{white-space:pre-wrap;overflow-wrap:anywhere;margin:5px 0 9px}
+details>summary{cursor:pointer;color:#2c4e66}
+td summary{display:flex;align-items:center;gap:10px;padding:4px;border-radius:5px;list-style:none}
+td summary::-webkit-details-marker{display:none}
+td summary:after{content:'▾';margin-left:auto;font-size:13px}
+td details[open]>summary:after{content:'▴'}
+summary:hover{background:#f0f5f8}
+summary:focus-visible,a:focus-visible{outline:2px solid #235a95;outline-offset:3px}
+.badge{display:inline-block;border-radius:5px;padding:2px 9px;font-weight:750;white-space:nowrap}
+.pass{background:#e0f3e8;color:#145c3b}
+.fail{background:#f9e7e7;color:#922c32}
+.partial{background:#f8eed5;color:#73500d}
+.action,.mode,.sources,.date,.reference{color:var(--muted);font-size:13px}
+.panel{margin-top:10px;border-top:1px solid var(--line);padding:8px 3px 0}
+.panel h3,.panel h4{font-size:14px;margin:10px 0 3px}
+.mode,.sources{margin:2px 0 8px}
+.reference{margin-top:7px}
+a{color:#16528a}
+@media(max-width:720px){main{padding:24px 12px 36px} th,td{padding:10px} .intro{margin-bottom:14px}}
+</style></head><body><main><h1>政策原文 Wiki 与传统 RAG · 六题判分表</h1><p class="intro">点击判分查看完整原答、理由和回放。前 5 题是原文 Wiki 核心答错、传统 RAG 答对的历史对照。最后 1 题涉及来源更新覆盖差异。</p><div class="frame" role="region" aria-label="六题对照表" tabindex="0"><table><colgroup><col class="question"><col class="rating"><col class="rating"></colgroup><thead><tr><th scope="col">题目</th><th scope="col">政策原文 Wiki</th><th scope="col">传统 RAG</th></tr></thead><tbody><tr><th scope="row"><span class="topic">二手房贷款跨生效日</span><p class="answer">我买的是房龄 18 年的二手房，想贷 25 年。其他条件都满足。如果 2026 年 10 月 11 日申请，和 10 月 12 日申请，有什么区别？</p><details class="reference"><summary>参考答案</summary><p class="answer">合计43年。10月11日旧上限40年，这一项不通过。10月12日新上限50年，这一项通过。区分两版和施行日。</p></details></th><td><details data-status="fail"><summary><span class="badge fail">错</span><span class="action">查看</span></summary><div class="panel"><h3>原始答复</h3><p class="answer">按现有证据，2026年10月11日申请与10月12日申请在贷款期限上没有区别：均适用“申请存量住房贷款的，贷款期限加所购住房房龄之和不得超过40年”。你购买的是房龄18年的二手房，18年＋25年＝43年，超过40年，因此不能贷25年；最长可贷期限为22年（40－18）。上述结论以申请的是存量住房贷款、且其他贷款条件满足为前提。现有证据未显示10月11日与10月12日之间存在贷款期限政策差异；如2026年10月12日另有新政策生效，需进一步核查相关通知具体内容。</p><h3>判分理由</h3><p class="answer">入模证据找到了旧的 40 年上限，缺少新的 50 年上限和施行日，因而把 10 月 12 日也按旧规判了。</p><p class="sources"><a href="confirmed/C01.json">原始回放</a></p></div></details></td><td><details data-status="pass"><summary><span class="badge pass">对</span><span class="action">查看</span></summary><div class="panel"><h3>原始答复</h3><p class="answer">有区别。您房龄18年、拟贷25年，按原规定贷款期限加房龄之和为43年，超过40年上限，无法获批25年；2026年10月12日起施行的新政策将存量住房贷款期限加房龄之和上限由40年调整为50年，您贷款期限加房龄之和为43年，未超50年，25年期限即可满足该上限要求。因此，2026年10月11日申请只能适用原40年上限（18年房龄下最长可贷22年），2026年10月12日申请可适用新50年上限（18年房龄下最长可贷32年，25年期限符合）。另需同时满足贷款最长期限及到期日不超过借款人法定退休时间后5年等条件。</p><h3>判分理由</h3><p class="answer">找齐了旧上限、新上限与施行日，正确判断合计 43 年在 10 月 11 日超出上限、在 10 月 12 日通过这一项。</p><p class="sources"><a href="confirmed/C01.json">原始回放</a></p></div></details></td></tr>
+<tr><th scope="row"><span class="topic">生效前一天能否贷 35 年</span><p class="answer">我在2026年10月11日申请长春公积金贷款买新房，想贷35年，年龄等因素不限制。按申请当日的贷款期限总上限能办35年吗？</p><details class="reference"><summary>参考答案</summary><p class="answer">不能，当天上限是30年，40年上限自10月12日施行。</p></details></th><td><details data-status="fail"><summary><span class="badge fail">错</span><span class="action">查看</span></summary><div class="panel"><h3>原始答复</h3><p class="answer">可以办理35年贷款期限。根据2026年10月12日施行的《关于调整住房公积金使用政策的通知》，新建商品房公积金贷款最长期限已调整为40年（原为30年），且借款人最高年龄上限调整为男性68周岁、女性63周岁。您申请日期为2026年10月11日，早于新政策施行日，但新政策明确自2026年10月12日起施行，若您的贷款审批或放款在2026年10月12日之后，可适用新政策；若在之前，则按原政策（最长30年）执行。因此，能否贷35年取决于贷款实际受理和审批时间是否在新政策施行后。</p><h3>判分理由</h3><p class="answer">开头答可以，并自行引入审批或放款时间判断。题目明确只按 2026 年 10 月 11 日当天的政策；当天的新上限尚未生效。</p><p class="sources"><a href="../2026-12-11-five-route-27b-48/comparison.json">原始回放</a></p></div></details></td><td><details data-status="pass"><summary><span class="badge pass">对</span><span class="action">查看</span></summary><div class="panel"><h3>原始答复</h3><p class="answer">不能直接按申请当日（2026年10月11日）办理35年贷款。原因如下：
+
+1. **政策生效时间冲突**：将公积金贷款最长期限由30年调整为40年的《关于调整住房公积金使用政策的通知》（证据编号：3），其施行日期为**2026年10月12日**。您在2026年10月11日申请时，该新政策尚未生效。
+
+2. **适用旧规限制**：在2026年10月11日申请时，仍执行原规定（证据编号：6），即“住房公积金贷款期限以整年计，最长为30年”。因此，按申请当日政策，贷款期限上限为30年，无法办理35年。
+
+3. **建议**：若您的业务允许在2026年10月12日及之后正式受理或审批，则可适用新政策（最长期限40年），此时35年贷款期限在年限上限内是可行的（仍需满足借款人年龄等条件）。
+
+请确认您的申请是否可在2026年10月12日后进入审批流程。</p><h3>判分理由</h3><p class="answer">答清 10 月 11 日上限为 30 年，不能贷 35 年；40 年上限自 10 月 12 日施行。</p><p class="sources"><a href="../2026-12-11-five-route-27b-48/comparison.json">原始回放</a></p></div></details></td></tr>
+<tr><th scope="row"><span class="topic">新建商品房贷款阶段性还款比例</span><p class="answer">截至2026年12月10日，长春市新建商品房公积金贷款月均还款额如何测算？阶段性比例上限是多少、有效至何时？</p><details class="reference"><summary>参考答案</summary><p class="answer">按等额本息还款法测算。月均还款额不得超过借款人及配偶住房公积金月缴存基数之和的60%。该阶段性政策有效至2026年12月31日。</p></details></th><td><details data-status="fail"><summary><span class="badge fail">错</span><span class="action">查看</span></summary><div class="panel"><h3>原始答复</h3><p class="answer">截至2026年12月10日，新建商品房公积金贷款月均还款额按等额本息还款法测算，且月均还款额不得超过借款人及配偶住房公积金月缴存基数之和的50%；月缴存基数以近6个月住房公积金月缴存基数平均值确定。证据中未载明该50%比例上限的阶段性截止日期。若“阶段性比例上限”指首付款比例：新建商品住房首付款比例不低于20%，首次使用住房公积金贷款购买长春市主城区及开发区（不含双阳区、九台区）新建商品住房的，首付款比例不低于15%；证据未载明该首付比例政策的阶段性有效截止日。另，双缴存人家庭单笔贷款额度提高至150万元的政策有效期至2026年12月31日，但这是额度政策，不是比例上限。</p><h3>判分理由</h3><p class="answer">把一般口径 50% 用到了题面限定的新房阶段性口径，没有答出 60% 和对应的截止日。首付比例属于另外一个问题。</p><p class="sources"><a href="../2026-12-12-deepseek-v41-flash-case06-four-route/comparison.json">原始回放</a></p></div></details></td><td><details data-status="pass"><summary><span class="badge pass">对</span><span class="action">查看</span></summary><div class="panel"><h3>原始答复</h3><p class="answer">截至2026年12月10日，长春市新建商品房公积金贷款月均还款额按等额本息还款法测算：月均还款额不得超过借款人及配偶住房公积金月缴存基数之和的60%，月缴存基数以近6个月住房公积金月缴存基数平均值确定。该60%为阶段性比例上限，政策有效期至2026年12月31日；截至询问日仍在有效期内，故适用60%。实施细则第九条规定的50%为一般口径，阶段性政策有效期内按60%执行。</p><h3>判分理由</h3><p class="answer">答清按等额本息测算，题面日期适用新房阶段性 60% 口径，有效至 2026 年 12 月 31 日。</p><p class="sources"><a href="../2026-12-12-deepseek-v41-flash-case06-four-route/comparison.json">原始回放</a></p></div></details></td></tr>
+<tr><th scope="row"><span class="topic">已婚职工租房提取的身份材料</span><p class="answer">在长春市缴存地无自有住房且租房自住申请提取时，已婚职工需要提交哪些基础身份及婚姻证明材料？</p><details class="reference"><summary>参考答案</summary><p class="answer">夫妻双方身份证件材料、结婚证</p></details></th><td><details data-status="fail"><summary><span class="badge fail">错</span><span class="action">查看</span></summary><div class="panel"><h3>原始答复</h3><p class="answer">根据2026年10月18日发布的《住房公积金提取业务指南》（GJJ-004），在长春市缴存地无自有住房且租房自住申请提取时，已婚职工需提交以下基础身份及婚姻证明材料：
+
+一、基本材料（必须提供）
+1. 身份材料：申请人本人二代居民身份证或临时居民身份证（证件需在有效期内）。
+2. 储蓄卡：申请人本人名下工商银行或建设银行储蓄卡（若提取金额超过一万元，须为Ⅰ类账户）。
+
+二、婚姻证明材料（涉及配偶提取或以职工家庭为单位提取时提供）
+1. 结婚证。
+
+注：上述材料均需提供原件。</p><h3>判分理由</h3><p class="answer">引用通用基本材料，只列了本人身份证和结婚证，漏掉租房专项条款要求的配偶身份证件。</p><p class="sources"><a href="../2026-12-11-five-route-27b-493/comparison.json">原始回放</a></p></div></details></td><td><details data-status="pass"><summary><span class="badge pass">对</span><span class="action">查看</span></summary><div class="panel"><h3>原始答复</h3><p class="answer">根据《长春市住房公积金提取管理办法》及《无房职工租住商品房提取住房公积金》规定，在长春市缴存地无自有住房且租房自住申请提取时，已婚职工需提交以下基础身份及婚姻证明材料：
+
+1. **身份证件材料**：夫妻双方身份证件材料（包括提取申请人及配偶的身份证）。
+2. **婚姻证明材料**：结婚证。</p><h3>判分理由</h3><p class="answer">答出夫妻双方身份证件和结婚证，覆盖题目所问的身份及婚姻证明。</p><p class="sources"><a href="../2026-12-11-five-route-27b-493/comparison.json">原始回放</a></p></div></details></td></tr>
+<tr><th scope="row"><span class="topic">死亡提取转入死者原社保卡</span><p class="answer">长春公积金死亡提取，死者配偶有死者名下有效社保卡，想把钱打到死者卡里。按提取管理办法，只问还要交哪三类证明？</p><details class="reference"><summary>参考答案</summary><p class="answer">继承人身份证件、职工死亡证明、关系证明（配偶提供结婚证）。</p></details></th><td><details data-status="fail"><summary><span class="badge fail">错</span><span class="action">查看</span></summary><div class="panel"><h3>原始答复</h3><p class="answer">根据您提供的情况（死者配偶、持有死者有效社保卡），除基础材料外，还需补充以下三类证明：
+1. **关系证明材料**：结婚证（用于证明配偶身份）；
+2. **死亡证明材料**：医学死亡证明、非正常死亡证明、丧葬火化证、户口注销证明或法院宣告死亡判决；
+3. **合法继承权/受遗赠权证明材料**：公证书或生效的法院判决书/裁定书/调解书。</p><h3>判分理由</h3><p class="answer">将一般继承流程的公证书或生效法律文书带入配偶使用死者社保卡收款的分支，并漏列配偶身份证件。另一次运行的两路结果有反转，本行仅对应所链接的回放。</p><p class="sources"><a href="../2026-12-11-five-route-40/comparison.json">原始回放</a></p></div></details></td><td><details data-status="pass"><summary><span class="badge pass">对</span><span class="action">查看</span></summary><div class="panel"><h3>原始答复</h3><p class="answer">根据《长春市住房公积金提取管理办法》第三十四条，针对死者配偶申请且能提供死者名下有效社保卡的情形，除基础材料外，还需补充以下三类证明：
+1. 继承人（配偶）身份证件材料；
+2. 职工死亡证明材料；
+3. 关系证明材料（结婚证）。</p><h3>判分理由</h3><p class="answer">根据第三十四条答出继承人（配偶）身份证件、职工死亡证明和关系证明（结婚证）。</p><p class="sources"><a href="../2026-12-11-five-route-40/comparison.json">原始回放</a></p></div></details></td></tr>
+<tr><th scope="row"><span class="topic">单位调整缴存比例的申请材料</span><p class="answer">单位申请调整住房公积金缴存比例需要提交哪些材料？</p><details class="reference"><summary>参考答案</summary><p class="answer">需提交《住房公积金缴存比例变更审批表》和经办人身份证。</p></details></th><td><details data-status="fail"><summary><span class="badge fail">未答出</span><span class="action">查看</span></summary><div class="panel"><h3>原始答复</h3><p class="answer">现有证据中没有关于“单位申请调整住房公积金缴存比例”所需材料的规定，无法据此列出适用的增补材料及必要条件。建议向长春市住房公积金管理中心（客服热线 0431-12329）确认该业务的材料要求。</p><h3>判分理由</h3><p class="answer">这一轮原文 Wiki 仍使用原先的 11 份来源，新加入的单位缴存比例办事指南没有进入它的索引。答复如实说依据不足。</p><p class="sources"><a href="current/E2054.json">原始回放</a></p></div></details></td><td><details data-status="pass"><summary><span class="badge pass">对</span><span class="action">查看</span></summary><div class="panel"><h3>原始答复</h3><p class="answer">证据中直接对应“单位缴存比例调整”的材料清单仅列明“增补材料”为：单位经办人本人身份证，以及加盖单位公章的《单位住房公积金缴存比例变更审批表》，审批表准备两份。上述材料适用于单位缴存比例提高或降低的申请情形（缴存单位经办人办理）。另据同一指南，单位可通过网上办事大厅或到缴存单位建户机构现场办理，材料齐全的即时办结。</p><h3>判分理由</h3><p class="answer">从已纳入的新指南找到经办人身份证和盖单位公章的变更审批表。本题体现资料同步差异。</p><p class="sources"><a href="current/E2054.json">原始回放</a></p></div></details></td></tr></tbody></table></div></main></body></html>

@@ -1,0 +1,22 @@
+{
+  "source": "evaluation/2026-12-13-wiki-roles/fusion-both-correct-run/R07.json",
+  "selections": {
+    "traditional": {
+      "choice": "keep",
+      "route": "traditional",
+      "grade": {
+        "grade": "pass",
+        "reason": "准确答出旧细则印发日期2022年12月31日及旧文号长住金字〔2022〕30号，并正确引用施行废止条款，无实质遗漏。"
+      }
+    },
+    "wiki": {
+      "choice": "keep",
+      "route": "wiki",
+      "grade": {
+        "grade": "pass",
+        "reason": "直接准确答出旧细则印发日期2022年12月31日及旧文号长住金字〔2022〕30号，核心信息完整。"
+      }
+    }
+  },
+  "seconds": 0.7190000000009604
+}

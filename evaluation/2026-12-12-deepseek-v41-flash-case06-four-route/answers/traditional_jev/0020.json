@@ -1,0 +1,14 @@
+{
+  "answer": "除监护人身份证件外，还必须额外提交监护人证明材料。",
+  "citations": [
+    1,
+    2,
+    3
+  ],
+  "generation_s": [
+    5.0949
+  ],
+  "api_attempts": 1,
+  "wall_s": 5.095,
+  "errors": []
+}

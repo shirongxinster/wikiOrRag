@@ -1,0 +1,73 @@
+{
+  "case": {
+    "question": "在长春市缴存地无自有住房且租房自住申请提取时，已婚职工需要提交哪些基础身份及婚姻证明材料？",
+    "rounds": [
+      "在长春市缴存地无自有住房且租房自住申请提取时，已婚职工需要提交哪些基础身份及婚姻证明材料？"
+    ],
+    "gold": "夫妻双方身份证件材料、结婚证",
+    "as_of": "2026-12-10",
+    "original": {
+      "replay": "../2026-12-11-five-route-27b-493/comparison.json",
+      "case_id": "cl-ea118cd319c75c6f6ab7/1",
+      "wiki": "source",
+      "category": "rag-over-source"
+    }
+  },
+  "scope": "list",
+  "answers": {
+    "wiki": {
+      "answer": "仍须准备：夫妻双方身份证件材料、结婚证。",
+      "citations": [
+        1,
+        3
+      ]
+    },
+    "traditional": {
+      "answer": "仍须准备：夫妻双方身份证件材料、结婚证。",
+      "citations": [
+        1,
+        3
+      ]
+    },
+    "fusion": {
+      "answer": "仍须准备：夫妻双方身份证件材料、结婚证。",
+      "citations": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "grades": {
+    "wiki": {
+      "baseline": {
+        "grade": "pass",
+        "reason": "完整列出夫妻双方身份证件材料、结婚证，与参考答案一致。"
+      },
+      "checklist": {
+        "grade": "pass",
+        "reason": "虽用“仍须准备”，但完整列出夫妻双方身份证件材料、结婚证，核心内容正确。"
+      }
+    },
+    "traditional": {
+      "baseline": {
+        "grade": "pass",
+        "reason": "完整列出夫妻双方身份证件材料和结婚证，与参考答案一致。"
+      },
+      "checklist": {
+        "grade": "pass",
+        "reason": "虽以“仍须准备”开头，但实质内容完整正确，列出夫妻双方身份证件材料和结婚证，与参考答案一致。"
+      }
+    },
+    "fusion": {
+      "checklist": {
+        "grade": "pass",
+        "reason": "完整列出了夫妻双方身份证件材料和结婚证，与参考答案一致。"
+      },
+      "baseline": {
+        "grade": "pass",
+        "reason": "完整列出了夫妻双方身份证件材料和结婚证，并补充依据，核心内容正确。"
+      }
+    }
+  }
+}

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cases-03 四路判分表</title>
+<style>
+  :root { color-scheme: light; font-family: "DM Sans", "Microsoft YaHei UI", sans-serif; color: #172337; background: #f4f7fa; }
+  body { margin: 0; }
+  main { max-width: 1050px; margin: auto; padding: clamp(16px, 4vw, 48px); }
+  h1 { font-size: clamp(24px, 4vw, 34px); margin: 0 0 18px; }
+  .filters { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+  .filters label { display: flex; align-items: center; gap: 6px; }
+  .filters span, small { color: #455974; }
+  .table-frame { overflow: auto; max-height: 74vh; background: #fff; border: 1px solid #dce5ee; border-radius: 12px; }
+  table { width: 100%; border-spacing: 0; text-align: center; min-width: 580px; }
+  th, td { padding: 9px 12px; border-bottom: 1px solid #e6edf4; }
+  thead th { background: #eef3f8; position: sticky; top: 0; z-index: 1; }
+  small { display: block; margin-top: 4px; font-weight: normal; }
+  tbody th { width: 90px; font-variant-numeric: tabular-nums; }
+  td { width: 22%; }
+  button { font: inherit; cursor: pointer; }
+  .grade { width: 100%; min-height: 34px; padding: 5px 8px; border: 1px solid transparent; border-radius: 7px; white-space: nowrap; }
+  .grade:hover { border-color: currentColor; }
+  .pass { background: #ddf4e4; color: #205b38; }
+  .partial { background: #fff1bf; color: #715014; }
+  .fail { background: #fbdedf; color: #942e36; }
+  .unrated { background: #ebeff3; color: #475569; }
+  dialog { box-sizing: border-box; width: min(740px, 92vw); padding: 24px; border: 1px solid #dce5ee; border-radius: 12px; color: inherit; }
+  dialog::backdrop { background: #162238a8; }
+  dialog header { display: flex; align-items: start; justify-content: space-between; gap: 16px; }
+  h2 { font-size: 21px; margin: 0; }
+  dialog button { border: 1px solid #dce5ee; background: #f4f7fa; border-radius: 6px; padding: 6px 12px; }
+  dl { margin-bottom: 0; }
+  dt { font-weight: bold; margin-top: 15px; }
+  dd { margin: 5px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.6; }
+</style>
+<main>
+  <h1 id="page-title">四路判分表</h1>
+  <div class="filters">
+    <label><input id="misses" type="checkbox">只看有扣分的题</label>
+    <span id="visible-count" aria-live="polite"></span>
+  </div>
+  <div class="table-frame">
+    <table>
+      <thead><tr><th scope="col">题号</th><th scope="col">政策原文 Wiki<small>1/1 · 100%</small></th><th scope="col">结构化知识 Wiki<small>1/1 · 100%</small></th><th scope="col">传统 RAG<small>1/1 · 100%</small></th><th scope="col">传统 RAG + Jev<small>1/1 · 100%</small></th></tr></thead>
+      <tbody><tr data-result="correct"><th scope="row">0001</th><td><button type="button" class="grade pass" data-cell="0001-source_wiki" aria-label="第 0001 题，政策原文 Wiki，通过">通过</button></td><td><button type="button" class="grade pass" data-cell="0001-knowledge_wiki" aria-label="第 0001 题，结构化知识 Wiki，通过">通过</button></td><td><button type="button" class="grade pass" data-cell="0001-traditional" aria-label="第 0001 题，传统 RAG，通过">通过</button></td><td><button type="button" class="grade pass" data-cell="0001-traditional_jev" aria-label="第 0001 题，传统 RAG + Jev，通过">通过</button></td></tr></tbody>
+    </table>
+  </div>
+</main>
+<dialog id="detail" aria-labelledby="detail-title">
+  <header><h2 id="detail-title"></h2><form method="dialog"><button type="submit" autofocus>关闭</button></form></header>
+  <dl>
+    <dt>题目</dt><dd id="question"></dd>
+    <dt>政策参考日</dt><dd id="date"></dd>
+    <dt>标准答案</dt><dd id="gold"></dd>
+    <dt>该路线答复</dt><dd id="answer"></dd>
+  </dl>
+</dialog>
+<script id="cell-data" type="application/json">{"0001-source_wiki": {"number": "0001", "route": "政策原文 Wiki", "verdict": "通过", "question": "若需向相关部门调查核实且无法立即做出审批结论，审核时限是否可以延长？延长的时间是否计入受理时限？", "gold": "可延长审核时限，调查核实时间不计入受理时限", "answer": "可以延长。根据已有材料不能作出审批结论、需向相关部门调查核实时，可延长审核时限；调查核实时间不计入受理时限。另，2025年办法还将“异地公积金中心”列入可调查核实对象，2026年指南仅表述为“相关部门”，两者在“延长且不计入受理时限”上口径一致。", "date": "2026-12-10"}, "0001-knowledge_wiki": {"number": "0001", "route": "结构化知识 Wiki", "verdict": "通过", "question": "若需向相关部门调查核实且无法立即做出审批结论，审核时限是否可以延长？延长的时间是否计入受理时限？", "gold": "可延长审核时限，调查核实时间不计入受理时限", "answer": "可以延长审核时限。在已有材料不能作出审批结论、需向相关部门或异地公积金中心调查核实的情形下，可延长审核时限；调查核实时间不计入受理时限。", "date": "2026-12-10"}, "0001-traditional": {"number": "0001", "route": "传统 RAG", "verdict": "通过", "question": "若需向相关部门调查核实且无法立即做出审批结论，审核时限是否可以延长？延长的时间是否计入受理时限？", "gold": "可延长审核时限，调查核实时间不计入受理时限", "answer": "可以。根据已有材料不能作出审批结论、需向相关部门（或异地公积金中心）调查核实的，可延长审核时限；调查核实时间不计入受理时限。", "date": "2026-12-10"}, "0001-traditional_jev": {"number": "0001", "route": "传统 RAG + Jev", "verdict": "通过", "question": "若需向相关部门调查核实且无法立即做出审批结论，审核时限是否可以延长？延长的时间是否计入受理时限？", "gold": "可延长审核时限，调查核实时间不计入受理时限", "answer": "可以延长审核时限。根据已有材料不能作出审批结论、需向相关部门调查核实的，可延长审核时限；调查核实时间不计入受理时限。若涉及异地公积金中心调查核实，按《长春市住房公积金提取管理办法》同样可延长审核时限，且调查核实时间不计入受理时限。", "date": "2026-12-10"}}</script>
+<script>
+  const cells = JSON.parse(document.querySelector("#cell-data").textContent);
+  const dialog = document.querySelector("#detail");
+  const filter = document.querySelector("#misses");
+  const rows = Array.from(document.querySelectorAll("tbody tr"));
+  document.querySelector("#page-title").textContent = document.title;
+  document.querySelector("table").addEventListener("click", event => {
+    const button = event.target.closest("button[data-cell]");
+    if (!button) return;
+    const cell = cells[button.dataset.cell];
+    document.querySelector("#detail-title").textContent = `第 ${cell.number} 题 · ${cell.route} · ${cell.verdict}`;
+    for (const field of ["question", "date", "gold", "answer"]) {
+      document.getElementById(field).textContent = cell[field];
+    }
+    dialog.showModal();
+  });
+  function updateRows() {
+    for (const row of rows) row.hidden = filter.checked && row.dataset.result === "correct";
+    document.querySelector("#visible-count").textContent = `显示 ${rows.filter(row => !row.hidden).length} / ${rows.length} 题`;
+  }
+  filter.addEventListener("change", updateRows);
+  updateRows();
+</script>
+</html>

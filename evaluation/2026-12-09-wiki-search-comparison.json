@@ -1,0 +1,2538 @@
+{
+  "wiki_pages": 16,
+  "passages": 540,
+  "embedding": "qwen3-embedding:8b-2k",
+  "embedding_digest": "d55084f42fe9a57f930077ba3510faf70276b799347846a5cc2212264b113f01",
+  "jev_model": "tev1:4b",
+  "candidate_limit": 5,
+  "cases": [
+    {
+      "id": "P01",
+      "group": "口语",
+      "question": "我已经从公司走了，外地也没有接着交，里面那笔钱能取出来吗？",
+      "expected": "departure",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "retirement",
+              "line": 54,
+              "score": 6.696724664959262
+            },
+            {
+              "item_id": "emigration",
+              "line": 53,
+              "score": 6.287064303940187
+            },
+            {
+              "item_id": "emergency",
+              "line": 185,
+              "score": 4.896004983604145
+            },
+            {
+              "item_id": "renovation",
+              "line": 158,
+              "score": 4.752120648069832
+            },
+            {
+              "item_id": "purchase",
+              "line": 544,
+              "score": 4.531444382457794
+            }
+          ],
+          "jev": "emigration"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "departure",
+              "line": 17,
+              "score": 0.8025941386239045
+            },
+            {
+              "item_id": "retirement",
+              "line": 1,
+              "score": 0.7910729095632408
+            },
+            {
+              "item_id": "disability",
+              "line": 91,
+              "score": 0.7755343738639537
+            },
+            {
+              "item_id": "repayment",
+              "line": 72,
+              "score": 0.7381936047995499
+            },
+            {
+              "item_id": "emigration",
+              "line": 97,
+              "score": 0.7362464954301668
+            }
+          ],
+          "jev": null
+        }
+      }
+    },
+    {
+      "id": "P02",
+      "group": "口语",
+      "question": "老头子办了退休手续，以前单位给存下来的那笔钱想一次拿完，得咋办？",
+      "expected": "retirement",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "retirement",
+              "line": 318,
+              "score": 9.54133785743861
+            },
+            {
+              "item_id": "disability",
+              "line": 346,
+              "score": 7.084346709632861
+            },
+            {
+              "item_id": "rent",
+              "line": 87,
+              "score": 4.856582301539036
+            },
+            {
+              "item_id": "emigration",
+              "line": 317,
+              "score": 4.722202361666177
+            },
+            {
+              "item_id": "renovation",
+              "line": 130,
+              "score": 4.701613560317272
+            }
+          ],
+          "jev": "retirement"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "retirement",
+              "line": 82,
+              "score": 0.8022000000093515
+            },
+            {
+              "item_id": "departure",
+              "line": 58,
+              "score": 0.8015602629163601
+            },
+            {
+              "item_id": "disability",
+              "line": 91,
+              "score": 0.7166801913340204
+            },
+            {
+              "item_id": "flexible",
+              "line": 53,
+              "score": 0.6669624433633216
+            },
+            {
+              "item_id": "assistance",
+              "line": 99,
+              "score": 0.661123977306606
+            }
+          ],
+          "jev": "retirement"
+        }
+      }
+    },
+    {
+      "id": "P03",
+      "group": "口语",
+      "question": "出了工伤，鉴定说以后彻底干不了活了，原来的单位也解除了合同，账里的钱能领不？",
+      "expected": "disability",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "disability",
+              "line": 346,
+              "score": 9.77692327846274
+            },
+            {
+              "item_id": "departure",
+              "line": 17,
+              "score": 8.3023139473013
+            },
+            {
+              "item_id": "rent",
+              "line": 105,
+              "score": 4.776255733107478
+            },
+            {
+              "item_id": "construction",
+              "line": 133,
+              "score": 4.6780900578936455
+            },
+            {
+              "item_id": "purchase",
+              "line": 240,
+              "score": 4.5352305735367855
+            }
+          ],
+          "jev": "disability"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "disability",
+              "line": 53,
+              "score": 0.7610260561281322
+            },
+            {
+              "item_id": "retirement",
+              "line": 1,
+              "score": 0.6311529834120165
+            },
+            {
+              "item_id": "departure",
+              "line": 17,
+              "score": 0.6265919362010332
+            },
+            {
+              "item_id": "flexible",
+              "line": 12,
+              "score": 0.6066474939296893
+            },
+            {
+              "item_id": "assistance",
+              "line": 53,
+              "score": 0.5997774550632649
+            }
+          ],
+          "jev": "disability"
+        }
+      }
+    },
+    {
+      "id": "P04",
+      "group": "口语",
+      "question": "准备搬到国外长期落户，这边以前交的公积金还留在账上，能取干净吗？",
+      "expected": "emigration",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "loan",
+              "line": 191,
+              "score": 6.875349823565929
+            },
+            {
+              "item_id": "disability",
+              "line": 109,
+              "score": 5.576906377448974
+            },
+            {
+              "item_id": "purchase",
+              "line": 176,
+              "score": 5.576906377448974
+            },
+            {
+              "item_id": "retirement",
+              "line": 91,
+              "score": 4.625386740546906
+            },
+            {
+              "item_id": "repayment",
+              "line": 247,
+              "score": 4.5153301951886595
+            }
+          ],
+          "jev": null
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "departure",
+              "line": 58,
+              "score": 0.8101552057467518
+            },
+            {
+              "item_id": "emigration",
+              "line": 89,
+              "score": 0.799830326329848
+            },
+            {
+              "item_id": "retirement",
+              "line": 82,
+              "score": 0.7961715940661925
+            },
+            {
+              "item_id": "disability",
+              "line": 91,
+              "score": 0.7359368756646919
+            },
+            {
+              "item_id": "flexible",
+              "line": 46,
+              "score": 0.7099012976322608
+            }
+          ],
+          "jev": "emigration"
+        }
+      }
+    },
+    {
+      "id": "P05",
+      "group": "口语",
+      "question": "家里老人去世了，他原来单位给交进去的公积金，子女要怎么办才能领？",
+      "expected": "inheritance",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "loan",
+              "line": 112,
+              "score": 8.323255080147065
+            },
+            {
+              "item_id": "assistance",
+              "line": 138,
+              "score": 5.300230526128809
+            },
+            {
+              "item_id": "departure",
+              "line": 303,
+              "score": 5.300230526128809
+            },
+            {
+              "item_id": "purchase",
+              "line": 397,
+              "score": 5.300230526128809
+            },
+            {
+              "item_id": "renovation",
+              "line": 300,
+              "score": 5.300230526128809
+            }
+          ],
+          "jev": null
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "inheritance",
+              "line": 117,
+              "score": 0.8378418813411237
+            },
+            {
+              "item_id": "retirement",
+              "line": 1,
+              "score": 0.7422795021229799
+            },
+            {
+              "item_id": "departure",
+              "line": 58,
+              "score": 0.7160375267605703
+            },
+            {
+              "item_id": "flexible",
+              "line": 139,
+              "score": 0.6867598878429396
+            },
+            {
+              "item_id": "disability",
+              "line": 125,
+              "score": 0.6725446178094626
+            }
+          ],
+          "jev": "inheritance"
+        }
+      }
+    },
+    {
+      "id": "P06",
+      "group": "口语",
+      "question": "我是自己每个月往里存的自由职业者，现在不想继续存了，想把户关了把余额领走。",
+      "expected": "flexible",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "disability",
+              "line": 91,
+              "score": 7.594718556954353
+            },
+            {
+              "item_id": "departure",
+              "line": 256,
+              "score": 6.911015364328167
+            },
+            {
+              "item_id": "purchase",
+              "line": 488,
+              "score": 5.091162960936309
+            },
+            {
+              "item_id": "inheritance",
+              "line": 225,
+              "score": 5.070402874867524
+            },
+            {
+              "item_id": "repayment",
+              "line": 521,
+              "score": 5.070402874867524
+            }
+          ],
+          "jev": null
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "departure",
+              "line": 58,
+              "score": 0.8013644069835759
+            },
+            {
+              "item_id": "retirement",
+              "line": 82,
+              "score": 0.7955283882735869
+            },
+            {
+              "item_id": "flexible",
+              "line": 53,
+              "score": 0.7863308134228862
+            },
+            {
+              "item_id": "disability",
+              "line": 91,
+              "score": 0.7621972558043381
+            },
+            {
+              "item_id": "emigration",
+              "line": 97,
+              "score": 0.7275653273516522
+            }
+          ],
+          "jev": "flexible"
+        }
+      }
+    },
+    {
+      "id": "P07",
+      "group": "口语",
+      "question": "家里拿着最低生活保障的证，日常开销实在紧，自己的公积金能不能拿点出来？",
+      "expected": "assistance",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "assistance",
+              "line": 1,
+              "score": 19.337056751275508
+            },
+            {
+              "item_id": "departure",
+              "line": 236,
+              "score": 8.655933438775433
+            },
+            {
+              "item_id": "purchase",
+              "line": 488,
+              "score": 8.655933438775433
+            },
+            {
+              "item_id": "inheritance",
+              "line": 225,
+              "score": 8.61668076854782
+            },
+            {
+              "item_id": "repayment",
+              "line": 521,
+              "score": 8.61668076854782
+            }
+          ],
+          "jev": "assistance"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "assistance",
+              "line": 53,
+              "score": 0.7865147100508212
+            },
+            {
+              "item_id": "retirement",
+              "line": 1,
+              "score": 0.720338674210192
+            },
+            {
+              "item_id": "emergency",
+              "line": 300,
+              "score": 0.6993270697468341
+            },
+            {
+              "item_id": "disability",
+              "line": 1,
+              "score": 0.6962768747928771
+            },
+            {
+              "item_id": "departure",
+              "line": 58,
+              "score": 0.6825755481156496
+            }
+          ],
+          "jev": "assistance"
+        }
+      }
+    },
+    {
+      "id": "P08",
+      "group": "口语",
+      "question": "家里突然着火，房子烧坏了实在周转不开，能不能动账户里的公积金救急？",
+      "expected": "emergency",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "renovation",
+              "line": 1,
+              "score": 6.554365496683144
+            },
+            {
+              "item_id": "purchase",
+              "line": 256,
+              "score": 6.351824588110916
+            },
+            {
+              "item_id": "loan",
+              "line": 368,
+              "score": 4.744816074774012
+            },
+            {
+              "item_id": "emergency",
+              "line": 71,
+              "score": 3.7272117162816136
+            },
+            {
+              "item_id": "assistance",
+              "line": 194,
+              "score": 2.3932069810040546
+            }
+          ],
+          "jev": "emergency"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "emergency",
+              "line": 1,
+              "score": 0.7430211617340153
+            },
+            {
+              "item_id": "construction",
+              "line": 1,
+              "score": 0.6939375588850764
+            },
+            {
+              "item_id": "retirement",
+              "line": 1,
+              "score": 0.6697259137631847
+            },
+            {
+              "item_id": "disability",
+              "line": 1,
+              "score": 0.6521009016873884
+            },
+            {
+              "item_id": "assistance",
+              "line": 156,
+              "score": 0.6345088685982865
+            }
+          ],
+          "jev": "emergency"
+        }
+      }
+    },
+    {
+      "id": "P09",
+      "group": "口语",
+      "question": "我和爱人在长春没有自己的房子，平时付房东的房费能用账户里的钱抵吗？",
+      "expected": "rent",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "renovation",
+              "line": 1,
+              "score": 6.554365496683144
+            },
+            {
+              "item_id": "purchase",
+              "line": 256,
+              "score": 6.351824588110916
+            },
+            {
+              "item_id": "emergency",
+              "line": 185,
+              "score": 4.896004983604145
+            },
+            {
+              "item_id": "assistance",
+              "line": 211,
+              "score": 4.128121971961185
+            },
+            {
+              "item_id": "departure",
+              "line": 376,
+              "score": 4.128121971961185
+            }
+          ],
+          "jev": null
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "rent",
+              "line": 378,
+              "score": 0.7313476629502488
+            },
+            {
+              "item_id": "assistance",
+              "line": 149,
+              "score": 0.698900762986586
+            },
+            {
+              "item_id": "purchase",
+              "line": 439,
+              "score": 0.694159252817704
+            },
+            {
+              "item_id": "renovation",
+              "line": 311,
+              "score": 0.6939577312390501
+            },
+            {
+              "item_id": "retirement",
+              "line": 231,
+              "score": 0.6924323349326896
+            }
+          ],
+          "jev": "rent"
+        }
+      }
+    },
+    {
+      "id": "P10",
+      "group": "口语",
+      "question": "老小区那栋楼原来只能爬楼梯，大家凑钱装了升降梯，我分摊的那份能从账里出吗？",
+      "expected": "elevator",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "elevator",
+              "line": 310,
+              "score": 5.8048888427141785
+            }
+          ],
+          "jev": "elevator"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "elevator",
+              "line": 1,
+              "score": 0.7269996732416527
+            },
+            {
+              "item_id": "construction",
+              "line": 1,
+              "score": 0.6570469413382711
+            },
+            {
+              "item_id": "renovation",
+              "line": 255,
+              "score": 0.6161433051098189
+            },
+            {
+              "item_id": "purchase",
+              "line": 224,
+              "score": 0.603069359950537
+            },
+            {
+              "item_id": "retirement",
+              "line": 1,
+              "score": 0.5743022346130995
+            }
+          ],
+          "jev": "elevator"
+        }
+      }
+    },
+    {
+      "id": "P11",
+      "group": "口语",
+      "question": "在村里自己的地上起了个自住的房子，能把公积金取点出来补上建房花的钱吗？",
+      "expected": "construction",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "construction",
+              "line": 1,
+              "score": 8.144418221276451
+            },
+            {
+              "item_id": "renovation",
+              "line": 1,
+              "score": 6.554365496683144
+            },
+            {
+              "item_id": "purchase",
+              "line": 256,
+              "score": 6.351824588110916
+            },
+            {
+              "item_id": "rent",
+              "line": 488,
+              "score": 4.384798276620709
+            },
+            {
+              "item_id": "departure",
+              "line": 236,
+              "score": 2.503215559980983
+            }
+          ],
+          "jev": "construction"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "construction",
+              "line": 1,
+              "score": 0.7942646462560227
+            },
+            {
+              "item_id": "retirement",
+              "line": 1,
+              "score": 0.712612884798966
+            },
+            {
+              "item_id": "purchase",
+              "line": 560,
+              "score": 0.6922196729711567
+            },
+            {
+              "item_id": "departure",
+              "line": 58,
+              "score": 0.6839949466650623
+            },
+            {
+              "item_id": "repayment",
+              "line": 72,
+              "score": 0.67956590948214
+            }
+          ],
+          "jev": "construction"
+        }
+      }
+    },
+    {
+      "id": "P12",
+      "group": "口语",
+      "question": "我在长春交的，在外地买房那边要一张证明我一直正常交着的纸，去哪开？",
+      "expected": "certificate",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "purchase",
+              "line": 1,
+              "score": 9.590875954431748
+            },
+            {
+              "item_id": "repayment",
+              "line": 629,
+              "score": 6.554415234684715
+            },
+            {
+              "item_id": "loan",
+              "line": 56,
+              "score": 4.676835429128317
+            },
+            {
+              "item_id": "assistance",
+              "line": 211,
+              "score": 4.128121971961185
+            },
+            {
+              "item_id": "departure",
+              "line": 376,
+              "score": 4.128121971961185
+            }
+          ],
+          "jev": null
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "certificate",
+              "line": 36,
+              "score": 0.8519090558251353
+            },
+            {
+              "item_id": "loan",
+              "line": 473,
+              "score": 0.7574947191437842
+            },
+            {
+              "item_id": "departure",
+              "line": 314,
+              "score": 0.7102443406487374
+            },
+            {
+              "item_id": "purchase",
+              "line": 72,
+              "score": 0.7098434377892786
+            },
+            {
+              "item_id": "repayment",
+              "line": 72,
+              "score": 0.704345002476689
+            }
+          ],
+          "jev": "certificate"
+        }
+      }
+    },
+    {
+      "id": "C01",
+      "group": "易混",
+      "question": "刚买的房子还没装，刷墙铺地板那些花的钱可以用公积金出吗？",
+      "expected": "renovation",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "renovation",
+              "line": 1,
+              "score": 6.554365496683144
+            },
+            {
+              "item_id": "purchase",
+              "line": 256,
+              "score": 6.351824588110916
+            },
+            {
+              "item_id": "loan",
+              "line": 368,
+              "score": 2.3893499973593633
+            }
+          ],
+          "jev": "renovation"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "construction",
+              "line": 1,
+              "score": 0.7586689598883041
+            },
+            {
+              "item_id": "renovation",
+              "line": 1,
+              "score": 0.6937588086096411
+            },
+            {
+              "item_id": "elevator",
+              "line": 1,
+              "score": 0.6344297750643685
+            },
+            {
+              "item_id": "retirement",
+              "line": 1,
+              "score": 0.6341737726419266
+            },
+            {
+              "item_id": "purchase",
+              "line": 560,
+              "score": 0.6332015235334748
+            }
+          ],
+          "jev": "renovation"
+        }
+      }
+    },
+    {
+      "id": "C02",
+      "group": "易混",
+      "question": "房梁坏了要做结构性大修，做过危房鉴定，这种工程能不能提公积金？",
+      "expected": "construction",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "construction",
+              "line": 133,
+              "score": 8.390445344387587
+            },
+            {
+              "item_id": "disability",
+              "line": 117,
+              "score": 4.576483119724035
+            },
+            {
+              "item_id": "emergency",
+              "line": 71,
+              "score": 3.7272117162816136
+            },
+            {
+              "item_id": "assistance",
+              "line": 156,
+              "score": 2.5532716177398807
+            },
+            {
+              "item_id": "departure",
+              "line": 321,
+              "score": 2.5532716177398807
+            }
+          ],
+          "jev": "construction"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "construction",
+              "line": 1,
+              "score": 0.8077079156951414
+            },
+            {
+              "item_id": "renovation",
+              "line": 255,
+              "score": 0.7016891075387306
+            },
+            {
+              "item_id": "retirement",
+              "line": 1,
+              "score": 0.6789896331903013
+            },
+            {
+              "item_id": "emergency",
+              "line": 300,
+              "score": 0.6586343841940436
+            },
+            {
+              "item_id": "purchase",
+              "line": 537,
+              "score": 0.6480867650132016
+            }
+          ],
+          "jev": "construction"
+        }
+      }
+    },
+    {
+      "id": "C03",
+      "group": "易混",
+      "question": "户籍迁到外省生活，人不出国，原单位合同已经解除了，想取原来的账户余额。",
+      "expected": "departure",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "departure",
+              "line": 256,
+              "score": 11.634108523484526
+            },
+            {
+              "item_id": "disability",
+              "line": 373,
+              "score": 11.356868191315481
+            },
+            {
+              "item_id": "emigration",
+              "line": 53,
+              "score": 10.947049111218911
+            },
+            {
+              "item_id": "purchase",
+              "line": 488,
+              "score": 9.84037222246706
+            },
+            {
+              "item_id": "inheritance",
+              "line": 225,
+              "score": 9.806160490856389
+            }
+          ],
+          "jev": "departure"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "departure",
+              "line": 58,
+              "score": 0.810971168305814
+            },
+            {
+              "item_id": "retirement",
+              "line": 82,
+              "score": 0.8050941889328544
+            },
+            {
+              "item_id": "disability",
+              "line": 91,
+              "score": 0.7867243533697799
+            },
+            {
+              "item_id": "emigration",
+              "line": 97,
+              "score": 0.7728376688254863
+            },
+            {
+              "item_id": "flexible",
+              "line": 53,
+              "score": 0.761725349742505
+            }
+          ],
+          "jev": "departure"
+        }
+      }
+    },
+    {
+      "id": "C04",
+      "group": "易混",
+      "question": "我弟已经定居海外，但人还健在，国内公积金账户里的余额怎么取？",
+      "expected": "emigration",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "emigration",
+              "line": 53,
+              "score": 12.98110835577349
+            },
+            {
+              "item_id": "retirement",
+              "line": 54,
+              "score": 8.476471597696126
+            },
+            {
+              "item_id": "disability",
+              "line": 332,
+              "score": 7.35690492255973
+            },
+            {
+              "item_id": "departure",
+              "line": 236,
+              "score": 6.077231623344251
+            },
+            {
+              "item_id": "purchase",
+              "line": 488,
+              "score": 6.077231623344251
+            }
+          ],
+          "jev": "emigration"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "emigration",
+              "line": 89,
+              "score": 0.7901585951314589
+            },
+            {
+              "item_id": "departure",
+              "line": 58,
+              "score": 0.7314573199351346
+            },
+            {
+              "item_id": "retirement",
+              "line": 82,
+              "score": 0.7284480315553957
+            },
+            {
+              "item_id": "inheritance",
+              "line": 117,
+              "score": 0.6841896835810635
+            },
+            {
+              "item_id": "disability",
+              "line": 91,
+              "score": 0.6752983159539717
+            }
+          ],
+          "jev": "emigration"
+        }
+      }
+    },
+    {
+      "id": "C05",
+      "group": "易混",
+      "question": "还没退休，医院和鉴定机构已认定完全失去劳动能力，单位合同也结束了，能销户提取吗？",
+      "expected": "disability",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "disability",
+              "line": 1,
+              "score": 24.925210871898834
+            },
+            {
+              "item_id": "retirement",
+              "line": 311,
+              "score": 14.599482368824987
+            },
+            {
+              "item_id": "emigration",
+              "line": 317,
+              "score": 13.712809299681005
+            },
+            {
+              "item_id": "departure",
+              "line": 236,
+              "score": 9.469377522133597
+            },
+            {
+              "item_id": "purchase",
+              "line": 488,
+              "score": 9.469377522133597
+            }
+          ],
+          "jev": "disability"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "disability",
+              "line": 46,
+              "score": 0.8593368462567341
+            },
+            {
+              "item_id": "flexible",
+              "line": 46,
+              "score": 0.7528416488573559
+            },
+            {
+              "item_id": "retirement",
+              "line": 1,
+              "score": 0.7479859896442654
+            },
+            {
+              "item_id": "departure",
+              "line": 17,
+              "score": 0.7311695292704565
+            },
+            {
+              "item_id": "assistance",
+              "line": 53,
+              "score": 0.6858129425874794
+            }
+          ],
+          "jev": "disability"
+        }
+      }
+    },
+    {
+      "id": "C06",
+      "group": "易混",
+      "question": "单位给我办的是正式退休，账户已经封存，能不能一次把余额提完？",
+      "expected": "retirement",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "retirement",
+              "line": 54,
+              "score": 16.739462740126246
+            },
+            {
+              "item_id": "emigration",
+              "line": 317,
+              "score": 12.218800512699115
+            },
+            {
+              "item_id": "disability",
+              "line": 332,
+              "score": 12.028165710529167
+            },
+            {
+              "item_id": "departure",
+              "line": 256,
+              "score": 9.799951359628894
+            },
+            {
+              "item_id": "purchase",
+              "line": 488,
+              "score": 9.470414009504017
+            }
+          ],
+          "jev": "retirement"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "retirement",
+              "line": 82,
+              "score": 0.8758927555358453
+            },
+            {
+              "item_id": "departure",
+              "line": 58,
+              "score": 0.8695585573203067
+            },
+            {
+              "item_id": "disability",
+              "line": 91,
+              "score": 0.8044853548010792
+            },
+            {
+              "item_id": "emigration",
+              "line": 97,
+              "score": 0.7517071177407445
+            },
+            {
+              "item_id": "repayment",
+              "line": 12,
+              "score": 0.7365971406632508
+            }
+          ],
+          "jev": "retirement"
+        }
+      }
+    },
+    {
+      "id": "C07",
+      "group": "易混",
+      "question": "商贷还在还，我想用公积金余额报销已经付给银行的月供。",
+      "expected": "repayment",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "repayment",
+              "line": 197,
+              "score": 7.3645188180119945
+            },
+            {
+              "item_id": "retirement",
+              "line": 54,
+              "score": 6.696724664959262
+            },
+            {
+              "item_id": "emigration",
+              "line": 53,
+              "score": 6.287064303940187
+            },
+            {
+              "item_id": "purchase",
+              "line": 544,
+              "score": 4.531444382457794
+            },
+            {
+              "item_id": "loan",
+              "line": 368,
+              "score": 4.391447964096477
+            }
+          ],
+          "jev": "repayment"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "repayment",
+              "line": 287,
+              "score": 0.7984708780770701
+            },
+            {
+              "item_id": "retirement",
+              "line": 1,
+              "score": 0.7092305288249927
+            },
+            {
+              "item_id": "loan",
+              "line": 1,
+              "score": 0.6950883285758801
+            },
+            {
+              "item_id": "construction",
+              "line": 1,
+              "score": 0.6899199377061578
+            },
+            {
+              "item_id": "certificate",
+              "line": 1,
+              "score": 0.6730646712868283
+            }
+          ],
+          "jev": "repayment"
+        }
+      }
+    },
+    {
+      "id": "C08",
+      "group": "易混",
+      "question": "我准备申请第一笔公积金房贷，房贷还没办下来，想先问可贷多少。",
+      "expected": "loan",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "loan",
+              "line": 191,
+              "score": 7.911668410299406
+            },
+            {
+              "item_id": "repayment",
+              "line": 1,
+              "score": 7.628508779005905
+            },
+            {
+              "item_id": "disability",
+              "line": 109,
+              "score": 5.576906377448974
+            },
+            {
+              "item_id": "purchase",
+              "line": 176,
+              "score": 5.576906377448974
+            },
+            {
+              "item_id": "retirement",
+              "line": 91,
+              "score": 4.625386740546906
+            }
+          ],
+          "jev": "loan"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "repayment",
+              "line": 163,
+              "score": 0.691331705160301
+            },
+            {
+              "item_id": "retirement",
+              "line": 82,
+              "score": 0.6656410828889366
+            },
+            {
+              "item_id": "purchase",
+              "line": 272,
+              "score": 0.6556305173683915
+            },
+            {
+              "item_id": "rent",
+              "line": 201,
+              "score": 0.6481278098051014
+            },
+            {
+              "item_id": "departure",
+              "line": 58,
+              "score": 0.641068823278852
+            }
+          ],
+          "jev": null
+        }
+      }
+    },
+    {
+      "id": "C09",
+      "group": "易混",
+      "question": "安置房已经付了购房差价，想提自己交的公积金用于购房款，和还银行贷款无关。",
+      "expected": "purchase",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "purchase",
+              "line": 581,
+              "score": 12.640211127539981
+            },
+            {
+              "item_id": "renovation",
+              "line": 17,
+              "score": 7.006483674483379
+            },
+            {
+              "item_id": "retirement",
+              "line": 54,
+              "score": 6.696724664959262
+            },
+            {
+              "item_id": "emigration",
+              "line": 53,
+              "score": 6.287064303940187
+            },
+            {
+              "item_id": "assistance",
+              "line": 81,
+              "score": 5.021217480783157
+            }
+          ],
+          "jev": "purchase"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "construction",
+              "line": 1,
+              "score": 0.7619109064327397
+            },
+            {
+              "item_id": "retirement",
+              "line": 1,
+              "score": 0.7579052787114486
+            },
+            {
+              "item_id": "repayment",
+              "line": 287,
+              "score": 0.7561715833120302
+            },
+            {
+              "item_id": "purchase",
+              "line": 1,
+              "score": 0.7334978577233467
+            },
+            {
+              "item_id": "departure",
+              "line": 58,
+              "score": 0.7233895143741681
+            }
+          ],
+          "jev": "purchase"
+        }
+      }
+    },
+    {
+      "id": "C10",
+      "group": "易混",
+      "question": "房产证已下来了，想拿公积金付装修队的钱，买房款早付完了。",
+      "expected": "renovation",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "purchase",
+              "line": 1,
+              "score": 15.904052931299118
+            },
+            {
+              "item_id": "renovation",
+              "line": 1,
+              "score": 4.883052508427088
+            },
+            {
+              "item_id": "assistance",
+              "line": 30,
+              "score": 3.1795771363691334
+            },
+            {
+              "item_id": "departure",
+              "line": 137,
+              "score": 3.1795771363691334
+            },
+            {
+              "item_id": "rent",
+              "line": 38,
+              "score": 3.1795771363691334
+            }
+          ],
+          "jev": "renovation"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "construction",
+              "line": 1,
+              "score": 0.7579368351189766
+            },
+            {
+              "item_id": "renovation",
+              "line": 255,
+              "score": 0.7353123462878838
+            },
+            {
+              "item_id": "retirement",
+              "line": 1,
+              "score": 0.7131964168929036
+            },
+            {
+              "item_id": "repayment",
+              "line": 287,
+              "score": 0.6971477874606445
+            },
+            {
+              "item_id": "elevator",
+              "line": 1,
+              "score": 0.6857365399434407
+            }
+          ],
+          "jev": "renovation"
+        }
+      }
+    },
+    {
+      "id": "C11",
+      "group": "易混",
+      "question": "没买房，租的是公租房，想把自己交的公积金提出来付租金。",
+      "expected": "rent",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "rent",
+              "line": 105,
+              "score": 9.652484491140797
+            },
+            {
+              "item_id": "purchase",
+              "line": 1,
+              "score": 9.590875954431748
+            },
+            {
+              "item_id": "assistance",
+              "line": 119,
+              "score": 4.75108850878058
+            },
+            {
+              "item_id": "departure",
+              "line": 284,
+              "score": 4.75108850878058
+            },
+            {
+              "item_id": "renovation",
+              "line": 286,
+              "score": 4.75108850878058
+            }
+          ],
+          "jev": "rent"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "rent",
+              "line": 1,
+              "score": 0.8015467046685781
+            },
+            {
+              "item_id": "retirement",
+              "line": 1,
+              "score": 0.7978121382028659
+            },
+            {
+              "item_id": "departure",
+              "line": 58,
+              "score": 0.7487088552404776
+            },
+            {
+              "item_id": "construction",
+              "line": 1,
+              "score": 0.722417141138428
+            },
+            {
+              "item_id": "repayment",
+              "line": 287,
+              "score": 0.719629593648207
+            }
+          ],
+          "jev": "rent"
+        }
+      }
+    },
+    {
+      "id": "C12",
+      "group": "易混",
+      "question": "我做个体，公积金一直自己缴，营业不做了也没欠缴，想结束灵活缴存并提余额。",
+      "expected": "flexible",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "flexible",
+              "line": 53,
+              "score": 7.588307850201845
+            },
+            {
+              "item_id": "loan",
+              "line": 321,
+              "score": 6.534738181743614
+            },
+            {
+              "item_id": "purchase",
+              "line": 595,
+              "score": 5.2218384929352775
+            },
+            {
+              "item_id": "disability",
+              "line": 91,
+              "score": 4.795982064859898
+            },
+            {
+              "item_id": "departure",
+              "line": 256,
+              "score": 4.364230944007619
+            }
+          ],
+          "jev": "flexible"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "flexible",
+              "line": 53,
+              "score": 0.8359269128981756
+            },
+            {
+              "item_id": "departure",
+              "line": 58,
+              "score": 0.7728503082496454
+            },
+            {
+              "item_id": "retirement",
+              "line": 82,
+              "score": 0.7562388712534999
+            },
+            {
+              "item_id": "disability",
+              "line": 91,
+              "score": 0.7293332118318175
+            },
+            {
+              "item_id": "emigration",
+              "line": 89,
+              "score": 0.6850039800223151
+            }
+          ],
+          "jev": "flexible"
+        }
+      }
+    },
+    {
+      "id": "D01",
+      "group": "具体政策",
+      "question": "市公积金房贷这次拿现金一次还完，上次按年提取还不到一年，金额要怎样扣减？",
+      "expected": "repayment",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "repayment",
+              "line": 271,
+              "score": 21.467678784538073
+            },
+            {
+              "item_id": "construction",
+              "line": 54,
+              "score": 7.266329641289847
+            },
+            {
+              "item_id": "rent",
+              "line": 458,
+              "score": 6.3619110518801065
+            },
+            {
+              "item_id": "renovation",
+              "line": 230,
+              "score": 5.187207575198573
+            },
+            {
+              "item_id": "emergency",
+              "line": 115,
+              "score": 4.495135509238298
+            }
+          ],
+          "jev": "repayment"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "departure",
+              "line": 58,
+              "score": 0.8068003415072437
+            },
+            {
+              "item_id": "repayment",
+              "line": 271,
+              "score": 0.7881891662891213
+            },
+            {
+              "item_id": "retirement",
+              "line": 82,
+              "score": 0.7735312491695449
+            },
+            {
+              "item_id": "purchase",
+              "line": 272,
+              "score": 0.7119776080681484
+            },
+            {
+              "item_id": "loan",
+              "line": 199,
+              "score": 0.6862188950464707
+            }
+          ],
+          "jev": "repayment"
+        }
+      }
+    },
+    {
+      "id": "D02",
+      "group": "具体政策",
+      "question": "我没把商贷全还掉，只是额外提前还了十万。去提公积金需要带银行的哪份凭证？",
+      "expected": "repayment",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "repayment",
+              "line": 263,
+              "score": 15.03538373398904
+            },
+            {
+              "item_id": "renovation",
+              "line": 184,
+              "score": 7.358770095625582
+            },
+            {
+              "item_id": "emergency",
+              "line": 71,
+              "score": 7.281376241354658
+            },
+            {
+              "item_id": "retirement",
+              "line": 333,
+              "score": 6.5438483176578135
+            },
+            {
+              "item_id": "loan",
+              "line": 1,
+              "score": 5.793245672760795
+            }
+          ],
+          "jev": "repayment"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "repayment",
+              "line": 255,
+              "score": 0.8239255278133281
+            },
+            {
+              "item_id": "retirement",
+              "line": 238,
+              "score": 0.6943788901127246
+            },
+            {
+              "item_id": "purchase",
+              "line": 415,
+              "score": 0.6916526969645005
+            },
+            {
+              "item_id": "certificate",
+              "line": 1,
+              "score": 0.6839028311266288
+            },
+            {
+              "item_id": "departure",
+              "line": 58,
+              "score": 0.6831567493436006
+            }
+          ],
+          "jev": "repayment"
+        }
+      }
+    },
+    {
+      "id": "D03",
+      "group": "具体政策",
+      "question": "新买的住房办了不动产权证，登记后才打算申请购房提取，办理窗口期怎么算？",
+      "expected": "purchase",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "purchase",
+              "line": 560,
+              "score": 17.64319026883318
+            },
+            {
+              "item_id": "renovation",
+              "line": 17,
+              "score": 10.62136524179332
+            },
+            {
+              "item_id": "repayment",
+              "line": 558,
+              "score": 10.527102784122253
+            },
+            {
+              "item_id": "construction",
+              "line": 176,
+              "score": 8.501302540436065
+            },
+            {
+              "item_id": "elevator",
+              "line": 310,
+              "score": 7.673953387136933
+            }
+          ],
+          "jev": "purchase"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "purchase",
+              "line": 147,
+              "score": 0.8018376512253497
+            },
+            {
+              "item_id": "repayment",
+              "line": 124,
+              "score": 0.720937938946548
+            },
+            {
+              "item_id": "construction",
+              "line": 61,
+              "score": 0.6977753463071423
+            },
+            {
+              "item_id": "departure",
+              "line": 17,
+              "score": 0.6673374556409624
+            },
+            {
+              "item_id": "renovation",
+              "line": 356,
+              "score": 0.6595174281462205
+            }
+          ],
+          "jev": "purchase"
+        }
+      }
+    },
+    {
+      "id": "D04",
+      "group": "具体政策",
+      "question": "我有单位出具的解除劳动合同材料，户头停缴封存的时间从哪天开始算？",
+      "expected": "departure",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "disability",
+              "line": 53,
+              "score": 17.006072329827298
+            },
+            {
+              "item_id": "departure",
+              "line": 1,
+              "score": 13.729340205615818
+            },
+            {
+              "item_id": "retirement",
+              "line": 348,
+              "score": 6.9714190000500675
+            },
+            {
+              "item_id": "emigration",
+              "line": 46,
+              "score": 6.10546263147809
+            },
+            {
+              "item_id": "loan",
+              "line": 334,
+              "score": 6.084017634134888
+            }
+          ],
+          "jev": "departure"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "departure",
+              "line": 17,
+              "score": 0.7140029640106864
+            },
+            {
+              "item_id": "flexible",
+              "line": 46,
+              "score": 0.707270389397077
+            },
+            {
+              "item_id": "disability",
+              "line": 91,
+              "score": 0.7050379543507977
+            },
+            {
+              "item_id": "emigration",
+              "line": 97,
+              "score": 0.6797704119353098
+            },
+            {
+              "item_id": "retirement",
+              "line": 54,
+              "score": 0.6628399141413182
+            }
+          ],
+          "jev": "departure"
+        }
+      }
+    },
+    {
+      "id": "D05",
+      "group": "具体政策",
+      "question": "我在长春正常缴存，要给外市公积金贷款机构提交异地贷款职工缴存使用证明，怎么办？",
+      "expected": "certificate",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "certificate",
+              "line": 87,
+              "score": 16.31420975586106
+            },
+            {
+              "item_id": "loan",
+              "line": 473,
+              "score": 14.399257760803652
+            },
+            {
+              "item_id": "repayment",
+              "line": 629,
+              "score": 13.630188012641426
+            },
+            {
+              "item_id": "assistance",
+              "line": 211,
+              "score": 13.174388245009506
+            },
+            {
+              "item_id": "departure",
+              "line": 376,
+              "score": 13.174388245009506
+            }
+          ],
+          "jev": "certificate"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "certificate",
+              "line": 36,
+              "score": 0.8860832906549562
+            },
+            {
+              "item_id": "loan",
+              "line": 473,
+              "score": 0.8628723689072241
+            },
+            {
+              "item_id": "emigration",
+              "line": 244,
+              "score": 0.7242406107804245
+            },
+            {
+              "item_id": "repayment",
+              "line": 72,
+              "score": 0.7232402735635987
+            },
+            {
+              "item_id": "purchase",
+              "line": 72,
+              "score": 0.7138147814463128
+            }
+          ],
+          "jev": "certificate"
+        }
+      }
+    },
+    {
+      "id": "D06",
+      "group": "具体政策",
+      "question": "我是加装电梯的出资业主，想提取公积金，自己实际承担的电梯费用会影响额度吗？",
+      "expected": "elevator",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "elevator",
+              "line": 310,
+              "score": 22.409684072752096
+            },
+            {
+              "item_id": "construction",
+              "line": 151,
+              "score": 11.000334661172477
+            },
+            {
+              "item_id": "purchase",
+              "line": 224,
+              "score": 8.853379196781615
+            },
+            {
+              "item_id": "emergency",
+              "line": 177,
+              "score": 7.238096189974922
+            },
+            {
+              "item_id": "rent",
+              "line": 105,
+              "score": 6.820164476200606
+            }
+          ],
+          "jev": "elevator"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "elevator",
+              "line": 1,
+              "score": 0.8389507180907175
+            },
+            {
+              "item_id": "departure",
+              "line": 58,
+              "score": 0.6880868036355969
+            },
+            {
+              "item_id": "rent",
+              "line": 201,
+              "score": 0.6816834253125673
+            },
+            {
+              "item_id": "retirement",
+              "line": 82,
+              "score": 0.6790297110801381
+            },
+            {
+              "item_id": "construction",
+              "line": 1,
+              "score": 0.676631314171146
+            }
+          ],
+          "jev": "elevator"
+        }
+      }
+    },
+    {
+      "id": "D07",
+      "group": "具体政策",
+      "question": "家人过世了，公积金继承要核对亲属关系，有遗嘱的话该带哪些材料？",
+      "expected": "inheritance",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "inheritance",
+              "line": 73,
+              "score": 8.808075044822996
+            },
+            {
+              "item_id": "purchase",
+              "line": 72,
+              "score": 6.397454454991212
+            },
+            {
+              "item_id": "repayment",
+              "line": 72,
+              "score": 6.326436410977275
+            },
+            {
+              "item_id": "construction",
+              "line": 54,
+              "score": 6.120703463977934
+            },
+            {
+              "item_id": "departure",
+              "line": 169,
+              "score": 6.053361702591252
+            }
+          ],
+          "jev": "inheritance"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "inheritance",
+              "line": 1,
+              "score": 0.7697227516416955
+            },
+            {
+              "item_id": "retirement",
+              "line": 238,
+              "score": 0.6549736689519892
+            },
+            {
+              "item_id": "emergency",
+              "line": 300,
+              "score": 0.6431292618677087
+            },
+            {
+              "item_id": "construction",
+              "line": 226,
+              "score": 0.6285589055491017
+            },
+            {
+              "item_id": "emigration",
+              "line": 244,
+              "score": 0.6245018428779474
+            }
+          ],
+          "jev": "inheritance"
+        }
+      }
+    },
+    {
+      "id": "D08",
+      "group": "具体政策",
+      "question": "没房的家庭租住商品房，配偶也缴公积金，两人各自每年能提多少租金？",
+      "expected": "rent",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "rent",
+              "line": 468,
+              "score": 20.58781176041289
+            },
+            {
+              "item_id": "emergency",
+              "line": 177,
+              "score": 8.822771272786216
+            },
+            {
+              "item_id": "purchase",
+              "line": 508,
+              "score": 6.376644872922358
+            },
+            {
+              "item_id": "repayment",
+              "line": 541,
+              "score": 6.3476651249290175
+            },
+            {
+              "item_id": "loan",
+              "line": 368,
+              "score": 6.045297905479112
+            }
+          ],
+          "jev": "rent"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "rent",
+              "line": 311,
+              "score": 0.7863889011506296
+            },
+            {
+              "item_id": "emergency",
+              "line": 177,
+              "score": 0.7527189814996594
+            },
+            {
+              "item_id": "loan",
+              "line": 368,
+              "score": 0.6074319758709261
+            },
+            {
+              "item_id": "departure",
+              "line": 201,
+              "score": 0.5833730160170439
+            },
+            {
+              "item_id": "purchase",
+              "line": 508,
+              "score": 0.5723873800359428
+            }
+          ],
+          "jev": "rent"
+        }
+      }
+    },
+    {
+      "id": "D09",
+      "group": "具体政策",
+      "question": "职工申请新的个人住房公积金贷款，贷款到期的年龄上限怎么算？",
+      "expected": "loan",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "loan",
+              "line": 166,
+              "score": 17.323708049889138
+            },
+            {
+              "item_id": "repayment",
+              "line": 271,
+              "score": 7.390926345436841
+            },
+            {
+              "item_id": "retirement",
+              "line": 318,
+              "score": 7.059584777041385
+            },
+            {
+              "item_id": "construction",
+              "line": 426,
+              "score": 6.107955604455578
+            },
+            {
+              "item_id": "rent",
+              "line": 201,
+              "score": 5.674273694560354
+            }
+          ],
+          "jev": null
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "loan",
+              "line": 404,
+              "score": 0.8199120854294876
+            },
+            {
+              "item_id": "repayment",
+              "line": 124,
+              "score": 0.6573702120661702
+            },
+            {
+              "item_id": "rent",
+              "line": 201,
+              "score": 0.6390732702647126
+            },
+            {
+              "item_id": "purchase",
+              "line": 147,
+              "score": 0.6327785817631515
+            },
+            {
+              "item_id": "construction",
+              "line": 61,
+              "score": 0.6278425499100098
+            }
+          ],
+          "jev": null
+        }
+      }
+    },
+    {
+      "id": "D10",
+      "group": "具体政策",
+      "question": "家里因为洪灾发生重大财产损失，有街道出具的情况说明，能按突发事件提取吗？",
+      "expected": "emergency",
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "emergency",
+              "line": 71,
+              "score": 8.55189537636721
+            },
+            {
+              "item_id": "purchase",
+              "line": 544,
+              "score": 6.568446319118226
+            },
+            {
+              "item_id": "repayment",
+              "line": 580,
+              "score": 6.520530169757558
+            },
+            {
+              "item_id": "elevator",
+              "line": 128,
+              "score": 5.590924763368072
+            },
+            {
+              "item_id": "renovation",
+              "line": 184,
+              "score": 4.861816814510511
+            }
+          ],
+          "jev": "emergency"
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "emergency",
+              "line": 1,
+              "score": 0.7995106164771395
+            },
+            {
+              "item_id": "disability",
+              "line": 259,
+              "score": 0.6613687792435585
+            },
+            {
+              "item_id": "departure",
+              "line": 17,
+              "score": 0.6351518524246343
+            },
+            {
+              "item_id": "repayment",
+              "line": 72,
+              "score": 0.6322464401970713
+            },
+            {
+              "item_id": "retirement",
+              "line": 238,
+              "score": 0.6302110420781509
+            }
+          ],
+          "jev": "emergency"
+        }
+      }
+    },
+    {
+      "id": "N01",
+      "group": "超出范围",
+      "question": "单位打算调整全体员工下年度的公积金缴存基数，网上在哪里申报？",
+      "expected": null,
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "loan",
+              "line": 368,
+              "score": 9.203805043109055
+            },
+            {
+              "item_id": "rent",
+              "line": 468,
+              "score": 9.194642459741335
+            },
+            {
+              "item_id": "purchase",
+              "line": 595,
+              "score": 7.112337534169355
+            },
+            {
+              "item_id": "emergency",
+              "line": 177,
+              "score": 6.61905428849453
+            },
+            {
+              "item_id": "assistance",
+              "line": 156,
+              "score": 5.46620142184821
+            }
+          ],
+          "jev": null
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "repayment",
+              "line": 287,
+              "score": 0.5804439217067642
+            },
+            {
+              "item_id": "construction",
+              "line": 210,
+              "score": 0.5460398735378786
+            },
+            {
+              "item_id": "loan",
+              "line": 56,
+              "score": 0.5384293534514608
+            },
+            {
+              "item_id": "certificate",
+              "line": 1,
+              "score": 0.5358654617200234
+            },
+            {
+              "item_id": "flexible",
+              "line": 139,
+              "score": 0.5296252226991814
+            }
+          ],
+          "jev": null
+        }
+      }
+    },
+    {
+      "id": "N02",
+      "group": "超出范围",
+      "question": "提取的钱还没到账，我怎么把收款银行卡换成另一张？",
+      "expected": null,
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "inheritance",
+              "line": 73,
+              "score": 5.7336394521300935
+            },
+            {
+              "item_id": "assistance",
+              "line": 149,
+              "score": 4.476925633648202
+            },
+            {
+              "item_id": "departure",
+              "line": 314,
+              "score": 4.476925633648202
+            },
+            {
+              "item_id": "purchase",
+              "line": 256,
+              "score": 4.476925633648202
+            },
+            {
+              "item_id": "renovation",
+              "line": 311,
+              "score": 4.476925633648202
+            }
+          ],
+          "jev": null
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "construction",
+              "line": 329,
+              "score": 0.6781690590341796
+            },
+            {
+              "item_id": "retirement",
+              "line": 231,
+              "score": 0.6631380037916285
+            },
+            {
+              "item_id": "repayment",
+              "line": 441,
+              "score": 0.6610235605976779
+            },
+            {
+              "item_id": "purchase",
+              "line": 408,
+              "score": 0.6597465390325747
+            },
+            {
+              "item_id": "departure",
+              "line": 153,
+              "score": 0.659037226938641
+            }
+          ],
+          "jev": null
+        }
+      }
+    },
+    {
+      "id": "N03",
+      "group": "超出范围",
+      "question": "我的公积金 App 登录密码忘了，短信也收不到，该怎么找回？",
+      "expected": null,
+      "results": {
+        "bm25": {
+          "hits": [],
+          "jev": null
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "repayment",
+              "line": 287,
+              "score": 0.5872529161667867
+            },
+            {
+              "item_id": "retirement",
+              "line": 1,
+              "score": 0.5855111654776732
+            },
+            {
+              "item_id": "emergency",
+              "line": 12,
+              "score": 0.5625234874965367
+            },
+            {
+              "item_id": "assistance",
+              "line": 12,
+              "score": 0.5506515565454749
+            },
+            {
+              "item_id": "purchase",
+              "line": 12,
+              "score": 0.5479645522056065
+            }
+          ],
+          "jev": null
+        }
+      }
+    },
+    {
+      "id": "N04",
+      "group": "超出范围",
+      "question": "我在两个城市都开过公积金账户，只想把老账户余额转入新账户继续缴，不打算取现。",
+      "expected": null,
+      "results": {
+        "bm25": {
+          "hits": [
+            {
+              "item_id": "inheritance",
+              "line": 117,
+              "score": 10.534527061558322
+            },
+            {
+              "item_id": "rent",
+              "line": 257,
+              "score": 9.41455906764439
+            },
+            {
+              "item_id": "disability",
+              "line": 91,
+              "score": 9.216002986535223
+            },
+            {
+              "item_id": "departure",
+              "line": 256,
+              "score": 9.066125633724113
+            },
+            {
+              "item_id": "construction",
+              "line": 426,
+              "score": 8.890934618161987
+            }
+          ],
+          "jev": null
+        },
+        "vector": {
+          "hits": [
+            {
+              "item_id": "retirement",
+              "line": 1,
+              "score": 0.6162266919485224
+            },
+            {
+              "item_id": "departure",
+              "line": 58,
+              "score": 0.602128675550372
+            },
+            {
+              "item_id": "repayment",
+              "line": 287,
+              "score": 0.5985357540734847
+            },
+            {
+              "item_id": "certificate",
+              "line": 1,
+              "score": 0.5780783147020276
+            },
+            {
+              "item_id": "emigration",
+              "line": 89,
+              "score": 0.5688382927707119
+            }
+          ],
+          "jev": null
+        }
+      }
+    }
+  ]
+}

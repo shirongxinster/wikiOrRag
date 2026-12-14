@@ -1,0 +1,12 @@
+{
+  "answer": "新核定的贷款额度高于原贷款余额的，按原贷款余额执行。",
+  "citations": [
+    1
+  ],
+  "generation_s": [
+    3.585
+  ],
+  "api_attempts": 1,
+  "wall_s": 3.5851,
+  "errors": []
+}

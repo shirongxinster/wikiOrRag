@@ -1,0 +1,64 @@
+Building prefix dict from the default dictionary ...
+Loading model from cache C:\Users\user\AppData\Local\Temp\jieba.cache
+Loading model cost 0.593 seconds.
+Prefix dict has been built successfully.
+完成索引 180 403 179
+检索已处理 10 / 50
+检索已处理 20 / 50
+召回待重试 cl-44526d940057b3b171d4/2 RemoteDisconnected Remote end closed connection without response
+检索已处理 30 / 50
+检索已处理 40 / 50
+检索已处理 50 / 50
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "K:\works\028.数产尖刀班\others\decisionRag20261208\evaluation\2026-12-12-deepseek-v41-flash-case08-four-route\run.py", line 187, in <module>
+    assert all(item_path(prepared,k).exists() for k in cases)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Building prefix dict from the default dictionary ...
+Loading model from cache C:\Users\user\AppData\Local\Temp\jieba.cache
+Loading model cost 0.591 seconds.
+Prefix dict has been built successfully.
+完成索引 180 403 179
+检索已处理 1 / 1
+检索阶段用时 27.1 秒
+开始 DeepSeek 作答 200
+作答 10 / 200
+作答 20 / 200
+作答 30 / 200
+作答 40 / 200
+作答重试 0012 traditional_jev 1 生成答复为空或引用编号超出证据范围
+作答 50 / 200
+作答 60 / 200
+作答重试 0017 source_wiki 1 接口未输出正式答案，结束原因 length
+作答重试 0017 source_wiki 2 接口未输出正式答案，结束原因 length
+作答 70 / 200
+作答 80 / 200
+作答 90 / 200
+作答 100 / 200
+作答 110 / 200
+作答 120 / 200
+作答 130 / 200
+作答 140 / 200
+作答 150 / 200
+作答 160 / 200
+作答 170 / 200
+作答 180 / 200
+作答 190 / 200
+作答 200 / 200
+DeepSeek grading: 50
+DeepSeek grading: 5 / 50
+DeepSeek grading: 10 / 50
+DeepSeek grading: 15 / 50
+判分重试 0005 1 TimeoutError
+DeepSeek grading: 20 / 50
+判分重试 0014 1 TimeoutError
+DeepSeek grading: 25 / 50
+DeepSeek grading: 30 / 50
+判分重试 0033 1 JSONDecodeError
+DeepSeek grading: 35 / 50
+DeepSeek grading: 40 / 50
+DeepSeek grading: 45 / 50
+DeepSeek grading: 50 / 50
+全部完成 {"model": "deepseek-v4.1-flash", "judge_model": "deepseek-v4.1-flash", "reasoning_effort": "low", "judge_provider": "rayinai", "evidence_jev_provider": "openrouter", "evidence_jev_model": "typesafe/jev-1.13", "questions": 50, "answers": 200, "phase_s": {"retrieval": 27.106, "generation": 903.227, "grade_deepseek": 249.045}, "new_evaluation_s": 1179.379, "api_calls": 203, "api_median_s": 6.734, "generation_failures": 0, "grades": {"deepseek": {"source_wiki": {"pass": 48, "partial": 1, "fail": 1}, "knowledge_wiki": {"pass": 48, "partial": 1, "fail": 1}, "traditional": {"pass": 45, "partial": 4, "fail": 1}, "traditional_jev": {"pass": 46, "partial": 3, "fail": 1}}}}

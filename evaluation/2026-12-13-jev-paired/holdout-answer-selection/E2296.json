@@ -1,0 +1,13 @@
+{
+  "choice": "keep",
+  "selected": "baseline",
+  "seconds": 0.7029999999995198,
+  "grade": {
+    "grade": "pass",
+    "reason": "核心结论正确，且补充了具体条款依据和办理时点，未引入错误限定，属于准确补充。"
+  },
+  "baseline": {
+    "grade": "pass",
+    "reason": "核心结论正确，且补充了具体条款依据和办理时点，未引入错误限定，属于准确补充。"
+  }
+}

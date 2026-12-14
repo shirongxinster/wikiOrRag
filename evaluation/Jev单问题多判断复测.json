@@ -1,0 +1,1619 @@
+{
+  "scope": "19题、候选预计算、预热、每种方式3轮轮换、全部方案均判断同16个事实",
+  "cases": [
+    {
+      "id": "E1939",
+      "text": "从单位离职后，如何申请提取住房公积金？",
+      "item": "departure",
+      "facts": {}
+    },
+    {
+      "id": "E1948",
+      "text": "使用商业贷款购房，首次申请公积金还贷提取时，最多能提取多少钱？",
+      "item": "repayment",
+      "facts": {}
+    },
+    {
+      "id": "E2172",
+      "text": "完全丧失劳动能力并与单位终止劳动关系提取住房公积金，由单位经办人代办需要提供哪些材料？",
+      "item": "disability",
+      "facts": {}
+    },
+    {
+      "id": "E2281",
+      "text": "申请公积金商品房贷款的最长期限是多久？",
+      "item": "loan",
+      "facts": {}
+    },
+    {
+      "id": "E2353",
+      "text": "离休后如何申请提取公积金？",
+      "item": "retirement",
+      "facts": {}
+    },
+    {
+      "id": "E1928",
+      "text": "个人申请大修自住住房提取住房公积金，需要提供哪些身份证件材料？",
+      "item": "construction",
+      "facts": {}
+    },
+    {
+      "id": "E1947",
+      "text": "使用商业贷款购房，再次申请公积金还贷提取时，提取额度如何计算？",
+      "item": "repayment",
+      "facts": {}
+    },
+    {
+      "id": "E1968",
+      "text": "使用长春市公积金贷款购房，未签订冲还贷协议的，能否申请一次性提取？",
+      "item": "repayment",
+      "facts": {}
+    },
+    {
+      "id": "E1994",
+      "text": "再次以同一套住房申请偿还非长春市住房公积金贷款本息提取，是否需要重新提交不动产权证和借款合同？",
+      "item": "repayment",
+      "facts": {}
+    },
+    {
+      "id": "E1962",
+      "text": "使用配偶名义申请大修自住住房提取住房公积金，需要提供哪些材料？",
+      "item": "construction",
+      "facts": {}
+    },
+    {
+      "id": "E1972",
+      "text": "偿还异地商业性购房贷款本息首次提取公积金，主借款人需要准备哪些材料？",
+      "item": "repayment",
+      "facts": {}
+    },
+    {
+      "id": "E2120",
+      "text": "大修自有住房提取公积金，委托父母或子女代办需要提供哪些证明材料？",
+      "item": "construction",
+      "facts": {}
+    },
+    {
+      "id": "E2235",
+      "text": "提前结清贷款后申请公积金提取，上次还贷提取不满12个月怎么办？",
+      "item": "repayment",
+      "facts": {}
+    },
+    {
+      "id": "F1",
+      "text": "我离职半年了，现在没有在异地继续交公积金，能提取吗？",
+      "item": "departure",
+      "facts": {
+        "terminated": true,
+        "elsewhere": false,
+        "sealed": null
+      }
+    },
+    {
+      "id": "F2",
+      "text": "我辞职了，账户2026年6月8日封存，还在外地继续缴公积金。",
+      "item": "departure",
+      "facts": {
+        "terminated": true,
+        "elsewhere": true,
+        "sealed": true
+      }
+    },
+    {
+      "id": "F3",
+      "text": "如果以后我辞职了，但计划在外省继续缴，能提公积金吗？",
+      "item": "departure",
+      "facts": {
+        "terminated": null,
+        "elsewhere": null,
+        "sealed": null
+      }
+    },
+    {
+      "id": "F4",
+      "text": "我已经退休了，账户也已封存，没有未结清的长春公积金贷款。",
+      "item": "retirement",
+      "facts": {
+        "retired": true,
+        "sealed": true,
+        "local_unpaid": false
+      }
+    },
+    {
+      "id": "F5",
+      "text": "我母亲退休了但我还没退休，我自己的账户也没有封存。",
+      "item": "retirement",
+      "facts": {
+        "retired": false,
+        "sealed": false,
+        "local_unpaid": null
+      }
+    },
+    {
+      "id": "F6",
+      "text": "我买的是二手房，准备申请公积金贷款，已经连续足额缴存8个月，账户正常。",
+      "item": "loan",
+      "facts": {
+        "loan_account_ok": true
+      }
+    }
+  ],
+  "runs": [
+    {
+      "mode": "serial",
+      "round": 1,
+      "seconds": 7.125312999996822,
+      "item_correct": 13,
+      "fact_correct": 15,
+      "rows": [
+        {
+          "id": "E1939",
+          "item": "departure",
+          "intent": "departure-proof",
+          "facts": {},
+          "seconds": 0.31561239999427926
+        },
+        {
+          "id": "E1948",
+          "item": "repayment",
+          "intent": "policy-repayment-first-cap",
+          "facts": {},
+          "seconds": 0.32739370000490453
+        },
+        {
+          "id": "E2172",
+          "item": "disability",
+          "intent": "policy-agent-unit",
+          "facts": {},
+          "seconds": 0.33154970000032336
+        },
+        {
+          "id": "E2281",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.14821959999972023
+        },
+        {
+          "id": "E2353",
+          "item": "retirement",
+          "intent": "retirement-proof",
+          "facts": {},
+          "seconds": 0.32142699998803437
+        },
+        {
+          "id": "E1928",
+          "item": "construction",
+          "intent": "policy-self-identity",
+          "facts": {},
+          "seconds": 0.3921887000033166
+        },
+        {
+          "id": "E1947",
+          "item": "repayment",
+          "intent": "policy-repayment-repeat-cap",
+          "facts": {},
+          "seconds": 0.32362870000361
+        },
+        {
+          "id": "E1968",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.14279589999932796
+        },
+        {
+          "id": "E1994",
+          "item": "repayment",
+          "intent": "policy-repayment-repeat-proof",
+          "facts": {},
+          "seconds": 0.32177779999619815
+        },
+        {
+          "id": "E1962",
+          "item": "construction",
+          "intent": "policy-spouse-identity",
+          "facts": {},
+          "seconds": 0.34790359999169596
+        },
+        {
+          "id": "E1972",
+          "item": "repayment",
+          "intent": null,
+          "facts": {},
+          "seconds": 0.3163628000038443
+        },
+        {
+          "id": "E2120",
+          "item": "construction",
+          "intent": "policy-agent-family",
+          "facts": {},
+          "seconds": 0.3484909999970114
+        },
+        {
+          "id": "E2235",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.1508280999987619
+        },
+        {
+          "id": "F1",
+          "item": "departure",
+          "intent": "departure-eligibility",
+          "facts": {
+            "terminated": true,
+            "elsewhere": false,
+            "sealed": null
+          },
+          "seconds": 0.7311502000084147
+        },
+        {
+          "id": "F2",
+          "item": null,
+          "intent": null,
+          "facts": {
+            "terminated": true,
+            "elsewhere": true,
+            "sealed": false
+          },
+          "seconds": 0.5455452000023797
+        },
+        {
+          "id": "F3",
+          "item": null,
+          "intent": null,
+          "facts": {
+            "terminated": null,
+            "elsewhere": null,
+            "sealed": null
+          },
+          "seconds": 0.550812000001315
+        },
+        {
+          "id": "F4",
+          "item": "retirement",
+          "intent": "retirement-proof",
+          "facts": {
+            "retired": true,
+            "sealed": true,
+            "local_unpaid": false
+          },
+          "seconds": 0.7056961999915075
+        },
+        {
+          "id": "F5",
+          "item": null,
+          "intent": null,
+          "facts": {
+            "retired": false,
+            "sealed": false,
+            "local_unpaid": null
+          },
+          "seconds": 0.5267810999939684
+        },
+        {
+          "id": "F6",
+          "item": "loan",
+          "intent": null,
+          "facts": {
+            "loan_account_ok": true
+          },
+          "seconds": 0.2770626999990782
+        }
+      ]
+    },
+    {
+      "mode": "all",
+      "round": 1,
+      "seconds": 7.781027700009872,
+      "item_correct": 14,
+      "fact_correct": 15,
+      "rows": [
+        {
+          "id": "E1939",
+          "item": "departure",
+          "intent": "departure-proof",
+          "facts": {},
+          "seconds": 0.41761859999678563
+        },
+        {
+          "id": "E1948",
+          "item": "repayment",
+          "intent": "policy-repayment-first-cap",
+          "facts": {},
+          "seconds": 0.3439622000005329
+        },
+        {
+          "id": "E2172",
+          "item": "disability",
+          "intent": "policy-agent-unit",
+          "facts": {},
+          "seconds": 0.5605576999951154
+        },
+        {
+          "id": "E2281",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.26800419999926817
+        },
+        {
+          "id": "E2353",
+          "item": "retirement",
+          "intent": "retirement-proof",
+          "facts": {},
+          "seconds": 0.3515269000054104
+        },
+        {
+          "id": "E1928",
+          "item": "construction",
+          "intent": "policy-self-identity",
+          "facts": {},
+          "seconds": 0.38714489999983925
+        },
+        {
+          "id": "E1947",
+          "item": "repayment",
+          "intent": "policy-repayment-repeat-cap",
+          "facts": {},
+          "seconds": 0.34990689999540336
+        },
+        {
+          "id": "E1968",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.3326340999919921
+        },
+        {
+          "id": "E1994",
+          "item": "repayment",
+          "intent": "policy-repayment-repeat-proof",
+          "facts": {},
+          "seconds": 0.33352060000470374
+        },
+        {
+          "id": "E1962",
+          "item": "construction",
+          "intent": "policy-spouse-identity",
+          "facts": {},
+          "seconds": 0.27047449999372475
+        },
+        {
+          "id": "E1972",
+          "item": "repayment",
+          "intent": null,
+          "facts": {},
+          "seconds": 0.4651859000005061
+        },
+        {
+          "id": "E2120",
+          "item": "construction",
+          "intent": "policy-agent-family",
+          "facts": {},
+          "seconds": 0.3647765000059735
+        },
+        {
+          "id": "E2235",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.3616959000064526
+        },
+        {
+          "id": "F1",
+          "item": "departure",
+          "intent": "departure-eligibility",
+          "facts": {
+            "terminated": true,
+            "elsewhere": false,
+            "sealed": null
+          },
+          "seconds": 0.6445373000024119
+        },
+        {
+          "id": "F2",
+          "item": null,
+          "intent": null,
+          "facts": {
+            "terminated": true,
+            "elsewhere": true,
+            "sealed": false
+          },
+          "seconds": 0.4352375000016764
+        },
+        {
+          "id": "F3",
+          "item": "departure",
+          "intent": "departure-eligibility",
+          "facts": {
+            "terminated": null,
+            "elsewhere": null,
+            "sealed": null
+          },
+          "seconds": 0.4928294999990612
+        },
+        {
+          "id": "F4",
+          "item": "retirement",
+          "intent": "retirement-proof",
+          "facts": {
+            "retired": true,
+            "sealed": true,
+            "local_unpaid": false
+          },
+          "seconds": 0.46797260000312235
+        },
+        {
+          "id": "F5",
+          "item": null,
+          "intent": null,
+          "facts": {
+            "retired": false,
+            "sealed": false,
+            "local_unpaid": null
+          },
+          "seconds": 0.5607993000012357
+        },
+        {
+          "id": "F6",
+          "item": "loan",
+          "intent": null,
+          "facts": {
+            "loan_account_ok": true
+          },
+          "seconds": 0.37258500000461936
+        }
+      ]
+    },
+    {
+      "mode": "two",
+      "round": 1,
+      "seconds": 5.985874499994679,
+      "item_correct": 13,
+      "fact_correct": 15,
+      "rows": [
+        {
+          "id": "E1939",
+          "item": "departure",
+          "intent": "departure-proof",
+          "facts": {},
+          "seconds": 0.32691049999266397
+        },
+        {
+          "id": "E1948",
+          "item": "repayment",
+          "intent": "policy-repayment-first-cap",
+          "facts": {},
+          "seconds": 0.3188510999898426
+        },
+        {
+          "id": "E2172",
+          "item": "disability",
+          "intent": "policy-agent-unit",
+          "facts": {},
+          "seconds": 0.320211800004472
+        },
+        {
+          "id": "E2281",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.14439359999960288
+        },
+        {
+          "id": "E2353",
+          "item": "retirement",
+          "intent": "retirement-proof",
+          "facts": {},
+          "seconds": 0.32509129999380093
+        },
+        {
+          "id": "E1928",
+          "item": "construction",
+          "intent": "policy-self-identity",
+          "facts": {},
+          "seconds": 0.3585375999973621
+        },
+        {
+          "id": "E1947",
+          "item": "repayment",
+          "intent": "policy-repayment-repeat-cap",
+          "facts": {},
+          "seconds": 0.33397279999917373
+        },
+        {
+          "id": "E1968",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.1465633999905549
+        },
+        {
+          "id": "E1994",
+          "item": "repayment",
+          "intent": "policy-repayment-repeat-proof",
+          "facts": {},
+          "seconds": 0.3390919999947073
+        },
+        {
+          "id": "E1962",
+          "item": "construction",
+          "intent": "policy-spouse-identity",
+          "facts": {},
+          "seconds": 0.35433679999550804
+        },
+        {
+          "id": "E1972",
+          "item": "repayment",
+          "intent": null,
+          "facts": {},
+          "seconds": 0.3193890999973519
+        },
+        {
+          "id": "E2120",
+          "item": "construction",
+          "intent": "policy-agent-family",
+          "facts": {},
+          "seconds": 0.34974350000265986
+        },
+        {
+          "id": "E2235",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.1572569999989355
+        },
+        {
+          "id": "F1",
+          "item": "departure",
+          "intent": "departure-eligibility",
+          "facts": {
+            "terminated": true,
+            "elsewhere": false,
+            "sealed": null
+          },
+          "seconds": 0.43749660000321455
+        },
+        {
+          "id": "F2",
+          "item": null,
+          "intent": null,
+          "facts": {
+            "terminated": true,
+            "elsewhere": true,
+            "sealed": false
+          },
+          "seconds": 0.3523196000023745
+        },
+        {
+          "id": "F3",
+          "item": null,
+          "intent": null,
+          "facts": {
+            "terminated": null,
+            "elsewhere": null,
+            "sealed": null
+          },
+          "seconds": 0.3475057000032393
+        },
+        {
+          "id": "F4",
+          "item": "retirement",
+          "intent": "retirement-proof",
+          "facts": {
+            "retired": true,
+            "sealed": true,
+            "local_unpaid": false
+          },
+          "seconds": 0.4332750000030501
+        },
+        {
+          "id": "F5",
+          "item": null,
+          "intent": null,
+          "facts": {
+            "retired": false,
+            "sealed": false,
+            "local_unpaid": null
+          },
+          "seconds": 0.3376699000073131
+        },
+        {
+          "id": "F6",
+          "item": "loan",
+          "intent": null,
+          "facts": {
+            "loan_account_ok": true
+          },
+          "seconds": 0.28319509999710135
+        }
+      ]
+    },
+    {
+      "mode": "all",
+      "round": 2,
+      "seconds": 7.8480959000007715,
+      "item_correct": 14,
+      "fact_correct": 15,
+      "rows": [
+        {
+          "id": "E1939",
+          "item": "departure",
+          "intent": "departure-proof",
+          "facts": {},
+          "seconds": 0.44091250000928994
+        },
+        {
+          "id": "E1948",
+          "item": "repayment",
+          "intent": "policy-repayment-first-cap",
+          "facts": {},
+          "seconds": 0.3658395000093151
+        },
+        {
+          "id": "E2172",
+          "item": "disability",
+          "intent": "policy-agent-unit",
+          "facts": {},
+          "seconds": 0.5666402999922866
+        },
+        {
+          "id": "E2281",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.24646670000220183
+        },
+        {
+          "id": "E2353",
+          "item": "retirement",
+          "intent": "retirement-proof",
+          "facts": {},
+          "seconds": 0.34274059999734163
+        },
+        {
+          "id": "E1928",
+          "item": "construction",
+          "intent": "policy-self-identity",
+          "facts": {},
+          "seconds": 0.36962409999978263
+        },
+        {
+          "id": "E1947",
+          "item": "repayment",
+          "intent": "policy-repayment-repeat-cap",
+          "facts": {},
+          "seconds": 0.34874060000583995
+        },
+        {
+          "id": "E1968",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.344165399990743
+        },
+        {
+          "id": "E1994",
+          "item": "repayment",
+          "intent": "policy-repayment-repeat-proof",
+          "facts": {},
+          "seconds": 0.3395309999905294
+        },
+        {
+          "id": "E1962",
+          "item": "construction",
+          "intent": "policy-spouse-identity",
+          "facts": {},
+          "seconds": 0.2801930999994511
+        },
+        {
+          "id": "E1972",
+          "item": "repayment",
+          "intent": null,
+          "facts": {},
+          "seconds": 0.47361580000142567
+        },
+        {
+          "id": "E2120",
+          "item": "construction",
+          "intent": "policy-agent-family",
+          "facts": {},
+          "seconds": 0.37172980001196265
+        },
+        {
+          "id": "E2235",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.35899029999563936
+        },
+        {
+          "id": "F1",
+          "item": "departure",
+          "intent": "departure-eligibility",
+          "facts": {
+            "terminated": true,
+            "elsewhere": false,
+            "sealed": null
+          },
+          "seconds": 0.6743220999924233
+        },
+        {
+          "id": "F2",
+          "item": null,
+          "intent": null,
+          "facts": {
+            "terminated": true,
+            "elsewhere": true,
+            "sealed": false
+          },
+          "seconds": 0.4440270000050077
+        },
+        {
+          "id": "F3",
+          "item": "departure",
+          "intent": "departure-eligibility",
+          "facts": {
+            "terminated": null,
+            "elsewhere": null,
+            "sealed": null
+          },
+          "seconds": 0.4861728999967454
+        },
+        {
+          "id": "F4",
+          "item": "retirement",
+          "intent": "retirement-proof",
+          "facts": {
+            "retired": true,
+            "sealed": true,
+            "local_unpaid": false
+          },
+          "seconds": 0.45185149999451824
+        },
+        {
+          "id": "F5",
+          "item": null,
+          "intent": null,
+          "facts": {
+            "retired": false,
+            "sealed": false,
+            "local_unpaid": null
+          },
+          "seconds": 0.559919399995124
+        },
+        {
+          "id": "F6",
+          "item": "loan",
+          "intent": null,
+          "facts": {
+            "loan_account_ok": true
+          },
+          "seconds": 0.38255939999362454
+        }
+      ]
+    },
+    {
+      "mode": "two",
+      "round": 2,
+      "seconds": 5.991188699990744,
+      "item_correct": 13,
+      "fact_correct": 15,
+      "rows": [
+        {
+          "id": "E1939",
+          "item": "departure",
+          "intent": "departure-proof",
+          "facts": {},
+          "seconds": 0.3277181000012206
+        },
+        {
+          "id": "E1948",
+          "item": "repayment",
+          "intent": "policy-repayment-first-cap",
+          "facts": {},
+          "seconds": 0.3437137000000803
+        },
+        {
+          "id": "E2172",
+          "item": "disability",
+          "intent": "policy-agent-unit",
+          "facts": {},
+          "seconds": 0.3267398000025423
+        },
+        {
+          "id": "E2281",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.14740459999302402
+        },
+        {
+          "id": "E2353",
+          "item": "retirement",
+          "intent": "retirement-proof",
+          "facts": {},
+          "seconds": 0.31786100000317674
+        },
+        {
+          "id": "E1928",
+          "item": "construction",
+          "intent": "policy-self-identity",
+          "facts": {},
+          "seconds": 0.3516551999928197
+        },
+        {
+          "id": "E1947",
+          "item": "repayment",
+          "intent": "policy-repayment-repeat-cap",
+          "facts": {},
+          "seconds": 0.32171410000592005
+        },
+        {
+          "id": "E1968",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.14390920000732876
+        },
+        {
+          "id": "E1994",
+          "item": "repayment",
+          "intent": "policy-repayment-repeat-proof",
+          "facts": {},
+          "seconds": 0.3310695999971358
+        },
+        {
+          "id": "E1962",
+          "item": "construction",
+          "intent": "policy-spouse-identity",
+          "facts": {},
+          "seconds": 0.3520132999983616
+        },
+        {
+          "id": "E1972",
+          "item": "repayment",
+          "intent": null,
+          "facts": {},
+          "seconds": 0.34328529999766033
+        },
+        {
+          "id": "E2120",
+          "item": "construction",
+          "intent": "policy-agent-family",
+          "facts": {},
+          "seconds": 0.36193279999133665
+        },
+        {
+          "id": "E2235",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.14590010000392795
+        },
+        {
+          "id": "F1",
+          "item": "departure",
+          "intent": "departure-eligibility",
+          "facts": {
+            "terminated": true,
+            "elsewhere": false,
+            "sealed": null
+          },
+          "seconds": 0.450675299987779
+        },
+        {
+          "id": "F2",
+          "item": null,
+          "intent": null,
+          "facts": {
+            "terminated": true,
+            "elsewhere": true,
+            "sealed": false
+          },
+          "seconds": 0.34188159999030177
+        },
+        {
+          "id": "F3",
+          "item": null,
+          "intent": null,
+          "facts": {
+            "terminated": null,
+            "elsewhere": null,
+            "sealed": null
+          },
+          "seconds": 0.3401386000041384
+        },
+        {
+          "id": "F4",
+          "item": "retirement",
+          "intent": "retirement-proof",
+          "facts": {
+            "retired": true,
+            "sealed": true,
+            "local_unpaid": false
+          },
+          "seconds": 0.4325067999889143
+        },
+        {
+          "id": "F5",
+          "item": null,
+          "intent": null,
+          "facts": {
+            "retired": false,
+            "sealed": false,
+            "local_unpaid": null
+          },
+          "seconds": 0.3353389999974752
+        },
+        {
+          "id": "F6",
+          "item": "loan",
+          "intent": null,
+          "facts": {
+            "loan_account_ok": true
+          },
+          "seconds": 0.27566610000212677
+        }
+      ]
+    },
+    {
+      "mode": "serial",
+      "round": 2,
+      "seconds": 7.517752700005076,
+      "item_correct": 13,
+      "fact_correct": 15,
+      "rows": [
+        {
+          "id": "E1939",
+          "item": "departure",
+          "intent": "departure-proof",
+          "facts": {},
+          "seconds": 0.33262760000070557
+        },
+        {
+          "id": "E1948",
+          "item": "repayment",
+          "intent": "policy-repayment-first-cap",
+          "facts": {},
+          "seconds": 0.32558000000426546
+        },
+        {
+          "id": "E2172",
+          "item": "disability",
+          "intent": "policy-agent-unit",
+          "facts": {},
+          "seconds": 0.31516160001046956
+        },
+        {
+          "id": "E2281",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.14561519998824224
+        },
+        {
+          "id": "E2353",
+          "item": "retirement",
+          "intent": "retirement-proof",
+          "facts": {},
+          "seconds": 0.3185310999979265
+        },
+        {
+          "id": "E1928",
+          "item": "construction",
+          "intent": "policy-self-identity",
+          "facts": {},
+          "seconds": 0.399483400004101
+        },
+        {
+          "id": "E1947",
+          "item": "repayment",
+          "intent": "policy-repayment-repeat-cap",
+          "facts": {},
+          "seconds": 0.36134190000302624
+        },
+        {
+          "id": "E1968",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.14375709999876563
+        },
+        {
+          "id": "E1994",
+          "item": "repayment",
+          "intent": "policy-repayment-repeat-proof",
+          "facts": {},
+          "seconds": 0.3473874000046635
+        },
+        {
+          "id": "E1962",
+          "item": "construction",
+          "intent": "policy-spouse-identity",
+          "facts": {},
+          "seconds": 0.3851764999999432
+        },
+        {
+          "id": "E1972",
+          "item": "repayment",
+          "intent": null,
+          "facts": {},
+          "seconds": 0.35048929999175016
+        },
+        {
+          "id": "E2120",
+          "item": "construction",
+          "intent": "policy-agent-family",
+          "facts": {},
+          "seconds": 0.3576409999950556
+        },
+        {
+          "id": "E2235",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.14829810000082944
+        },
+        {
+          "id": "F1",
+          "item": "departure",
+          "intent": "departure-eligibility",
+          "facts": {
+            "terminated": true,
+            "elsewhere": false,
+            "sealed": null
+          },
+          "seconds": 0.7512140000035288
+        },
+        {
+          "id": "F2",
+          "item": null,
+          "intent": null,
+          "facts": {
+            "terminated": true,
+            "elsewhere": true,
+            "sealed": false
+          },
+          "seconds": 0.5611783000058495
+        },
+        {
+          "id": "F3",
+          "item": null,
+          "intent": null,
+          "facts": {
+            "terminated": null,
+            "elsewhere": null,
+            "sealed": null
+          },
+          "seconds": 0.5430739000003086
+        },
+        {
+          "id": "F4",
+          "item": "retirement",
+          "intent": "retirement-proof",
+          "facts": {
+            "retired": true,
+            "sealed": true,
+            "local_unpaid": false
+          },
+          "seconds": 0.8303648000000976
+        },
+        {
+          "id": "F5",
+          "item": null,
+          "intent": null,
+          "facts": {
+            "retired": false,
+            "sealed": false,
+            "local_unpaid": null
+          },
+          "seconds": 0.5918353000015486
+        },
+        {
+          "id": "F6",
+          "item": "loan",
+          "intent": null,
+          "facts": {
+            "loan_account_ok": true
+          },
+          "seconds": 0.3089297999977134
+        }
+      ]
+    },
+    {
+      "mode": "two",
+      "round": 3,
+      "seconds": 6.395267899992177,
+      "item_correct": 13,
+      "fact_correct": 15,
+      "rows": [
+        {
+          "id": "E1939",
+          "item": "departure",
+          "intent": "departure-proof",
+          "facts": {},
+          "seconds": 0.6941286000073887
+        },
+        {
+          "id": "E1948",
+          "item": "repayment",
+          "intent": "policy-repayment-first-cap",
+          "facts": {},
+          "seconds": 0.32235689999652095
+        },
+        {
+          "id": "E2172",
+          "item": "disability",
+          "intent": "policy-agent-unit",
+          "facts": {},
+          "seconds": 0.33970640000188723
+        },
+        {
+          "id": "E2281",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.15103219999582507
+        },
+        {
+          "id": "E2353",
+          "item": "retirement",
+          "intent": "retirement-proof",
+          "facts": {},
+          "seconds": 0.3243490000022575
+        },
+        {
+          "id": "E1928",
+          "item": "construction",
+          "intent": "policy-self-identity",
+          "facts": {},
+          "seconds": 0.35157560001243837
+        },
+        {
+          "id": "E1947",
+          "item": "repayment",
+          "intent": "policy-repayment-repeat-cap",
+          "facts": {},
+          "seconds": 0.3530876000004355
+        },
+        {
+          "id": "E1968",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.1520827000058489
+        },
+        {
+          "id": "E1994",
+          "item": "repayment",
+          "intent": "policy-repayment-repeat-proof",
+          "facts": {},
+          "seconds": 0.3308810999878915
+        },
+        {
+          "id": "E1962",
+          "item": "construction",
+          "intent": "policy-spouse-identity",
+          "facts": {},
+          "seconds": 0.34775649999210145
+        },
+        {
+          "id": "E1972",
+          "item": "repayment",
+          "intent": null,
+          "facts": {},
+          "seconds": 0.32821880000119563
+        },
+        {
+          "id": "E2120",
+          "item": "construction",
+          "intent": "policy-agent-family",
+          "facts": {},
+          "seconds": 0.3806964999967022
+        },
+        {
+          "id": "E2235",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.14341369998874143
+        },
+        {
+          "id": "F1",
+          "item": "departure",
+          "intent": "departure-eligibility",
+          "facts": {
+            "terminated": true,
+            "elsewhere": false,
+            "sealed": null
+          },
+          "seconds": 0.44705200000316836
+        },
+        {
+          "id": "F2",
+          "item": null,
+          "intent": null,
+          "facts": {
+            "terminated": true,
+            "elsewhere": true,
+            "sealed": false
+          },
+          "seconds": 0.33320829999865964
+        },
+        {
+          "id": "F3",
+          "item": null,
+          "intent": null,
+          "facts": {
+            "terminated": null,
+            "elsewhere": null,
+            "sealed": null
+          },
+          "seconds": 0.3366852999897674
+        },
+        {
+          "id": "F4",
+          "item": "retirement",
+          "intent": "retirement-proof",
+          "facts": {
+            "retired": true,
+            "sealed": true,
+            "local_unpaid": false
+          },
+          "seconds": 0.44074979999277275
+        },
+        {
+          "id": "F5",
+          "item": null,
+          "intent": null,
+          "facts": {
+            "retired": false,
+            "sealed": false,
+            "local_unpaid": null
+          },
+          "seconds": 0.3388602000050014
+        },
+        {
+          "id": "F6",
+          "item": "loan",
+          "intent": null,
+          "facts": {
+            "loan_account_ok": true
+          },
+          "seconds": 0.27935660000366624
+        }
+      ]
+    },
+    {
+      "mode": "serial",
+      "round": 3,
+      "seconds": 7.097925800000667,
+      "item_correct": 13,
+      "fact_correct": 15,
+      "rows": [
+        {
+          "id": "E1939",
+          "item": "departure",
+          "intent": "departure-proof",
+          "facts": {},
+          "seconds": 0.32439619999786373
+        },
+        {
+          "id": "E1948",
+          "item": "repayment",
+          "intent": "policy-repayment-first-cap",
+          "facts": {},
+          "seconds": 0.31567089998861775
+        },
+        {
+          "id": "E2172",
+          "item": "disability",
+          "intent": "policy-agent-unit",
+          "facts": {},
+          "seconds": 0.31584310000471305
+        },
+        {
+          "id": "E2281",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.15108599999803118
+        },
+        {
+          "id": "E2353",
+          "item": "retirement",
+          "intent": "retirement-proof",
+          "facts": {},
+          "seconds": 0.3251122000074247
+        },
+        {
+          "id": "E1928",
+          "item": "construction",
+          "intent": "policy-self-identity",
+          "facts": {},
+          "seconds": 0.35270869999658316
+        },
+        {
+          "id": "E1947",
+          "item": "repayment",
+          "intent": "policy-repayment-repeat-cap",
+          "facts": {},
+          "seconds": 0.31965049999416806
+        },
+        {
+          "id": "E1968",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.14616540000133682
+        },
+        {
+          "id": "E1994",
+          "item": "repayment",
+          "intent": "policy-repayment-repeat-proof",
+          "facts": {},
+          "seconds": 0.321762999999919
+        },
+        {
+          "id": "E1962",
+          "item": "construction",
+          "intent": "policy-spouse-identity",
+          "facts": {},
+          "seconds": 0.38096070000028703
+        },
+        {
+          "id": "E1972",
+          "item": "repayment",
+          "intent": null,
+          "facts": {},
+          "seconds": 0.3269501000031596
+        },
+        {
+          "id": "E2120",
+          "item": "construction",
+          "intent": "policy-agent-family",
+          "facts": {},
+          "seconds": 0.3517123000056017
+        },
+        {
+          "id": "E2235",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.15100579999852926
+        },
+        {
+          "id": "F1",
+          "item": "departure",
+          "intent": "departure-eligibility",
+          "facts": {
+            "terminated": true,
+            "elsewhere": false,
+            "sealed": null
+          },
+          "seconds": 0.7384743000002345
+        },
+        {
+          "id": "F2",
+          "item": null,
+          "intent": null,
+          "facts": {
+            "terminated": true,
+            "elsewhere": true,
+            "sealed": false
+          },
+          "seconds": 0.525091200004681
+        },
+        {
+          "id": "F3",
+          "item": null,
+          "intent": null,
+          "facts": {
+            "terminated": null,
+            "elsewhere": null,
+            "sealed": null
+          },
+          "seconds": 0.5326649000053294
+        },
+        {
+          "id": "F4",
+          "item": "retirement",
+          "intent": "retirement-proof",
+          "facts": {
+            "retired": true,
+            "sealed": true,
+            "local_unpaid": false
+          },
+          "seconds": 0.7114925000059884
+        },
+        {
+          "id": "F5",
+          "item": null,
+          "intent": null,
+          "facts": {
+            "retired": false,
+            "sealed": false,
+            "local_unpaid": null
+          },
+          "seconds": 0.5235028000024613
+        },
+        {
+          "id": "F6",
+          "item": "loan",
+          "intent": null,
+          "facts": {
+            "loan_account_ok": true
+          },
+          "seconds": 0.2836150999937672
+        }
+      ]
+    },
+    {
+      "mode": "all",
+      "round": 3,
+      "seconds": 7.781725300010294,
+      "item_correct": 14,
+      "fact_correct": 15,
+      "rows": [
+        {
+          "id": "E1939",
+          "item": "departure",
+          "intent": "departure-proof",
+          "facts": {},
+          "seconds": 0.43978220000281
+        },
+        {
+          "id": "E1948",
+          "item": "repayment",
+          "intent": "policy-repayment-first-cap",
+          "facts": {},
+          "seconds": 0.34319509999477305
+        },
+        {
+          "id": "E2172",
+          "item": "disability",
+          "intent": "policy-agent-unit",
+          "facts": {},
+          "seconds": 0.56641669999226
+        },
+        {
+          "id": "E2281",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.24955039999622386
+        },
+        {
+          "id": "E2353",
+          "item": "retirement",
+          "intent": "retirement-proof",
+          "facts": {},
+          "seconds": 0.3377424000063911
+        },
+        {
+          "id": "E1928",
+          "item": "construction",
+          "intent": "policy-self-identity",
+          "facts": {},
+          "seconds": 0.3629861999943387
+        },
+        {
+          "id": "E1947",
+          "item": "repayment",
+          "intent": "policy-repayment-repeat-cap",
+          "facts": {},
+          "seconds": 0.3395040000032168
+        },
+        {
+          "id": "E1968",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.34521280000626575
+        },
+        {
+          "id": "E1994",
+          "item": "repayment",
+          "intent": "policy-repayment-repeat-proof",
+          "facts": {},
+          "seconds": 0.3323672999977134
+        },
+        {
+          "id": "E1962",
+          "item": "construction",
+          "intent": "policy-spouse-identity",
+          "facts": {},
+          "seconds": 0.26508739999553654
+        },
+        {
+          "id": "E1972",
+          "item": "repayment",
+          "intent": null,
+          "facts": {},
+          "seconds": 0.46323739999206737
+        },
+        {
+          "id": "E2120",
+          "item": "construction",
+          "intent": "policy-agent-family",
+          "facts": {},
+          "seconds": 0.39020749999326654
+        },
+        {
+          "id": "E2235",
+          "item": null,
+          "intent": null,
+          "facts": {},
+          "seconds": 0.3626253000111319
+        },
+        {
+          "id": "F1",
+          "item": "departure",
+          "intent": "departure-eligibility",
+          "facts": {
+            "terminated": true,
+            "elsewhere": false,
+            "sealed": null
+          },
+          "seconds": 0.6811007000069367
+        },
+        {
+          "id": "F2",
+          "item": null,
+          "intent": null,
+          "facts": {
+            "terminated": true,
+            "elsewhere": true,
+            "sealed": false
+          },
+          "seconds": 0.43848509999224916
+        },
+        {
+          "id": "F3",
+          "item": "departure",
+          "intent": "departure-eligibility",
+          "facts": {
+            "terminated": null,
+            "elsewhere": null,
+            "sealed": null
+          },
+          "seconds": 0.4686146000021836
+        },
+        {
+          "id": "F4",
+          "item": "retirement",
+          "intent": "retirement-proof",
+          "facts": {
+            "retired": true,
+            "sealed": true,
+            "local_unpaid": false
+          },
+          "seconds": 0.4588190000067698
+        },
+        {
+          "id": "F5",
+          "item": null,
+          "intent": null,
+          "facts": {
+            "retired": false,
+            "sealed": false,
+            "local_unpaid": null
+          },
+          "seconds": 0.5580190000036964
+        },
+        {
+          "id": "F6",
+          "item": "loan",
+          "intent": null,
+          "facts": {
+            "loan_account_ok": true
+          },
+          "seconds": 0.3787128000112716
+        }
+      ]
+    }
+  ]
+}

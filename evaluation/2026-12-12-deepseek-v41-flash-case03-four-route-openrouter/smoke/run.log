@@ -1,0 +1,10 @@
+Building prefix dict from the default dictionary ...
+Loading model from cache C:\Users\user\AppData\Local\Temp\jieba.cache
+Loading model cost 0.613 seconds.
+Prefix dict has been built successfully.
+������� 180 401 179
+�����Ѵ��� 1 / 1
+�����׶���ʱ 31.0 ��
+��ʼ DeepSeek ���� 4
+���� 4 / 4
+ȫ����� {"model": "deepseek-v4.1-flash", "judge_model": "typesafe/jev-1.13", "reasoning_effort": "low", "judge_provider": "openrouter", "evidence_jev_provider": "openrouter", "evidence_jev_model": "typesafe/jev-1.13", "questions": 1, "answers": 4, "phase_s": {"retrieval": 30.986, "generation": 24.882, "grade_deepseek": 0.573}, "new_evaluation_s": 56.441, "api_calls": 4, "api_median_s": 6.204, "generation_failures": 0, "grades": {"deepseek": {"source_wiki": {"partial": 1}, "knowledge_wiki": {"partial": 1}, "traditional": {"pass": 1}, "traditional_jev": {"pass": 1}}}}

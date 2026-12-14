@@ -1,0 +1,48 @@
+Building prefix dict from the default dictionary ...
+Loading model from cache C:\Users\user\AppData\Local\Temp\jieba.cache
+Loading model cost 0.618 seconds.
+Prefix dict has been built successfully.
+完成索引 180 403 179
+检索已处理 10 / 50
+检索已处理 20 / 50
+检索已处理 30 / 50
+检索已处理 40 / 50
+检索已处理 50 / 50
+检索阶段用时 66.4 秒
+开始 DeepSeek 作答 200
+作答重试 0002 source_wiki 1 生成答复为空或引用编号超出证据范围
+作答重试 0002 source_wiki 2 Unterminated string starting at: line 1 column 11 (char 10)
+作答 10 / 200
+作答 20 / 200
+作答 30 / 200
+作答 40 / 200
+作答 50 / 200
+作答 60 / 200
+作答 70 / 200
+作答 80 / 200
+作答 90 / 200
+作答 100 / 200
+作答 110 / 200
+作答 120 / 200
+作答 130 / 200
+作答 140 / 200
+作答 150 / 200
+作答 160 / 200
+作答 170 / 200
+作答 180 / 200
+作答重试 0047 traditional 1 Unterminated string starting at: line 1 column 11 (char 10)
+作答 190 / 200
+作答 200 / 200
+DeepSeek grading: 50
+判分重试 0004 1 JSONDecodeError
+DeepSeek grading: 5 / 50
+DeepSeek grading: 10 / 50
+DeepSeek grading: 15 / 50
+DeepSeek grading: 20 / 50
+DeepSeek grading: 25 / 50
+DeepSeek grading: 30 / 50
+DeepSeek grading: 35 / 50
+DeepSeek grading: 40 / 50
+DeepSeek grading: 45 / 50
+DeepSeek grading: 50 / 50
+全部完成 {"model": "deepseek-v4.1-flash", "judge_model": "deepseek-v4.1-flash", "reasoning_effort": "low", "judge_provider": "rayinai", "evidence_jev_provider": "openrouter", "evidence_jev_model": "typesafe/jev-1.13", "questions": 50, "answers": 200, "phase_s": {"retrieval": 66.386, "generation": 816.158, "grade_deepseek": 150.381}, "new_evaluation_s": 1032.924, "api_calls": 203, "api_median_s": 5.71, "generation_failures": 0, "grades": {"deepseek": {"source_wiki": {"pass": 49, "partial": 1}, "knowledge_wiki": {"pass": 47, "partial": 3}, "traditional": {"pass": 48, "partial": 2}, "traditional_jev": {"pass": 47, "partial": 2, "fail": 1}}}}

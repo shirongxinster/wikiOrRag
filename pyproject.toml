@@ -1,0 +1,7 @@
+[project]
+name = "decisionrag-governance"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "jieba==0.42.1",
+]

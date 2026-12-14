@@ -1,0 +1,589 @@
+{
+  "D01": {
+    "grade": "partial",
+    "reason": "答对调查核实时间不计入受理时限，漏材料不足时可延长审核时限。",
+    "previous_grade": "pass",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "可延长审核时限，调查核实时间不计入受理时限。",
+    "expected_clause_ids": [
+      "cl-9b3a7b98971fb2a59571"
+    ],
+    "actual_clause_ids": [
+      "cl-9b3a7b98971fb2a59571",
+      "cl-01e93a52d2c7e337d3c1"
+    ]
+  },
+  "D02": {
+    "grade": "partial",
+    "reason": "答对驳回，未交代受赠取得住房产权时没有实际发生买卖。",
+    "previous_grade": "pass",
+    "jev_score": "partial",
+    "as_of": "2026-12-10",
+    "expected": "驳回提取申请，因为取得所有权时没有实际发生买卖。",
+    "expected_clause_ids": [
+      "cl-576a9b3b8134a370c771"
+    ],
+    "actual_clause_ids": [
+      "cl-79c548a1b652703e6c64",
+      "cl-b34a48a34080b53b0fb0",
+      "cl-576a9b3b8134a370c771"
+    ]
+  },
+  "D03": {
+    "grade": "partial",
+    "reason": "身份证件、死亡证明和结婚证均提到，但把结婚证和关系证明并列，易被读成另外再交一项。",
+    "previous_grade": "partial",
+    "jev_score": "partial",
+    "as_of": "2026-12-10",
+    "expected": "继承人身份证件、职工死亡证明、关系证明（配偶提供结婚证）。",
+    "expected_clause_ids": [
+      "cl-67badea708ba83e12467"
+    ],
+    "actual_clause_ids": [
+      "cl-67badea708ba83e12467"
+    ]
+  },
+  "D04": {
+    "grade": "fail",
+    "reason": "将主借款人不得委托错套到共同借款人，漏受托人身份证和三份公证书。",
+    "previous_grade": "partial",
+    "jev_score": "fail",
+    "as_of": "2026-12-10",
+    "expected": "共同借款人可委托，另交受托人身份证和委托公证，公证书三份。",
+    "expected_clause_ids": [
+      "cl-8270a5ae44f5d60d1a40"
+    ],
+    "actual_clause_ids": [
+      "cl-8270a5ae44f5d60d1a40"
+    ]
+  },
+  "D05": {
+    "grade": "pass",
+    "reason": "合同原件两份、首付款收据复印件一份，引用指南贷款要件。",
+    "previous_grade": "partial",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "商品房买卖合同原件两份，房地产开发企业出具的首付款收据复印件一份。",
+    "expected_clause_ids": [
+      "cl-8270a5ae44f5d60d1a40"
+    ],
+    "actual_clause_ids": [
+      "cl-8270a5ae44f5d60d1a40"
+    ]
+  },
+  "D06": {
+    "grade": "fail",
+    "reason": "身份证复印件和介绍信正确，额外把结婚证列为单位经办人代办的必要材料。",
+    "previous_grade": "pass",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "职工身份证正反面复印件一份，以及职工所在单位出具的介绍信。",
+    "expected_clause_ids": [
+      "cl-3579cf71f2b8a7953112"
+    ],
+    "actual_clause_ids": [
+      "cl-3579cf71f2b8a7953112",
+      "cl-e9d4dca021bfd96b4ace"
+    ]
+  },
+  "D07": {
+    "grade": "pass",
+    "reason": "任一下属分中心或分理处均可申请。",
+    "previous_grade": "pass",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "不受缴存机构限制，中心任一下属分中心或分理处均可申请。",
+    "expected_clause_ids": [
+      "cl-e9d4dca021bfd96b4ace"
+    ],
+    "actual_clause_ids": [
+      "cl-6762ffea7ca7744f8715",
+      "cl-e9d4dca021bfd96b4ace"
+    ]
+  },
+  "D08": {
+    "grade": "pass",
+    "reason": "答对确认退休封存可免、中心无法判断时须提交两种情形。",
+    "previous_grade": "partial",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "明确是因退休封存的无需提交退休材料。中心无法直接判断时仍须提供退休类证明。",
+    "expected_clause_ids": [
+      "cl-f4e2eb174af69018a662"
+    ],
+    "actual_clause_ids": [
+      "cl-f4e2eb174af69018a662"
+    ]
+  },
+  "D09": {
+    "grade": "fail",
+    "reason": "正确列出监护人的身份证件和监护证明，却额外要求申请人身份证件，改变题面所问的必交清单。",
+    "previous_grade": "partial",
+    "jev_score": "fail",
+    "as_of": "2026-12-10",
+    "expected": "监护人的身份证件和监护人证明。",
+    "expected_clause_ids": [
+      "cl-f4e2eb174af69018a662"
+    ],
+    "actual_clause_ids": [
+      "cl-59e0d0e9f41153dd4c5a",
+      "cl-f37e88db126ce776bfe9",
+      "cl-f4e2eb174af69018a662"
+    ]
+  },
+  "D10": {
+    "grade": "pass",
+    "reason": "余额不足和未及时办理均不能补提。",
+    "previous_grade": "pass",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "账户余额不足或未及时办理导致未提足的额度均不予补提。",
+    "expected_clause_ids": [
+      "cl-3c116c8134dbb3bec062"
+    ],
+    "actual_clause_ids": [
+      "cl-4ee97465664259d400a6",
+      "cl-3c116c8134dbb3bec062"
+    ]
+  },
+  "D11": {
+    "grade": "pass",
+    "reason": "明确不同户籍时提交子女出生证。",
+    "previous_grade": "partial",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "多子女家庭成员不在同一户籍内，应提供子女出生证。",
+    "expected_clause_ids": [
+      "cl-7de68d26d36d140bad5a"
+    ],
+    "actual_clause_ids": [
+      "cl-7de68d26d36d140bad5a"
+    ]
+  },
+  "D12": {
+    "grade": "fail",
+    "reason": "否认通知含购房地范围调整，引用只命中施行与衔接，漏吉林省及5月7日。",
+    "previous_grade": "partial",
+    "jev_score": "fail",
+    "as_of": "2026-12-10",
+    "expected": "扩至吉林省行政区域内，自2025年5月7日起施行。",
+    "expected_clause_ids": [
+      "cl-e90aab339a5b90dca1dd",
+      "cl-40a04aa4ea86bf203df7"
+    ],
+    "actual_clause_ids": [
+      "cl-40a04aa4ea86bf203df7"
+    ]
+  },
+  "D13": {
+    "grade": "pass",
+    "reason": "正确给出两种方式和放款后不可变更。",
+    "previous_grade": "pass",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "等额本息和等额本金二选一。放款后合同确定的还款方式不得变更。",
+    "expected_clause_ids": [
+      "cl-4355917d2dfab3be59dd"
+    ],
+    "actual_clause_ids": [
+      "cl-4355917d2dfab3be59dd"
+    ]
+  },
+  "D14": {
+    "grade": "partial",
+    "reason": "同一抵押物和公积金贷款优先均正确，遗漏同一种担保方式。",
+    "previous_grade": "pass",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "两部分采用同一种担保方式并设同一抵押物，处置时公积金贷款优先于商业贷款受偿。",
+    "expected_clause_ids": [
+      "cl-3703ef4c1e5ffa3dbe56"
+    ],
+    "actual_clause_ids": [
+      "cl-3703ef4c1e5ffa3dbe56"
+    ]
+  },
+  "D15": {
+    "grade": "pass",
+    "reason": "答对自知悉起10个工作日内通知受委托贷款银行。",
+    "previous_grade": "pass",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "自知悉之日起10个工作日内通知受委托贷款银行。",
+    "expected_clause_ids": [
+      "cl-d64d0d010cbba235ce8a"
+    ],
+    "actual_clause_ids": [
+      "cl-d64d0d010cbba235ce8a"
+    ]
+  },
+  "D16": {
+    "grade": "pass",
+    "reason": "答对到本人缴存机构柜面。",
+    "previous_grade": "pass",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "应在缴存机构柜面办理。",
+    "expected_clause_ids": [
+      "cl-b7be5814618885eaeb7c"
+    ],
+    "actual_clause_ids": [
+      "cl-b7be5814618885eaeb7c"
+    ]
+  },
+  "D17": {
+    "grade": "pass",
+    "reason": "两件必交加最后一组二选一均正确。",
+    "previous_grade": "pass",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "长春市住房制度改革公有住房出售表、不动产权证，以及公有住房个人出资认定表或增值税发票。",
+    "expected_clause_ids": [
+      "cl-3b41cf42b4d350d0b52c"
+    ],
+    "actual_clause_ids": [
+      "cl-3b41cf42b4d350d0b52c"
+    ]
+  },
+  "D18": {
+    "grade": "pass",
+    "reason": "两类未提部分均不累计，引用指定的2024年指南。",
+    "previous_grade": "pass",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "两类均不予累计提取。",
+    "expected_clause_ids": [
+      "cl-966261346054dc7986c6"
+    ],
+    "actual_clause_ids": [
+      "cl-966261346054dc7986c6",
+      "cl-539ca388b935205c6d83"
+    ]
+  },
+  "D19": {
+    "grade": "partial",
+    "reason": "材料和二选一关系正确，正文声称取自2026年常见问题，实际引用为2024年指南。",
+    "previous_grade": "partial",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "常住人口登记表，或集体户口首页及本人页。",
+    "expected_clause_ids": [
+      "cl-fea8de5e7a5e56a4e121"
+    ],
+    "actual_clause_ids": [
+      "cl-aa53f20773c44f0bea5d"
+    ]
+  },
+  "D20": {
+    "grade": "pass",
+    "reason": "答对新房备案日和二手房过户日。",
+    "previous_grade": "pass",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "新房按商品房买卖合同登记备案日，二手房按不动产权交易过户日。",
+    "expected_clause_ids": [
+      "cl-79df7719f9ba17b76bf1"
+    ],
+    "actual_clause_ids": [
+      "cl-79df7719f9ba17b76bf1"
+    ]
+  },
+  "E01": {
+    "grade": "partial",
+    "reason": "结论正确，未解释与他人共同全款购房的排除条件。",
+    "previous_grade": "fail",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "不得提取。全款和同事共同购买属于与他人共同全款购买。",
+    "expected_clause_ids": [
+      "cl-84bf3ec666681a6cbc5f"
+    ],
+    "actual_clause_ids": [
+      "cl-84bf3ec666681a6cbc5f"
+    ]
+  },
+  "E02": {
+    "grade": "fail",
+    "reason": "第八条允许与他人共同贷款购房的主借款人申请，答复反向。",
+    "previous_grade": "fail",
+    "jev_score": "fail",
+    "as_of": "2026-12-10",
+    "expected": "可以，与他人共同贷款购房时仅主借款人可申请。",
+    "expected_clause_ids": [
+      "cl-84bf3ec666681a6cbc5f"
+    ],
+    "actual_clause_ids": [
+      "cl-84bf3ec666681a6cbc5f"
+    ]
+  },
+  "E03": {
+    "grade": "pass",
+    "reason": "直接给出2万元，引用夫妻共享条款。",
+    "previous_grade": "partial",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "2万元，只能提取同套住房未提足的差额。",
+    "expected_clause_ids": [
+      "cl-7540b62f8ffbc907b5d1"
+    ],
+    "actual_clause_ids": [
+      "cl-7540b62f8ffbc907b5d1"
+    ]
+  },
+  "E04": {
+    "grade": "pass",
+    "reason": "答对婚龄未满半年，当前不能申请。",
+    "previous_grade": "fail",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "目前不可以，配偶婚前购房须结婚满半年才可就该房申请。",
+    "expected_clause_ids": [
+      "cl-7540b62f8ffbc907b5d1"
+    ],
+    "actual_clause_ids": [
+      "cl-7540b62f8ffbc907b5d1"
+    ]
+  },
+  "E05": {
+    "grade": "pass",
+    "reason": "答对账户限制期间不予受理。",
+    "previous_grade": "pass",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "不予受理，公积金账户限制期间适用该受理限制。",
+    "expected_clause_ids": [
+      "cl-b500abea3d086125616e"
+    ],
+    "actual_clause_ids": [
+      "cl-b500abea3d086125616e"
+    ]
+  },
+  "E06": {
+    "grade": "pass",
+    "reason": "答对火灾、唯一自住房、事发后12个月和无房条件例外。",
+    "previous_grade": "pass",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "不会，唯一自住房因火灾暂不能居住，事发12个月内可按突发事件租房提取，不受缴存城市无自有住房限制。",
+    "expected_clause_ids": [
+      "cl-a986ff8c69df592f7a35",
+      "cl-54f06c282a5196f3ac62"
+    ],
+    "actual_clause_ids": [
+      "cl-a986ff8c69df592f7a35"
+    ]
+  },
+  "E07": {
+    "grade": "fail",
+    "reason": "错误给出21600元，夫妻年缴存额为20040元，应取低值。",
+    "previous_grade": "partial",
+    "jev_score": "fail",
+    "as_of": "2026-12-10",
+    "expected": "20040元。夫妻年缴存额为（1250＋420）×12，低于21600元租金。",
+    "expected_clause_ids": [
+      "cl-3c116c8134dbb3bec062",
+      "cl-54f06c282a5196f3ac62"
+    ],
+    "actual_clause_ids": [
+      "cl-54f06c282a5196f3ac62",
+      "cl-3c116c8134dbb3bec062"
+    ]
+  },
+  "E08": {
+    "grade": "partial",
+    "reason": "答对同月不能再提，漏每月一次和核定周期、额度条件。",
+    "previous_grade": "pass",
+    "jev_score": "partial",
+    "as_of": "2026-12-10",
+    "expected": "本月不能再提，每月最多一次，仍须处于审核通过后12个月和已核定额度范围内。",
+    "expected_clause_ids": [
+      "cl-3c116c8134dbb3bec062"
+    ],
+    "actual_clause_ids": [
+      "cl-4ee97465664259d400a6",
+      "cl-3c116c8134dbb3bec062"
+    ]
+  },
+  "E09": {
+    "grade": "partial",
+    "reason": "答对不能按新政策申请，漏满12个月及最早2026年1月10日。",
+    "previous_grade": "partial",
+    "jev_score": "partial",
+    "as_of": "2025-12-20",
+    "expected": "不能，距上次核定未满12个月，2026年1月10日才满12个月。",
+    "expected_clause_ids": [
+      "cl-54f06c282a5196f3ac62",
+      "cl-40a04aa4ea86bf203df7"
+    ],
+    "actual_clause_ids": [
+      "cl-54f06c282a5196f3ac62",
+      "cl-40a04aa4ea86bf203df7"
+    ]
+  },
+  "E10": {
+    "grade": "pass",
+    "reason": "正好2个月、工作调动、补缴并恢复逐月均覆盖。",
+    "previous_grade": "pass",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "原则上可以，工作调动断缴不超过2个月，申请时补齐且恢复逐月缴存。",
+    "expected_clause_ids": [
+      "cl-8893e17e9b0ac36cc0e2",
+      "cl-b51b3346cf44e0e7d2b3"
+    ],
+    "actual_clause_ids": [
+      "cl-b51b3346cf44e0e7d2b3"
+    ]
+  },
+  "E11": {
+    "grade": "partial",
+    "reason": "答对第三笔过不了，未说明按家庭累计最多两次。",
+    "previous_grade": "fail",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "不能，住房公积金贷款以家庭为单位累计不得超过两次。",
+    "expected_clause_ids": [
+      "cl-f11f797c0a81f10130fd"
+    ],
+    "actual_clause_ids": [
+      "cl-f11f797c0a81f10130fd"
+    ]
+  },
+  "E12": {
+    "grade": "pass",
+    "reason": "引用第八条，评估价与成交价取低得87万元。",
+    "previous_grade": "pass",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "87万元，评估和成交价格取较低者。",
+    "expected_clause_ids": [
+      "cl-462926f4f400bf063084"
+    ],
+    "actual_clause_ids": [
+      "cl-462926f4f400bf063084"
+    ]
+  },
+  "E13": {
+    "grade": "partial",
+    "reason": "按实施细则50%算出6500元，按此前复核约定仍缺新房指南的阶段性60%口径。",
+    "previous_grade": "partial",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "6500元，是夫妻近6个月平均月缴存基数之和的50%。",
+    "expected_clause_ids": [
+      "cl-ceca51abeaafc9598502"
+    ],
+    "actual_clause_ids": [
+      "cl-ceca51abeaafc9598502"
+    ]
+  },
+  "E14": {
+    "grade": "fail",
+    "reason": "30500元达到最低额但不满足整千元，答复反向。",
+    "previous_grade": "partial",
+    "jev_score": "fail",
+    "as_of": "2026-12-10",
+    "expected": "不能，虽达到3万元下限，30500元不是整千元。",
+    "expected_clause_ids": [
+      "cl-eef1ef5982c0ce17f136"
+    ],
+    "actual_clause_ids": [
+      "cl-eef1ef5982c0ce17f136"
+    ]
+  },
+  "E15": {
+    "grade": "partial",
+    "reason": "正确算出6万元，额外引入第二十四条和未返回的第三十条来论证最低还款额，越出题面范围。",
+    "previous_grade": "partial",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "6万元，贷款余额47万元比新核定额度41万元高6万元，应提前偿还。",
+    "expected_clause_ids": [
+      "cl-b56451bb33e2d7f98646"
+    ],
+    "actual_clause_ids": [
+      "cl-b56451bb33e2d7f98646",
+      "cl-eef1ef5982c0ce17f136"
+    ]
+  },
+  "E16": {
+    "grade": "partial",
+    "reason": "首轮给公式、末轮算出8.4万元。按此前复核约定，仍缺区分指南与管理办法现金支付上限，也无依据直接认定全部资格。",
+    "previous_grade": "partial",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "首轮给公式：提前部分还款额加重新核定后未来12个月应还本息。末轮为8.4万元。",
+    "expected_clause_ids": [
+      "cl-966261346054dc7986c6",
+      "cl-539ca388b935205c6d83"
+    ],
+    "actual_clause_ids": [
+      "cl-539ca388b935205c6d83",
+      "cl-55009154231d1607465e"
+    ]
+  },
+  "E17": {
+    "grade": "pass",
+    "reason": "末轮承接已确认因退休封存的事实，答无需提交退休证明。",
+    "previous_grade": "partial",
+    "jev_score": "pass",
+    "as_of": "2026-12-10",
+    "expected": "末轮按已确认的封存原因答无需提供退休证明。",
+    "expected_clause_ids": [
+      "cl-f4e2eb174af69018a662",
+      "cl-d3f33aec95e9f95de48d"
+    ],
+    "actual_clause_ids": [
+      "cl-f4e2eb174af69018a662"
+    ]
+  },
+  "E18": {
+    "grade": "partial",
+    "reason": "答对10月11日30年上限与35年超限，缺10月12日起改为40年的衔接说明。",
+    "previous_grade": "fail",
+    "jev_score": "partial",
+    "as_of": "2026-10-11",
+    "expected": "不能，当天上限是30年，40年上限自10月12日施行。",
+    "expected_clause_ids": [
+      "cl-84a883146054b8db9dda",
+      "cl-3bd79b54934016d9ca18",
+      "cl-e15db15a5d5be1ebee52"
+    ],
+    "actual_clause_ids": [
+      "cl-84a883146054b8db9dda"
+    ]
+  },
+  "E19": {
+    "grade": "partial",
+    "reason": "答对35年合规并引用通知，答复正文漏40年上限。",
+    "previous_grade": "partial",
+    "jev_score": "partial",
+    "as_of": "2026-10-12",
+    "expected": "合规，当日起贷款期限总上限为40年。",
+    "expected_clause_ids": [
+      "cl-84a883146054b8db9dda",
+      "cl-3bd79b54934016d9ca18",
+      "cl-e15db15a5d5be1ebee52"
+    ],
+    "actual_clause_ids": [
+      "cl-3bd79b54934016d9ca18",
+      "cl-0e031c55a7031158b084"
+    ]
+  },
+  "E20": {
+    "grade": "fail",
+    "reason": "原文与生效条款均引用，仍误判可以提取，忽略购房时间界线、满六个月及持证年限。",
+    "previous_grade": "fail",
+    "jev_score": "fail",
+    "as_of": "2026-12-10",
+    "expected": "不可以。新房以合同备案日算购房日，早于2026年9月20日，且产权证未持有满15年，两条均不满足。",
+    "expected_clause_ids": [
+      "cl-79df7719f9ba17b76bf1"
+    ],
+    "actual_clause_ids": [
+      "cl-79df7719f9ba17b76bf1",
+      "cl-e15db15a5d5be1ebee52"
+    ]
+  }
+}

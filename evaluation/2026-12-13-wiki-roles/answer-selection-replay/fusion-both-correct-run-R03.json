@@ -1,0 +1,22 @@
+{
+  "source": "evaluation/2026-12-13-wiki-roles/fusion-both-correct-run/R03.json",
+  "selections": {
+    "traditional": {
+      "choice": "keep",
+      "route": "traditional",
+      "grade": {
+        "grade": "pass",
+        "reason": "回答直接给出归档网页头部“成文日期”为2025年03月11日，与参考答案及归档条款一致，日期表述等价。"
+      }
+    },
+    "wiki": {
+      "choice": "keep",
+      "route": "wiki",
+      "grade": {
+        "grade": "fail",
+        "reason": "归档条款明确显示网页头部“成文日期：2025年03月11日”，可据以回答；该回答却称证据未显示、无法确认，属于可答时拒答。虽提到2025年3月11日，但仅归为落款日期，未正确回答所问的网页头部成文日期。"
+      }
+    }
+  },
+  "seconds": 1.0309999999990396
+}

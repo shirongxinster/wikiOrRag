@@ -1,0 +1,105 @@
+{
+  "traditional": {
+    "27b": {
+      "all": {
+        "pass": 31,
+        "fail": 5,
+        "partial": 4
+      },
+      "D": {
+        "pass": 17,
+        "fail": 1,
+        "partial": 2
+      },
+      "E": {
+        "pass": 14,
+        "fail": 4,
+        "partial": 2
+      }
+    },
+    "9b": {
+      "all": {
+        "pass": 24,
+        "partial": 9,
+        "fail": 7
+      },
+      "D": {
+        "pass": 18,
+        "partial": 2
+      },
+      "E": {
+        "fail": 7,
+        "pass": 6,
+        "partial": 7
+      }
+    },
+    "new_pass": [
+      "D10",
+      "E01",
+      "E04",
+      "E05",
+      "E09",
+      "E10",
+      "E11",
+      "E12",
+      "E18",
+      "E19"
+    ],
+    "lost_pass": [
+      "D03",
+      "D08",
+      "E16"
+    ]
+  },
+  "traditional_jev": {
+    "27b": {
+      "all": {
+        "pass": 33,
+        "partial": 3,
+        "fail": 4
+      },
+      "D": {
+        "pass": 19,
+        "partial": 1
+      },
+      "E": {
+        "pass": 14,
+        "fail": 4,
+        "partial": 2
+      }
+    },
+    "9b": {
+      "all": {
+        "partial": 6,
+        "pass": 27,
+        "fail": 7
+      },
+      "D": {
+        "partial": 2,
+        "pass": 17,
+        "fail": 1
+      },
+      "E": {
+        "fail": 6,
+        "pass": 10,
+        "partial": 4
+      }
+    },
+    "new_pass": [
+      "D01",
+      "D09",
+      "D18",
+      "E01",
+      "E04",
+      "E10",
+      "E12",
+      "E14",
+      "E18"
+    ],
+    "lost_pass": [
+      "D08",
+      "E07",
+      "E20"
+    ]
+  }
+}

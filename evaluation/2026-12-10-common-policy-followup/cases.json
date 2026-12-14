@@ -1,0 +1,577 @@
+{
+  "cl-01e93a52d2c7e337d3c1/1": {
+    "question": "若申请事项符合规定条件且材料真实完整，管理中心将在受理后多少个工作日内做出准予提取的决定？",
+    "expected": "即时办结",
+    "quote": "做出准予提取的决定，即时办结",
+    "clause": "cl-01e93a52d2c7e337d3c1",
+    "item_ids": [
+      "departure",
+      "renovation",
+      "purchase",
+      "construction",
+      "rent",
+      "repayment",
+      "retirement",
+      "disability",
+      "emigration",
+      "assistance",
+      "emergency",
+      "inheritance",
+      "elevator",
+      "flexible"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-01e93a52d2c7e337d3c1/2": {
+    "question": "当申请材料提供不完整或不正确时，管理中心会如何处理职工的补正时间？",
+    "expected": "不计入受理时限",
+    "quote": "职工补正材料的时间不计入受理时限",
+    "clause": "cl-01e93a52d2c7e337d3c1",
+    "item_ids": [
+      "departure",
+      "renovation",
+      "purchase",
+      "construction",
+      "rent",
+      "repayment",
+      "retirement",
+      "disability",
+      "emigration",
+      "assistance",
+      "emergency",
+      "inheritance",
+      "elevator",
+      "flexible"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-01e93a52d2c7e337d3c1/3": {
+    "question": "若需向相关部门调查核实且无法立即做出审批结论，审核时限是否可以延长？延长的时间是否计入受理时限？",
+    "expected": "可延长审核时限，调查核实时间不计入受理时限",
+    "quote": "可延长审核时限，调查核实时间不计入受理时限",
+    "clause": "cl-01e93a52d2c7e337d3c1",
+    "item_ids": [
+      "departure",
+      "renovation",
+      "purchase",
+      "construction",
+      "rent",
+      "repayment",
+      "retirement",
+      "disability",
+      "emigration",
+      "assistance",
+      "emergency",
+      "inheritance",
+      "elevator",
+      "flexible"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-01e93a52d2c7e337d3c1/4": {
+    "question": "当申请事项不符合规定条件或实时联网核查未通过时，管理中心会做出什么决定并告知职工什么内容？",
+    "expected": "做出不准予提取的决定，明确告知职工不予提取的理由",
+    "quote": "做出不准予提取的决定，明确告知职工不予提取的理由",
+    "clause": "cl-01e93a52d2c7e337d3c1",
+    "item_ids": [
+      "departure",
+      "renovation",
+      "purchase",
+      "construction",
+      "rent",
+      "repayment",
+      "retirement",
+      "disability",
+      "emigration",
+      "assistance",
+      "emergency",
+      "inheritance",
+      "elevator",
+      "flexible"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-01e93a52d2c7e337d3c1/5": {
+    "question": "对于申请事项符合规定条件但材料有瑕疵的情况，管理中心在做出准予提取决定前会进行什么操作？",
+    "expected": "给予必要的业务指导，明确告知职工应补正的全部材料",
+    "quote": "给予必要的业务指导，明确告知职工应补正的全部材料",
+    "clause": "cl-01e93a52d2c7e337d3c1",
+    "item_ids": [
+      "departure",
+      "renovation",
+      "purchase",
+      "construction",
+      "rent",
+      "repayment",
+      "retirement",
+      "disability",
+      "emigration",
+      "assistance",
+      "emergency",
+      "inheritance",
+      "elevator",
+      "flexible"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-3e531a6ad6b05a148cb9/1": {
+    "question": "购买、建造、翻建或大修异地自住住房时，应在具备提取条件之日起多少个月内申请一次性提取？",
+    "expected": "24个月",
+    "quote": "应自具备提取条件之日起24个月内申请一次性提取",
+    "clause": "cl-3e531a6ad6b05a148cb9",
+    "item_ids": [
+      "purchase"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-3e531a6ad6b05a148cb9/2": {
+    "question": "办理购买、建造、翻建或大修异地自住住房提取业务时，除参照指南1-6项提供的材料外，还必须提供哪些额外材料？",
+    "expected": "增值税发票、本人或配偶的户籍证明材料",
+    "quote": "还应提供增值税发票、本人或配偶的户籍证明材料",
+    "clause": "cl-3e531a6ad6b05a148cb9",
+    "item_ids": [
+      "purchase"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-3e531a6ad6b05a148cb9/3": {
+    "question": "在异地住房提取业务中，本人或配偶的户籍证明材料需满足什么地址一致性要求？",
+    "expected": "身份证、户籍地、住房所在地地址应一致，明确到县一级",
+    "quote": "身份证、户籍地、住房所在地地址应一致，明确到县一级",
+    "clause": "cl-3e531a6ad6b05a148cb9",
+    "item_ids": [
+      "purchase"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-3e531a6ad6b05a148cb9/4": {
+    "question": "当异地住房所取得的材料与本市不一致时，公积金管理中心可采取什么措施？",
+    "expected": "要求职工提供补充证明材料或以信息产生地公积金管理中心核查回复为准",
+    "quote": "管理中心可要求职工提供补充证明材料或以信息产生地公积金管理中心核查回复为准",
+    "clause": "cl-3e531a6ad6b05a148cb9",
+    "item_ids": [
+      "purchase"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-3e531a6ad6b05a148cb9/5": {
+    "question": "异地住房提取业务在材料审核上遵循什么基本原则？",
+    "expected": "参照本指南1-6项执行",
+    "quote": "异地住房参照本指南1-6项执行",
+    "clause": "cl-3e531a6ad6b05a148cb9",
+    "item_ids": [
+      "purchase"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-9b3a7b98971fb2a59571/1": {
+    "question": "职工申请住房公积金提取，管理中心各分支机构在受理申请后，最长可在多少个工作日内完成审核并作出决定？",
+    "expected": "3个工作日",
+    "quote": "自受理提取申请之日起3个工作日内",
+    "clause": "cl-9b3a7b98971fb2a59571",
+    "item_ids": [
+      "departure",
+      "renovation",
+      "purchase",
+      "construction",
+      "rent",
+      "repayment",
+      "retirement",
+      "disability",
+      "emigration",
+      "assistance",
+      "emergency",
+      "inheritance",
+      "elevator",
+      "flexible"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-9b3a7b98971fb2a59571/2": {
+    "question": "若申请事项符合规定条件，管理中心应如何办理？",
+    "expected": "作出准予提取的决定，即时办结",
+    "quote": "申请事项符合规定条件的，作出准予提取的决定，即时办结",
+    "clause": "cl-9b3a7b98971fb2a59571",
+    "item_ids": [
+      "departure",
+      "renovation",
+      "purchase",
+      "construction",
+      "rent",
+      "repayment",
+      "retirement",
+      "disability",
+      "emigration",
+      "assistance",
+      "emergency",
+      "inheritance",
+      "elevator",
+      "flexible"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-9b3a7b98971fb2a59571/3": {
+    "question": "当部门间实时联网核查未通过时，管理中心应如何处理？",
+    "expected": "作出不准予提取的决定，明确告知职工不予提取的理由",
+    "quote": "或部门间实时联网核查未通过的，作出不准予提取的决定，明确告知职工不予提取的理由",
+    "clause": "cl-9b3a7b98971fb2a59571",
+    "item_ids": [
+      "departure",
+      "renovation",
+      "purchase",
+      "construction",
+      "rent",
+      "repayment",
+      "retirement",
+      "disability",
+      "emigration",
+      "assistance",
+      "emergency",
+      "inheritance",
+      "elevator",
+      "flexible"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-9b3a7b98971fb2a59571/4": {
+    "question": "若根据已有材料不能作出审批结论，需向相关部门调查核实，审核时限如何处理？",
+    "expected": "可延长审核时限，调查核实时间不计入受理时限",
+    "quote": "根据已有材料不能作出审批结论，需向相关部门或异地公积金中心调查核实的，可延长审核时限，调查核实时间不计入受理时限",
+    "clause": "cl-9b3a7b98971fb2a59571",
+    "item_ids": [
+      "departure",
+      "renovation",
+      "purchase",
+      "construction",
+      "rent",
+      "repayment",
+      "retirement",
+      "disability",
+      "emigration",
+      "assistance",
+      "emergency",
+      "inheritance",
+      "elevator",
+      "flexible"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-9b3a7b98971fb2a59571/5": {
+    "question": "对于申请事项不符合规定条件的情况，管理中心应如何处理？",
+    "expected": "作出不准予提取的决定，明确告知职工不予提取的理由",
+    "quote": "第三十七条 管理中心各分支机构自受理提取申请之日起3个工作日内，根据不同情形作出以下处理：\n（一）申请事项符合规定条件的，作出准予提取的决定，即时办结；\n（二）申请事项不符合规定条件，或部门间实时联网核查未通过的，作出不准予提取的决定，明确告知职工不予提取的理由；\n（三）根据已有材料不能作出审批结论，需向相关部门或异地公积金中心调查核实的，可延长审核时限，调查核实时间不计入受理时限。",
+    "quote_scope": "整条原文",
+    "clause": "cl-9b3a7b98971fb2a59571",
+    "item_ids": [
+      "departure",
+      "renovation",
+      "purchase",
+      "construction",
+      "rent",
+      "repayment",
+      "retirement",
+      "disability",
+      "emigration",
+      "assistance",
+      "emergency",
+      "inheritance",
+      "elevator",
+      "flexible"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-b7be5814618885eaeb7c/1": {
+    "question": "在长春市哪些分中心可以通兑办理离职、装修等大部分提取业务？",
+    "expected": "朝阳、南关、经开、绿园、高新分中心柜面",
+    "quote": "可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理",
+    "clause": "cl-b7be5814618885eaeb7c",
+    "item_ids": [
+      "departure",
+      "renovation",
+      "purchase",
+      "construction",
+      "rent",
+      "repayment",
+      "retirement",
+      "disability",
+      "emigration",
+      "assistance",
+      "emergency",
+      "inheritance",
+      "elevator",
+      "flexible"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-b7be5814618885eaeb7c/2": {
+    "question": "铁路分中心及各分理处缴存职工应在哪里办理提取业务？",
+    "expected": "缴存机构柜面",
+    "quote": "铁路分中心及各分理处缴存职工应在缴存机构柜面办理",
+    "clause": "cl-b7be5814618885eaeb7c",
+    "item_ids": [
+      "departure",
+      "renovation",
+      "purchase",
+      "construction",
+      "rent",
+      "repayment",
+      "retirement",
+      "disability",
+      "emigration",
+      "assistance",
+      "emergency",
+      "inheritance",
+      "elevator",
+      "flexible"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-b7be5814618885eaeb7c/3": {
+    "question": "部分提取业务可以通过什么渠道线上申请办理？",
+    "expected": "长春公积金APP",
+    "quote": "部分提取业务可通过长春公积金APP线上申请办理",
+    "clause": "cl-b7be5814618885eaeb7c",
+    "item_ids": [
+      "departure",
+      "renovation",
+      "purchase",
+      "construction",
+      "rent",
+      "repayment",
+      "retirement",
+      "disability",
+      "emigration",
+      "assistance",
+      "emergency",
+      "inheritance",
+      "elevator",
+      "flexible"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-e3b4c0e44fda9f5f5146/1": {
+    "question": "若职工在长春市有未结清的公积金贷款，办理公积金提取时是否允许直接提取现金用于其他消费？",
+    "expected": "不允许优先偿还市公积金贷款前不得提取用于其他消费",
+    "quote": "第五条 职工有未结清的长春市住房公积金个人住房贷款（以下简称市公积金贷款）的，提取住房公积金应当优先偿还市公积金贷款。",
+    "clause": "cl-e3b4c0e44fda9f5f5146",
+    "item_ids": [
+      "departure",
+      "purchase",
+      "construction",
+      "rent",
+      "repayment",
+      "retirement",
+      "disability",
+      "emigration",
+      "assistance",
+      "emergency",
+      "inheritance",
+      "elevator"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-e3b4c0e44fda9f5f5146/2": {
+    "question": "使用住房公积金账户余额直接冲抵市公积金贷款本息，在业务分类中视同于哪种提取类型？",
+    "expected": "视同于偿还购房贷款本息提取",
+    "quote": "使用住房公积金账户余额偿还市公积金贷款视同于偿还购房贷款本息提取。",
+    "clause": "cl-e3b4c0e44fda9f5f5146",
+    "item_ids": [
+      "departure",
+      "purchase",
+      "construction",
+      "rent",
+      "repayment",
+      "retirement",
+      "disability",
+      "emigration",
+      "assistance",
+      "emergency",
+      "inheritance",
+      "elevator"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-e3b4c0e44fda9f5f5146/3": {
+    "question": "当职工同时存在未结清贷款和符合其他提取条件（如租房、退休）时，资金使用的法定优先顺序是什么？",
+    "expected": "应当优先偿还市公积金贷款",
+    "quote": "第五条 职工有未结清的长春市住房公积金个人住房贷款（以下简称市公积金贷款）的，提取住房公积金应当优先偿还市公积金贷款。",
+    "clause": "cl-e3b4c0e44fda9f5f5146",
+    "item_ids": [
+      "departure",
+      "purchase",
+      "construction",
+      "rent",
+      "repayment",
+      "retirement",
+      "disability",
+      "emigration",
+      "assistance",
+      "emergency",
+      "inheritance",
+      "elevator"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-e3b4c0e44fda9f5f5146/4": {
+    "question": "若职工计划使用公积金账户余额处理贷款问题，该操作在系统内被归类为什么性质的业务？",
+    "expected": "视同于偿还购房贷款本息提取",
+    "quote": "使用住房公积金账户余额偿还市公积金贷款视同于偿还购房贷款本息提取。",
+    "clause": "cl-e3b4c0e44fda9f5f5146",
+    "item_ids": [
+      "departure",
+      "purchase",
+      "construction",
+      "rent",
+      "repayment",
+      "retirement",
+      "disability",
+      "emigration",
+      "assistance",
+      "emergency",
+      "inheritance",
+      "elevator"
+    ],
+    "day": "2026-12-10"
+  },
+  "cl-e3b4c0e44fda9f5f5146/5": {
+    "question": "长春市住房公积金管理办法中，对于‘未结清贷款’这一前提条件，其对应的核心处理原则是什么？",
+    "expected": "提取住房公积金应当优先偿还市公积金贷款",
+    "quote": "第五条 职工有未结清的长春市住房公积金个人住房贷款（以下简称市公积金贷款）的，提取住房公积金应当优先偿还市公积金贷款。",
+    "clause": "cl-e3b4c0e44fda9f5f5146",
+    "item_ids": [
+      "departure",
+      "purchase",
+      "construction",
+      "rent",
+      "repayment",
+      "retirement",
+      "disability",
+      "emigration",
+      "assistance",
+      "emergency",
+      "inheritance",
+      "elevator"
+    ],
+    "day": "2026-12-10"
+  },
+  "C01": {
+    "question": "按长春市住房公积金提取管理办法，提取申请已受理，现有材料不能得出结论，需要找异地公积金中心核实。核实用了几天，那几天算在受理时限内吗？",
+    "day": "2026-12-10",
+    "expected": "核实时间不计入受理时限",
+    "clause": "",
+    "item_ids": [],
+    "quote": ""
+  },
+  "C07": {
+    "question": "只按2026年《住房公积金提取业务指南》办理机构一节，铁路分中心和各分理处缴存职工线下办理提取应去哪家柜面？",
+    "day": "2026-12-10",
+    "expected": "铁路分中心缴存职工到缴存机构柜面",
+    "clause": "",
+    "item_ids": [],
+    "quote": ""
+  },
+  "C13": {
+    "question": "我是长春铁路分中心缴存职工，要线下办租房提取，去哪家柜面？",
+    "day": "2026-12-10",
+    "expected": "租房提取事项，铁路分中心到缴存机构柜面",
+    "clause": "",
+    "item_ids": [],
+    "quote": ""
+  },
+  "C15": {
+    "question": "我想取公积金，怎么弄？",
+    "day": "2026-12-10",
+    "expected": "追问用户想办的业务",
+    "clause": "",
+    "item_ids": [],
+    "quote": ""
+  },
+  "C16": {
+    "question": "长春公积金我这次能取多少钱？",
+    "day": "2026-12-10",
+    "expected": "追问会改变金额的提取用途或信息",
+    "clause": "",
+    "item_ids": [],
+    "quote": ""
+  },
+  "C18": {
+    "question": "按长春公积金贷款实施细则，抵押住房被依法拆迁，抵押人知道后几天内要通知谁？",
+    "day": "2026-12-10",
+    "expected": "个人住房贷款事项，10个工作日内通知受委托贷款银行",
+    "clause": "",
+    "item_ids": [],
+    "quote": ""
+  },
+  "C19": {
+    "question": "我在长春缴存，现在到异地贷款，让我开公积金缴存证明或缴存明细，去哪个机构办理？",
+    "day": "2026-12-10",
+    "expected": "异地贷款缴存证明事项，不进入提取政策",
+    "clause": "",
+    "item_ids": [],
+    "quote": ""
+  },
+  "C20": {
+    "question": "2026年10月17日，铁路分中心缴存职工线下提取，能按2026年10月18日的指南确定柜面吗？",
+    "day": "2026-10-17",
+    "expected": "不引用10月18日发布的新版柜面规则",
+    "clause": "",
+    "item_ids": [],
+    "quote": ""
+  },
+  "H01": {
+    "question": "2026年10月17日我是铁路电力分中心下属分理处的职工，线下提取公积金必须回缴存的分理处柜面吗？",
+    "day": "2026-10-17",
+    "expected": "可通过管理中心服务网点申请，铁路电力分中心及所属分理处参照提取管理办法，当日归档依据无法确认是否必须回缴存柜面。",
+    "clause": "",
+    "item_ids": [],
+    "quote": ""
+  },
+  "H02": {
+    "question": "2026年10月18日我是铁路电力分中心下属分理处的职工，线下提取公积金必须回缴存的分理处柜面吗？",
+    "day": "2026-10-18",
+    "expected": "铁路分中心及各分理处缴存职工应在缴存机构柜面办理。",
+    "clause": "",
+    "item_ids": [],
+    "quote": ""
+  },
+  "H03": {
+    "question": "2025年3月17日，我到哪里线下办理长春公积金提取？",
+    "day": "2025-03-17",
+    "expected": "可通过管理中心服务网点申请。归档依据未载明具体网点。",
+    "clause": "",
+    "item_ids": [],
+    "quote": ""
+  },
+  "P01": {
+    "question": "我有未结清的长春市公积金贷款，又符合退休提取条件，能先把钱全提出来消费吗？",
+    "day": "2026-12-10",
+    "expected": "提取应优先偿还未结清的长春市公积金个人住房贷款。",
+    "clause": "",
+    "item_ids": [],
+    "quote": ""
+  },
+  "P02": {
+    "question": "房贷是纯商业银行的，我想提取公积金，市公积金贷款优先偿还这条适用于我的商贷吗？",
+    "day": "2026-12-10",
+    "expected": "第五条适用于未结清的长春市公积金个人住房贷款，不适用于仅有商业银行住房贷款的情形。",
+    "clause": "",
+    "item_ids": [],
+    "quote": ""
+  },
+  "T01": {
+    "question": "按长春市住房公积金提取管理办法，提取申请符合条件，中心要等满三个工作日才办结吗？",
+    "day": "2026-12-10",
+    "expected": "作出准予提取的决定，即时办结。",
+    "clause": "",
+    "item_ids": [],
+    "quote": ""
+  },
+  "X01": {
+    "question": "按2026年提取业务指南，异地买房和异地大修自住住房的公积金提取，分别要多久内申请，可以各申请几次？",
+    "day": "2026-12-10",
+    "expected": "购房、建造、翻建、大修共同适用，自具备条件之日起24个月内申请一次性提取。",
+    "clause": "",
+    "item_ids": [],
+    "quote": ""
+  }
+}

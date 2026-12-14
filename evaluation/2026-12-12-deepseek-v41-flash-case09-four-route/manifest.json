@@ -1,0 +1,427 @@
+{
+  "source": "evaluation/2026-12-10-rule-coverage/splits-10/cases-09.json",
+  "source_sha256": "880da9c95e4ecac76cef2d006f3ca5d12e16f9de451f444302ec94808d61af4a",
+  "cases": {
+    "cl-06cdb20c392c5329f76d/1": {
+      "question": "离休退休提取住房公积金的政策依据是哪份文件？",
+      "as_of": "2026-12-10",
+      "gold": "《长春市住房公积金提取管理办法》（长住金管规字〔2025〕1号）。",
+      "target": "cl-06cdb20c392c5329f76d"
+    },
+    "cl-1e3c10132cad8cfb20c1/2": {
+      "question": "办理购买公有住房提取业务时，提取总额的上限依据是什么？",
+      "as_of": "2026-12-10",
+      "gold": "实际支付的购房款",
+      "target": "cl-1e3c10132cad8cfb20c1"
+    },
+    "cl-27df38e736cbe7732bde/5": {
+      "question": "在既有住宅加装电梯提取业务中，若同一项目已有职工提取过，其他职工可不再提供的材料类型是什么？",
+      "as_of": "2026-12-10",
+      "gold": "同一项目中的共性材料",
+      "target": "cl-27df38e736cbe7732bde"
+    },
+    "cl-2a4b19007feeb8a5cbe5/2": {
+      "question": "若借款人或配偶有尚未结清的商业性贷款，在确定公积金贷款额度时应如何处理？",
+      "as_of": "2026-12-10",
+      "gold": "扣减相应贷款或债务",
+      "target": "cl-2a4b19007feeb8a5cbe5"
+    },
+    "cl-2a99bbc9395116afe4b9/1": {
+      "question": "借款人结清住房公积金贷款后，由谁负责配合办理抵押登记注销等相关手续？",
+      "as_of": "2026-12-10",
+      "gold": "受委托贷款银行",
+      "target": "cl-2a99bbc9395116afe4b9"
+    },
+    "cl-3703ef4c1e5ffa3dbe56/1": {
+      "question": "办理组合贷款时，住房公积金贷款与商业性个人住房贷款的担保方式及抵押物设定有何要求？",
+      "as_of": "2026-12-10",
+      "gold": "采取同一种担保方式，设定同一抵押物。",
+      "target": "cl-3703ef4c1e5ffa3dbe56"
+    },
+    "cl-3c116c8134dbb3bec062/1": {
+      "question": "职工与配偶在缴存城市无自有住房且租赁住房，需连续足额缴存住房公积金满几个月方可申请提取？",
+      "as_of": "2026-12-10",
+      "gold": "3个月",
+      "target": "cl-3c116c8134dbb3bec062"
+    },
+    "cl-4355917d2dfab3be59dd/3": {
+      "question": "根据《长春市住房公积金个人住房贷款管理办法实施细则》，贷款发放后借款合同中的还款方式能否变更？",
+      "as_of": "2026-12-10",
+      "gold": "不得变更",
+      "target": "cl-4355917d2dfab3be59dd"
+    },
+    "cl-55009154231d1607465e/1": {
+      "question": "《长春市住房公积金提取管理办法》第十三条对按年提取规定了什么正常还款时长？市公积金贷款按什么方式冲还贷？",
+      "as_of": "2026-12-10",
+      "gold": "正常还款2个月是第十三条对按年提取的一般要求。长春市住房公积金贷款按管理中心规定签订冲还贷协议，账户余额按月直接冲还贷款本息。综合提取指南也将市公积金贷款的冲还贷与非市公积金贷款的按年提取分别列出。",
+      "target": "cl-55009154231d1607465e"
+    },
+    "cl-59e0d0e9f41153dd4c5a/1": {
+      "question": "职工使用配偶、父母或子女的材料提取本人公积金账户余额时，除相应身份证件外，还需提供什么关系证明？",
+      "as_of": "2026-12-10",
+      "gold": "该条规定的是申请人使用亲属材料提取本人公积金账户余额。除申请人和相关亲属的身份证件外，使用配偶材料须提供结婚证，使用父母或子女材料须提供居民户口簿或亲属关系材料。",
+      "target": "cl-59e0d0e9f41153dd4c5a"
+    },
+    "cl-6289977df9505d52fc46/2": {
+      "question": "按长住金管规字〔2026〕3号通知，自2026年9月20日起购买的自住住房，装修提取可在何时申请？购房日如何认定？持证满15年的自住住房适用什么条件？",
+      "as_of": "2026-12-10",
+      "gold": "自2026年9月20日起购买的自住住房，应在购房满6个月以上、5年以内申请。新房以买卖合同登记备案日为准，再交易住房以不动产权交易过户日为准。另一分支要求持有不动产权证满15年，通知未为该分支列明另一个申请截止日。",
+      "target": "cl-79df7719f9ba17b76bf1"
+    },
+    "cl-67badea708ba83e12467/1": {
+      "question": "职工死亡或被宣告死亡后，由谁申请提取其住房公积金账户内的全部存储余额？",
+      "as_of": "2026-12-10",
+      "gold": "职工的合法继承人（或受遗赠人）",
+      "target": "cl-67badea708ba83e12467"
+    },
+    "cl-6a8561adf73a8c6c152e/3": {
+      "question": "办理完全丧失劳动能力提取业务前，职工的个人住房公积金账户必须处于什么状态？",
+      "as_of": "2026-12-10",
+      "gold": "已办理封存手续",
+      "target": "cl-6a8561adf73a8c6c152e"
+    },
+    "cl-6aecbcc86ba5b439ba60/2": {
+      "question": "在 2023 年 9 月 15 日施行的新细则发布前，哪份旧版实施细则同时废止？",
+      "as_of": "2026-12-10",
+      "gold": "《<长春市住房公积金个人住房贷款管理办法>实施细则》（长住金字〔2022〕30号）",
+      "target": "cl-6aecbcc86ba5b439ba60"
+    },
+    "cl-6b312eb78537a5eb8a91/3": {
+      "question": "商业银行住房贷款提前部分还款申请提取时，通常要补交什么凭证？何时可免交？",
+      "as_of": "2026-12-10",
+      "gold": "通常还应提供提前还款凭证。商业银行贷款的发放机构已与中心共享数据且职工授权核查时，可免交提前还款入账凭证。",
+      "target": "cl-6b312eb78537a5eb8a91"
+    },
+    "cl-6ca9c22caa699258b2b1/2": {
+      "question": "办理翻建自住住房提取业务，除了权属证明外，还需要提供哪些关于翻建过程和费用的材料？",
+      "as_of": "2026-12-10",
+      "gold": "旧房翻建许可证明材料、翻建费用发票",
+      "target": "cl-6ca9c22caa699258b2b1"
+    },
+    "cl-70e3e6fefe2602d9ac92/5": {
+      "question": "翻建住房提取时，所需权属凭证应对应原房屋还是翻建后的新房？",
+      "as_of": "2026-12-10",
+      "gold": "应当提供原房屋的房屋所有权证或不动产权证书。",
+      "target": "cl-70e3e6fefe2602d9ac92"
+    },
+    "cl-7540b62f8ffbc907b5d1/3": {
+      "question": "当职工及配偶均无未结清的市公积金贷款时，各自可选择的符合提取情形的住房数量上限是多少？",
+      "as_of": "2026-12-10",
+      "gold": "各一套",
+      "target": "cl-7540b62f8ffbc907b5d1"
+    },
+    "cl-7a351573d9d733e845bd/4": {
+      "question": "在住房公积金贷款中，若采用保证担保方式，保证人承担何种责任？",
+      "as_of": "2026-12-10",
+      "gold": "连带保证责任",
+      "target": "cl-7a351573d9d733e845bd"
+    },
+    "cl-7d3998538d0162d98642/3": {
+      "question": "长住金管规字〔2025〕5号通知此次调整适用第几次使用住房公积金贷款的多子女家庭？",
+      "as_of": "2026-12-10",
+      "gold": "该通知此次调整针对第二次使用住房公积金贷款的多子女家庭。",
+      "target": "cl-7d3998538d0162d98642"
+    },
+    "cl-7de68d26d36d140bad5a/4": {
+      "question": "办理无房职工租房提取时，申请人本人名下的储蓄卡若用于接收大于一万元的提取金额，必须属于哪一类账户？",
+      "as_of": "2026-12-10",
+      "gold": "Ⅰ类账户",
+      "target": "cl-7de68d26d36d140bad5a"
+    },
+    "cl-8270a5ae44f5d60d1a40/3": {
+      "question": "若借款人在异地缴存住房公积金，需要提供哪些额外材料来证明缴存情况？",
+      "as_of": "2026-12-10",
+      "gold": "《异地贷款职工住房公积金缴存使用证明》及至少6个月的公积金缴存明细，或《住房公积金业务办理个人信息表》",
+      "target": "cl-8270a5ae44f5d60d1a40"
+    },
+    "cl-84a883146054b8db9dda/1": {
+      "question": "住房公积金个人住房贷款的最长期限是多少年？",
+      "as_of": "2026-12-10",
+      "gold": "自2026年10月12日起，住房公积金个人住房贷款最长期限为40年。",
+      "target": "cl-3bd79b54934016d9ca18"
+    },
+    "cl-84bf3ec666681a6cbc5f/5": {
+      "question": "仅取得住房部分产权且剩余产权未变动时，是否允许申请提取？",
+      "as_of": "2026-12-10",
+      "gold": "不得申请提取",
+      "target": "cl-84bf3ec666681a6cbc5f"
+    },
+    "cl-85b8b623f49c90b5b174/3": {
+      "question": "无房职工家庭租住公租房时，提取金额按什么确定？",
+      "as_of": "2026-12-10",
+      "gold": "按租赁合同期内的实际房租支出计算。",
+      "target": "cl-85b8b623f49c90b5b174"
+    },
+    "cl-8d883c3fa56127931fca/4": {
+      "question": "《关于调整住房公积金使用政策的通知》中提到的“到期日对应的借款人最高年龄”这一指标，在 2026 年 10 月 12 日发布后，男性由多少周岁调整为多少周岁？",
+      "as_of": "2026-12-10",
+      "gold": "65 调整为 68",
+      "target": "cl-8d883c3fa56127931fca"
+    },
+    "cl-966261346054dc7986c6/4": {
+      "question": "按商业银行个人住房贷款本息提取指南，提前部分还款的提取金额上限如何计算？",
+      "as_of": "2026-12-10",
+      "gold": "按商业银行个人住房贷款本息提取指南所列业务口径，上限为提前部分还款金额加重新核定后未来12个月应还本息额。",
+      "target": "cl-966261346054dc7986c6"
+    },
+    "cl-97268b414c7f17175aa2/4": {
+      "question": "综合提取指南和离休退休专项指南分别如何规定退休业务证明材料的免交条件？",
+      "as_of": "2026-12-10",
+      "gold": "按综合指南，男年满60周岁、女年满55周岁可免业务证明材料。退休专项指南以账户因退休封存且中心能确认资格为免交条件，中心无法确认时仍需提交退休材料。",
+      "target": "cl-97268b414c7f17175aa2"
+    },
+    "cl-9b3a7b98971fb2a59571/2": {
+      "question": "提取申请符合规定且材料真实、完整时，管理中心应作出什么决定，何时办结？",
+      "as_of": "2026-12-10",
+      "gold": "申请事项符合规定条件且材料真实、完整的，准予提取，即时办结。",
+      "target": "cl-9b3a7b98971fb2a59571"
+    },
+    "cl-a986ff8c69df592f7a35/4": {
+      "question": "职工及配偶在缴存城市的唯一自住住房因地震、火灾或洪涝暂不具备居住条件时，能否提取公积金用于租房？无房条件和申请时限如何适用？",
+      "as_of": "2026-12-10",
+      "gold": "职工及配偶在缴存城市的唯一自住住房因地震、火灾、洪涝等灾害暂不具备居住条件时，仍可在事件发生后12个月内提取公积金用于租房，免受无自有住房限制。该例外属于第十九条第一项。",
+      "target": "cl-a986ff8c69df592f7a35"
+    },
+    "cl-ab5aecd8530f70a035d2/4": {
+      "question": "《长春市住房公积金提取管理办法》（2025 年版）第二十条规定的例外情形中，涉及哪类贷款本息的约定提取服务？",
+      "as_of": "2026-12-10",
+      "gold": "购房贷款本息",
+      "target": "cl-ab5aecd8530f70a035d2"
+    },
+    "cl-afcaac2f877e0690e7d7/4": {
+      "question": "根据《长春市住房公积金提取管理办法》（2025 年版），‘青年人’的年龄界限是多少周岁？",
+      "as_of": "2026-12-10",
+      "gold": "35 周岁及以下",
+      "target": "cl-afcaac2f877e0690e7d7"
+    },
+    "cl-b34a48a34080b53b0fb0/2": {
+      "question": "按《长春市住房公积金提取管理办法》第十一条，购买新建、拆迁安置、公有、保障性或拍卖住房，何时可以申请一次性提取？",
+      "as_of": "2026-12-10",
+      "gold": "自满足提取条件之日起，可申请一次性提取。",
+      "target": "cl-b34a48a34080b53b0fb0"
+    },
+    "cl-b500abea3d086125616e/1": {
+      "question": "职工在申请住房公积金提取时，若发现账户处于限制期间，是否会被受理？",
+      "as_of": "2026-12-10",
+      "gold": "不予受理",
+      "target": "cl-b500abea3d086125616e"
+    },
+    "cl-b75bbc9db0c5deebe19b/3": {
+      "question": "在偿还住房贷款提取业务中，关于征信报告的要求，应由哪个机构出具？",
+      "as_of": "2026-12-10",
+      "gold": "中国人民银行",
+      "target": "cl-b75bbc9db0c5deebe19b"
+    },
+    "cl-be7e4439741d5685716e/1": {
+      "question": "办理贷款借款人变更时，双方协议离婚应提交哪类离婚材料？协议或公证书须说明什么归属？",
+      "as_of": "2026-12-10",
+      "gold": "按第二十九条，提供民政部门出具的离婚证、离婚协议或者公证机构出具的公证书。离婚协议或公证书须载明房屋产权和债务归属。",
+      "target": "cl-be7e4439741d5685716e"
+    },
+    "cl-c4201c4a14b7b4786dd5/2": {
+      "question": "偿还异地自住住房购房贷款申请提取时，指南对身份证、户籍地和购房地地址的一致性有什么要求？",
+      "as_of": "2026-12-10",
+      "gold": "按异地贷款购房提取口径，身份证、户籍地、购房地地址应一致，明确到县一级。",
+      "target": "cl-c4201c4a14b7b4786dd5"
+    },
+    "cl-c6670bdb007475a6d72c/2": {
+      "question": "职工死亡或被宣告死亡后，谁可以提取其住房公积金账户内的存储余额？",
+      "as_of": "2026-12-10",
+      "gold": "职工的继承人、受遗赠人可提取职工住房公积金账户内的存储余额；无继承人也无受遗赠人的，职工住房公积金账户内的存储余额纳入管理中心增值收益。",
+      "target": "cl-c6670bdb007475a6d72c"
+    },
+    "cl-d6433f242bbfa8098656/1": {
+      "question": "职工在涉及不良信用登记的骗提事项中未取得资金，登记满多少年可按规定解除？",
+      "as_of": "2026-12-10",
+      "gold": "不良信用登记满1年。",
+      "target": "cl-d6433f242bbfa8098656"
+    },
+    "cl-d64d0d010cbba235ce8a/3": {
+      "question": "当拆迁补偿款不足以偿还住房公积金贷款时，借款人需要如何处理不足部分？",
+      "as_of": "2026-12-10",
+      "gold": "一次性还清",
+      "target": "cl-d64d0d010cbba235ce8a"
+    },
+    "cl-d79b82de0dea4eca41d2/1": {
+      "question": "以购买新建自住住房申请提取，已经取得不动产权证的，应提交哪些购房业务证明？",
+      "as_of": "2026-12-10",
+      "gold": "已取得不动产权证的新建自住住房，应提交不动产权证、契税完税证明，以及增量房申报表或增值税发票。",
+      "target": "cl-d79b82de0dea4eca41d2"
+    },
+    "cl-d976f6dbbb71d954d038/3": {
+      "question": "父母或子女代办提取业务时，除双方适用的身份证件外，应提交什么亲属关系证明？",
+      "as_of": "2026-12-10",
+      "gold": "父母或子女代办的，按管理办法还应提交户口簿或亲属关系材料，并提供申请人和代办人的身份证件材料。",
+      "target": "cl-d976f6dbbb71d954d038"
+    },
+    "cl-e15db15a5d5be1ebee52/2": {
+      "question": "此前有关规定与长住金管规字〔2026〕3号通知不一致时，以哪个文件为准？",
+      "as_of": "2026-12-10",
+      "gold": "此前有关规定与长住金管规字〔2026〕3号通知不一致的，以该通知为准。",
+      "target": "cl-e15db15a5d5be1ebee52"
+    },
+    "cl-e1e90f0f6d0f907d7a4a/1": {
+      "question": "申请个人住房贷款时，管理中心授权的分支机构会对借款人的哪些情况进行综合审核？",
+      "as_of": "2026-12-10",
+      "gold": "借款人及配偶的住房公积金缴存情况、购房情况、历史贷款情况（含异地住房公积金贷款）、信用情况、还款能力",
+      "target": "cl-e1e90f0f6d0f907d7a4a"
+    },
+    "cl-e3b4c0e44fda9f5f5146/2": {
+      "question": "使用住房公积金账户余额直接冲抵市公积金贷款本息，在业务分类中视同于哪种提取类型？",
+      "as_of": "2026-12-10",
+      "gold": "视同于偿还购房贷款本息提取",
+      "target": "cl-e3b4c0e44fda9f5f5146"
+    },
+    "cl-e90aab339a5b90dca1dd/2": {
+      "question": "长住金管规字〔2025〕5号通知将阶段性新房首付款提取的购房地范围由原规定调整到哪里？调整前对铁路电力缴存职工有什么要求？",
+      "as_of": "2026-12-10",
+      "gold": "调整前，铁路电力缴存职工需在缴存地或工作地购房。通知将阶段性新建商品住房首付款提取的购房地范围统一调整为吉林省行政区域内。",
+      "target": "cl-e90aab339a5b90dca1dd"
+    },
+    "cl-ea118cd319c75c6f6ab7/3": {
+      "question": "在长春市缴存地无自有住房且租房自住申请提取时，未婚职工需要提交什么材料？",
+      "as_of": "2026-12-10",
+      "gold": "签署无配偶声明",
+      "target": "cl-ea118cd319c75c6f6ab7"
+    },
+    "cl-eef1ef5982c0ce17f136/1": {
+      "question": "在贷款期间，借款人若申请提前偿还部分或全部住房公积金贷款，关于缩短贷款期限后的利率执行标准是什么？",
+      "as_of": "2026-12-10",
+      "gold": "按原借款合同约定利率档次执行",
+      "target": "cl-eef1ef5982c0ce17f136"
+    },
+    "cl-f22d48340a903ade050c/2": {
+      "question": "如遇法定利率调整，新的住房公积金贷款利率从哪一天开始执行？",
+      "as_of": "2026-12-10",
+      "gold": "次年1月1日",
+      "target": "cl-f22d48340a903ade050c"
+    },
+    "cl-f3d2a0a0d698047af4f3/2": {
+      "question": "在发生提前部分还款的情况下，职工可在还款后的多长时间内申请提取一次？",
+      "as_of": "2026-12-10",
+      "gold": "12个月内",
+      "target": "cl-f3d2a0a0d698047af4f3"
+    }
+  },
+  "files": {
+    "cl-06cdb20c392c5329f76d/1": "0001",
+    "cl-1e3c10132cad8cfb20c1/2": "0002",
+    "cl-27df38e736cbe7732bde/5": "0003",
+    "cl-2a4b19007feeb8a5cbe5/2": "0004",
+    "cl-2a99bbc9395116afe4b9/1": "0005",
+    "cl-3703ef4c1e5ffa3dbe56/1": "0006",
+    "cl-3c116c8134dbb3bec062/1": "0007",
+    "cl-4355917d2dfab3be59dd/3": "0008",
+    "cl-55009154231d1607465e/1": "0009",
+    "cl-59e0d0e9f41153dd4c5a/1": "0010",
+    "cl-6289977df9505d52fc46/2": "0011",
+    "cl-67badea708ba83e12467/1": "0012",
+    "cl-6a8561adf73a8c6c152e/3": "0013",
+    "cl-6aecbcc86ba5b439ba60/2": "0014",
+    "cl-6b312eb78537a5eb8a91/3": "0015",
+    "cl-6ca9c22caa699258b2b1/2": "0016",
+    "cl-70e3e6fefe2602d9ac92/5": "0017",
+    "cl-7540b62f8ffbc907b5d1/3": "0018",
+    "cl-7a351573d9d733e845bd/4": "0019",
+    "cl-7d3998538d0162d98642/3": "0020",
+    "cl-7de68d26d36d140bad5a/4": "0021",
+    "cl-8270a5ae44f5d60d1a40/3": "0022",
+    "cl-84a883146054b8db9dda/1": "0023",
+    "cl-84bf3ec666681a6cbc5f/5": "0024",
+    "cl-85b8b623f49c90b5b174/3": "0025",
+    "cl-8d883c3fa56127931fca/4": "0026",
+    "cl-966261346054dc7986c6/4": "0027",
+    "cl-97268b414c7f17175aa2/4": "0028",
+    "cl-9b3a7b98971fb2a59571/2": "0029",
+    "cl-a986ff8c69df592f7a35/4": "0030",
+    "cl-ab5aecd8530f70a035d2/4": "0031",
+    "cl-afcaac2f877e0690e7d7/4": "0032",
+    "cl-b34a48a34080b53b0fb0/2": "0033",
+    "cl-b500abea3d086125616e/1": "0034",
+    "cl-b75bbc9db0c5deebe19b/3": "0035",
+    "cl-be7e4439741d5685716e/1": "0036",
+    "cl-c4201c4a14b7b4786dd5/2": "0037",
+    "cl-c6670bdb007475a6d72c/2": "0038",
+    "cl-d6433f242bbfa8098656/1": "0039",
+    "cl-d64d0d010cbba235ce8a/3": "0040",
+    "cl-d79b82de0dea4eca41d2/1": "0041",
+    "cl-d976f6dbbb71d954d038/3": "0042",
+    "cl-e15db15a5d5be1ebee52/2": "0043",
+    "cl-e1e90f0f6d0f907d7a4a/1": "0044",
+    "cl-e3b4c0e44fda9f5f5146/2": "0045",
+    "cl-e90aab339a5b90dca1dd/2": "0046",
+    "cl-ea118cd319c75c6f6ab7/3": "0047",
+    "cl-eef1ef5982c0ce17f136/1": "0048",
+    "cl-f22d48340a903ade050c/2": "0049",
+    "cl-f3d2a0a0d698047af4f3/2": "0050"
+  },
+  "model": "deepseek-v4.1-flash",
+  "judge_model": "deepseek-v4.1-flash",
+  "judge_provider": "rayinai",
+  "evidence_jev_provider": "openrouter",
+  "evidence_jev_model": "typesafe/jev-1.13",
+  "answer_grading_rubric": {
+    "instructions": "对同一题的匿名回答逐条独立判分。使用给定规则和参考答案，允许等价表达和准确且不误导的补充。每个回答给出具体理由，扣分时说明错漏的条件、数值或结论。只返回 JSON 对象，键为回答编号，值为含 grade 和 reason 的对象。",
+    "options": {
+      "pass": "正确回答题目要求的全部要点。准确且不误导的补充不扣分，即使它不属于题目所问、也不在简短标准答案中。",
+      "partial": "核心答案正确，但漏答题目明确要求的重要要点、缺少必要限定或未完成题目要求的计算。不能仅因回答比标准答案长或包含正确额外说明而扣分。",
+      "fail": "答错题目核心结论，拒答可答问题，或增加会误导办理的错误要求。"
+    }
+  },
+  "knowledge_wiki_retrieval": "passage_scoring_with_linked_evidence",
+  "judge_max_tokens": 11500,
+  "runner_sha256": "2ad9df1f7d766cbfe20f683b35c4bd8879d537f8060a07dac1de14298dcb1cdf",
+  "knowledge_sha256": {
+    "knowledge/attributes.json": "5e45f60229ee110c0c870e3653ea556c41799a57dbeba9879c91dfc91daf1a19",
+    "knowledge/clauses.json": "218bf4e89c0b00fd75fa33257574a95584405076b6cc874a264e627fcf2d5a2d",
+    "knowledge/coverage.json": "667792fc57cb124d0cdc0aa698151b0a831ed3cacba4e34dc14926c665ba13ef",
+    "knowledge/documents.json": "e4ff9a4b0d231c101129137cec4898d5ada845b4ec6664564fb46d64812d7816",
+    "knowledge/item_vectors.json": "f07281d56b0ab6768b62675aa1d7e748f07fca9918a5215e466dbeaf0a6a8213",
+    "knowledge/items.json": "4802b16bbabb019df746ba86c5a59b49b931f628f21592014cb5fc39e2da82fb",
+    "knowledge/relations.json": "c9bd78688d151abdc7d00f4032e48410bc41b5acf7266e4b3ba831c9f693400d",
+    "knowledge/rules.json": "45c7a9c26833fc7b8e548adc2122e645d72eb1fa1777e9aeaeb0fc0a73761e4b",
+    "knowledge/wiki/assistance.md": "9099c352d9453a5a9c9390d8a7b41dc21b0a2890f9039a936326aa7bfe774d14",
+    "knowledge/wiki/certificate.md": "737e7747f9de4645d0024e6848ca2beae5cff3f4fd81b4096c50f29f908e8a2d",
+    "knowledge/wiki/construction.md": "903508b900b45e7f3cb9fa7825520dfcb2b930b7a3cbe750c8dcdc368288578a",
+    "knowledge/wiki/departure.md": "68b475e6a2aa880bba7e7ac43ad3caeebfa2a13b853cd3bc55e7d213400b41e3",
+    "knowledge/wiki/disability.md": "71dca39029213f90258791455d3fd65738edb50d294704b8c2de9573d348b7eb",
+    "knowledge/wiki/elevator.md": "2b26199c461e196579acd2d329f4840ca92a2b7c4f1aa1ea1683af66f9b97815",
+    "knowledge/wiki/emergency.md": "7daee8d29a1cbb69c84db0b4d5517fa7bac73346b46b756f1b53b04ef2343e7d",
+    "knowledge/wiki/emigration.md": "2594804a85150e5aeca53bfdedf9148893a5ad956446e9bdb71fd8932724ea6f",
+    "knowledge/wiki/flexible.md": "5dabee97e78fce2ce0eef2f718db0778101f1b6bccb2b779aa8d60e29bd87f6a",
+    "knowledge/wiki/index.md": "b5d31b767f53f947239118e5ee3516d702de3d3ce16370377f46ff07ad5b03da",
+    "knowledge/wiki/inheritance.md": "2a6c8d148ee55c7633e2aa5316a79b04ba77612a058f0bf156222342f361bd8c",
+    "knowledge/wiki/loan.md": "6ccb7a8aa6795d3ae20fe5ff9c8a1835a986a3bef6061c84a3b17ea31de51340",
+    "knowledge/wiki/purchase.md": "0c7c6653ddf8c7a0917be589b66f39dd4a204f7f7abdee3e67da2b71e4ed2adf",
+    "knowledge/wiki/renovation.md": "8759f6afb9dfbfed6873ee576e6c72580ef58839a56f4e19cd07eb88b9ded704",
+    "knowledge/wiki/rent.md": "bd16cce2e53e88c9808b14646d68903a0dc46273bf6e618f85f0451c534f12cf",
+    "knowledge/wiki/repayment.md": "26b77bc7010f790fb57d53a3caed776b0179d4f7e327c63f2fea96c5d36d001b",
+    "knowledge/wiki/retirement.md": "6ac77293e288c08ed5249325b82a95e738eab536816d409ea8d860b7ca2f7253",
+    "公积金政策Wiki/pages/gold_sources/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.md": "bf685d43f70b0002d4c92d1c149c08ac4653d5131886f24c5fcfd57f8a435eaa",
+    "公积金政策Wiki/pages/gold_sources/GJJ-002_住房公积金新建商品房个人住房贷款业务指南_2024-09-04.md": "534a3c60c5c0411b05c706f92eacc86f9c0eb05c1b4360e47e82838ae184e116",
+    "公积金政策Wiki/pages/gold_sources/GJJ-003_职工异地贷款如何开具缴存证明材料_2021-07-06.md": "e900b635afd067a018d7c2095f00516d21d508b319f56d44b8477c7d1d152462",
+    "公积金政策Wiki/pages/gold_sources/GJJ-006_离休退休提取住房公积金_2025-03-17.md": "da0ca671083d301087b19e8c3c27bf9f289adc656f70c2647227244f4db7ef87",
+    "公积金政策Wiki/pages/gold_sources/GJJ-007_无房职工租住商品房提取住房公积金_2025-05-06.md": "3cbd22b9dcdf551709a83df826e60c71c0b09593ecf5dfcba0bb432ced4079bc",
+    "公积金政策Wiki/pages/gold_sources/GJJ-008_关于优化调整部分住房公积金使用政策的通知_2025-05-06.md": "4f33a82cd965d5b5ee65f0a329ea363310750e673f278e55387b3e799808d17a",
+    "公积金政策Wiki/pages/gold_sources_batch2/GJJ-001_长春市住房公积金个人住房贷款管理办法实施细则_2023-09-15.md": "d112922b35d2f95a11dcd3da2c5de958d5c8d6660312e76d035adaaa6273b54c",
+    "公积金政策Wiki/pages/gold_sources_batch2/GJJ-004_住房公积金提取业务指南_2026-10-18.md": "1d62d199a212dc61e1de3443073105f740dd3815284e7b7d8329c4570f499183",
+    "公积金政策Wiki/pages/gold_sources_batch2/GJJ-005_偿还商业银行个人住房贷款本息提取指南_2024-05-17.md": "08be48025b93fe8fd32260287809e7b5253973ced2177bdcc604d59f03ddfdd2",
+    "公积金政策Wiki/pages/gold_sources_batch2/GJJ-009_偿还商业银行住房贷款提取材料常见问题_2026-07-30.md": "ec034b5fd2103a73c0bb4a7f6615830f53e723e960759f8567215a5d3a0eec34",
+    "公积金政策Wiki/pages/gold_sources_batch2/GJJ-2026-3_关于调整住房公积金使用政策的通知_2026-10-12.md": "c6b450f212d18afe73d7151a96b00ff0acf3ccdb6d6dc4726290f01c7bc09b79"
+  },
+  "answer_template_sha256": "3fc1c8f60819578f5ca3b84e09a46eb6c8747d14911aa5a3671692970d989739",
+  "evidence_jev_routes": [
+    "source_wiki",
+    "knowledge_wiki",
+    "traditional_jev"
+  ],
+  "base_url": "https://www.rayinai.com/v1",
+  "reasoning_effort": "low",
+  "routes": [
+    "source_wiki",
+    "knowledge_wiki",
+    "traditional",
+    "traditional_jev"
+  ],
+  "generation_workers": 2
+}

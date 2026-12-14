@@ -1,0 +1,54 @@
+{
+  "answers": {
+    "fusion": {
+      "answer": "最多可贷33年。依据长住金管规字〔2026〕3号，存量住房贷款期限与房龄之和上限为50年，所购房龄17年，50年－17年＝33年。",
+      "citations": [
+        1
+      ]
+    },
+    "unguarded": {
+      "answer": "最多可贷33年。依据长住金管规字〔2026〕3号，存量住房贷款期限与房龄之和上限为50年，所购房龄17年，50年－17年＝33年。",
+      "citations": [
+        1
+      ]
+    },
+    "gated": {
+      "answer": "最多可贷33年。依据长住金管规字〔2026〕3号，存量住房贷款期限与房龄之和上限为50年，所购房龄17年，50年－17年＝33年。",
+      "citations": [
+        1
+      ]
+    }
+  },
+  "calls": {
+    "fusion": {
+      "content": "{\"answer\": \"最多可贷33年。依据长住金管规字〔2026〕3号，存量住房贷款期限与房龄之和上限为50年，所购房龄17年，50年－17年＝33年。\", \"citations\": [1]}",
+      "seconds": 15.46900000000096,
+      "usage": {
+        "prompt_tokens": 3088,
+        "completion_tokens": 60,
+        "total_tokens": 3148
+      },
+      "attempts": 1
+    },
+    "unguarded": {
+      "content": "{\"answer\": \"最多可贷33年。依据长住金管规字〔2026〕3号，存量住房贷款期限与房龄之和上限为50年，所购房龄17年，50年－17年＝33年。\", \"citations\": [1]}",
+      "seconds": 15.46900000000096,
+      "usage": {
+        "prompt_tokens": 3088,
+        "completion_tokens": 60,
+        "total_tokens": 3148
+      },
+      "attempts": 1
+    },
+    "gated": {
+      "content": "{\"answer\": \"最多可贷33年。依据长住金管规字〔2026〕3号，存量住房贷款期限与房龄之和上限为50年，所购房龄17年，50年－17年＝33年。\", \"citations\": [1]}",
+      "seconds": 15.46900000000096,
+      "usage": {
+        "prompt_tokens": 3088,
+        "completion_tokens": 60,
+        "total_tokens": 3148
+      },
+      "attempts": 1
+    }
+  }
+}

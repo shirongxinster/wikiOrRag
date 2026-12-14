@@ -1,0 +1,11 @@
+Building prefix dict from the default dictionary ...
+Loading model from cache C:\Users\user\AppData\Local\Temp\jieba.cache
+Loading model cost 0.589 seconds.
+Prefix dict has been built successfully.
+完成索引 180 401 179
+检索已处理 10 / 50
+检索已处理 20 / 50
+检索已处理 30 / 50
+检索已处理 40 / 50
+检索已处理 50 / 50
+检索阶段用时 55.9 秒

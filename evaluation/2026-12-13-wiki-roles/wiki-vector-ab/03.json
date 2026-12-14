@@ -1,0 +1,2134 @@
+{
+  "id": "cl-0e932b4ba835cddfe709/1",
+  "case": {
+    "question": "申请“突发事件困难提取”时，若管理中心决定进行现场踏查，职工需要做什么？",
+    "as_of": "2026-12-10",
+    "gold": "配合现场踏查并提供相关佐证材料",
+    "target": "cl-0e932b4ba835cddfe709"
+  },
+  "evidence": {
+    "source_bm25": [
+      {
+        "编号": 1,
+        "段落": "cl-c6670bdb007475a6d72c:0",
+        "条款": "cl-c6670bdb007475a6d72c",
+        "Wiki出处": "公积金政策Wiki/pages/gold_sources/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.md#cl-c6670bdb007475a6d72c",
+        "归档HTML": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "文号": "长住金管规字〔2025〕1号",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "text": "长春市住房公积金提取管理办法\n第四条\n第四条 职工有下列情形之一的，可申请提取住房公积金账户内的存储余额：\n\n（一）购买拥有所有权自住住房的；\n\n（二）建造、翻建、大修拥有所有权自住住房的；\n\n（三）偿还拥有所有权自住住房购房贷款本息的；\n\n（四）无房职工租房自住的；\n\n（五）支付既有住宅加装电梯费用的；\n\n（六）离休、退休的；\n\n（七）完全丧失劳动能力，并与单位终止劳动关系的；\n\n（八）与单位终止劳动关系，未在异地继续缴存且账户封存满半年的；\n\n（九）出境定居的；\n\n（十）享受城镇最低生活保障的；\n\n（十一）遇到突发事件造成家庭生活严重困难的；\n\n（十二）按照国家有关政策规定可以申请提取住房公积金的其他情形。\n\n职工死亡或者被宣告死亡的，职工的继承人、受遗赠人可提取职工住房公积金账户内的存储余额；无继承人也无受遗赠人的，职工住房公积金账户内的存储余额纳入管理中心增值收益。"
+      },
+      {
+        "编号": 2,
+        "段落": "cl-7540b62f8ffbc907b5d1:0",
+        "条款": "cl-7540b62f8ffbc907b5d1",
+        "Wiki出处": "公积金政策Wiki/pages/gold_sources/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.md#cl-7540b62f8ffbc907b5d1",
+        "归档HTML": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "文号": "长住金管规字〔2025〕1号",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "text": "长春市住房公积金提取管理办法\n第七条\n第七条 职工配偶有本办法第四条第（一）、（二）、（三）、（五）项情形的，职工可申请提取，夫妻共享提取额度。\n\n职工配偶婚前发生本办法第四条第（一）项情形的，结婚满半年以上，职工可就该套住房申请提取。职工配偶婚前发生本办法第四条第（三）项情形的，职工可就婚后还贷部分申请提取。\n\n职工及配偶没有未结清的市公积金贷款的，可各自选择一套符合本办法第四条（一）、（二）、（三）、（五）项情形的住房申请提取。\n\n职工配偶在非长春市住房公积金管理中心缴存且已提取过的，如职工就同一套住房申请提取，管理中心只予提取未提足的差额部分。"
+      },
+      {
+        "编号": 3,
+        "段落": "cl-a986ff8c69df592f7a35:0",
+        "条款": "cl-a986ff8c69df592f7a35",
+        "Wiki出处": "公积金政策Wiki/pages/gold_sources/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.md#cl-a986ff8c69df592f7a35",
+        "归档HTML": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "文号": "长住金管规字〔2025〕1号",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "text": "长春市住房公积金提取管理办法\n第十九条\n第十九条 遇到突发事件造成家庭生活严重困难的，根据下列情形申请提取：\n\n（一）职工及配偶在缴存城市的唯一自住住房因地震、火灾、洪涝灾害等原因造成住房暂不具备居住条件的，在事件发生后的12个月内，双方可申请提取住房公积金用于租赁住房，不受“在缴存城市无自有住房”的限制，提取额度不得超过长春市住房公积金管理委员会规定的租住商品房年度提取额度。\n\n（二）因突发事件导致家庭生活严重困难并获得政府临时救助的，在获得临时救助后的12个月内，可申请提取一次住房公积金，同一事项提取金额不得超过应对突发事件实际支付费用与获得救助款的差额。"
+      },
+      {
+        "编号": 4,
+        "段落": "cl-b500abea3d086125616e:0",
+        "条款": "cl-b500abea3d086125616e",
+        "Wiki出处": "公积金政策Wiki/pages/gold_sources/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.md#cl-b500abea3d086125616e",
+        "归档HTML": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "文号": "长住金管规字〔2025〕1号",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "text": "长春市住房公积金提取管理办法\n第九条\n第九条 职工住房公积金账户在限制期间的，管理中心不予受理其提出的提取申请。"
+      },
+      {
+        "编号": 5,
+        "段落": "cl-cea0bfd847262d2ed1d9:0",
+        "条款": "cl-cea0bfd847262d2ed1d9",
+        "Wiki出处": "公积金政策Wiki/pages/gold_sources/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.md#cl-cea0bfd847262d2ed1d9",
+        "归档HTML": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "文号": "长住金管规字〔2025〕1号",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "text": "长春市住房公积金提取管理办法\n第六条\n第六条 职工使用不同贷款或不同情形申请提取的时间间隔不得少于 12 个月；职工有多套住房符合提取情形且没有未结清的市公积金贷款的，可自由选择一套房源申请提取，使用不同住房提取的时间间隔不得少于 12 个月；依据本办法第四条第（六）至（十一）项情形申请提取和管理中心另有规定的除外。"
+      },
+      {
+        "编号": 6,
+        "段落": "cl-576a9b3b8134a370c771:0",
+        "条款": "cl-576a9b3b8134a370c771",
+        "Wiki出处": "公积金政策Wiki/pages/gold_sources/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.md#cl-576a9b3b8134a370c771",
+        "归档HTML": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "文号": "长住金管规字〔2025〕1号",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "text": "长春市住房公积金提取管理办法\n第十条\n第十条 职工提交的申请材料存在下列情况的，管理中心驳回职工的提取申请：\n\n（一）以未实际发生买卖行为的方式取得住房所有权并申请提取的，包括但不限于接受赠与、继承、交换、析产（不含带押过户）等情形；\n\n（二）职工及配偶已经提取过住房公积金的住房，重新取得其所有权或结清后重新抵押，再次使用该住房申请提取的。"
+      },
+      {
+        "编号": 7,
+        "段落": "cl-0e932b4ba835cddfe709:0",
+        "条款": "cl-0e932b4ba835cddfe709",
+        "Wiki出处": "公积金政策Wiki/pages/gold_sources/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.md#cl-0e932b4ba835cddfe709",
+        "归档HTML": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "文号": "长住金管规字〔2025〕1号",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "text": "长春市住房公积金提取管理办法\n第三十三条\n第三十三条 遇到突发事件造成家庭生活严重困难的，由管理中心进行现场踏查或者向已为职工提供临时救助的相关部门进行核实，职工应当提供相关佐证材料予以配合。"
+      },
+      {
+        "编号": 8,
+        "段落": "cl-9b3a7b98971fb2a59571:0",
+        "条款": "cl-9b3a7b98971fb2a59571",
+        "Wiki出处": "公积金政策Wiki/pages/gold_sources/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.md#cl-9b3a7b98971fb2a59571",
+        "归档HTML": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "文号": "长住金管规字〔2025〕1号",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "text": "长春市住房公积金提取管理办法\n第三十七条\n第三十七条 管理中心各分支机构自受理提取申请之日起3个工作日内，根据不同情形作出以下处理：\n\n（一）申请事项符合规定条件的，作出准予提取的决定，即时办结；\n\n（二）申请事项不符合规定条件，或部门间实时联网核查未通过的，作出不准予提取的决定，明确告知职工不予提取的理由；\n\n（三）根据已有材料不能作出审批结论，需向相关部门或异地公积金中心调查核实的，可延长审核时限，调查核实时间不计入受理时限。"
+      },
+      {
+        "编号": 9,
+        "段落": "cl-55009154231d1607465e:0",
+        "条款": "cl-55009154231d1607465e",
+        "Wiki出处": "公积金政策Wiki/pages/gold_sources/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.md#cl-55009154231d1607465e",
+        "归档HTML": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "文号": "长住金管规字〔2025〕1号",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "text": "长春市住房公积金提取管理办法\n第十三条\n第十三条 偿还拥有所有权自住住房购房贷款本息的，累计提取金额不得超过偿还贷款本息总额。\n\n（一）按年提取还贷本息额的，职工须在正常还款2个月后提出申请，两次提取时间间隔不少于12个月。首次提取，还款满2个月不足12个月的，提取金额不得超过未来12个月的应还本息额；还款满12个月不足24个月的，提取金额不得超过未来24个月的应还本息额，以此类推。再次提取，以上次提取时间为基准，提取时间间隔满12个月不足24个月的，提取金额不得超过12个月的还本付息额；满24个月不足36个月的，提取金额不得超过24个月的还本付息额，以此类推。\n\n申请市公积金贷款的职工应按管理中心相关规定签订冲还贷协议，职工住房公积金账户余额按月直接冲还购房贷款本息。\n\n使用非市公积金贷款申请提取的，职工在还贷期间可选择开通约定提取服务，管理中心将根据该笔贷款上月实际还款情况（以合作机构提供数据为准，不含提前还款额），每月为职工自动办理还贷提取。\n\n（二）提前部分偿还贷款本息额的，还贷期间每提前部分还款一次可申请提取一次，提取金额不得超过提前部分还款的现金支付金额。提前结清还贷本息额的，结清后可申请提取一次，提取金额不得超过提前结清的现金支付金额；已按年提取还贷"
+      },
+      {
+        "编号": 10,
+        "段落": "cl-fa1126bbec7f50b932a9:0",
+        "条款": "cl-fa1126bbec7f50b932a9",
+        "Wiki出处": "公积金政策Wiki/pages/gold_sources/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.md#cl-fa1126bbec7f50b932a9",
+        "归档HTML": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "文号": "长住金管规字〔2025〕1号",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "text": "长春市住房公积金提取管理办法\n第三十九条\n第三十九条 职工有权对住房公积金提取业务中有关单位和个人的违法违规行为进行举报。经查属实的，按有关规定处理。"
+      }
+    ],
+    "source_hybrid": [
+      {
+        "编号": 1,
+        "段落": "cl-0e932b4ba835cddfe709:0",
+        "条款": "cl-0e932b4ba835cddfe709",
+        "Wiki出处": "公积金政策Wiki/pages/gold_sources/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.md#cl-0e932b4ba835cddfe709",
+        "归档HTML": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "文号": "长住金管规字〔2025〕1号",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "text": "长春市住房公积金提取管理办法\n第三十三条\n第三十三条 遇到突发事件造成家庭生活严重困难的，由管理中心进行现场踏查或者向已为职工提供临时救助的相关部门进行核实，职工应当提供相关佐证材料予以配合。"
+      },
+      {
+        "编号": 2,
+        "段落": "cl-a986ff8c69df592f7a35:0",
+        "条款": "cl-a986ff8c69df592f7a35",
+        "Wiki出处": "公积金政策Wiki/pages/gold_sources/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.md#cl-a986ff8c69df592f7a35",
+        "归档HTML": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "文号": "长住金管规字〔2025〕1号",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "text": "长春市住房公积金提取管理办法\n第十九条\n第十九条 遇到突发事件造成家庭生活严重困难的，根据下列情形申请提取：\n\n（一）职工及配偶在缴存城市的唯一自住住房因地震、火灾、洪涝灾害等原因造成住房暂不具备居住条件的，在事件发生后的12个月内，双方可申请提取住房公积金用于租赁住房，不受“在缴存城市无自有住房”的限制，提取额度不得超过长春市住房公积金管理委员会规定的租住商品房年度提取额度。\n\n（二）因突发事件导致家庭生活严重困难并获得政府临时救助的，在获得临时救助后的12个月内，可申请提取一次住房公积金，同一事项提取金额不得超过应对突发事件实际支付费用与获得救助款的差额。"
+      },
+      {
+        "编号": 3,
+        "段落": "cl-01e93a52d2c7e337d3c1:0",
+        "条款": "cl-01e93a52d2c7e337d3c1",
+        "Wiki出处": "公积金政策Wiki/pages/gold_sources_batch2/GJJ-004_住房公积金提取业务指南_2026-10-18.md#cl-01e93a52d2c7e337d3c1",
+        "归档HTML": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+        "文号": null,
+        "公布日期": "2026-10-18",
+        "施行日期": null,
+        "text": "住房公积金提取业务指南\n二、办理时限：管理中心各分支机构自受理提取申请之日起3个工作日内，根据不同情形做出以下处理：\n二、办理时限：管理中心各分支机构自受理提取申请之日起3个工作日内，根据不同情形做出以下处理：\n\n（一）申请事项符合规定条件，提供材料真实、完整的，做出准予提取的决定，即时办结；\n\n（二）申请事项不符合规定条件，或者向相关部门、单位发起的实时联网核查未通过的，做出不准予提取的决定，明确告知职工不予提取的理由；\n\n（三）申请材料提供不完整或不正确的，给予必要的业务指导，明确告知职工应补正的全部材料，职工补正材料的时间不计入受理时限；\n\n（四）根据已有材料不能做出审批结论，需向相关部门调查核实的，可延长审核时限，调查核实时间不计入受理时限。"
+      },
+      {
+        "编号": 4,
+        "段落": "cl-9b3a7b98971fb2a59571:0",
+        "条款": "cl-9b3a7b98971fb2a59571",
+        "Wiki出处": "公积金政策Wiki/pages/gold_sources/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.md#cl-9b3a7b98971fb2a59571",
+        "归档HTML": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "文号": "长住金管规字〔2025〕1号",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "text": "长春市住房公积金提取管理办法\n第三十七条\n第三十七条 管理中心各分支机构自受理提取申请之日起3个工作日内，根据不同情形作出以下处理：\n\n（一）申请事项符合规定条件的，作出准予提取的决定，即时办结；\n\n（二）申请事项不符合规定条件，或部门间实时联网核查未通过的，作出不准予提取的决定，明确告知职工不予提取的理由；\n\n（三）根据已有材料不能作出审批结论，需向相关部门或异地公积金中心调查核实的，可延长审核时限，调查核实时间不计入受理时限。"
+      },
+      {
+        "编号": 5,
+        "段落": "cl-c6670bdb007475a6d72c:0",
+        "条款": "cl-c6670bdb007475a6d72c",
+        "Wiki出处": "公积金政策Wiki/pages/gold_sources/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.md#cl-c6670bdb007475a6d72c",
+        "归档HTML": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "文号": "长住金管规字〔2025〕1号",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "text": "长春市住房公积金提取管理办法\n第四条\n第四条 职工有下列情形之一的，可申请提取住房公积金账户内的存储余额：\n\n（一）购买拥有所有权自住住房的；\n\n（二）建造、翻建、大修拥有所有权自住住房的；\n\n（三）偿还拥有所有权自住住房购房贷款本息的；\n\n（四）无房职工租房自住的；\n\n（五）支付既有住宅加装电梯费用的；\n\n（六）离休、退休的；\n\n（七）完全丧失劳动能力，并与单位终止劳动关系的；\n\n（八）与单位终止劳动关系，未在异地继续缴存且账户封存满半年的；\n\n（九）出境定居的；\n\n（十）享受城镇最低生活保障的；\n\n（十一）遇到突发事件造成家庭生活严重困难的；\n\n（十二）按照国家有关政策规定可以申请提取住房公积金的其他情形。\n\n职工死亡或者被宣告死亡的，职工的继承人、受遗赠人可提取职工住房公积金账户内的存储余额；无继承人也无受遗赠人的，职工住房公积金账户内的存储余额纳入管理中心增值收益。"
+      },
+      {
+        "编号": 6,
+        "段落": "cl-b7be5814618885eaeb7c:0",
+        "条款": "cl-b7be5814618885eaeb7c",
+        "Wiki出处": "公积金政策Wiki/pages/gold_sources_batch2/GJJ-004_住房公积金提取业务指南_2026-10-18.md#cl-b7be5814618885eaeb7c",
+        "归档HTML": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+        "文号": null,
+        "公布日期": "2026-10-18",
+        "施行日期": null,
+        "text": "住房公积金提取业务指南\n一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金A\n一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金APP线上申请办理（APP下载链接详见长春市住房公积金管理中心官方网站首页右侧二维码，网址：http://zfgjj.changchun.gov.cn/"
+      },
+      {
+        "编号": 7,
+        "段落": "cl-fa1126bbec7f50b932a9:0",
+        "条款": "cl-fa1126bbec7f50b932a9",
+        "Wiki出处": "公积金政策Wiki/pages/gold_sources/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.md#cl-fa1126bbec7f50b932a9",
+        "归档HTML": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "文号": "长住金管规字〔2025〕1号",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "text": "长春市住房公积金提取管理办法\n第三十九条\n第三十九条 职工有权对住房公积金提取业务中有关单位和个人的违法违规行为进行举报。经查属实的，按有关规定处理。"
+      },
+      {
+        "编号": 8,
+        "段落": "cl-c441d982eee09b3019aa:0",
+        "条款": "cl-c441d982eee09b3019aa",
+        "Wiki出处": "公积金政策Wiki/pages/gold_sources/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.md#cl-c441d982eee09b3019aa",
+        "归档HTML": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "文号": "长住金管规字〔2025〕1号",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "text": "长春市住房公积金提取管理办法\n第四十四条\n第四十四条 管理中心铁路电力分中心及所属分理处缴存职工办理提取业务参照本办法执行。"
+      },
+      {
+        "编号": 9,
+        "段落": "cl-b500abea3d086125616e:0",
+        "条款": "cl-b500abea3d086125616e",
+        "Wiki出处": "公积金政策Wiki/pages/gold_sources/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.md#cl-b500abea3d086125616e",
+        "归档HTML": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "文号": "长住金管规字〔2025〕1号",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "text": "长春市住房公积金提取管理办法\n第九条\n第九条 职工住房公积金账户在限制期间的，管理中心不予受理其提出的提取申请。"
+      },
+      {
+        "编号": 10,
+        "段落": "cl-3e531a6ad6b05a148cb9:0",
+        "条款": "cl-3e531a6ad6b05a148cb9",
+        "Wiki出处": "公积金政策Wiki/pages/gold_sources_batch2/GJJ-004_住房公积金提取业务指南_2026-10-18.md#cl-3e531a6ad6b05a148cb9",
+        "归档HTML": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+        "文号": null,
+        "公布日期": "2026-10-18",
+        "施行日期": null,
+        "text": "住房公积金提取业务指南\n表格行\n表格上下文：表格表头或首行： 序号  \\|  情形  \\|  分类  \\|  提取时限  \\|  提取额度  \\|  业务证明材料  跨行继承单元格： 购买、  建造、  翻建、  大修自住住房的 \n\n|  7  |  购买、建造、翻建、大修异地自住住房  |  应自具备提取条件之日起24个月内申请一次性提取。  |  异地住房参照本指南1-6项执行。  |  除根据住房类型参照本指南1-6项提供材料外，还应提供增值税发票、本人或配偶的户籍证明材料（身份证、户籍地、住房所在地地址应一致，明确到县一级）。异地住房所取得的材料与本市不一致的，管理中心可要求职工提供补充证明材料或以信息产生地公积金管理中心核查回复为准。  |\n| --- | --- | --- | --- | --- |"
+      }
+    ],
+    "item_bm25": [
+      {
+        "编号": 1,
+        "text": "政策答复\n管理中心各分支机构自受理提取申请之日起3个工作日内按情形处理。申请符合规定条件的，作出准予提取的决定，即时办结。申请不符合规定条件或部门间实时联网核查未通过的，作出不准予提取的决定，明确告知职工不予提取的理由。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 180
+          },
+          {
+            "item_id": "construction",
+            "line": 371
+          },
+          {
+            "item_id": "departure",
+            "line": 298
+          },
+          {
+            "item_id": "disability",
+            "line": 297
+          },
+          {
+            "item_id": "elevator",
+            "line": 244
+          },
+          {
+            "item_id": "emergency",
+            "line": 318
+          },
+          {
+            "item_id": "emigration",
+            "line": 266
+          },
+          {
+            "item_id": "flexible",
+            "line": 162
+          },
+          {
+            "item_id": "inheritance",
+            "line": 232
+          },
+          {
+            "item_id": "purchase",
+            "line": 451
+          },
+          {
+            "item_id": "renovation",
+            "line": 281
+          },
+          {
+            "item_id": "rent",
+            "line": 443
+          },
+          {
+            "item_id": "repayment",
+            "line": 557
+          },
+          {
+            "item_id": "retirement",
+            "line": 276
+          }
+        ],
+        "依据条款ID": [
+          "cl-9b3a7b98971fb2a59571"
+        ],
+        "段落": "wiki:15"
+      },
+      {
+        "编号": 2,
+        "text": "政策答复\n申请材料不完整或不正确的，管理中心应给予必要的业务指导，明确告知职工需要补正的全部材料。职工补正材料的时间不计入受理时限。已有材料无法作出审批结论、需要向相关部门调查核实的，可以延长审核时限，调查核实时间不计入受理时限。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 172
+          },
+          {
+            "item_id": "construction",
+            "line": 363
+          },
+          {
+            "item_id": "departure",
+            "line": 290
+          },
+          {
+            "item_id": "disability",
+            "line": 289
+          },
+          {
+            "item_id": "elevator",
+            "line": 236
+          },
+          {
+            "item_id": "emergency",
+            "line": 310
+          },
+          {
+            "item_id": "emigration",
+            "line": 258
+          },
+          {
+            "item_id": "flexible",
+            "line": 154
+          },
+          {
+            "item_id": "inheritance",
+            "line": 224
+          },
+          {
+            "item_id": "purchase",
+            "line": 443
+          },
+          {
+            "item_id": "renovation",
+            "line": 273
+          },
+          {
+            "item_id": "rent",
+            "line": 435
+          },
+          {
+            "item_id": "repayment",
+            "line": 549
+          },
+          {
+            "item_id": "retirement",
+            "line": 268
+          }
+        ],
+        "依据条款ID": [
+          "cl-01e93a52d2c7e337d3c1"
+        ],
+        "段落": "wiki:14"
+      },
+      {
+        "编号": 3,
+        "text": "政策答复\n管理中心各分支机构自受理提取申请之日起3个工作日内按情形处理。申请事项符合规定条件且材料真实、完整的，作出准予提取的决定，即时办结。申请不符合规定条件或实时联网核查未通过的，作出不准予提取的决定，明确告知职工不予提取的理由。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 188
+          },
+          {
+            "item_id": "construction",
+            "line": 379
+          },
+          {
+            "item_id": "departure",
+            "line": 306
+          },
+          {
+            "item_id": "disability",
+            "line": 305
+          },
+          {
+            "item_id": "elevator",
+            "line": 252
+          },
+          {
+            "item_id": "emergency",
+            "line": 326
+          },
+          {
+            "item_id": "emigration",
+            "line": 274
+          },
+          {
+            "item_id": "flexible",
+            "line": 170
+          },
+          {
+            "item_id": "inheritance",
+            "line": 240
+          },
+          {
+            "item_id": "purchase",
+            "line": 459
+          },
+          {
+            "item_id": "renovation",
+            "line": 289
+          },
+          {
+            "item_id": "rent",
+            "line": 451
+          },
+          {
+            "item_id": "repayment",
+            "line": 565
+          },
+          {
+            "item_id": "retirement",
+            "line": 284
+          }
+        ],
+        "依据条款ID": [
+          "cl-01e93a52d2c7e337d3c1"
+        ],
+        "段落": "wiki:16"
+      },
+      {
+        "编号": 4,
+        "text": "政策答复\n第三十九条 职工有权对住房公积金提取业务中有关单位和个人的违法违规行为进行举报。经查属实的，按有关规定处理。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 116
+          },
+          {
+            "item_id": "construction",
+            "line": 291
+          },
+          {
+            "item_id": "departure",
+            "line": 234
+          },
+          {
+            "item_id": "disability",
+            "line": 233
+          },
+          {
+            "item_id": "elevator",
+            "line": 180
+          },
+          {
+            "item_id": "emergency",
+            "line": 254
+          },
+          {
+            "item_id": "emigration",
+            "line": 202
+          },
+          {
+            "item_id": "flexible",
+            "line": 98
+          },
+          {
+            "item_id": "inheritance",
+            "line": 168
+          },
+          {
+            "item_id": "purchase",
+            "line": 371
+          },
+          {
+            "item_id": "renovation",
+            "line": 217
+          },
+          {
+            "item_id": "rent",
+            "line": 344
+          },
+          {
+            "item_id": "repayment",
+            "line": 452
+          },
+          {
+            "item_id": "retirement",
+            "line": 199
+          }
+        ],
+        "依据条款ID": [
+          "cl-fa1126bbec7f50b932a9"
+        ],
+        "段落": "wiki:8"
+      },
+      {
+        "编号": 5,
+        "text": "政策答复\n按申请日可核对的《长春市住房公积金提取管理办法》，提取可通过管理中心服务网点或线上服务渠道申请，铁路电力分中心及所属分理处的缴存职工参照该办法办理。该办法未列具体柜面、通兑网点或是否必须返回原缴存机构。需要确定申请日的具体柜面时，请向管理中心核实。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 204
+          },
+          {
+            "item_id": "construction",
+            "line": 395
+          },
+          {
+            "item_id": "departure",
+            "line": 322
+          },
+          {
+            "item_id": "disability",
+            "line": 321
+          },
+          {
+            "item_id": "elevator",
+            "line": 268
+          },
+          {
+            "item_id": "emergency",
+            "line": 342
+          },
+          {
+            "item_id": "emigration",
+            "line": 290
+          },
+          {
+            "item_id": "flexible",
+            "line": 186
+          },
+          {
+            "item_id": "inheritance",
+            "line": 256
+          },
+          {
+            "item_id": "purchase",
+            "line": 475
+          },
+          {
+            "item_id": "renovation",
+            "line": 305
+          },
+          {
+            "item_id": "rent",
+            "line": 467
+          },
+          {
+            "item_id": "repayment",
+            "line": 581
+          },
+          {
+            "item_id": "retirement",
+            "line": 300
+          }
+        ],
+        "依据条款ID": [
+          "cl-53b511448dbaaa740ab5",
+          "cl-c441d982eee09b3019aa"
+        ],
+        "段落": "wiki:18"
+      },
+      {
+        "编号": 6,
+        "text": "政策答复\n已有材料不能作出审批结论，需要向相关部门或异地公积金中心调查核实的，可以延长审核时限，调查核实时间不计入受理时限。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 156
+          },
+          {
+            "item_id": "construction",
+            "line": 347
+          },
+          {
+            "item_id": "departure",
+            "line": 274
+          },
+          {
+            "item_id": "disability",
+            "line": 273
+          },
+          {
+            "item_id": "elevator",
+            "line": 220
+          },
+          {
+            "item_id": "emergency",
+            "line": 294
+          },
+          {
+            "item_id": "emigration",
+            "line": 242
+          },
+          {
+            "item_id": "flexible",
+            "line": 138
+          },
+          {
+            "item_id": "inheritance",
+            "line": 208
+          },
+          {
+            "item_id": "purchase",
+            "line": 427
+          },
+          {
+            "item_id": "renovation",
+            "line": 257
+          },
+          {
+            "item_id": "rent",
+            "line": 419
+          },
+          {
+            "item_id": "repayment",
+            "line": 533
+          },
+          {
+            "item_id": "retirement",
+            "line": 252
+          }
+        ],
+        "依据条款ID": [
+          "cl-9b3a7b98971fb2a59571"
+        ],
+        "段落": "wiki:12"
+      },
+      {
+        "编号": 7,
+        "text": "政策答复\n第四条第（一）、（二）、（三）、（四）、（五）、（十）、（十一）项，即购房、建造翻建大修、还购房贷款、租房、加装电梯、低保和突发困难提取，最多提取到账户余额的百元部分。偿还购房贷款本息且开通约定提取服务的除外。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 261
+          },
+          {
+            "item_id": "construction",
+            "line": 468
+          },
+          {
+            "item_id": "departure",
+            "line": 379
+          },
+          {
+            "item_id": "disability",
+            "line": 378
+          },
+          {
+            "item_id": "elevator",
+            "line": 333
+          },
+          {
+            "item_id": "emergency",
+            "line": 399
+          },
+          {
+            "item_id": "emigration",
+            "line": 347
+          },
+          {
+            "item_id": "flexible",
+            "line": 243
+          },
+          {
+            "item_id": "inheritance",
+            "line": 313
+          },
+          {
+            "item_id": "purchase",
+            "line": 612
+          },
+          {
+            "item_id": "renovation",
+            "line": 362
+          },
+          {
+            "item_id": "rent",
+            "line": 524
+          },
+          {
+            "item_id": "repayment",
+            "line": 662
+          },
+          {
+            "item_id": "retirement",
+            "line": 357
+          }
+        ],
+        "依据条款ID": [
+          "cl-ab5aecd8530f70a035d2"
+        ],
+        "段落": "wiki:25"
+      },
+      {
+        "编号": 8,
+        "text": "长春市住房公积金提取管理办法 · 第三十七条\n第三十七条 管理中心各分支机构自受理提取申请之日起3个工作日内，根据不同情形作出以下处理：\n（一）申请事项符合规定条件的，作出准予提取的决定，即时办结；\n（二）申请事项不符合规定条件，或部门间实时联网核查未通过的，作出不准予提取的决定，明确告知职工不予提取的理由；\n（三）根据已有材料不能作出审批结论，需向相关部门或异地公积金中心调查核实的，可延长审核时限，调查核实时间不计入受理时限。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 396
+          },
+          {
+            "item_id": "construction",
+            "line": 616
+          },
+          {
+            "item_id": "departure",
+            "line": 571
+          },
+          {
+            "item_id": "disability",
+            "line": 516
+          },
+          {
+            "item_id": "elevator",
+            "line": 479
+          },
+          {
+            "item_id": "emergency",
+            "line": 540
+          },
+          {
+            "item_id": "emigration",
+            "line": 492
+          },
+          {
+            "item_id": "flexible",
+            "line": 379
+          },
+          {
+            "item_id": "inheritance",
+            "line": 416
+          },
+          {
+            "item_id": "purchase",
+            "line": 759
+          },
+          {
+            "item_id": "renovation",
+            "line": 534
+          },
+          {
+            "item_id": "rent",
+            "line": 692
+          },
+          {
+            "item_id": "repayment",
+            "line": 858
+          },
+          {
+            "item_id": "retirement",
+            "line": 499
+          }
+        ],
+        "条款ID": [
+          "cl-9b3a7b98971fb2a59571"
+        ],
+        "段落": "wiki:40"
+      },
+      {
+        "编号": 9,
+        "text": "政策答复\n第四条允许因购买、建造翻建大修拥有所有权的自住住房、偿还拥有所有权自住住房购房贷款本息、无房租房自住、既有住宅加装电梯、离休退休、完全丧失劳动能力且与单位终止劳动关系、与单位终止劳动关系且未在异地继续缴存并封存满半年、出境定居、享受城镇最低生活保障、突发事件造成家庭生活严重困难及国家政策规定的其他情形申请提取。职工死亡或被宣告死亡的，继承人、受遗赠人可申请。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 253
+          },
+          {
+            "item_id": "construction",
+            "line": 460
+          },
+          {
+            "item_id": "departure",
+            "line": 371
+          },
+          {
+            "item_id": "disability",
+            "line": 370
+          },
+          {
+            "item_id": "elevator",
+            "line": 325
+          },
+          {
+            "item_id": "emergency",
+            "line": 391
+          },
+          {
+            "item_id": "emigration",
+            "line": 339
+          },
+          {
+            "item_id": "flexible",
+            "line": 235
+          },
+          {
+            "item_id": "inheritance",
+            "line": 305
+          },
+          {
+            "item_id": "purchase",
+            "line": 604
+          },
+          {
+            "item_id": "renovation",
+            "line": 354
+          },
+          {
+            "item_id": "rent",
+            "line": 516
+          },
+          {
+            "item_id": "repayment",
+            "line": 654
+          },
+          {
+            "item_id": "retirement",
+            "line": 349
+          }
+        ],
+        "依据条款ID": [
+          "cl-c6670bdb007475a6d72c"
+        ],
+        "段落": "wiki:24"
+      },
+      {
+        "编号": 10,
+        "text": "住房公积金提取业务指南 · 二、办理时限：管理中心各分支机构自受理提取申请之日起3个工作日内，根据不同情形做出以下处理：\n二、办理时限：管理中心各分支机构自受理提取申请之日起3个工作日内，根据不同情形做出以下处理：\n（一）申请事项符合规定条件，提供材料真实、完整的，做出准予提取的决定，即时办结；\n（二）申请事项不符合规定条件，或者向相关部门、单位发起的实时联网核查未通过的，做出不准予提取的决定，明确告知职工不予提取的理由；\n（三）申请材料提供不完整或不正确的，给予必要的业务指导，明确告知职工应补正的全部材料，职工补正材料的时间不计入受理时限；\n（四）根据已有材料不能做出审批结论，需向相关部门调查核实的，可延长审核时限，调查核实时间不计入受理时限。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 420
+          },
+          {
+            "item_id": "construction",
+            "line": 640
+          },
+          {
+            "item_id": "departure",
+            "line": 595
+          },
+          {
+            "item_id": "disability",
+            "line": 540
+          },
+          {
+            "item_id": "elevator",
+            "line": 503
+          },
+          {
+            "item_id": "emergency",
+            "line": 564
+          },
+          {
+            "item_id": "emigration",
+            "line": 516
+          },
+          {
+            "item_id": "flexible",
+            "line": 403
+          },
+          {
+            "item_id": "inheritance",
+            "line": 440
+          },
+          {
+            "item_id": "purchase",
+            "line": 783
+          },
+          {
+            "item_id": "renovation",
+            "line": 558
+          },
+          {
+            "item_id": "rent",
+            "line": 716
+          },
+          {
+            "item_id": "repayment",
+            "line": 882
+          },
+          {
+            "item_id": "retirement",
+            "line": 523
+          }
+        ],
+        "条款ID": [
+          "cl-01e93a52d2c7e337d3c1"
+        ],
+        "段落": "wiki:43"
+      },
+      {
+        "text": "长春市住房公积金提取管理办法 · 第三十五条\n第三十五条 提取申请人可通过管理中心服务网点或线上服务渠道申请办理提取业务。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 382
+          },
+          {
+            "item_id": "construction",
+            "line": 602
+          },
+          {
+            "item_id": "departure",
+            "line": 557
+          },
+          {
+            "item_id": "disability",
+            "line": 502
+          },
+          {
+            "item_id": "elevator",
+            "line": 465
+          },
+          {
+            "item_id": "emergency",
+            "line": 526
+          },
+          {
+            "item_id": "emigration",
+            "line": 478
+          },
+          {
+            "item_id": "flexible",
+            "line": 365
+          },
+          {
+            "item_id": "inheritance",
+            "line": 402
+          },
+          {
+            "item_id": "purchase",
+            "line": 745
+          },
+          {
+            "item_id": "renovation",
+            "line": 520
+          },
+          {
+            "item_id": "rent",
+            "line": 678
+          },
+          {
+            "item_id": "repayment",
+            "line": 844
+          },
+          {
+            "item_id": "retirement",
+            "line": 485
+          }
+        ],
+        "条款ID": [
+          "cl-53b511448dbaaa740ab5"
+        ],
+        "段落": "wiki:38",
+        "编号": 11,
+        "依据关联候选": [
+          5
+        ]
+      },
+      {
+        "text": "长春市住房公积金提取管理办法 · 第三十九条\n第三十九条 职工有权对住房公积金提取业务中有关单位和个人的违法违规行为进行举报。经查属实的，按有关规定处理。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 466
+          },
+          {
+            "item_id": "construction",
+            "line": 709
+          },
+          {
+            "item_id": "departure",
+            "line": 620
+          },
+          {
+            "item_id": "disability",
+            "line": 620
+          },
+          {
+            "item_id": "elevator",
+            "line": 556
+          },
+          {
+            "item_id": "emergency",
+            "line": 612
+          },
+          {
+            "item_id": "emigration",
+            "line": 569
+          },
+          {
+            "item_id": "flexible",
+            "line": 435
+          },
+          {
+            "item_id": "inheritance",
+            "line": 507
+          },
+          {
+            "item_id": "purchase",
+            "line": 942
+          },
+          {
+            "item_id": "renovation",
+            "line": 583
+          },
+          {
+            "item_id": "rent",
+            "line": 819
+          },
+          {
+            "item_id": "repayment",
+            "line": 1066
+          },
+          {
+            "item_id": "retirement",
+            "line": 619
+          }
+        ],
+        "条款ID": [
+          "cl-fa1126bbec7f50b932a9"
+        ],
+        "段落": "wiki:49",
+        "编号": 12,
+        "依据关联候选": [
+          4
+        ]
+      },
+      {
+        "text": "长春市住房公积金提取管理办法 · 第四十四条\n第四十四条 管理中心铁路电力分中心及所属分理处缴存职工办理提取业务参照本办法执行。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 495
+          },
+          {
+            "item_id": "construction",
+            "line": 738
+          },
+          {
+            "item_id": "departure",
+            "line": 649
+          },
+          {
+            "item_id": "disability",
+            "line": 649
+          },
+          {
+            "item_id": "elevator",
+            "line": 585
+          },
+          {
+            "item_id": "emergency",
+            "line": 641
+          },
+          {
+            "item_id": "emigration",
+            "line": 598
+          },
+          {
+            "item_id": "flexible",
+            "line": 464
+          },
+          {
+            "item_id": "inheritance",
+            "line": 536
+          },
+          {
+            "item_id": "purchase",
+            "line": 971
+          },
+          {
+            "item_id": "renovation",
+            "line": 612
+          },
+          {
+            "item_id": "rent",
+            "line": 848
+          },
+          {
+            "item_id": "repayment",
+            "line": 1095
+          },
+          {
+            "item_id": "retirement",
+            "line": 648
+          }
+        ],
+        "条款ID": [
+          "cl-c441d982eee09b3019aa"
+        ],
+        "段落": "wiki:52",
+        "编号": 13,
+        "依据关联候选": [
+          5
+        ]
+      },
+      {
+        "text": "长春市住房公积金提取管理办法 · 第四条\n第四条 职工有下列情形之一的，可申请提取住房公积金账户内的存储余额：\n（一）购买拥有所有权自住住房的；\n（二）建造、翻建、大修拥有所有权自住住房的；\n（三）偿还拥有所有权自住住房购房贷款本息的；\n（四）无房职工租房自住的；\n（五）支付既有住宅加装电梯费用的；\n（六）离休、退休的；\n（七）完全丧失劳动能力，并与单位终止劳动关系的；\n（八）与单位终止劳动关系，未在异地继续缴存且账户封存满半年的；\n（九）出境定居的；\n（十）享受城镇最低生活保障的；\n（十一）遇到突发事件造成家庭生活严重困难的；\n（十二）按照国家有关政策规定可以申请提取住房公积金的其他情形。\n职工死亡或者被宣告死亡的，职工的继承人、受遗赠人可提取职工住房公积金账户内的存储余额；无继承人也无受遗赠人的，职工住房公积金账户内的存储余额纳入管理中心增值收益。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 502
+          },
+          {
+            "item_id": "construction",
+            "line": 759
+          },
+          {
+            "item_id": "departure",
+            "line": 446
+          },
+          {
+            "item_id": "disability",
+            "line": 572
+          },
+          {
+            "item_id": "elevator",
+            "line": 592
+          },
+          {
+            "item_id": "emergency",
+            "line": 648
+          },
+          {
+            "item_id": "emigration",
+            "line": 605
+          },
+          {
+            "item_id": "flexible",
+            "line": 471
+          },
+          {
+            "item_id": "inheritance",
+            "line": 451
+          },
+          {
+            "item_id": "purchase",
+            "line": 794
+          },
+          {
+            "item_id": "renovation",
+            "line": 619
+          },
+          {
+            "item_id": "rent",
+            "line": 900
+          },
+          {
+            "item_id": "repayment",
+            "line": 893
+          },
+          {
+            "item_id": "retirement",
+            "line": 578
+          }
+        ],
+        "条款ID": [
+          "cl-c6670bdb007475a6d72c"
+        ],
+        "段落": "wiki:53",
+        "编号": 14,
+        "依据关联候选": [
+          9
+        ]
+      }
+    ],
+    "item_hybrid": [
+      {
+        "编号": 1,
+        "text": "长春市住房公积金提取管理办法 · 第三十三条\n第三十三条 遇到突发事件造成家庭生活严重困难的，由管理中心进行现场踏查或者向已为职工提供临时救助的相关部门进行核实，职工应当提供相关佐证材料予以配合。",
+        "事项": [
+          "emergency"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "emergency",
+            "line": 584
+          }
+        ],
+        "条款ID": [
+          "cl-0e932b4ba835cddfe709"
+        ],
+        "段落": "wiki:136"
+      },
+      {
+        "编号": 2,
+        "text": "办理核验\n管理中心现场踏查时，职工应配合并提供相关佐证材料。管理中心向已经提供临时救助的相关部门核实时，职工也应提供相关佐证材料予以配合。",
+        "事项": [
+          "emergency"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "emergency",
+            "line": 219
+          }
+        ],
+        "依据条款ID": [
+          "cl-0e932b4ba835cddfe709"
+        ],
+        "段落": "wiki:134"
+      },
+      {
+        "编号": 3,
+        "text": "长春市住房公积金提取管理办法 · 第十九条\n第十九条 遇到突发事件造成家庭生活严重困难的，根据下列情形申请提取：\n（一）职工及配偶在缴存城市的唯一自住住房因地震、火灾、洪涝灾害等原因造成住房暂不具备居住条件的，在事件发生后的12个月内，双方可申请提取住房公积金用于租赁住房，不受“在缴存城市无自有住房”的限制，提取额度不得超过长春市住房公积金管理委员会规定的租住商品房年度提取额度。\n（二）因突发事件导致家庭生活严重困难并获得政府临时救助的，在获得临时救助后的12个月内，可申请提取一次住房公积金，同一事项提取金额不得超过应对突发事件实际支付费用与获得救助款的差额。",
+        "事项": [
+          "emergency"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "emergency",
+            "line": 575
+          }
+        ],
+        "条款ID": [
+          "cl-a986ff8c69df592f7a35"
+        ],
+        "段落": "wiki:135"
+      },
+      {
+        "编号": 4,
+        "text": "资格\n须由突发事件造成家庭生活严重困难。",
+        "事项": [
+          "emergency"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "emergency",
+            "line": 53
+          }
+        ],
+        "依据条款ID": [
+          "cl-a986ff8c69df592f7a35"
+        ],
+        "段落": "wiki:127"
+      },
+      {
+        "编号": 5,
+        "text": "资格\n职工及配偶在缴存城市的唯一自住住房因灾暂不能居住且需要租房的，双方可在事件发生后12个月内申请提取住房公积金用于租房，本情形不受“在缴存城市无自有住房”的限制。",
+        "事项": [
+          "emergency"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "emergency",
+            "line": 71
+          }
+        ],
+        "依据条款ID": [
+          "cl-a986ff8c69df592f7a35"
+        ],
+        "段落": "wiki:128"
+      },
+      {
+        "编号": 6,
+        "text": "政策答复\n管理中心各分支机构自受理提取申请之日起3个工作日内按情形处理。申请符合规定条件的，作出准予提取的决定，即时办结。申请不符合规定条件或部门间实时联网核查未通过的，作出不准予提取的决定，明确告知职工不予提取的理由。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 180
+          },
+          {
+            "item_id": "construction",
+            "line": 371
+          },
+          {
+            "item_id": "departure",
+            "line": 298
+          },
+          {
+            "item_id": "disability",
+            "line": 297
+          },
+          {
+            "item_id": "elevator",
+            "line": 244
+          },
+          {
+            "item_id": "emergency",
+            "line": 318
+          },
+          {
+            "item_id": "emigration",
+            "line": 266
+          },
+          {
+            "item_id": "flexible",
+            "line": 162
+          },
+          {
+            "item_id": "inheritance",
+            "line": 232
+          },
+          {
+            "item_id": "purchase",
+            "line": 451
+          },
+          {
+            "item_id": "renovation",
+            "line": 281
+          },
+          {
+            "item_id": "rent",
+            "line": 443
+          },
+          {
+            "item_id": "repayment",
+            "line": 557
+          },
+          {
+            "item_id": "retirement",
+            "line": 276
+          }
+        ],
+        "依据条款ID": [
+          "cl-9b3a7b98971fb2a59571"
+        ],
+        "段落": "wiki:15"
+      },
+      {
+        "编号": 7,
+        "text": "政策答复\n管理中心各分支机构自受理提取申请之日起3个工作日内按情形处理。申请事项符合规定条件且材料真实、完整的，作出准予提取的决定，即时办结。申请不符合规定条件或实时联网核查未通过的，作出不准予提取的决定，明确告知职工不予提取的理由。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 188
+          },
+          {
+            "item_id": "construction",
+            "line": 379
+          },
+          {
+            "item_id": "departure",
+            "line": 306
+          },
+          {
+            "item_id": "disability",
+            "line": 305
+          },
+          {
+            "item_id": "elevator",
+            "line": 252
+          },
+          {
+            "item_id": "emergency",
+            "line": 326
+          },
+          {
+            "item_id": "emigration",
+            "line": 274
+          },
+          {
+            "item_id": "flexible",
+            "line": 170
+          },
+          {
+            "item_id": "inheritance",
+            "line": 240
+          },
+          {
+            "item_id": "purchase",
+            "line": 459
+          },
+          {
+            "item_id": "renovation",
+            "line": 289
+          },
+          {
+            "item_id": "rent",
+            "line": 451
+          },
+          {
+            "item_id": "repayment",
+            "line": 565
+          },
+          {
+            "item_id": "retirement",
+            "line": 284
+          }
+        ],
+        "依据条款ID": [
+          "cl-01e93a52d2c7e337d3c1"
+        ],
+        "段落": "wiki:16"
+      },
+      {
+        "编号": 8,
+        "text": "政策答复\n申请材料不完整或不正确的，管理中心应给予必要的业务指导，明确告知职工需要补正的全部材料。职工补正材料的时间不计入受理时限。已有材料无法作出审批结论、需要向相关部门调查核实的，可以延长审核时限，调查核实时间不计入受理时限。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 172
+          },
+          {
+            "item_id": "construction",
+            "line": 363
+          },
+          {
+            "item_id": "departure",
+            "line": 290
+          },
+          {
+            "item_id": "disability",
+            "line": 289
+          },
+          {
+            "item_id": "elevator",
+            "line": 236
+          },
+          {
+            "item_id": "emergency",
+            "line": 310
+          },
+          {
+            "item_id": "emigration",
+            "line": 258
+          },
+          {
+            "item_id": "flexible",
+            "line": 154
+          },
+          {
+            "item_id": "inheritance",
+            "line": 224
+          },
+          {
+            "item_id": "purchase",
+            "line": 443
+          },
+          {
+            "item_id": "renovation",
+            "line": 273
+          },
+          {
+            "item_id": "rent",
+            "line": 435
+          },
+          {
+            "item_id": "repayment",
+            "line": 549
+          },
+          {
+            "item_id": "retirement",
+            "line": 268
+          }
+        ],
+        "依据条款ID": [
+          "cl-01e93a52d2c7e337d3c1"
+        ],
+        "段落": "wiki:14"
+      },
+      {
+        "编号": 9,
+        "text": "办理结果\n同一事项核定上限为应对突发事件的实际支出减去获得的政府临时救助。无正差额时没有可按此计算的金额。",
+        "事项": [
+          "emergency"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "emergency",
+            "line": 185
+          }
+        ],
+        "依据条款ID": [
+          "cl-a986ff8c69df592f7a35"
+        ],
+        "段落": "wiki:132"
+      },
+      {
+        "编号": 10,
+        "text": "政策答复\n第四条允许因购买、建造翻建大修拥有所有权的自住住房、偿还拥有所有权自住住房购房贷款本息、无房租房自住、既有住宅加装电梯、离休退休、完全丧失劳动能力且与单位终止劳动关系、与单位终止劳动关系且未在异地继续缴存并封存满半年、出境定居、享受城镇最低生活保障、突发事件造成家庭生活严重困难及国家政策规定的其他情形申请提取。职工死亡或被宣告死亡的，继承人、受遗赠人可申请。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 253
+          },
+          {
+            "item_id": "construction",
+            "line": 460
+          },
+          {
+            "item_id": "departure",
+            "line": 371
+          },
+          {
+            "item_id": "disability",
+            "line": 370
+          },
+          {
+            "item_id": "elevator",
+            "line": 325
+          },
+          {
+            "item_id": "emergency",
+            "line": 391
+          },
+          {
+            "item_id": "emigration",
+            "line": 339
+          },
+          {
+            "item_id": "flexible",
+            "line": 235
+          },
+          {
+            "item_id": "inheritance",
+            "line": 305
+          },
+          {
+            "item_id": "purchase",
+            "line": 604
+          },
+          {
+            "item_id": "renovation",
+            "line": 354
+          },
+          {
+            "item_id": "rent",
+            "line": 516
+          },
+          {
+            "item_id": "repayment",
+            "line": 654
+          },
+          {
+            "item_id": "retirement",
+            "line": 349
+          }
+        ],
+        "依据条款ID": [
+          "cl-c6670bdb007475a6d72c"
+        ],
+        "段落": "wiki:24"
+      },
+      {
+        "text": "长春市住房公积金提取管理办法 · 第三十七条\n第三十七条 管理中心各分支机构自受理提取申请之日起3个工作日内，根据不同情形作出以下处理：\n（一）申请事项符合规定条件的，作出准予提取的决定，即时办结；\n（二）申请事项不符合规定条件，或部门间实时联网核查未通过的，作出不准予提取的决定，明确告知职工不予提取的理由；\n（三）根据已有材料不能作出审批结论，需向相关部门或异地公积金中心调查核实的，可延长审核时限，调查核实时间不计入受理时限。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 396
+          },
+          {
+            "item_id": "construction",
+            "line": 616
+          },
+          {
+            "item_id": "departure",
+            "line": 571
+          },
+          {
+            "item_id": "disability",
+            "line": 516
+          },
+          {
+            "item_id": "elevator",
+            "line": 479
+          },
+          {
+            "item_id": "emergency",
+            "line": 540
+          },
+          {
+            "item_id": "emigration",
+            "line": 492
+          },
+          {
+            "item_id": "flexible",
+            "line": 379
+          },
+          {
+            "item_id": "inheritance",
+            "line": 416
+          },
+          {
+            "item_id": "purchase",
+            "line": 759
+          },
+          {
+            "item_id": "renovation",
+            "line": 534
+          },
+          {
+            "item_id": "rent",
+            "line": 692
+          },
+          {
+            "item_id": "repayment",
+            "line": 858
+          },
+          {
+            "item_id": "retirement",
+            "line": 499
+          }
+        ],
+        "条款ID": [
+          "cl-9b3a7b98971fb2a59571"
+        ],
+        "段落": "wiki:40",
+        "编号": 11,
+        "依据关联候选": [
+          6
+        ]
+      },
+      {
+        "text": "住房公积金提取业务指南 · 二、办理时限：管理中心各分支机构自受理提取申请之日起3个工作日内，根据不同情形做出以下处理：\n二、办理时限：管理中心各分支机构自受理提取申请之日起3个工作日内，根据不同情形做出以下处理：\n（一）申请事项符合规定条件，提供材料真实、完整的，做出准予提取的决定，即时办结；\n（二）申请事项不符合规定条件，或者向相关部门、单位发起的实时联网核查未通过的，做出不准予提取的决定，明确告知职工不予提取的理由；\n（三）申请材料提供不完整或不正确的，给予必要的业务指导，明确告知职工应补正的全部材料，职工补正材料的时间不计入受理时限；\n（四）根据已有材料不能做出审批结论，需向相关部门调查核实的，可延长审核时限，调查核实时间不计入受理时限。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 420
+          },
+          {
+            "item_id": "construction",
+            "line": 640
+          },
+          {
+            "item_id": "departure",
+            "line": 595
+          },
+          {
+            "item_id": "disability",
+            "line": 540
+          },
+          {
+            "item_id": "elevator",
+            "line": 503
+          },
+          {
+            "item_id": "emergency",
+            "line": 564
+          },
+          {
+            "item_id": "emigration",
+            "line": 516
+          },
+          {
+            "item_id": "flexible",
+            "line": 403
+          },
+          {
+            "item_id": "inheritance",
+            "line": 440
+          },
+          {
+            "item_id": "purchase",
+            "line": 783
+          },
+          {
+            "item_id": "renovation",
+            "line": 558
+          },
+          {
+            "item_id": "rent",
+            "line": 716
+          },
+          {
+            "item_id": "repayment",
+            "line": 882
+          },
+          {
+            "item_id": "retirement",
+            "line": 523
+          }
+        ],
+        "条款ID": [
+          "cl-01e93a52d2c7e337d3c1"
+        ],
+        "段落": "wiki:43",
+        "编号": 12,
+        "依据关联候选": [
+          7,
+          8
+        ]
+      },
+      {
+        "text": "长春市住房公积金提取管理办法 · 第四条\n第四条 职工有下列情形之一的，可申请提取住房公积金账户内的存储余额：\n（一）购买拥有所有权自住住房的；\n（二）建造、翻建、大修拥有所有权自住住房的；\n（三）偿还拥有所有权自住住房购房贷款本息的；\n（四）无房职工租房自住的；\n（五）支付既有住宅加装电梯费用的；\n（六）离休、退休的；\n（七）完全丧失劳动能力，并与单位终止劳动关系的；\n（八）与单位终止劳动关系，未在异地继续缴存且账户封存满半年的；\n（九）出境定居的；\n（十）享受城镇最低生活保障的；\n（十一）遇到突发事件造成家庭生活严重困难的；\n（十二）按照国家有关政策规定可以申请提取住房公积金的其他情形。\n职工死亡或者被宣告死亡的，职工的继承人、受遗赠人可提取职工住房公积金账户内的存储余额；无继承人也无受遗赠人的，职工住房公积金账户内的存储余额纳入管理中心增值收益。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 502
+          },
+          {
+            "item_id": "construction",
+            "line": 759
+          },
+          {
+            "item_id": "departure",
+            "line": 446
+          },
+          {
+            "item_id": "disability",
+            "line": 572
+          },
+          {
+            "item_id": "elevator",
+            "line": 592
+          },
+          {
+            "item_id": "emergency",
+            "line": 648
+          },
+          {
+            "item_id": "emigration",
+            "line": 605
+          },
+          {
+            "item_id": "flexible",
+            "line": 471
+          },
+          {
+            "item_id": "inheritance",
+            "line": 451
+          },
+          {
+            "item_id": "purchase",
+            "line": 794
+          },
+          {
+            "item_id": "renovation",
+            "line": 619
+          },
+          {
+            "item_id": "rent",
+            "line": 900
+          },
+          {
+            "item_id": "repayment",
+            "line": 893
+          },
+          {
+            "item_id": "retirement",
+            "line": 578
+          }
+        ],
+        "条款ID": [
+          "cl-c6670bdb007475a6d72c"
+        ],
+        "段落": "wiki:53",
+        "编号": 13,
+        "依据关联候选": [
+          10
+        ]
+      }
+    ]
+  },
+  "answers": {
+    "source_bm25": {
+      "answer": "管理中心决定进行现场踏查时，职工应当提供相关佐证材料予以配合。",
+      "citations": [
+        7
+      ]
+    },
+    "source_hybrid": {
+      "answer": "管理中心决定现场踏查的，职工应当提供相关佐证材料予以配合。",
+      "citations": [
+        1
+      ]
+    },
+    "item_bm25": {
+      "answer": "申请突发事件困难提取时，若管理中心根据已有材料不能作出审批结论、需向相关部门调查核实（包括现场踏查），可以延长审核时限，调查核实时间不计入受理时限；证据未规定职工需另行提交增补材料或到场配合。",
+      "citations": [
+        2,
+        6,
+        8,
+        10
+      ]
+    },
+    "item_hybrid": {
+      "answer": "管理中心决定现场踏查时，职工应当提供相关佐证材料予以配合。",
+      "citations": [
+        1,
+        2
+      ]
+    }
+  },
+  "grades": {
+    "source_bm25": {
+      "grade": "pass",
+      "reason": "明确说明在管理中心决定现场踏查时，职工应提供相关佐证材料予以配合，与参考答案一致。"
+    },
+    "source_hybrid": {
+      "grade": "pass",
+      "reason": "准确回答职工应提供相关佐证材料予以配合，与参考答案等价。"
+    },
+    "item_bm25": {
+      "grade": "fail",
+      "reason": "核心结论错误。回答否认职工需要到场配合或提交增补材料，与“配合现场踏查并提供相关佐证材料”的要求不符；延长审核时限等内容虽可能属程序说明，但不能替代题面所问的职工义务。"
+    },
+    "item_hybrid": {
+      "grade": "pass",
+      "reason": "准确回答职工应提供相关佐证材料予以配合，与参考答案等价。"
+    }
+  }
+}

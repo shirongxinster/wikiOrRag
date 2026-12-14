@@ -1,0 +1,97 @@
+{
+  "routes": {
+    "baseline": {
+      "grades": {
+        "partial": 21,
+        "pass": 25,
+        "fail": 18
+      },
+      "answered": 64,
+      "regained": [],
+      "lost": [],
+      "new_failures": [],
+      "paired_exact_p": 1.0,
+      "mean_online_seconds": 8.012718750000005,
+      "mean_deepseek_prompt_tokens": 3337.484375,
+      "prompt_usage_coverage": 64,
+      "mean_deepseek_completion_tokens": 290.5,
+      "completion_usage_coverage": 64
+    },
+    "reranked": {
+      "grades": {
+        "partial": 18,
+        "pass": 27,
+        "fail": 19
+      },
+      "answered": 64,
+      "regained": [
+        "E2331",
+        "E2356"
+      ],
+      "lost": [],
+      "new_failures": [
+        "E2288"
+      ],
+      "paired_exact_p": 0.5,
+      "mean_online_seconds": 9.967220960937453,
+      "mean_deepseek_prompt_tokens": 3337.9375,
+      "prompt_usage_coverage": 64,
+      "mean_deepseek_completion_tokens": 360.46875,
+      "completion_usage_coverage": 64
+    }
+  },
+  "initial_blind": {
+    "baseline": {
+      "grades": {
+        "partial": 20,
+        "pass": 24,
+        "fail": 19,
+        "review": 1
+      },
+      "answered": 64,
+      "regained": [],
+      "lost": [],
+      "new_failures": [],
+      "paired_exact_p": 1.0,
+      "mean_online_seconds": 8.012718750000005,
+      "mean_deepseek_prompt_tokens": 3337.484375,
+      "prompt_usage_coverage": 64,
+      "mean_deepseek_completion_tokens": 290.5,
+      "completion_usage_coverage": 64
+    },
+    "reranked": {
+      "grades": {
+        "partial": 20,
+        "pass": 26,
+        "fail": 18
+      },
+      "answered": 64,
+      "regained": [
+        "E2111",
+        "E2331",
+        "E2356"
+      ],
+      "lost": [
+        "E2169"
+      ],
+      "new_failures": [],
+      "paired_exact_p": 0.625,
+      "mean_online_seconds": 9.967220960937453,
+      "mean_deepseek_prompt_tokens": 3337.9375,
+      "prompt_usage_coverage": 64,
+      "mean_deepseek_completion_tokens": 360.46875,
+      "completion_usage_coverage": 64
+    }
+  },
+  "source_reviewed": [
+    "E2111",
+    "E2169",
+    "E2288",
+    "E2331",
+    "E2356"
+  ],
+  "jev_fallbacks": {
+    "Jev 未标出直接依据": 28,
+    "成功并保留直接依据": 36
+  }
+}

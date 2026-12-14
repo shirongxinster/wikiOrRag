@@ -1,0 +1,13 @@
+{
+  "choice": null,
+  "selected": "baseline",
+  "seconds": 0.0,
+  "grade": {
+    "grade": "pass",
+    "reason": "完整准确：提交街道办事处公示备案文件复印件，并说明文件应包含施工费用分摊方案及出资人名单。"
+  },
+  "baseline": {
+    "grade": "pass",
+    "reason": "完整准确：提交街道办事处公示备案文件复印件，并说明文件应包含施工费用分摊方案及出资人名单。"
+  }
+}

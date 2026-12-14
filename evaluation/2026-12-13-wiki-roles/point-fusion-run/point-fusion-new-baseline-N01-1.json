@@ -1,0 +1,3235 @@
+{
+  "source": "evaluation/2026-12-13-wiki-roles/point-fusion-new-baseline/N01.json",
+  "repeat": 1,
+  "case": {
+    "question": "我在绿园缴存，准备去经开柜面办提取。按归档综合提取业务指南，这两个地方都在通兑名单上吗？铁路分中心柜面也属于同一通兑范围吗？",
+    "rounds": [
+      "我在绿园缴存，准备去经开柜面办提取。按归档综合提取业务指南，这两个地方都在通兑名单上吗？铁路分中心柜面也属于同一通兑范围吗？"
+    ],
+    "gold": "绿园、经开均在通兑名单内，铁路分中心不在该通兑范围内。",
+    "as_of": "2026-12-13",
+    "original": {
+      "replay": "point-fusion-new-cases.json",
+      "case_id": "N01",
+      "wiki": "wiki",
+      "category": "new"
+    }
+  },
+  "evidence": {
+    "wiki": [
+      {
+        "编号": 1,
+        "text": "政策答复\n线下办理提取时，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理。铁路分中心及各分理处缴存职工应在缴存机构柜面办理。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 164
+          },
+          {
+            "item_id": "construction",
+            "line": 355
+          },
+          {
+            "item_id": "departure",
+            "line": 282
+          },
+          {
+            "item_id": "disability",
+            "line": 281
+          },
+          {
+            "item_id": "elevator",
+            "line": 228
+          },
+          {
+            "item_id": "emergency",
+            "line": 302
+          },
+          {
+            "item_id": "emigration",
+            "line": 250
+          },
+          {
+            "item_id": "flexible",
+            "line": 146
+          },
+          {
+            "item_id": "inheritance",
+            "line": 216
+          },
+          {
+            "item_id": "purchase",
+            "line": 435
+          },
+          {
+            "item_id": "renovation",
+            "line": 265
+          },
+          {
+            "item_id": "rent",
+            "line": 427
+          },
+          {
+            "item_id": "repayment",
+            "line": 541
+          },
+          {
+            "item_id": "retirement",
+            "line": 260
+          }
+        ],
+        "依据条款ID": [
+          "cl-b7be5814618885eaeb7c"
+        ],
+        "段落": "wiki:13"
+      },
+      {
+        "编号": 2,
+        "text": "住房公积金提取业务指南 · 一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金A\n一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金APP线上申请办理（APP下载链接详见长春市住房公积金管理中心官方网站首页右侧二维码，网址：http://zfgjj.changchun.gov.cn/",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 413
+          },
+          {
+            "item_id": "construction",
+            "line": 633
+          },
+          {
+            "item_id": "departure",
+            "line": 588
+          },
+          {
+            "item_id": "disability",
+            "line": 533
+          },
+          {
+            "item_id": "elevator",
+            "line": 496
+          },
+          {
+            "item_id": "emergency",
+            "line": 557
+          },
+          {
+            "item_id": "emigration",
+            "line": 509
+          },
+          {
+            "item_id": "flexible",
+            "line": 396
+          },
+          {
+            "item_id": "inheritance",
+            "line": 433
+          },
+          {
+            "item_id": "purchase",
+            "line": 776
+          },
+          {
+            "item_id": "renovation",
+            "line": 551
+          },
+          {
+            "item_id": "rent",
+            "line": 709
+          },
+          {
+            "item_id": "repayment",
+            "line": 875
+          },
+          {
+            "item_id": "retirement",
+            "line": 516
+          }
+        ],
+        "条款ID": [
+          "cl-b7be5814618885eaeb7c"
+        ],
+        "段落": "wiki:42"
+      },
+      {
+        "编号": 3,
+        "text": "政策答复\n按申请日可核对的《长春市住房公积金提取管理办法》，提取可通过管理中心服务网点或线上服务渠道申请，铁路电力分中心及所属分理处的缴存职工参照该办法办理。该办法未列具体柜面、通兑网点或是否必须返回原缴存机构。需要确定申请日的具体柜面时，请向管理中心核实。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 204
+          },
+          {
+            "item_id": "construction",
+            "line": 395
+          },
+          {
+            "item_id": "departure",
+            "line": 322
+          },
+          {
+            "item_id": "disability",
+            "line": 321
+          },
+          {
+            "item_id": "elevator",
+            "line": 268
+          },
+          {
+            "item_id": "emergency",
+            "line": 342
+          },
+          {
+            "item_id": "emigration",
+            "line": 290
+          },
+          {
+            "item_id": "flexible",
+            "line": 186
+          },
+          {
+            "item_id": "inheritance",
+            "line": 256
+          },
+          {
+            "item_id": "purchase",
+            "line": 475
+          },
+          {
+            "item_id": "renovation",
+            "line": 305
+          },
+          {
+            "item_id": "rent",
+            "line": 467
+          },
+          {
+            "item_id": "repayment",
+            "line": 581
+          },
+          {
+            "item_id": "retirement",
+            "line": 300
+          }
+        ],
+        "依据条款ID": [
+          "cl-53b511448dbaaa740ab5",
+          "cl-c441d982eee09b3019aa"
+        ],
+        "段落": "wiki:18"
+      },
+      {
+        "编号": 4,
+        "text": "政策答复\n第四十四条 管理中心铁路电力分中心及所属分理处缴存职工办理提取业务参照本办法执行。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 148
+          },
+          {
+            "item_id": "construction",
+            "line": 323
+          },
+          {
+            "item_id": "departure",
+            "line": 266
+          },
+          {
+            "item_id": "disability",
+            "line": 265
+          },
+          {
+            "item_id": "elevator",
+            "line": 212
+          },
+          {
+            "item_id": "emergency",
+            "line": 286
+          },
+          {
+            "item_id": "emigration",
+            "line": 234
+          },
+          {
+            "item_id": "flexible",
+            "line": 130
+          },
+          {
+            "item_id": "inheritance",
+            "line": 200
+          },
+          {
+            "item_id": "purchase",
+            "line": 403
+          },
+          {
+            "item_id": "renovation",
+            "line": 249
+          },
+          {
+            "item_id": "rent",
+            "line": 376
+          },
+          {
+            "item_id": "repayment",
+            "line": 484
+          },
+          {
+            "item_id": "retirement",
+            "line": 231
+          }
+        ],
+        "依据条款ID": [
+          "cl-c441d982eee09b3019aa"
+        ],
+        "段落": "wiki:11"
+      },
+      {
+        "编号": 5,
+        "text": "长春市住房公积金提取管理办法 · 第四十四条\n第四十四条 管理中心铁路电力分中心及所属分理处缴存职工办理提取业务参照本办法执行。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 495
+          },
+          {
+            "item_id": "construction",
+            "line": 738
+          },
+          {
+            "item_id": "departure",
+            "line": 649
+          },
+          {
+            "item_id": "disability",
+            "line": 649
+          },
+          {
+            "item_id": "elevator",
+            "line": 585
+          },
+          {
+            "item_id": "emergency",
+            "line": 641
+          },
+          {
+            "item_id": "emigration",
+            "line": 598
+          },
+          {
+            "item_id": "flexible",
+            "line": 464
+          },
+          {
+            "item_id": "inheritance",
+            "line": 536
+          },
+          {
+            "item_id": "purchase",
+            "line": 971
+          },
+          {
+            "item_id": "renovation",
+            "line": 612
+          },
+          {
+            "item_id": "rent",
+            "line": 848
+          },
+          {
+            "item_id": "repayment",
+            "line": 1095
+          },
+          {
+            "item_id": "retirement",
+            "line": 648
+          }
+        ],
+        "条款ID": [
+          "cl-c441d982eee09b3019aa"
+        ],
+        "段落": "wiki:52"
+      },
+      {
+        "编号": 6,
+        "text": "办理结果\n本人带身份证原件。 可到长春市住房公积金管理中心任一下属分中心（分理处）申请缴存使用证明及缴存明细。",
+        "事项": [
+          "certificate"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "certificate",
+            "line": 36
+          }
+        ],
+        "依据条款ID": [
+          "cl-3579cf71f2b8a7953112",
+          "cl-6762ffea7ca7744f8715",
+          "cl-e9d4dca021bfd96b4ace"
+        ],
+        "段落": "wiki:61"
+      },
+      {
+        "编号": 7,
+        "text": "关于优化调整部分住房公积金使用政策的通知 · 2．调整阶段性新房首付款提取政策购房地范围。职工申请提取住房公积金余额支付新建商品住房购房首付款的，购房地范围由长春市行政区域内（铁路电力缴存职工应在缴存地或工\n2．调整阶段性新房首付款提取政策购房地范围。职工申请提取住房公积金余额支付新建商品住房购房首付款的，购房地范围由长春市行政区域内（铁路电力缴存职工应在缴存地或工作地）调整为吉林省行政区域内。",
+        "事项": [
+          "purchase"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "purchase",
+            "line": 894
+          }
+        ],
+        "条款ID": [
+          "cl-e90aab339a5b90dca1dd"
+        ],
+        "段落": "wiki:299"
+      },
+      {
+        "编号": 8,
+        "text": "办理结果\n配偶带开具证明职工身份证正反面复印件一份、代办人身份证及结婚证。 可到长春市住房公积金管理中心任一下属分中心（分理处）申请缴存使用证明及缴存明细。",
+        "事项": [
+          "certificate"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "certificate",
+            "line": 43
+          }
+        ],
+        "依据条款ID": [
+          "cl-3579cf71f2b8a7953112",
+          "cl-6762ffea7ca7744f8715",
+          "cl-e9d4dca021bfd96b4ace"
+        ],
+        "段落": "wiki:62"
+      },
+      {
+        "编号": 9,
+        "text": "办理结果\n其他人员（含单位经办人）带职工身份证正反面复印件一份、代办人身份证及职工所在单位介绍信。 可到长春市住房公积金管理中心任一下属分中心（分理处）申请缴存使用证明及缴存明细。",
+        "事项": [
+          "certificate"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "certificate",
+            "line": 50
+          }
+        ],
+        "依据条款ID": [
+          "cl-3579cf71f2b8a7953112",
+          "cl-6762ffea7ca7744f8715",
+          "cl-e9d4dca021bfd96b4ace"
+        ],
+        "段落": "wiki:63"
+      },
+      {
+        "编号": 10,
+        "text": "适用范围\n2025年通知将阶段性新建商品住房首付款提取的购房地范围从长春市行政区域内调整为吉林省行政区域内。调整前，铁路电力缴存职工应在缴存地或工作地购房。该条所指房屋为新建商品住房。当前办理请核实阶段性政策的有效期及办理条件。",
+        "事项": [
+          "purchase"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "purchase",
+            "line": 168
+          }
+        ],
+        "依据条款ID": [
+          "cl-40a04aa4ea86bf203df7",
+          "cl-e90aab339a5b90dca1dd"
+        ],
+        "段落": "wiki:271"
+      },
+      {
+        "text": "长春市住房公积金提取管理办法 · 第三十五条\n第三十五条 提取申请人可通过管理中心服务网点或线上服务渠道申请办理提取业务。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 382
+          },
+          {
+            "item_id": "construction",
+            "line": 602
+          },
+          {
+            "item_id": "departure",
+            "line": 557
+          },
+          {
+            "item_id": "disability",
+            "line": 502
+          },
+          {
+            "item_id": "elevator",
+            "line": 465
+          },
+          {
+            "item_id": "emergency",
+            "line": 526
+          },
+          {
+            "item_id": "emigration",
+            "line": 478
+          },
+          {
+            "item_id": "flexible",
+            "line": 365
+          },
+          {
+            "item_id": "inheritance",
+            "line": 402
+          },
+          {
+            "item_id": "purchase",
+            "line": 745
+          },
+          {
+            "item_id": "renovation",
+            "line": 520
+          },
+          {
+            "item_id": "rent",
+            "line": 678
+          },
+          {
+            "item_id": "repayment",
+            "line": 844
+          },
+          {
+            "item_id": "retirement",
+            "line": 485
+          }
+        ],
+        "条款ID": [
+          "cl-53b511448dbaaa740ab5"
+        ],
+        "段落": "wiki:38",
+        "编号": 11,
+        "依据关联候选": [
+          3
+        ]
+      },
+      {
+        "text": "关于优化调整部分住房公积金使用政策的通知 · 施行与衔接\n上述政策自2025年5月7日起施行，《关于调整住房公积金提取政策的通知》（长住金管规字〔2023〕4号）同时废止。本通知未涉及的住房公积金政策不变。\n长春市住房公积金管理委员会\n2025年5月6日\n（此件主动公开）\n政策解读：《关于优化调整部分住房公积金使用政策的通知》政策解读\n一图读懂：《关于优化调整部分住房公积金使用政策的通知》政策解读\n关于优化调整部分住房公积金使用政策的通知.pdf",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 544
+          },
+          {
+            "item_id": "construction",
+            "line": 811
+          },
+          {
+            "item_id": "departure",
+            "line": 671
+          },
+          {
+            "item_id": "disability",
+            "line": 678
+          },
+          {
+            "item_id": "elevator",
+            "line": 637
+          },
+          {
+            "item_id": "emergency",
+            "line": 690
+          },
+          {
+            "item_id": "emigration",
+            "line": 647
+          },
+          {
+            "item_id": "flexible",
+            "line": 520
+          },
+          {
+            "item_id": "inheritance",
+            "line": 592
+          },
+          {
+            "item_id": "purchase",
+            "line": 901
+          },
+          {
+            "item_id": "renovation",
+            "line": 661
+          },
+          {
+            "item_id": "rent",
+            "line": 785
+          },
+          {
+            "item_id": "repayment",
+            "line": 1154
+          },
+          {
+            "item_id": "retirement",
+            "line": 694
+          }
+        ],
+        "条款ID": [
+          "cl-40a04aa4ea86bf203df7"
+        ],
+        "段落": "wiki:57",
+        "编号": 12,
+        "依据关联候选": [
+          10
+        ]
+      },
+      {
+        "text": "职工异地贷款如何开具缴存证明材料 · 正文\n职工在吉林省内（外）异地申请住房贷款，我中心可配合出具《长春市住房公积金管理中心职工住房公积金缴存明细》、《异地贷款职工住房公积金缴存使用证明》材料。",
+        "事项": [
+          "certificate",
+          "loan"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "certificate",
+            "line": 70
+          },
+          {
+            "item_id": "loan",
+            "line": 1166
+          }
+        ],
+        "条款ID": [
+          "cl-6762ffea7ca7744f8715"
+        ],
+        "段落": "wiki:64",
+        "编号": 13,
+        "依据关联候选": [
+          6,
+          8,
+          9
+        ]
+      },
+      {
+        "text": "职工异地贷款如何开具缴存证明材料 · 办理须知：\n办理须知：\n1、职工本人办理：持本人身份证原件；\n2、配偶代办：持开具证明职工身份证复印件（正反面一份）、代办人身份证及结婚证办理；\n3、其他人员代办（含单位经办人代办的）：持开具证明职工身份证复印件（正反面一份）、代办人身份证及开具证明职工所在单位出具的介绍信办理。",
+        "事项": [
+          "certificate"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "certificate",
+            "line": 77
+          }
+        ],
+        "条款ID": [
+          "cl-3579cf71f2b8a7953112"
+        ],
+        "段落": "wiki:65",
+        "编号": 14,
+        "依据关联候选": [
+          6,
+          8,
+          9
+        ]
+      }
+    ],
+    "traditional": [
+      {
+        "编号": 1,
+        "条款": "cl-b7be5814618885eaeb7c",
+        "文件": "住房公积金提取业务指南",
+        "文号": null,
+        "来源": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+        "公布日期": "2026-10-18",
+        "施行日期": null,
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "住房公积金提取业务指南\n一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金A\n一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金APP线上申请办理（APP下载链接详见长春市住房公积金管理中心官方网站首页右侧二维码，网址：http://zfgjj.changchun.gov.cn/"
+      },
+      {
+        "编号": 2,
+        "条款": "cl-c441d982eee09b3019aa",
+        "文件": "长春市住房公积金提取管理办法",
+        "文号": "长住金管规字〔2025〕1号",
+        "来源": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "长春市住房公积金提取管理办法\n第七章 附则\n第四十四条\n第四十四条 管理中心铁路电力分中心及所属分理处缴存职工办理提取业务参照本办法执行。"
+      },
+      {
+        "编号": 3,
+        "条款": "cl-099b15a64650203b45fb",
+        "文件": "长春市住房公积金提取管理办法",
+        "文号": "长住金管规字〔2025〕1号",
+        "来源": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "长春市住房公积金提取管理办法\n第一章 总则\n第三条\n第三条 管理中心负责本市行政区域内提取业务的管理与监督。管理中心所设立的分中心、分理处等分支机构负责住房公积金提取的日常工作。"
+      },
+      {
+        "编号": 4,
+        "条款": "cl-e90aab339a5b90dca1dd",
+        "文件": "关于优化调整部分住房公积金使用政策的通知",
+        "文号": "长住金管规字〔2025〕5号",
+        "来源": "raw/gold_sources/公积金/GJJ-008_关于优化调整部分住房公积金使用政策的通知_2025-05-06.html",
+        "公布日期": "2025-05-06",
+        "施行日期": "2025-05-07",
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "关于优化调整部分住房公积金使用政策的通知\n2．调整阶段性新房首付款提取政策购房地范围。职工申请提取住房公积金余额支付新建商品住房购房首付款的，购房地范围由长春市行政区域内（铁路电力缴存职工应在缴存地或工\n2．调整阶段性新房首付款提取政策购房地范围。职工申请提取住房公积金余额支付新建商品住房购房首付款的，购房地范围由长春市行政区域内（铁路电力缴存职工应在缴存地或工作地）调整为吉林省行政区域内。"
+      },
+      {
+        "编号": 5,
+        "条款": "cl-77df55904b3ffb11bd44",
+        "文件": "长春市住房公积金提取管理办法",
+        "文号": "长住金管规字〔2025〕1号",
+        "来源": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "长春市住房公积金提取管理办法\n表格行\n表格上下文：表格表头或首行：索 引 号： | 122201004232017602/2025-02206\n分 类： | 综合政务（其他） ; 其他"
+      },
+      {
+        "编号": 6,
+        "条款": "cl-d976f6dbbb71d954d038",
+        "文件": "住房公积金提取业务指南",
+        "文号": null,
+        "来源": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+        "公布日期": "2026-10-18",
+        "施行日期": null,
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "住房公积金提取业务指南\n三、提取业务材料：职工提取住房公积金应满足提取条件，并按规定提供提取材料，提取材料应为原件。提取材料分为基本材料、婚姻或户籍证明材料、业务证明材料。其中，各项提\n三、提取业务材料：职工提取住房公积金应满足提取条件，并按规定提供提取材料，提取材料应为原件。提取材料分为基本材料、婚姻或户籍证明材料、业务证明材料。其中，各项提取情形均须提供基本材料；涉及配偶提取或以职工家庭（指职工及其配偶）为单位提取时，应提供婚姻证明材料；涉及异地（指长春市区及榆树、农安、德惠、九台、双阳、公主岭以外地区，且为本人或配偶户籍地）住房时，应提供户籍证明材料。\n（一）基本材料（必须提供）\n1、申请人本人办理提取业务应提供：\n①身份材料：应为申请人本人身份证，包括二代居民身份证、临时居民身份证；申请人为港澳台或外籍职工的，应为港澳居民来往内地通行证、台湾居民来往大陆通行证、外国人永久居留证等。证件到期的视为无效证件。\n②储蓄卡：应为申请人本人名下储蓄卡（工商银行、建设银行），提取金额大于一万元时须为Ⅰ类账户。\n2、委托代办提取业务，受托人除提供申请人本人身份材料和储蓄卡外，还应提供以下材料：\n①受托人为配偶的，提供受托人身份证、结婚证；\n②受托人为同一户籍父母、子女的，提供受托人身份证、户口簿；\n③受托人为他人的，提供受托人身份证、经公证的由申请人本人签署的授权委托书；\n④受托人为单位经办人的，提供单位经办人身"
+      },
+      {
+        "编号": 7,
+        "条款": "cl-e9d4dca021bfd96b4ace",
+        "文件": "职工异地贷款如何开具缴存证明材料",
+        "文号": null,
+        "来源": "raw/gold_sources/公积金/GJJ-003_职工异地贷款如何开具缴存证明材料_2021-07-06.html",
+        "公布日期": "2021-07-06",
+        "施行日期": null,
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "职工异地贷款如何开具缴存证明材料\n办理地点：\n办理地点：\n开具异地贷款职工缴存证明不受缴存机构限制，办理人员前往长春市住房公积金管理中心任一下属分中心（分理处）均可申请办理。"
+      },
+      {
+        "编号": 8,
+        "条款": "cl-119705db661bdbc08e86",
+        "文件": "住房公积金提取业务指南",
+        "文号": null,
+        "来源": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+        "公布日期": "2026-10-18",
+        "施行日期": null,
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "住房公积金提取业务指南\n三、提取业务材料：职工提取住房公积金应满足提取条件，并按规定提供提取材料，提取材料应为原件。提取材料分为基本材料、婚姻或户籍证明材料、业务证明材料。其中，各项提\n表格行\n表格上下文：表格表头或首行： 序号  |  情形  |  分类  |  提取时限  |  提取额度  |  业务证明材料 \n跨行继承单元格： 无房职工租房自住的 ； 职工应在连续足额缴存住房公积金满3个月后提出申请，每年可提取一次。 \n适用说明：自2025年5月7日起，长春市中心体系商品房租房提取定额按长住金管规字〔2025〕5号执行。长春市区缴存的普通家庭每年2.4万元，多子女家庭2.7万元。公主岭、九台、双阳、榆树、农安、德惠及铁路电力分中心下辖各分理处缴存的普通家庭每年1.8万元，多子女家庭2.1万元。综合指南第14项的1.5万元和1.2万元为旧表记载，不作为现行额度。长住金管规字〔2023〕4号已于同日废止，长住金管规字〔2026〕3号未调整此项额度。省直分中心独立执行吉省直公字〔2025〕3号，自同日起普通家庭每年2.4万元、多子女家庭2.7万元。省直依据 https://sgjj.sgj.jl.gov.cn/zcfg/zcwj/202505/t20250506_3453246.html\n14  |  租住商品房的  |  分中心缴存的的，职工家庭每年提取总额不超过1.5万元；分理处缴存的，职工家庭每年提取总额不超过1.2万元。  |  缴存地房产管理部门出具的职工（及其配偶）的无房证明（缴存地已实现数据共享且职工授权管理中心核查的无需提供）。",
+        "依据条款ID": [
+          "cl-3c116c8134dbb3bec062",
+          "cl-40a04aa4ea86bf203df7",
+          "cl-54f06c282a5196f3ac62",
+          "cl-e15db15a5d5be1ebee52"
+        ]
+      },
+      {
+        "编号": 9,
+        "条款": "cl-0b7023b8286166bc501a",
+        "文件": "长春市住房公积金提取管理办法",
+        "文号": "长住金管规字〔2025〕1号",
+        "来源": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "长春市住房公积金提取管理办法\n第二章 提取范围\n第二章 提取范围"
+      },
+      {
+        "编号": 10,
+        "条款": "cl-4a4b0f6b252ce341a97e",
+        "文件": "长春市住房公积金提取管理办法",
+        "文号": "长住金管规字〔2025〕1号",
+        "来源": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "长春市住房公积金提取管理办法\n第一章 总则\n第二条\n第二条 长春市住房公积金管理中心（以下简称“管理中心”）受理、审批住房公积金提取业务适用本办法。"
+      }
+    ],
+    "fusion": [
+      {
+        "编号": 1,
+        "条款": "cl-b7be5814618885eaeb7c",
+        "文件": "住房公积金提取业务指南",
+        "文号": null,
+        "来源": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+        "公布日期": "2026-10-18",
+        "施行日期": null,
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "住房公积金提取业务指南\n一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金A\n一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金APP线上申请办理（APP下载链接详见长春市住房公积金管理中心官方网站首页右侧二维码，网址：http://zfgjj.changchun.gov.cn/"
+      },
+      {
+        "编号": 2,
+        "条款": "cl-c441d982eee09b3019aa",
+        "文件": "长春市住房公积金提取管理办法",
+        "文号": "长住金管规字〔2025〕1号",
+        "来源": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "长春市住房公积金提取管理办法\n第七章 附则\n第四十四条\n第四十四条 管理中心铁路电力分中心及所属分理处缴存职工办理提取业务参照本办法执行。"
+      },
+      {
+        "编号": 3,
+        "条款": "cl-099b15a64650203b45fb",
+        "文件": "长春市住房公积金提取管理办法",
+        "文号": "长住金管规字〔2025〕1号",
+        "来源": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "长春市住房公积金提取管理办法\n第一章 总则\n第三条\n第三条 管理中心负责本市行政区域内提取业务的管理与监督。管理中心所设立的分中心、分理处等分支机构负责住房公积金提取的日常工作。"
+      },
+      {
+        "编号": 4,
+        "条款": "cl-e90aab339a5b90dca1dd",
+        "文件": "关于优化调整部分住房公积金使用政策的通知",
+        "文号": "长住金管规字〔2025〕5号",
+        "来源": "raw/gold_sources/公积金/GJJ-008_关于优化调整部分住房公积金使用政策的通知_2025-05-06.html",
+        "公布日期": "2025-05-06",
+        "施行日期": "2025-05-07",
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "关于优化调整部分住房公积金使用政策的通知\n2．调整阶段性新房首付款提取政策购房地范围。职工申请提取住房公积金余额支付新建商品住房购房首付款的，购房地范围由长春市行政区域内（铁路电力缴存职工应在缴存地或工\n2．调整阶段性新房首付款提取政策购房地范围。职工申请提取住房公积金余额支付新建商品住房购房首付款的，购房地范围由长春市行政区域内（铁路电力缴存职工应在缴存地或工作地）调整为吉林省行政区域内。"
+      },
+      {
+        "编号": 5,
+        "条款": "cl-77df55904b3ffb11bd44",
+        "文件": "长春市住房公积金提取管理办法",
+        "文号": "长住金管规字〔2025〕1号",
+        "来源": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "长春市住房公积金提取管理办法\n表格行\n表格上下文：表格表头或首行：索 引 号： | 122201004232017602/2025-02206\n分 类： | 综合政务（其他） ; 其他"
+      },
+      {
+        "编号": 6,
+        "条款": "cl-d976f6dbbb71d954d038",
+        "文件": "住房公积金提取业务指南",
+        "文号": null,
+        "来源": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+        "公布日期": "2026-10-18",
+        "施行日期": null,
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "住房公积金提取业务指南\n三、提取业务材料：职工提取住房公积金应满足提取条件，并按规定提供提取材料，提取材料应为原件。提取材料分为基本材料、婚姻或户籍证明材料、业务证明材料。其中，各项提\n三、提取业务材料：职工提取住房公积金应满足提取条件，并按规定提供提取材料，提取材料应为原件。提取材料分为基本材料、婚姻或户籍证明材料、业务证明材料。其中，各项提取情形均须提供基本材料；涉及配偶提取或以职工家庭（指职工及其配偶）为单位提取时，应提供婚姻证明材料；涉及异地（指长春市区及榆树、农安、德惠、九台、双阳、公主岭以外地区，且为本人或配偶户籍地）住房时，应提供户籍证明材料。\n（一）基本材料（必须提供）\n1、申请人本人办理提取业务应提供：\n①身份材料：应为申请人本人身份证，包括二代居民身份证、临时居民身份证；申请人为港澳台或外籍职工的，应为港澳居民来往内地通行证、台湾居民来往大陆通行证、外国人永久居留证等。证件到期的视为无效证件。\n②储蓄卡：应为申请人本人名下储蓄卡（工商银行、建设银行），提取金额大于一万元时须为Ⅰ类账户。\n2、委托代办提取业务，受托人除提供申请人本人身份材料和储蓄卡外，还应提供以下材料：\n①受托人为配偶的，提供受托人身份证、结婚证；\n②受托人为同一户籍父母、子女的，提供受托人身份证、户口簿；\n③受托人为他人的，提供受托人身份证、经公证的由申请人本人签署的授权委托书；\n④受托人为单位经办人的，提供单位经办人身"
+      },
+      {
+        "编号": 7,
+        "text": "政策答复\n线下办理提取时，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理。铁路分中心及各分理处缴存职工应在缴存机构柜面办理。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 164
+          },
+          {
+            "item_id": "construction",
+            "line": 355
+          },
+          {
+            "item_id": "departure",
+            "line": 282
+          },
+          {
+            "item_id": "disability",
+            "line": 281
+          },
+          {
+            "item_id": "elevator",
+            "line": 228
+          },
+          {
+            "item_id": "emergency",
+            "line": 302
+          },
+          {
+            "item_id": "emigration",
+            "line": 250
+          },
+          {
+            "item_id": "flexible",
+            "line": 146
+          },
+          {
+            "item_id": "inheritance",
+            "line": 216
+          },
+          {
+            "item_id": "purchase",
+            "line": 435
+          },
+          {
+            "item_id": "renovation",
+            "line": 265
+          },
+          {
+            "item_id": "rent",
+            "line": 427
+          },
+          {
+            "item_id": "repayment",
+            "line": 541
+          },
+          {
+            "item_id": "retirement",
+            "line": 260
+          }
+        ],
+        "依据条款ID": [
+          "cl-b7be5814618885eaeb7c"
+        ],
+        "段落": "wiki:13"
+      },
+      {
+        "编号": 8,
+        "text": "住房公积金提取业务指南 · 一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金A\n一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金APP线上申请办理（APP下载链接详见长春市住房公积金管理中心官方网站首页右侧二维码，网址：http://zfgjj.changchun.gov.cn/",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 413
+          },
+          {
+            "item_id": "construction",
+            "line": 633
+          },
+          {
+            "item_id": "departure",
+            "line": 588
+          },
+          {
+            "item_id": "disability",
+            "line": 533
+          },
+          {
+            "item_id": "elevator",
+            "line": 496
+          },
+          {
+            "item_id": "emergency",
+            "line": 557
+          },
+          {
+            "item_id": "emigration",
+            "line": 509
+          },
+          {
+            "item_id": "flexible",
+            "line": 396
+          },
+          {
+            "item_id": "inheritance",
+            "line": 433
+          },
+          {
+            "item_id": "purchase",
+            "line": 776
+          },
+          {
+            "item_id": "renovation",
+            "line": 551
+          },
+          {
+            "item_id": "rent",
+            "line": 709
+          },
+          {
+            "item_id": "repayment",
+            "line": 875
+          },
+          {
+            "item_id": "retirement",
+            "line": 516
+          }
+        ],
+        "条款ID": [
+          "cl-b7be5814618885eaeb7c"
+        ],
+        "段落": "wiki:42"
+      },
+      {
+        "编号": 9,
+        "text": "政策答复\n按申请日可核对的《长春市住房公积金提取管理办法》，提取可通过管理中心服务网点或线上服务渠道申请，铁路电力分中心及所属分理处的缴存职工参照该办法办理。该办法未列具体柜面、通兑网点或是否必须返回原缴存机构。需要确定申请日的具体柜面时，请向管理中心核实。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 204
+          },
+          {
+            "item_id": "construction",
+            "line": 395
+          },
+          {
+            "item_id": "departure",
+            "line": 322
+          },
+          {
+            "item_id": "disability",
+            "line": 321
+          },
+          {
+            "item_id": "elevator",
+            "line": 268
+          },
+          {
+            "item_id": "emergency",
+            "line": 342
+          },
+          {
+            "item_id": "emigration",
+            "line": 290
+          },
+          {
+            "item_id": "flexible",
+            "line": 186
+          },
+          {
+            "item_id": "inheritance",
+            "line": 256
+          },
+          {
+            "item_id": "purchase",
+            "line": 475
+          },
+          {
+            "item_id": "renovation",
+            "line": 305
+          },
+          {
+            "item_id": "rent",
+            "line": 467
+          },
+          {
+            "item_id": "repayment",
+            "line": 581
+          },
+          {
+            "item_id": "retirement",
+            "line": 300
+          }
+        ],
+        "依据条款ID": [
+          "cl-53b511448dbaaa740ab5",
+          "cl-c441d982eee09b3019aa"
+        ],
+        "段落": "wiki:18"
+      },
+      {
+        "编号": 10,
+        "text": "政策答复\n第四十四条 管理中心铁路电力分中心及所属分理处缴存职工办理提取业务参照本办法执行。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 148
+          },
+          {
+            "item_id": "construction",
+            "line": 323
+          },
+          {
+            "item_id": "departure",
+            "line": 266
+          },
+          {
+            "item_id": "disability",
+            "line": 265
+          },
+          {
+            "item_id": "elevator",
+            "line": 212
+          },
+          {
+            "item_id": "emergency",
+            "line": 286
+          },
+          {
+            "item_id": "emigration",
+            "line": 234
+          },
+          {
+            "item_id": "flexible",
+            "line": 130
+          },
+          {
+            "item_id": "inheritance",
+            "line": 200
+          },
+          {
+            "item_id": "purchase",
+            "line": 403
+          },
+          {
+            "item_id": "renovation",
+            "line": 249
+          },
+          {
+            "item_id": "rent",
+            "line": 376
+          },
+          {
+            "item_id": "repayment",
+            "line": 484
+          },
+          {
+            "item_id": "retirement",
+            "line": 231
+          }
+        ],
+        "依据条款ID": [
+          "cl-c441d982eee09b3019aa"
+        ],
+        "段落": "wiki:11"
+      },
+      {
+        "编号": 11,
+        "text": "长春市住房公积金提取管理办法 · 第四十四条\n第四十四条 管理中心铁路电力分中心及所属分理处缴存职工办理提取业务参照本办法执行。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 495
+          },
+          {
+            "item_id": "construction",
+            "line": 738
+          },
+          {
+            "item_id": "departure",
+            "line": 649
+          },
+          {
+            "item_id": "disability",
+            "line": 649
+          },
+          {
+            "item_id": "elevator",
+            "line": 585
+          },
+          {
+            "item_id": "emergency",
+            "line": 641
+          },
+          {
+            "item_id": "emigration",
+            "line": 598
+          },
+          {
+            "item_id": "flexible",
+            "line": 464
+          },
+          {
+            "item_id": "inheritance",
+            "line": 536
+          },
+          {
+            "item_id": "purchase",
+            "line": 971
+          },
+          {
+            "item_id": "renovation",
+            "line": 612
+          },
+          {
+            "item_id": "rent",
+            "line": 848
+          },
+          {
+            "item_id": "repayment",
+            "line": 1095
+          },
+          {
+            "item_id": "retirement",
+            "line": 648
+          }
+        ],
+        "条款ID": [
+          "cl-c441d982eee09b3019aa"
+        ],
+        "段落": "wiki:52"
+      },
+      {
+        "编号": 12,
+        "text": "办理结果\n本人带身份证原件。 可到长春市住房公积金管理中心任一下属分中心（分理处）申请缴存使用证明及缴存明细。",
+        "事项": [
+          "certificate"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "certificate",
+            "line": 36
+          }
+        ],
+        "依据条款ID": [
+          "cl-3579cf71f2b8a7953112",
+          "cl-6762ffea7ca7744f8715",
+          "cl-e9d4dca021bfd96b4ace"
+        ],
+        "段落": "wiki:61"
+      },
+      {
+        "编号": 13,
+        "条款": "cl-e9d4dca021bfd96b4ace",
+        "文件": "职工异地贷款如何开具缴存证明材料",
+        "文号": null,
+        "来源": "raw/gold_sources/公积金/GJJ-003_职工异地贷款如何开具缴存证明材料_2021-07-06.html",
+        "公布日期": "2021-07-06",
+        "施行日期": null,
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "职工异地贷款如何开具缴存证明材料\n办理地点：\n办理地点：\n开具异地贷款职工缴存证明不受缴存机构限制，办理人员前往长春市住房公积金管理中心任一下属分中心（分理处）均可申请办理。"
+      },
+      {
+        "编号": 14,
+        "条款": "cl-119705db661bdbc08e86",
+        "文件": "住房公积金提取业务指南",
+        "文号": null,
+        "来源": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+        "公布日期": "2026-10-18",
+        "施行日期": null,
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "住房公积金提取业务指南\n三、提取业务材料：职工提取住房公积金应满足提取条件，并按规定提供提取材料，提取材料应为原件。提取材料分为基本材料、婚姻或户籍证明材料、业务证明材料。其中，各项提\n表格行\n表格上下文：表格表头或首行： 序号  |  情形  |  分类  |  提取时限  |  提取额度  |  业务证明材料 \n跨行继承单元格： 无房职工租房自住的 ； 职工应在连续足额缴存住房公积金满3个月后提出申请，每年可提取一次。 \n适用说明：自2025年5月7日起，长春市中心体系商品房租房提取定额按长住金管规字〔2025〕5号执行。长春市区缴存的普通家庭每年2.4万元，多子女家庭2.7万元。公主岭、九台、双阳、榆树、农安、德惠及铁路电力分中心下辖各分理处缴存的普通家庭每年1.8万元，多子女家庭2.1万元。综合指南第14项的1.5万元和1.2万元为旧表记载，不作为现行额度。长住金管规字〔2023〕4号已于同日废止，长住金管规字〔2026〕3号未调整此项额度。省直分中心独立执行吉省直公字〔2025〕3号，自同日起普通家庭每年2.4万元、多子女家庭2.7万元。省直依据 https://sgjj.sgj.jl.gov.cn/zcfg/zcwj/202505/t20250506_3453246.html\n14  |  租住商品房的  |  分中心缴存的的，职工家庭每年提取总额不超过1.5万元；分理处缴存的，职工家庭每年提取总额不超过1.2万元。  |  缴存地房产管理部门出具的职工（及其配偶）的无房证明（缴存地已实现数据共享且职工授权管理中心核查的无需提供）。",
+        "依据条款ID": [
+          "cl-3c116c8134dbb3bec062",
+          "cl-40a04aa4ea86bf203df7",
+          "cl-54f06c282a5196f3ac62",
+          "cl-e15db15a5d5be1ebee52"
+        ]
+      }
+    ],
+    "points": [
+      {
+        "编号": 1,
+        "text": "政策答复\n线下办理提取时，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理。铁路分中心及各分理处缴存职工应在缴存机构柜面办理。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 164
+          },
+          {
+            "item_id": "construction",
+            "line": 355
+          },
+          {
+            "item_id": "departure",
+            "line": 282
+          },
+          {
+            "item_id": "disability",
+            "line": 281
+          },
+          {
+            "item_id": "elevator",
+            "line": 228
+          },
+          {
+            "item_id": "emergency",
+            "line": 302
+          },
+          {
+            "item_id": "emigration",
+            "line": 250
+          },
+          {
+            "item_id": "flexible",
+            "line": 146
+          },
+          {
+            "item_id": "inheritance",
+            "line": 216
+          },
+          {
+            "item_id": "purchase",
+            "line": 435
+          },
+          {
+            "item_id": "renovation",
+            "line": 265
+          },
+          {
+            "item_id": "rent",
+            "line": 427
+          },
+          {
+            "item_id": "repayment",
+            "line": 541
+          },
+          {
+            "item_id": "retirement",
+            "line": 260
+          }
+        ],
+        "依据条款ID": [
+          "cl-b7be5814618885eaeb7c"
+        ],
+        "段落": "wiki:13"
+      },
+      {
+        "编号": 2,
+        "text": "住房公积金提取业务指南 · 一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金A\n一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金APP线上申请办理（APP下载链接详见长春市住房公积金管理中心官方网站首页右侧二维码，网址：http://zfgjj.changchun.gov.cn/",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 413
+          },
+          {
+            "item_id": "construction",
+            "line": 633
+          },
+          {
+            "item_id": "departure",
+            "line": 588
+          },
+          {
+            "item_id": "disability",
+            "line": 533
+          },
+          {
+            "item_id": "elevator",
+            "line": 496
+          },
+          {
+            "item_id": "emergency",
+            "line": 557
+          },
+          {
+            "item_id": "emigration",
+            "line": 509
+          },
+          {
+            "item_id": "flexible",
+            "line": 396
+          },
+          {
+            "item_id": "inheritance",
+            "line": 433
+          },
+          {
+            "item_id": "purchase",
+            "line": 776
+          },
+          {
+            "item_id": "renovation",
+            "line": 551
+          },
+          {
+            "item_id": "rent",
+            "line": 709
+          },
+          {
+            "item_id": "repayment",
+            "line": 875
+          },
+          {
+            "item_id": "retirement",
+            "line": 516
+          }
+        ],
+        "条款ID": [
+          "cl-b7be5814618885eaeb7c"
+        ],
+        "段落": "wiki:42"
+      },
+      {
+        "编号": 3,
+        "text": "政策答复\n按申请日可核对的《长春市住房公积金提取管理办法》，提取可通过管理中心服务网点或线上服务渠道申请，铁路电力分中心及所属分理处的缴存职工参照该办法办理。该办法未列具体柜面、通兑网点或是否必须返回原缴存机构。需要确定申请日的具体柜面时，请向管理中心核实。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 204
+          },
+          {
+            "item_id": "construction",
+            "line": 395
+          },
+          {
+            "item_id": "departure",
+            "line": 322
+          },
+          {
+            "item_id": "disability",
+            "line": 321
+          },
+          {
+            "item_id": "elevator",
+            "line": 268
+          },
+          {
+            "item_id": "emergency",
+            "line": 342
+          },
+          {
+            "item_id": "emigration",
+            "line": 290
+          },
+          {
+            "item_id": "flexible",
+            "line": 186
+          },
+          {
+            "item_id": "inheritance",
+            "line": 256
+          },
+          {
+            "item_id": "purchase",
+            "line": 475
+          },
+          {
+            "item_id": "renovation",
+            "line": 305
+          },
+          {
+            "item_id": "rent",
+            "line": 467
+          },
+          {
+            "item_id": "repayment",
+            "line": 581
+          },
+          {
+            "item_id": "retirement",
+            "line": 300
+          }
+        ],
+        "依据条款ID": [
+          "cl-53b511448dbaaa740ab5",
+          "cl-c441d982eee09b3019aa"
+        ],
+        "段落": "wiki:18"
+      },
+      {
+        "编号": 4,
+        "text": "政策答复\n第四十四条 管理中心铁路电力分中心及所属分理处缴存职工办理提取业务参照本办法执行。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 148
+          },
+          {
+            "item_id": "construction",
+            "line": 323
+          },
+          {
+            "item_id": "departure",
+            "line": 266
+          },
+          {
+            "item_id": "disability",
+            "line": 265
+          },
+          {
+            "item_id": "elevator",
+            "line": 212
+          },
+          {
+            "item_id": "emergency",
+            "line": 286
+          },
+          {
+            "item_id": "emigration",
+            "line": 234
+          },
+          {
+            "item_id": "flexible",
+            "line": 130
+          },
+          {
+            "item_id": "inheritance",
+            "line": 200
+          },
+          {
+            "item_id": "purchase",
+            "line": 403
+          },
+          {
+            "item_id": "renovation",
+            "line": 249
+          },
+          {
+            "item_id": "rent",
+            "line": 376
+          },
+          {
+            "item_id": "repayment",
+            "line": 484
+          },
+          {
+            "item_id": "retirement",
+            "line": 231
+          }
+        ],
+        "依据条款ID": [
+          "cl-c441d982eee09b3019aa"
+        ],
+        "段落": "wiki:11"
+      },
+      {
+        "编号": 5,
+        "text": "长春市住房公积金提取管理办法 · 第四十四条\n第四十四条 管理中心铁路电力分中心及所属分理处缴存职工办理提取业务参照本办法执行。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 495
+          },
+          {
+            "item_id": "construction",
+            "line": 738
+          },
+          {
+            "item_id": "departure",
+            "line": 649
+          },
+          {
+            "item_id": "disability",
+            "line": 649
+          },
+          {
+            "item_id": "elevator",
+            "line": 585
+          },
+          {
+            "item_id": "emergency",
+            "line": 641
+          },
+          {
+            "item_id": "emigration",
+            "line": 598
+          },
+          {
+            "item_id": "flexible",
+            "line": 464
+          },
+          {
+            "item_id": "inheritance",
+            "line": 536
+          },
+          {
+            "item_id": "purchase",
+            "line": 971
+          },
+          {
+            "item_id": "renovation",
+            "line": 612
+          },
+          {
+            "item_id": "rent",
+            "line": 848
+          },
+          {
+            "item_id": "repayment",
+            "line": 1095
+          },
+          {
+            "item_id": "retirement",
+            "line": 648
+          }
+        ],
+        "条款ID": [
+          "cl-c441d982eee09b3019aa"
+        ],
+        "段落": "wiki:52"
+      },
+      {
+        "编号": 6,
+        "text": "办理结果\n本人带身份证原件。 可到长春市住房公积金管理中心任一下属分中心（分理处）申请缴存使用证明及缴存明细。",
+        "事项": [
+          "certificate"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "certificate",
+            "line": 36
+          }
+        ],
+        "依据条款ID": [
+          "cl-3579cf71f2b8a7953112",
+          "cl-6762ffea7ca7744f8715",
+          "cl-e9d4dca021bfd96b4ace"
+        ],
+        "段落": "wiki:61"
+      },
+      {
+        "编号": 7,
+        "text": "关于优化调整部分住房公积金使用政策的通知 · 2．调整阶段性新房首付款提取政策购房地范围。职工申请提取住房公积金余额支付新建商品住房购房首付款的，购房地范围由长春市行政区域内（铁路电力缴存职工应在缴存地或工\n2．调整阶段性新房首付款提取政策购房地范围。职工申请提取住房公积金余额支付新建商品住房购房首付款的，购房地范围由长春市行政区域内（铁路电力缴存职工应在缴存地或工作地）调整为吉林省行政区域内。",
+        "事项": [
+          "purchase"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "purchase",
+            "line": 894
+          }
+        ],
+        "条款ID": [
+          "cl-e90aab339a5b90dca1dd"
+        ],
+        "段落": "wiki:299"
+      },
+      {
+        "编号": 8,
+        "text": "办理结果\n配偶带开具证明职工身份证正反面复印件一份、代办人身份证及结婚证。 可到长春市住房公积金管理中心任一下属分中心（分理处）申请缴存使用证明及缴存明细。",
+        "事项": [
+          "certificate"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "certificate",
+            "line": 43
+          }
+        ],
+        "依据条款ID": [
+          "cl-3579cf71f2b8a7953112",
+          "cl-6762ffea7ca7744f8715",
+          "cl-e9d4dca021bfd96b4ace"
+        ],
+        "段落": "wiki:62"
+      },
+      {
+        "编号": 9,
+        "text": "办理结果\n其他人员（含单位经办人）带职工身份证正反面复印件一份、代办人身份证及职工所在单位介绍信。 可到长春市住房公积金管理中心任一下属分中心（分理处）申请缴存使用证明及缴存明细。",
+        "事项": [
+          "certificate"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "certificate",
+            "line": 50
+          }
+        ],
+        "依据条款ID": [
+          "cl-3579cf71f2b8a7953112",
+          "cl-6762ffea7ca7744f8715",
+          "cl-e9d4dca021bfd96b4ace"
+        ],
+        "段落": "wiki:63"
+      },
+      {
+        "编号": 10,
+        "text": "适用范围\n2025年通知将阶段性新建商品住房首付款提取的购房地范围从长春市行政区域内调整为吉林省行政区域内。调整前，铁路电力缴存职工应在缴存地或工作地购房。该条所指房屋为新建商品住房。当前办理请核实阶段性政策的有效期及办理条件。",
+        "事项": [
+          "purchase"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "purchase",
+            "line": 168
+          }
+        ],
+        "依据条款ID": [
+          "cl-40a04aa4ea86bf203df7",
+          "cl-e90aab339a5b90dca1dd"
+        ],
+        "段落": "wiki:271"
+      },
+      {
+        "text": "长春市住房公积金提取管理办法 · 第三十五条\n第三十五条 提取申请人可通过管理中心服务网点或线上服务渠道申请办理提取业务。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 382
+          },
+          {
+            "item_id": "construction",
+            "line": 602
+          },
+          {
+            "item_id": "departure",
+            "line": 557
+          },
+          {
+            "item_id": "disability",
+            "line": 502
+          },
+          {
+            "item_id": "elevator",
+            "line": 465
+          },
+          {
+            "item_id": "emergency",
+            "line": 526
+          },
+          {
+            "item_id": "emigration",
+            "line": 478
+          },
+          {
+            "item_id": "flexible",
+            "line": 365
+          },
+          {
+            "item_id": "inheritance",
+            "line": 402
+          },
+          {
+            "item_id": "purchase",
+            "line": 745
+          },
+          {
+            "item_id": "renovation",
+            "line": 520
+          },
+          {
+            "item_id": "rent",
+            "line": 678
+          },
+          {
+            "item_id": "repayment",
+            "line": 844
+          },
+          {
+            "item_id": "retirement",
+            "line": 485
+          }
+        ],
+        "条款ID": [
+          "cl-53b511448dbaaa740ab5"
+        ],
+        "段落": "wiki:38",
+        "编号": 11,
+        "依据关联候选": [
+          3
+        ]
+      },
+      {
+        "text": "关于优化调整部分住房公积金使用政策的通知 · 施行与衔接\n上述政策自2025年5月7日起施行，《关于调整住房公积金提取政策的通知》（长住金管规字〔2023〕4号）同时废止。本通知未涉及的住房公积金政策不变。\n长春市住房公积金管理委员会\n2025年5月6日\n（此件主动公开）\n政策解读：《关于优化调整部分住房公积金使用政策的通知》政策解读\n一图读懂：《关于优化调整部分住房公积金使用政策的通知》政策解读\n关于优化调整部分住房公积金使用政策的通知.pdf",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 544
+          },
+          {
+            "item_id": "construction",
+            "line": 811
+          },
+          {
+            "item_id": "departure",
+            "line": 671
+          },
+          {
+            "item_id": "disability",
+            "line": 678
+          },
+          {
+            "item_id": "elevator",
+            "line": 637
+          },
+          {
+            "item_id": "emergency",
+            "line": 690
+          },
+          {
+            "item_id": "emigration",
+            "line": 647
+          },
+          {
+            "item_id": "flexible",
+            "line": 520
+          },
+          {
+            "item_id": "inheritance",
+            "line": 592
+          },
+          {
+            "item_id": "purchase",
+            "line": 901
+          },
+          {
+            "item_id": "renovation",
+            "line": 661
+          },
+          {
+            "item_id": "rent",
+            "line": 785
+          },
+          {
+            "item_id": "repayment",
+            "line": 1154
+          },
+          {
+            "item_id": "retirement",
+            "line": 694
+          }
+        ],
+        "条款ID": [
+          "cl-40a04aa4ea86bf203df7"
+        ],
+        "段落": "wiki:57",
+        "编号": 12,
+        "依据关联候选": [
+          10
+        ]
+      },
+      {
+        "text": "职工异地贷款如何开具缴存证明材料 · 正文\n职工在吉林省内（外）异地申请住房贷款，我中心可配合出具《长春市住房公积金管理中心职工住房公积金缴存明细》、《异地贷款职工住房公积金缴存使用证明》材料。",
+        "事项": [
+          "certificate",
+          "loan"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "certificate",
+            "line": 70
+          },
+          {
+            "item_id": "loan",
+            "line": 1166
+          }
+        ],
+        "条款ID": [
+          "cl-6762ffea7ca7744f8715"
+        ],
+        "段落": "wiki:64",
+        "编号": 13,
+        "依据关联候选": [
+          6,
+          8,
+          9
+        ]
+      },
+      {
+        "text": "职工异地贷款如何开具缴存证明材料 · 办理须知：\n办理须知：\n1、职工本人办理：持本人身份证原件；\n2、配偶代办：持开具证明职工身份证复印件（正反面一份）、代办人身份证及结婚证办理；\n3、其他人员代办（含单位经办人代办的）：持开具证明职工身份证复印件（正反面一份）、代办人身份证及开具证明职工所在单位出具的介绍信办理。",
+        "事项": [
+          "certificate"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "certificate",
+            "line": 77
+          }
+        ],
+        "条款ID": [
+          "cl-3579cf71f2b8a7953112"
+        ],
+        "段落": "wiki:65",
+        "编号": 14,
+        "依据关联候选": [
+          6,
+          8,
+          9
+        ]
+      },
+      {
+        "编号": 15,
+        "条款": "cl-b7be5814618885eaeb7c",
+        "文件": "住房公积金提取业务指南",
+        "文号": null,
+        "来源": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+        "公布日期": "2026-10-18",
+        "施行日期": null,
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "住房公积金提取业务指南\n一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金A\n一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金APP线上申请办理（APP下载链接详见长春市住房公积金管理中心官方网站首页右侧二维码，网址：http://zfgjj.changchun.gov.cn/"
+      },
+      {
+        "编号": 16,
+        "条款": "cl-c441d982eee09b3019aa",
+        "文件": "长春市住房公积金提取管理办法",
+        "文号": "长住金管规字〔2025〕1号",
+        "来源": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "长春市住房公积金提取管理办法\n第七章 附则\n第四十四条\n第四十四条 管理中心铁路电力分中心及所属分理处缴存职工办理提取业务参照本办法执行。"
+      },
+      {
+        "编号": 17,
+        "条款": "cl-099b15a64650203b45fb",
+        "文件": "长春市住房公积金提取管理办法",
+        "文号": "长住金管规字〔2025〕1号",
+        "来源": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "长春市住房公积金提取管理办法\n第一章 总则\n第三条\n第三条 管理中心负责本市行政区域内提取业务的管理与监督。管理中心所设立的分中心、分理处等分支机构负责住房公积金提取的日常工作。"
+      },
+      {
+        "编号": 18,
+        "条款": "cl-e90aab339a5b90dca1dd",
+        "文件": "关于优化调整部分住房公积金使用政策的通知",
+        "文号": "长住金管规字〔2025〕5号",
+        "来源": "raw/gold_sources/公积金/GJJ-008_关于优化调整部分住房公积金使用政策的通知_2025-05-06.html",
+        "公布日期": "2025-05-06",
+        "施行日期": "2025-05-07",
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "关于优化调整部分住房公积金使用政策的通知\n2．调整阶段性新房首付款提取政策购房地范围。职工申请提取住房公积金余额支付新建商品住房购房首付款的，购房地范围由长春市行政区域内（铁路电力缴存职工应在缴存地或工\n2．调整阶段性新房首付款提取政策购房地范围。职工申请提取住房公积金余额支付新建商品住房购房首付款的，购房地范围由长春市行政区域内（铁路电力缴存职工应在缴存地或工作地）调整为吉林省行政区域内。"
+      },
+      {
+        "编号": 19,
+        "条款": "cl-77df55904b3ffb11bd44",
+        "文件": "长春市住房公积金提取管理办法",
+        "文号": "长住金管规字〔2025〕1号",
+        "来源": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "长春市住房公积金提取管理办法\n表格行\n表格上下文：表格表头或首行：索 引 号： | 122201004232017602/2025-02206\n分 类： | 综合政务（其他） ; 其他"
+      },
+      {
+        "编号": 20,
+        "条款": "cl-d976f6dbbb71d954d038",
+        "文件": "住房公积金提取业务指南",
+        "文号": null,
+        "来源": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+        "公布日期": "2026-10-18",
+        "施行日期": null,
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "住房公积金提取业务指南\n三、提取业务材料：职工提取住房公积金应满足提取条件，并按规定提供提取材料，提取材料应为原件。提取材料分为基本材料、婚姻或户籍证明材料、业务证明材料。其中，各项提\n三、提取业务材料：职工提取住房公积金应满足提取条件，并按规定提供提取材料，提取材料应为原件。提取材料分为基本材料、婚姻或户籍证明材料、业务证明材料。其中，各项提取情形均须提供基本材料；涉及配偶提取或以职工家庭（指职工及其配偶）为单位提取时，应提供婚姻证明材料；涉及异地（指长春市区及榆树、农安、德惠、九台、双阳、公主岭以外地区，且为本人或配偶户籍地）住房时，应提供户籍证明材料。\n（一）基本材料（必须提供）\n1、申请人本人办理提取业务应提供：\n①身份材料：应为申请人本人身份证，包括二代居民身份证、临时居民身份证；申请人为港澳台或外籍职工的，应为港澳居民来往内地通行证、台湾居民来往大陆通行证、外国人永久居留证等。证件到期的视为无效证件。\n②储蓄卡：应为申请人本人名下储蓄卡（工商银行、建设银行），提取金额大于一万元时须为Ⅰ类账户。\n2、委托代办提取业务，受托人除提供申请人本人身份材料和储蓄卡外，还应提供以下材料：\n①受托人为配偶的，提供受托人身份证、结婚证；\n②受托人为同一户籍父母、子女的，提供受托人身份证、户口簿；\n③受托人为他人的，提供受托人身份证、经公证的由申请人本人签署的授权委托书；\n④受托人为单位经办人的，提供单位经办人身"
+      },
+      {
+        "编号": 21,
+        "条款": "cl-e9d4dca021bfd96b4ace",
+        "文件": "职工异地贷款如何开具缴存证明材料",
+        "文号": null,
+        "来源": "raw/gold_sources/公积金/GJJ-003_职工异地贷款如何开具缴存证明材料_2021-07-06.html",
+        "公布日期": "2021-07-06",
+        "施行日期": null,
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "职工异地贷款如何开具缴存证明材料\n办理地点：\n办理地点：\n开具异地贷款职工缴存证明不受缴存机构限制，办理人员前往长春市住房公积金管理中心任一下属分中心（分理处）均可申请办理。"
+      },
+      {
+        "编号": 22,
+        "条款": "cl-119705db661bdbc08e86",
+        "文件": "住房公积金提取业务指南",
+        "文号": null,
+        "来源": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+        "公布日期": "2026-10-18",
+        "施行日期": null,
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "住房公积金提取业务指南\n三、提取业务材料：职工提取住房公积金应满足提取条件，并按规定提供提取材料，提取材料应为原件。提取材料分为基本材料、婚姻或户籍证明材料、业务证明材料。其中，各项提\n表格行\n表格上下文：表格表头或首行： 序号  |  情形  |  分类  |  提取时限  |  提取额度  |  业务证明材料 \n跨行继承单元格： 无房职工租房自住的 ； 职工应在连续足额缴存住房公积金满3个月后提出申请，每年可提取一次。 \n适用说明：自2025年5月7日起，长春市中心体系商品房租房提取定额按长住金管规字〔2025〕5号执行。长春市区缴存的普通家庭每年2.4万元，多子女家庭2.7万元。公主岭、九台、双阳、榆树、农安、德惠及铁路电力分中心下辖各分理处缴存的普通家庭每年1.8万元，多子女家庭2.1万元。综合指南第14项的1.5万元和1.2万元为旧表记载，不作为现行额度。长住金管规字〔2023〕4号已于同日废止，长住金管规字〔2026〕3号未调整此项额度。省直分中心独立执行吉省直公字〔2025〕3号，自同日起普通家庭每年2.4万元、多子女家庭2.7万元。省直依据 https://sgjj.sgj.jl.gov.cn/zcfg/zcwj/202505/t20250506_3453246.html\n14  |  租住商品房的  |  分中心缴存的的，职工家庭每年提取总额不超过1.5万元；分理处缴存的，职工家庭每年提取总额不超过1.2万元。  |  缴存地房产管理部门出具的职工（及其配偶）的无房证明（缴存地已实现数据共享且职工授权管理中心核查的无需提供）。",
+        "依据条款ID": [
+          "cl-3c116c8134dbb3bec062",
+          "cl-40a04aa4ea86bf203df7",
+          "cl-54f06c282a5196f3ac62",
+          "cl-e15db15a5d5be1ebee52"
+        ]
+      },
+      {
+        "编号": 23,
+        "条款": "cl-0b7023b8286166bc501a",
+        "文件": "长春市住房公积金提取管理办法",
+        "文号": "长住金管规字〔2025〕1号",
+        "来源": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "长春市住房公积金提取管理办法\n第二章 提取范围\n第二章 提取范围"
+      },
+      {
+        "编号": 24,
+        "条款": "cl-4a4b0f6b252ce341a97e",
+        "文件": "长春市住房公积金提取管理办法",
+        "文号": "长住金管规字〔2025〕1号",
+        "来源": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "长春市住房公积金提取管理办法\n第一章 总则\n第二条\n第二条 长春市住房公积金管理中心（以下简称“管理中心”）受理、审批住房公积金提取业务适用本办法。"
+      }
+    ],
+    "points_jev": [
+      {
+        "编号": 1,
+        "text": "政策答复\n线下办理提取时，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理。铁路分中心及各分理处缴存职工应在缴存机构柜面办理。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 164
+          },
+          {
+            "item_id": "construction",
+            "line": 355
+          },
+          {
+            "item_id": "departure",
+            "line": 282
+          },
+          {
+            "item_id": "disability",
+            "line": 281
+          },
+          {
+            "item_id": "elevator",
+            "line": 228
+          },
+          {
+            "item_id": "emergency",
+            "line": 302
+          },
+          {
+            "item_id": "emigration",
+            "line": 250
+          },
+          {
+            "item_id": "flexible",
+            "line": 146
+          },
+          {
+            "item_id": "inheritance",
+            "line": 216
+          },
+          {
+            "item_id": "purchase",
+            "line": 435
+          },
+          {
+            "item_id": "renovation",
+            "line": 265
+          },
+          {
+            "item_id": "rent",
+            "line": 427
+          },
+          {
+            "item_id": "repayment",
+            "line": 541
+          },
+          {
+            "item_id": "retirement",
+            "line": 260
+          }
+        ],
+        "依据条款ID": [
+          "cl-b7be5814618885eaeb7c"
+        ],
+        "段落": "wiki:13"
+      },
+      {
+        "编号": 2,
+        "text": "住房公积金提取业务指南 · 一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金A\n一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金APP线上申请办理（APP下载链接详见长春市住房公积金管理中心官方网站首页右侧二维码，网址：http://zfgjj.changchun.gov.cn/",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 413
+          },
+          {
+            "item_id": "construction",
+            "line": 633
+          },
+          {
+            "item_id": "departure",
+            "line": 588
+          },
+          {
+            "item_id": "disability",
+            "line": 533
+          },
+          {
+            "item_id": "elevator",
+            "line": 496
+          },
+          {
+            "item_id": "emergency",
+            "line": 557
+          },
+          {
+            "item_id": "emigration",
+            "line": 509
+          },
+          {
+            "item_id": "flexible",
+            "line": 396
+          },
+          {
+            "item_id": "inheritance",
+            "line": 433
+          },
+          {
+            "item_id": "purchase",
+            "line": 776
+          },
+          {
+            "item_id": "renovation",
+            "line": 551
+          },
+          {
+            "item_id": "rent",
+            "line": 709
+          },
+          {
+            "item_id": "repayment",
+            "line": 875
+          },
+          {
+            "item_id": "retirement",
+            "line": 516
+          }
+        ],
+        "条款ID": [
+          "cl-b7be5814618885eaeb7c"
+        ],
+        "段落": "wiki:42"
+      },
+      {
+        "编号": 3,
+        "text": "政策答复\n按申请日可核对的《长春市住房公积金提取管理办法》，提取可通过管理中心服务网点或线上服务渠道申请，铁路电力分中心及所属分理处的缴存职工参照该办法办理。该办法未列具体柜面、通兑网点或是否必须返回原缴存机构。需要确定申请日的具体柜面时，请向管理中心核实。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 204
+          },
+          {
+            "item_id": "construction",
+            "line": 395
+          },
+          {
+            "item_id": "departure",
+            "line": 322
+          },
+          {
+            "item_id": "disability",
+            "line": 321
+          },
+          {
+            "item_id": "elevator",
+            "line": 268
+          },
+          {
+            "item_id": "emergency",
+            "line": 342
+          },
+          {
+            "item_id": "emigration",
+            "line": 290
+          },
+          {
+            "item_id": "flexible",
+            "line": 186
+          },
+          {
+            "item_id": "inheritance",
+            "line": 256
+          },
+          {
+            "item_id": "purchase",
+            "line": 475
+          },
+          {
+            "item_id": "renovation",
+            "line": 305
+          },
+          {
+            "item_id": "rent",
+            "line": 467
+          },
+          {
+            "item_id": "repayment",
+            "line": 581
+          },
+          {
+            "item_id": "retirement",
+            "line": 300
+          }
+        ],
+        "依据条款ID": [
+          "cl-53b511448dbaaa740ab5",
+          "cl-c441d982eee09b3019aa"
+        ],
+        "段落": "wiki:18"
+      },
+      {
+        "编号": 4,
+        "text": "政策答复\n第四十四条 管理中心铁路电力分中心及所属分理处缴存职工办理提取业务参照本办法执行。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 148
+          },
+          {
+            "item_id": "construction",
+            "line": 323
+          },
+          {
+            "item_id": "departure",
+            "line": 266
+          },
+          {
+            "item_id": "disability",
+            "line": 265
+          },
+          {
+            "item_id": "elevator",
+            "line": 212
+          },
+          {
+            "item_id": "emergency",
+            "line": 286
+          },
+          {
+            "item_id": "emigration",
+            "line": 234
+          },
+          {
+            "item_id": "flexible",
+            "line": 130
+          },
+          {
+            "item_id": "inheritance",
+            "line": 200
+          },
+          {
+            "item_id": "purchase",
+            "line": 403
+          },
+          {
+            "item_id": "renovation",
+            "line": 249
+          },
+          {
+            "item_id": "rent",
+            "line": 376
+          },
+          {
+            "item_id": "repayment",
+            "line": 484
+          },
+          {
+            "item_id": "retirement",
+            "line": 231
+          }
+        ],
+        "依据条款ID": [
+          "cl-c441d982eee09b3019aa"
+        ],
+        "段落": "wiki:11"
+      },
+      {
+        "编号": 5,
+        "text": "长春市住房公积金提取管理办法 · 第四十四条\n第四十四条 管理中心铁路电力分中心及所属分理处缴存职工办理提取业务参照本办法执行。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 495
+          },
+          {
+            "item_id": "construction",
+            "line": 738
+          },
+          {
+            "item_id": "departure",
+            "line": 649
+          },
+          {
+            "item_id": "disability",
+            "line": 649
+          },
+          {
+            "item_id": "elevator",
+            "line": 585
+          },
+          {
+            "item_id": "emergency",
+            "line": 641
+          },
+          {
+            "item_id": "emigration",
+            "line": 598
+          },
+          {
+            "item_id": "flexible",
+            "line": 464
+          },
+          {
+            "item_id": "inheritance",
+            "line": 536
+          },
+          {
+            "item_id": "purchase",
+            "line": 971
+          },
+          {
+            "item_id": "renovation",
+            "line": 612
+          },
+          {
+            "item_id": "rent",
+            "line": 848
+          },
+          {
+            "item_id": "repayment",
+            "line": 1095
+          },
+          {
+            "item_id": "retirement",
+            "line": 648
+          }
+        ],
+        "条款ID": [
+          "cl-c441d982eee09b3019aa"
+        ],
+        "段落": "wiki:52"
+      },
+      {
+        "编号": 6,
+        "text": "办理结果\n本人带身份证原件。 可到长春市住房公积金管理中心任一下属分中心（分理处）申请缴存使用证明及缴存明细。",
+        "事项": [
+          "certificate"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "certificate",
+            "line": 36
+          }
+        ],
+        "依据条款ID": [
+          "cl-3579cf71f2b8a7953112",
+          "cl-6762ffea7ca7744f8715",
+          "cl-e9d4dca021bfd96b4ace"
+        ],
+        "段落": "wiki:61"
+      },
+      {
+        "编号": 7,
+        "text": "关于优化调整部分住房公积金使用政策的通知 · 2．调整阶段性新房首付款提取政策购房地范围。职工申请提取住房公积金余额支付新建商品住房购房首付款的，购房地范围由长春市行政区域内（铁路电力缴存职工应在缴存地或工\n2．调整阶段性新房首付款提取政策购房地范围。职工申请提取住房公积金余额支付新建商品住房购房首付款的，购房地范围由长春市行政区域内（铁路电力缴存职工应在缴存地或工作地）调整为吉林省行政区域内。",
+        "事项": [
+          "purchase"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "purchase",
+            "line": 894
+          }
+        ],
+        "条款ID": [
+          "cl-e90aab339a5b90dca1dd"
+        ],
+        "段落": "wiki:299"
+      },
+      {
+        "编号": 8,
+        "text": "办理结果\n配偶带开具证明职工身份证正反面复印件一份、代办人身份证及结婚证。 可到长春市住房公积金管理中心任一下属分中心（分理处）申请缴存使用证明及缴存明细。",
+        "事项": [
+          "certificate"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "certificate",
+            "line": 43
+          }
+        ],
+        "依据条款ID": [
+          "cl-3579cf71f2b8a7953112",
+          "cl-6762ffea7ca7744f8715",
+          "cl-e9d4dca021bfd96b4ace"
+        ],
+        "段落": "wiki:62"
+      },
+      {
+        "编号": 9,
+        "text": "办理结果\n其他人员（含单位经办人）带职工身份证正反面复印件一份、代办人身份证及职工所在单位介绍信。 可到长春市住房公积金管理中心任一下属分中心（分理处）申请缴存使用证明及缴存明细。",
+        "事项": [
+          "certificate"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "certificate",
+            "line": 50
+          }
+        ],
+        "依据条款ID": [
+          "cl-3579cf71f2b8a7953112",
+          "cl-6762ffea7ca7744f8715",
+          "cl-e9d4dca021bfd96b4ace"
+        ],
+        "段落": "wiki:63"
+      },
+      {
+        "编号": 10,
+        "text": "适用范围\n2025年通知将阶段性新建商品住房首付款提取的购房地范围从长春市行政区域内调整为吉林省行政区域内。调整前，铁路电力缴存职工应在缴存地或工作地购房。该条所指房屋为新建商品住房。当前办理请核实阶段性政策的有效期及办理条件。",
+        "事项": [
+          "purchase"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "purchase",
+            "line": 168
+          }
+        ],
+        "依据条款ID": [
+          "cl-40a04aa4ea86bf203df7",
+          "cl-e90aab339a5b90dca1dd"
+        ],
+        "段落": "wiki:271"
+      },
+      {
+        "text": "长春市住房公积金提取管理办法 · 第三十五条\n第三十五条 提取申请人可通过管理中心服务网点或线上服务渠道申请办理提取业务。",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 382
+          },
+          {
+            "item_id": "construction",
+            "line": 602
+          },
+          {
+            "item_id": "departure",
+            "line": 557
+          },
+          {
+            "item_id": "disability",
+            "line": 502
+          },
+          {
+            "item_id": "elevator",
+            "line": 465
+          },
+          {
+            "item_id": "emergency",
+            "line": 526
+          },
+          {
+            "item_id": "emigration",
+            "line": 478
+          },
+          {
+            "item_id": "flexible",
+            "line": 365
+          },
+          {
+            "item_id": "inheritance",
+            "line": 402
+          },
+          {
+            "item_id": "purchase",
+            "line": 745
+          },
+          {
+            "item_id": "renovation",
+            "line": 520
+          },
+          {
+            "item_id": "rent",
+            "line": 678
+          },
+          {
+            "item_id": "repayment",
+            "line": 844
+          },
+          {
+            "item_id": "retirement",
+            "line": 485
+          }
+        ],
+        "条款ID": [
+          "cl-53b511448dbaaa740ab5"
+        ],
+        "段落": "wiki:38",
+        "编号": 11,
+        "依据关联候选": [
+          3
+        ]
+      },
+      {
+        "text": "关于优化调整部分住房公积金使用政策的通知 · 施行与衔接\n上述政策自2025年5月7日起施行，《关于调整住房公积金提取政策的通知》（长住金管规字〔2023〕4号）同时废止。本通知未涉及的住房公积金政策不变。\n长春市住房公积金管理委员会\n2025年5月6日\n（此件主动公开）\n政策解读：《关于优化调整部分住房公积金使用政策的通知》政策解读\n一图读懂：《关于优化调整部分住房公积金使用政策的通知》政策解读\n关于优化调整部分住房公积金使用政策的通知.pdf",
+        "事项": [
+          "assistance",
+          "construction",
+          "departure",
+          "disability",
+          "elevator",
+          "emergency",
+          "emigration",
+          "flexible",
+          "inheritance",
+          "purchase",
+          "renovation",
+          "rent",
+          "repayment",
+          "retirement"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "assistance",
+            "line": 544
+          },
+          {
+            "item_id": "construction",
+            "line": 811
+          },
+          {
+            "item_id": "departure",
+            "line": 671
+          },
+          {
+            "item_id": "disability",
+            "line": 678
+          },
+          {
+            "item_id": "elevator",
+            "line": 637
+          },
+          {
+            "item_id": "emergency",
+            "line": 690
+          },
+          {
+            "item_id": "emigration",
+            "line": 647
+          },
+          {
+            "item_id": "flexible",
+            "line": 520
+          },
+          {
+            "item_id": "inheritance",
+            "line": 592
+          },
+          {
+            "item_id": "purchase",
+            "line": 901
+          },
+          {
+            "item_id": "renovation",
+            "line": 661
+          },
+          {
+            "item_id": "rent",
+            "line": 785
+          },
+          {
+            "item_id": "repayment",
+            "line": 1154
+          },
+          {
+            "item_id": "retirement",
+            "line": 694
+          }
+        ],
+        "条款ID": [
+          "cl-40a04aa4ea86bf203df7"
+        ],
+        "段落": "wiki:57",
+        "编号": 12,
+        "依据关联候选": [
+          10
+        ]
+      },
+      {
+        "text": "职工异地贷款如何开具缴存证明材料 · 正文\n职工在吉林省内（外）异地申请住房贷款，我中心可配合出具《长春市住房公积金管理中心职工住房公积金缴存明细》、《异地贷款职工住房公积金缴存使用证明》材料。",
+        "事项": [
+          "certificate",
+          "loan"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "certificate",
+            "line": 70
+          },
+          {
+            "item_id": "loan",
+            "line": 1166
+          }
+        ],
+        "条款ID": [
+          "cl-6762ffea7ca7744f8715"
+        ],
+        "段落": "wiki:64",
+        "编号": 13,
+        "依据关联候选": [
+          6,
+          8,
+          9
+        ]
+      },
+      {
+        "text": "职工异地贷款如何开具缴存证明材料 · 办理须知：\n办理须知：\n1、职工本人办理：持本人身份证原件；\n2、配偶代办：持开具证明职工身份证复印件（正反面一份）、代办人身份证及结婚证办理；\n3、其他人员代办（含单位经办人代办的）：持开具证明职工身份证复印件（正反面一份）、代办人身份证及开具证明职工所在单位出具的介绍信办理。",
+        "事项": [
+          "certificate"
+        ],
+        "Wiki出处": [
+          {
+            "item_id": "certificate",
+            "line": 77
+          }
+        ],
+        "条款ID": [
+          "cl-3579cf71f2b8a7953112"
+        ],
+        "段落": "wiki:65",
+        "编号": 14,
+        "依据关联候选": [
+          6,
+          8,
+          9
+        ]
+      },
+      {
+        "编号": 15,
+        "条款": "cl-b7be5814618885eaeb7c",
+        "文件": "住房公积金提取业务指南",
+        "文号": null,
+        "来源": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+        "公布日期": "2026-10-18",
+        "施行日期": null,
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "住房公积金提取业务指南\n一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金A\n一、办理机构：长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金APP线上申请办理（APP下载链接详见长春市住房公积金管理中心官方网站首页右侧二维码，网址：http://zfgjj.changchun.gov.cn/"
+      },
+      {
+        "编号": 16,
+        "条款": "cl-c441d982eee09b3019aa",
+        "文件": "长春市住房公积金提取管理办法",
+        "文号": "长住金管规字〔2025〕1号",
+        "来源": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "长春市住房公积金提取管理办法\n第七章 附则\n第四十四条\n第四十四条 管理中心铁路电力分中心及所属分理处缴存职工办理提取业务参照本办法执行。"
+      },
+      {
+        "编号": 17,
+        "条款": "cl-099b15a64650203b45fb",
+        "文件": "长春市住房公积金提取管理办法",
+        "文号": "长住金管规字〔2025〕1号",
+        "来源": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "长春市住房公积金提取管理办法\n第一章 总则\n第三条\n第三条 管理中心负责本市行政区域内提取业务的管理与监督。管理中心所设立的分中心、分理处等分支机构负责住房公积金提取的日常工作。"
+      },
+      {
+        "编号": 18,
+        "条款": "cl-e90aab339a5b90dca1dd",
+        "文件": "关于优化调整部分住房公积金使用政策的通知",
+        "文号": "长住金管规字〔2025〕5号",
+        "来源": "raw/gold_sources/公积金/GJJ-008_关于优化调整部分住房公积金使用政策的通知_2025-05-06.html",
+        "公布日期": "2025-05-06",
+        "施行日期": "2025-05-07",
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "关于优化调整部分住房公积金使用政策的通知\n2．调整阶段性新房首付款提取政策购房地范围。职工申请提取住房公积金余额支付新建商品住房购房首付款的，购房地范围由长春市行政区域内（铁路电力缴存职工应在缴存地或工\n2．调整阶段性新房首付款提取政策购房地范围。职工申请提取住房公积金余额支付新建商品住房购房首付款的，购房地范围由长春市行政区域内（铁路电力缴存职工应在缴存地或工作地）调整为吉林省行政区域内。"
+      },
+      {
+        "编号": 19,
+        "条款": "cl-77df55904b3ffb11bd44",
+        "文件": "长春市住房公积金提取管理办法",
+        "文号": "长住金管规字〔2025〕1号",
+        "来源": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "长春市住房公积金提取管理办法\n表格行\n表格上下文：表格表头或首行：索 引 号： | 122201004232017602/2025-02206\n分 类： | 综合政务（其他） ; 其他"
+      },
+      {
+        "编号": 20,
+        "条款": "cl-d976f6dbbb71d954d038",
+        "文件": "住房公积金提取业务指南",
+        "文号": null,
+        "来源": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+        "公布日期": "2026-10-18",
+        "施行日期": null,
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "住房公积金提取业务指南\n三、提取业务材料：职工提取住房公积金应满足提取条件，并按规定提供提取材料，提取材料应为原件。提取材料分为基本材料、婚姻或户籍证明材料、业务证明材料。其中，各项提\n三、提取业务材料：职工提取住房公积金应满足提取条件，并按规定提供提取材料，提取材料应为原件。提取材料分为基本材料、婚姻或户籍证明材料、业务证明材料。其中，各项提取情形均须提供基本材料；涉及配偶提取或以职工家庭（指职工及其配偶）为单位提取时，应提供婚姻证明材料；涉及异地（指长春市区及榆树、农安、德惠、九台、双阳、公主岭以外地区，且为本人或配偶户籍地）住房时，应提供户籍证明材料。\n（一）基本材料（必须提供）\n1、申请人本人办理提取业务应提供：\n①身份材料：应为申请人本人身份证，包括二代居民身份证、临时居民身份证；申请人为港澳台或外籍职工的，应为港澳居民来往内地通行证、台湾居民来往大陆通行证、外国人永久居留证等。证件到期的视为无效证件。\n②储蓄卡：应为申请人本人名下储蓄卡（工商银行、建设银行），提取金额大于一万元时须为Ⅰ类账户。\n2、委托代办提取业务，受托人除提供申请人本人身份材料和储蓄卡外，还应提供以下材料：\n①受托人为配偶的，提供受托人身份证、结婚证；\n②受托人为同一户籍父母、子女的，提供受托人身份证、户口簿；\n③受托人为他人的，提供受托人身份证、经公证的由申请人本人签署的授权委托书；\n④受托人为单位经办人的，提供单位经办人身"
+      },
+      {
+        "编号": 21,
+        "条款": "cl-e9d4dca021bfd96b4ace",
+        "文件": "职工异地贷款如何开具缴存证明材料",
+        "文号": null,
+        "来源": "raw/gold_sources/公积金/GJJ-003_职工异地贷款如何开具缴存证明材料_2021-07-06.html",
+        "公布日期": "2021-07-06",
+        "施行日期": null,
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "职工异地贷款如何开具缴存证明材料\n办理地点：\n办理地点：\n开具异地贷款职工缴存证明不受缴存机构限制，办理人员前往长春市住房公积金管理中心任一下属分中心（分理处）均可申请办理。"
+      },
+      {
+        "编号": 22,
+        "条款": "cl-119705db661bdbc08e86",
+        "文件": "住房公积金提取业务指南",
+        "文号": null,
+        "来源": "raw/gold_sources_batch2/公积金/GJJ-004_住房公积金提取业务指南_2026-10-18.html",
+        "公布日期": "2026-10-18",
+        "施行日期": null,
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "住房公积金提取业务指南\n三、提取业务材料：职工提取住房公积金应满足提取条件，并按规定提供提取材料，提取材料应为原件。提取材料分为基本材料、婚姻或户籍证明材料、业务证明材料。其中，各项提\n表格行\n表格上下文：表格表头或首行： 序号  |  情形  |  分类  |  提取时限  |  提取额度  |  业务证明材料 \n跨行继承单元格： 无房职工租房自住的 ； 职工应在连续足额缴存住房公积金满3个月后提出申请，每年可提取一次。 \n适用说明：自2025年5月7日起，长春市中心体系商品房租房提取定额按长住金管规字〔2025〕5号执行。长春市区缴存的普通家庭每年2.4万元，多子女家庭2.7万元。公主岭、九台、双阳、榆树、农安、德惠及铁路电力分中心下辖各分理处缴存的普通家庭每年1.8万元，多子女家庭2.1万元。综合指南第14项的1.5万元和1.2万元为旧表记载，不作为现行额度。长住金管规字〔2023〕4号已于同日废止，长住金管规字〔2026〕3号未调整此项额度。省直分中心独立执行吉省直公字〔2025〕3号，自同日起普通家庭每年2.4万元、多子女家庭2.7万元。省直依据 https://sgjj.sgj.jl.gov.cn/zcfg/zcwj/202505/t20250506_3453246.html\n14  |  租住商品房的  |  分中心缴存的的，职工家庭每年提取总额不超过1.5万元；分理处缴存的，职工家庭每年提取总额不超过1.2万元。  |  缴存地房产管理部门出具的职工（及其配偶）的无房证明（缴存地已实现数据共享且职工授权管理中心核查的无需提供）。",
+        "依据条款ID": [
+          "cl-3c116c8134dbb3bec062",
+          "cl-40a04aa4ea86bf203df7",
+          "cl-54f06c282a5196f3ac62",
+          "cl-e15db15a5d5be1ebee52"
+        ]
+      },
+      {
+        "编号": 23,
+        "条款": "cl-0b7023b8286166bc501a",
+        "文件": "长春市住房公积金提取管理办法",
+        "文号": "长住金管规字〔2025〕1号",
+        "来源": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "长春市住房公积金提取管理办法\n第二章 提取范围\n第二章 提取范围"
+      },
+      {
+        "编号": 24,
+        "条款": "cl-4a4b0f6b252ce341a97e",
+        "文件": "长春市住房公积金提取管理办法",
+        "文号": "长住金管规字〔2025〕1号",
+        "来源": "raw/gold_sources/公积金/GJJ-001_长春市住房公积金提取管理办法_2025-03-13.html",
+        "公布日期": "2025-03-13",
+        "施行日期": "2025-03-17",
+        "失效日期": null,
+        "片段偏移": 0,
+        "text": "长春市住房公积金提取管理办法\n第一章 总则\n第二条\n第二条 长春市住房公积金管理中心（以下简称“管理中心”）受理、审批住房公积金提取业务适用本办法。"
+      }
+    ]
+  },
+  "answers": {
+    "wiki": {
+      "answer": "按归档综合提取业务指南，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，因此绿园与经开都在通兑名单上。铁路分中心缴存职工不适用同一通兑范围：铁路分中心及各分理处缴存职工应在缴存机构柜面办理。另需注意，《长春市住房公积金提取管理办法》未列具体柜面、通兑网点或是否必须返回原缴存机构，与上述指南口径不同；若需确定具体柜面，建议向管理中心核实。",
+      "citations": [
+        1,
+        2,
+        3
+      ]
+    },
+    "traditional": {
+      "answer": "按归档综合提取业务指南，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，因此绿园和经开都在通兑名单上。铁路分中心不属于同一通兑范围：铁路分中心及各分理处缴存职工应在缴存机构柜面办理。",
+      "citations": [
+        1
+      ]
+    },
+    "fusion": {
+      "answer": "按《住房公积金提取业务指南》，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理提取。因此，长春市（含绿园）缴存职工到经开柜面办理属于通兑范围。\n\n铁路分中心及各分理处缴存职工应在缴存机构柜面办理，不适用上述通兑范围；该规则针对铁路分中心及其各分理处缴存职工这一对象。",
+      "citations": [
+        1,
+        7,
+        8
+      ]
+    },
+    "points": {
+      "answer": "绿园区和经开区是否都在长春市缴存职工柜面通兑名单上：按归档综合提取业务指南，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，因此绿园与经开都在通兑名单上。铁路分中心缴存职工不适用同一通兑范围：铁路分中心及各分理处缴存职工应在缴存机构柜面办理。另需注意，《长春市住房公积金提取管理办法》未列具体柜面、通兑网点或是否必须返回原缴存机构，与上述指南口径不同；若需确定具体柜面，建议向管理中心核实。\n\n铁路分中心柜面是否属于同一通兑范围：按归档综合提取业务指南，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，因此绿园与经开都在通兑名单上。铁路分中心缴存职工不适用同一通兑范围：铁路分中心及各分理处缴存职工应在缴存机构柜面办理。另需注意，《长春市住房公积金提取管理办法》未列具体柜面、通兑网点或是否必须返回原缴存机构，与上述指南口径不同；若需确定具体柜面，建议向管理中心核实。",
+      "citations": [
+        1,
+        2,
+        15
+      ]
+    },
+    "points_jev": {
+      "answer": "绿园区和经开区是否都在长春市缴存职工柜面通兑名单上：按归档综合提取业务指南，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，因此绿园与经开都在通兑名单上。铁路分中心缴存职工不适用同一通兑范围：铁路分中心及各分理处缴存职工应在缴存机构柜面办理。另需注意，《长春市住房公积金提取管理办法》未列具体柜面、通兑网点或是否必须返回原缴存机构，与上述指南口径不同；若需确定具体柜面，建议向管理中心核实。\n\n铁路分中心柜面是否属于同一通兑范围：按归档综合提取业务指南，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，因此绿园与经开都在通兑名单上。铁路分中心缴存职工不适用同一通兑范围：铁路分中心及各分理处缴存职工应在缴存机构柜面办理。另需注意，《长春市住房公积金提取管理办法》未列具体柜面、通兑网点或是否必须返回原缴存机构，与上述指南口径不同；若需确定具体柜面，建议向管理中心核实。",
+      "citations": [
+        1,
+        2,
+        15
+      ]
+    }
+  },
+  "original_grades": {
+    "traditional": {
+      "grade": "pass",
+      "reason": "明确回答绿园、经开均在通兑名单内，铁路分中心不属于同一通兑范围，并补充铁路分中心及各分理处缴存职工应在缴存机构柜面办理，与参考答案一致。"
+    },
+    "wiki": {
+      "grade": "pass",
+      "reason": "核心正确：绿园与经开均在通兑名单内，铁路分中心不适用同一通兑范围且应在缴存机构柜面办理。后段关于《长春市住房公积金提取管理办法》未列具体柜面等属补充说明，未改变结论；建议核实不影响核心答案。"
+    },
+    "fusion": {
+      "grade": "pass",
+      "reason": "明确绿园缴存职工到经开柜面办理属于通兑范围，铁路分中心及各分理处不适用通兑范围、应在缴存机构柜面办理，答案完整正确。"
+    }
+  },
+  "grades": {
+    "wiki": {
+      "grade": "pass",
+      "reason": "核心结论正确，补充不同文件口径差异及核实建议，不影响对问题的正确回答。"
+    },
+    "traditional": {
+      "grade": "pass",
+      "reason": "明确回答绿园和经开都在通兑名单上，铁路分中心不属于同一通兑范围，核心结论完整正确。"
+    },
+    "fusion": {
+      "grade": "pass",
+      "reason": "明确说明绿园、经开均在通兑名单内，铁路分中心不适用同一通兑范围，与参考答案一致。"
+    },
+    "points": {
+      "grade": "pass",
+      "reason": "核心结论正确，虽重复表述并提示两个文件口径差异，但未改变结论，属可接受的补充说明。"
+    },
+    "points_jev": {
+      "grade": "pass",
+      "reason": "核心结论正确，虽重复表述并提示两个文件口径差异，但未改变结论，属可接受的补充说明。"
+    }
+  },
+  "checklist": false,
+  "plan": {
+    "points": [
+      {
+        "label": "绿园区和经开区是否都在长春市缴存职工柜面通兑名单上",
+        "candidates": {
+          "wiki": {
+            "text": "按归档综合提取业务指南，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，因此绿园与经开都在通兑名单上。铁路分中心缴存职工不适用同一通兑范围：铁路分中心及各分理处缴存职工应在缴存机构柜面办理。另需注意，《长春市住房公积金提取管理办法》未列具体柜面、通兑网点或是否必须返回原缴存机构，与上述指南口径不同；若需确定具体柜面，建议向管理中心核实。",
+            "cites": [
+              1,
+              2,
+              15
+            ]
+          }
+        },
+        "preferred": "wiki"
+      },
+      {
+        "label": "铁路分中心柜面是否属于同一通兑范围",
+        "candidates": {
+          "wiki": {
+            "text": "按归档综合提取业务指南，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，因此绿园与经开都在通兑名单上。铁路分中心缴存职工不适用同一通兑范围：铁路分中心及各分理处缴存职工应在缴存机构柜面办理。另需注意，《长春市住房公积金提取管理办法》未列具体柜面、通兑网点或是否必须返回原缴存机构，与上述指南口径不同；若需确定具体柜面，建议向管理中心核实。",
+            "cites": [
+              1,
+              2,
+              15
+            ]
+          }
+        },
+        "preferred": "wiki"
+      }
+    ]
+  },
+  "rejected": [],
+  "proposed": {
+    "1": "wiki",
+    "2": "wiki"
+  },
+  "checked": {
+    "1": "wiki",
+    "2": "wiki"
+  },
+  "planner_call": {
+    "content": "{\"points\":[{\"label\":\"绿园区和经开区是否都在长春市缴存职工柜面通兑名单上\",\"candidates\":{\"wiki\":{\"text\":\"按归档综合提取业务指南，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，因此绿园与经开都在通兑名单上。铁路分中心缴存职工不适用同一通兑范围：铁路分中心及各分理处缴存职工应在缴存机构柜面办理。另需注意，《长春市住房公积金提取管理办法》未列具体柜面、通兑网点或是否必须返回原缴存机构，与上述指南口径不同；若需确定具体柜面，建议向管理中心核实。\",\"cites\":[1,2,15]}},\"preferred\":\"wiki\"},{\"label\":\"铁路分中心柜面是否属于同一通兑范围\",\"candidates\":{\"wiki\":{\"text\":\"按归档综合提取业务指南，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，因此绿园与经开都在通兑名单上。铁路分中心缴存职工不适用同一通兑范围：铁路分中心及各分理处缴存职工应在缴存机构柜面办理。另需注意，《长春市住房公积金提取管理办法》未列具体柜面、通兑网点或是否必须返回原缴存机构，与上述指南口径不同；若需确定具体柜面，建议向管理中心核实。\",\"cites\":[1,2,15]}},\"preferred\":\"wiki\"}]}",
+    "seconds": 10.25,
+    "usage": {
+      "prompt_tokens": 6851,
+      "completion_tokens": 329,
+      "total_tokens": 7180
+    },
+    "attempts": 1
+  },
+  "jev_seconds": 0.6409999999996217
+}

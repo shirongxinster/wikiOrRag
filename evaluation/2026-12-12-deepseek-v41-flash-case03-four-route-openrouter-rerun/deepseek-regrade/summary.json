@@ -1,0 +1,22 @@
+{
+  "judge_model": "deepseek-v4.1-flash",
+  "questions": 50,
+  "grades": {
+    "source_wiki": {
+      "pass": 49,
+      "partial": 1
+    },
+    "knowledge_wiki": {
+      "pass": 47,
+      "partial": 3
+    },
+    "traditional": {
+      "pass": 48,
+      "partial": 2
+    },
+    "traditional_jev": {
+      "pass": 48,
+      "partial": 2
+    }
+  }
+}

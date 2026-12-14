@@ -1,0 +1,89 @@
+{
+  "C05": {
+    "source": "point-fusion-run/fusion-both-correct-run-C05-1.json",
+    "rule": "rent-contribution",
+    "facts": {
+      "rent_monthly_contribution": 2000
+    },
+    "value": "24000.00",
+    "branches": [],
+    "sources": [
+      {
+        "id": "cl-4ee97465664259d400a6",
+        "heading": "第十四条"
+      },
+      {
+        "id": "cl-3c116c8134dbb3bec062",
+        "heading": "一、申请条件"
+      }
+    ],
+    "citations": [
+      4,
+      6,
+      13,
+      16,
+      17,
+      22
+    ]
+  },
+  "N03": {
+    "source": "point-fusion-run/point-fusion-new-baseline-N03-1.json",
+    "rule": "rent-contribution",
+    "facts": {
+      "rent_monthly_contribution": 2200
+    },
+    "value": "26400.00",
+    "branches": [],
+    "sources": [
+      {
+        "id": "cl-4ee97465664259d400a6",
+        "heading": "第十四条"
+      },
+      {
+        "id": "cl-3c116c8134dbb3bec062",
+        "heading": "一、申请条件"
+      }
+    ],
+    "citations": [
+      2,
+      8,
+      13,
+      15,
+      16,
+      21
+    ]
+  },
+  "W03": {
+    "source": "point-fusion-run/fusion-material-checked-W03-1.json",
+    "rule": "renovation-eligibility",
+    "facts": {
+      "as_of": "2026-12-10",
+      "self_owned": true,
+      "home_province": "吉林省",
+      "household_unpaid": false,
+      "purchase_date": "2026-09-19",
+      "deed_start": "2026-10-20"
+    },
+    "value": "不满足",
+    "branches": [
+      false,
+      false
+    ],
+    "sources": [
+      {
+        "id": "cl-79df7719f9ba17b76bf1",
+        "heading": "一、支持提取住房公积金装修自住住房"
+      },
+      {
+        "id": "cl-e15db15a5d5be1ebee52",
+        "heading": "施行与衔接"
+      }
+    ],
+    "citations": [
+      2,
+      11,
+      15,
+      17
+    ]
+  }
+}

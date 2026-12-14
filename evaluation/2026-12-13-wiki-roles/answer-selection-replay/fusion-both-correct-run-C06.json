@@ -1,0 +1,22 @@
+{
+  "source": "evaluation/2026-12-13-wiki-roles/fusion-both-correct-run/C06.json",
+  "selections": {
+    "traditional": {
+      "choice": "keep",
+      "route": "traditional",
+      "grade": {
+        "grade": "pass",
+        "reason": "准确说明5月6日仍按旧口径、5月7日起新建商品住房首付款购房地扩大到吉林省，并明确不覆盖二手房，与参考答案一致。"
+      }
+    },
+    "wiki": {
+      "choice": "keep",
+      "route": "wiki",
+      "grade": {
+        "grade": "pass",
+        "reason": "正确区分5月6日旧口径和5月7日起吉林省范围，明确政策针对新建商品住房、不能直接套用于二手房；关于铁路电力职工及有效期的提示不影响核心结论。"
+      }
+    }
+  },
+  "seconds": 0.9689999999973224
+}

@@ -1,0 +1,63 @@
+{
+  "answers": {
+    "fusion": {
+      "answer": "不允许。2026年12月13日，全款购买再交易自住住房（二手房）申请提取公积金的，应自不动产权证登记日期满半年后申请一次性提取，不能提前至登记未满半年时办理。",
+      "citations": [
+        1
+      ]
+    },
+    "unguarded": {
+      "answer": "不允许。2026年12月13日，全款购买再交易自住住房（二手房）申请提取公积金的，应自不动产权证登记日期满半年后申请一次性提取，不能提前至登记未满半年时办理。",
+      "citations": [
+        1
+      ]
+    },
+    "gated": {
+      "answer": "不允许。2026年12月13日，全款购买再交易自住住房（二手房）申请提取公积金的，应自不动产权证登记日期满半年后申请一次性提取，不能提前至登记未满半年时办理。",
+      "citations": [
+        1
+      ]
+    }
+  },
+  "calls": {
+    "fusion": {
+      "content": "{\"answer\": \"不允许。2026年12月13日，全款购买再交易自住住房（二手房）申请提取公积金的，应自不动产权证登记日期满半年后申请一次性提取，不能提前至登记未满半年时办理。\", \"citations\": [1]}",
+      "seconds": 4.04700000000048,
+      "usage": {
+        "prompt_tokens": 3172,
+        "completion_tokens": 63,
+        "total_tokens": 3235,
+        "prompt_tokens_details": {
+          "cached_tokens": 3136
+        }
+      },
+      "attempts": 1
+    },
+    "unguarded": {
+      "content": "{\"answer\": \"不允许。2026年12月13日，全款购买再交易自住住房（二手房）申请提取公积金的，应自不动产权证登记日期满半年后申请一次性提取，不能提前至登记未满半年时办理。\", \"citations\": [1]}",
+      "seconds": 4.04700000000048,
+      "usage": {
+        "prompt_tokens": 3172,
+        "completion_tokens": 63,
+        "total_tokens": 3235,
+        "prompt_tokens_details": {
+          "cached_tokens": 3136
+        }
+      },
+      "attempts": 1
+    },
+    "gated": {
+      "content": "{\"answer\": \"不允许。2026年12月13日，全款购买再交易自住住房（二手房）申请提取公积金的，应自不动产权证登记日期满半年后申请一次性提取，不能提前至登记未满半年时办理。\", \"citations\": [1]}",
+      "seconds": 4.04700000000048,
+      "usage": {
+        "prompt_tokens": 3172,
+        "completion_tokens": 63,
+        "total_tokens": 3235,
+        "prompt_tokens_details": {
+          "cached_tokens": 3136
+        }
+      },
+      "attempts": 1
+    }
+  }
+}

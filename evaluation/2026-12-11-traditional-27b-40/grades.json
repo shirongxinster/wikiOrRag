@@ -1,0 +1,242 @@
+{
+  "D01": {
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "9b-traditional": "pass",
+    "9b-traditional_jev": "partial"
+  },
+  "D02": {
+    "27b-traditional_jev": "pass",
+    "9b-traditional": "pass",
+    "9b-traditional_jev": "pass",
+    "27b-traditional": "pass"
+  },
+  "D03": {
+    "9b-traditional": "pass",
+    "9b-traditional_jev": "pass",
+    "27b-traditional": "fail",
+    "27b-traditional_jev": "pass"
+  },
+  "D04": {
+    "9b-traditional_jev": "pass",
+    "27b-traditional": "partial",
+    "27b-traditional_jev": "pass",
+    "9b-traditional": "partial"
+  },
+  "D05": {
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "9b-traditional": "pass",
+    "9b-traditional_jev": "pass"
+  },
+  "D06": {
+    "27b-traditional_jev": "pass",
+    "9b-traditional": "pass",
+    "9b-traditional_jev": "pass",
+    "27b-traditional": "pass"
+  },
+  "D07": {
+    "9b-traditional": "pass",
+    "9b-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass"
+  },
+  "D08": {
+    "9b-traditional_jev": "pass",
+    "27b-traditional": "partial",
+    "27b-traditional_jev": "partial",
+    "9b-traditional": "pass"
+  },
+  "D09": {
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "9b-traditional": "pass",
+    "9b-traditional_jev": "fail"
+  },
+  "D10": {
+    "27b-traditional_jev": "pass",
+    "9b-traditional": "partial",
+    "9b-traditional_jev": "pass",
+    "27b-traditional": "pass"
+  },
+  "D11": {
+    "9b-traditional": "pass",
+    "9b-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass"
+  },
+  "D12": {
+    "9b-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "9b-traditional": "pass"
+  },
+  "D13": {
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "9b-traditional": "pass",
+    "9b-traditional_jev": "pass"
+  },
+  "D14": {
+    "27b-traditional_jev": "pass",
+    "9b-traditional": "pass",
+    "9b-traditional_jev": "pass",
+    "27b-traditional": "pass"
+  },
+  "D15": {
+    "9b-traditional": "pass",
+    "9b-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass"
+  },
+  "D16": {
+    "9b-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "9b-traditional": "pass"
+  },
+  "D17": {
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "9b-traditional": "pass",
+    "9b-traditional_jev": "pass"
+  },
+  "D18": {
+    "27b-traditional_jev": "pass",
+    "9b-traditional": "pass",
+    "9b-traditional_jev": "partial",
+    "27b-traditional": "pass"
+  },
+  "D19": {
+    "9b-traditional": "pass",
+    "9b-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass"
+  },
+  "D20": {
+    "9b-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "9b-traditional": "pass"
+  },
+  "E01": {
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "9b-traditional": "fail",
+    "9b-traditional_jev": "fail"
+  },
+  "E02": {
+    "27b-traditional_jev": "pass",
+    "9b-traditional": "pass",
+    "9b-traditional_jev": "pass",
+    "27b-traditional": "pass"
+  },
+  "E03": {
+    "9b-traditional": "pass",
+    "9b-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass"
+  },
+  "E04": {
+    "9b-traditional_jev": "partial",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "9b-traditional": "partial"
+  },
+  "E05": {
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "9b-traditional": "partial",
+    "9b-traditional_jev": "pass"
+  },
+  "E06": {
+    "27b-traditional_jev": "pass",
+    "9b-traditional": "pass",
+    "9b-traditional_jev": "pass",
+    "27b-traditional": "pass"
+  },
+  "E07": {
+    "9b-traditional": "fail",
+    "9b-traditional_jev": "pass",
+    "27b-traditional": "fail",
+    "27b-traditional_jev": "fail"
+  },
+  "E08": {
+    "9b-traditional_jev": "fail",
+    "27b-traditional": "fail",
+    "27b-traditional_jev": "fail",
+    "9b-traditional": "fail"
+  },
+  "E09": {
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "9b-traditional": "partial",
+    "9b-traditional_jev": "pass"
+  },
+  "E10": {
+    "27b-traditional_jev": "pass",
+    "9b-traditional": "partial",
+    "9b-traditional_jev": "partial",
+    "27b-traditional": "pass"
+  },
+  "E11": {
+    "9b-traditional": "fail",
+    "9b-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass"
+  },
+  "E12": {
+    "9b-traditional_jev": "partial",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass",
+    "9b-traditional": "partial"
+  },
+  "E13": {
+    "27b-traditional": "fail",
+    "27b-traditional_jev": "fail",
+    "9b-traditional": "fail",
+    "9b-traditional_jev": "fail"
+  },
+  "E14": {
+    "27b-traditional_jev": "pass",
+    "9b-traditional": "pass",
+    "9b-traditional_jev": "fail",
+    "27b-traditional": "pass"
+  },
+  "E15": {
+    "9b-traditional": "pass",
+    "9b-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass"
+  },
+  "E16": {
+    "9b-traditional_jev": "partial",
+    "27b-traditional": "partial",
+    "27b-traditional_jev": "partial",
+    "9b-traditional": "pass"
+  },
+  "E17": {
+    "27b-traditional": "partial",
+    "27b-traditional_jev": "partial",
+    "9b-traditional": "partial",
+    "9b-traditional_jev": "fail"
+  },
+  "E18": {
+    "27b-traditional_jev": "pass",
+    "9b-traditional": "fail",
+    "9b-traditional_jev": "fail",
+    "27b-traditional": "pass"
+  },
+  "E19": {
+    "9b-traditional": "partial",
+    "9b-traditional_jev": "pass",
+    "27b-traditional": "pass",
+    "27b-traditional_jev": "pass"
+  },
+  "E20": {
+    "9b-traditional_jev": "pass",
+    "27b-traditional": "fail",
+    "27b-traditional_jev": "fail",
+    "9b-traditional": "fail"
+  }
+}

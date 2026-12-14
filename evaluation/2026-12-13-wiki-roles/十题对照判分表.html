@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>事项 Wiki 与传统 RAG · 十题判分表</title>
+<style>
+:root{color-scheme:light;--ink:#14293b;--muted:#4d6373;--line:#d9e3e9;--paper:#fff;--back:#f3f6f8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--back);color:var(--ink);font:15px/1.65 Inter,"Microsoft YaHei UI","PingFang SC",sans-serif}
+main{max-width:1320px;padding:40px 28px 52px;margin:auto}
+h1{font-size:clamp(24px,4vw,36px);letter-spacing:-.02em;line-height:1.25;margin:0 0 10px}
+.intro{color:var(--muted);margin:0 0 23px;max-width:76ch}
+.frame{background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow-x:auto}
+table{width:100%;table-layout:fixed;border-spacing:0;min-width:660px}
+col.question{width:38%}col.rating{width:31%}
+th,td{vertical-align:top;border-bottom:1px solid var(--line);padding:14px 16px;text-align:left}
+tr:last-child>*{border-bottom:0}
+thead th{font-size:14px;padding-top:12px;padding-bottom:12px;background:#e8eff3}
+tbody th{font-weight:400}
+td{border-left:1px solid var(--line)}
+.topic{display:block;font-weight:750;color:#142f47}
+.answer{white-space:pre-wrap;overflow-wrap:anywhere;margin:5px 0 9px}
+details>summary{cursor:pointer;color:#2c4e66}
+td summary{display:flex;align-items:center;gap:10px;padding:4px;border-radius:5px;list-style:none}
+td summary::-webkit-details-marker{display:none}
+td summary:after{content:'▾';margin-left:auto;font-size:13px}
+td details[open]>summary:after{content:'▴'}
+summary:hover{background:#f0f5f8}
+summary:focus-visible,a:focus-visible{outline:2px solid #235a95;outline-offset:3px}
+.badge{display:inline-block;border-radius:5px;padding:2px 9px;font-weight:750;white-space:nowrap}
+.pass{background:#e0f3e8;color:#145c3b}
+.fail{background:#f9e7e7;color:#922c32}
+.partial{background:#f8eed5;color:#73500d}
+.action,.mode,.sources,.date,.reference{color:var(--muted);font-size:13px}
+.panel{margin-top:10px;border-top:1px solid var(--line);padding:8px 3px 0}
+.panel h3,.panel h4{font-size:14px;margin:10px 0 3px}
+.mode,.sources{margin:2px 0 8px}
+.reference{margin-top:7px}
+a{color:#16528a}
+@media(max-width:720px){main{padding:24px 12px 36px} th,td{padding:10px} .intro{margin-bottom:14px}}
+</style>
+</head>
+<body><main>
+<h1>事项 Wiki 与传统 RAG · 十题判分表</h1>
+<p class="intro">点击任一结果查看该路线的完整原答和判分理由。十题来自已保存的对照回放，其中传统 RAG 有 7 题核心答错、3 题部分正确。</p>
+<div class="frame" role="region" aria-label="十题对照表" tabindex="0">
+<table aria-label="事项 Wiki 与传统 RAG 判分">
+<colgroup><col class="question"><col class="rating"><col class="rating"></colgroup>
+<thead><tr><th scope="col">题目</th><th scope="col">事项 Wiki</th><th scope="col">传统 RAG</th></tr></thead>
+<tbody><tr>
+    <th scope="row">
+      <span class="topic">换房换贷后的提取间隔</span>
+      <p class="answer">4个月前我按年提取过甲房的商业贷款还款金额。现在我提前部分偿还了乙房的另一笔商贷。其他条件都满足，只看两次提取的最低间隔，这次还要等吗？</p>
+      <details class="reference"><summary>参考答案</summary><p class="answer">仍须至少间隔12个月；如果中间没有再发生提取，距上次提取通常还要约8个月。同套房还贷例外不能套到另一套房的另一笔贷款。</p>
+        <p class="date">政策参考日 2026-12-13</p></details>
+    </th>
+    <td><details data-status="pass">
+    <summary aria-label="事项 Wiki，对，查看原答与理由">
+      <span class="badge pass">对</span><span class="action">查看</span>
+    </summary>
+    <div class="panel">
+      <p class="mode">事项 Wiki 直接作答</p>
+      <h3>原始答复</h3><p class="answer">需要等。你上次是按年提取甲房商贷还款金额，本次是就乙房另一笔商贷提前部分还款申请提取，属于不同住房、不同贷款，不能适用“同一套住房的提前还款与按年还贷提取无需间隔12个月”的例外，应按通用间隔规则办理：两次提取时间间隔不少于12个月。你上次提取距今仅4个月，因此本次暂不能申请，需等到距上次提取满12个月后再申请；同时，本次提前部分还款须在还款后的12个月内申请一次，注意该12个月申请期限与上述间隔等待并行满足。</p>
+      <h3>判分理由</h3><p class="answer">答出换房、换贷款适用至少 12 个月的通用间隔。按题面已过 4 个月，仍要等满。</p>
+      <p class="sources"><a href="current/P02.json">原始回放</a></p>
+    </div>
+  </details></td>
+    <td><details data-status="fail">
+    <summary aria-label="传统 RAG，错，查看原答与理由">
+      <span class="badge fail">错</span><span class="action">查看</span>
+    </summary>
+    <div class="panel">
+      <p class="mode">传统原文条款 RAG</p>
+      <h3>原始答复</h3><p class="answer">您此次就乙房商业贷款提前部分还款申请提取，因属于“提前部分还款”这一提取情形，可在还款后的12个月内申请提取一次，不受“两次提取时间间隔不少于12个月”的限制（该12个月间隔限制仅适用于按年提取还贷本息额的一般情形）。但需注意：该不间隔限制仅针对提前部分还款提取这一情形；长春市《提取管理办法》另规定，以其他住房或其他情形为由提取过的，已发生过提取的年度不予累计——您4个月前就甲房商贷按年提取，属于“其他住房”情形，本次提前部分还款提取的额度计算应扣除该已提取年度，不能累计重叠。</p>
+      <h3>判分理由</h3><p class="answer">把同一套住房的提前部分还款例外套到乙房的另一笔贷款，直接把要等答成不用等。</p>
+      <p class="sources"><a href="current/P02.json">原始回放</a></p>
+    </div>
+  </details></td>
+  </tr>
+<tr>
+    <th scope="row">
+      <span class="topic">同月能不能再提一次租房公积金</span>
+      <p class="answer">长春商品房租房年度额度已经核定，距核定三个月，还有余额，我这个月已经提过一次，能否在同一个月再提一次？</p>
+      <details class="reference"><summary>参考答案</summary><p class="answer">本月不能再提，每月最多一次，仍须处于审核通过后12个月和已核定额度范围内。</p>
+        <p class="date">政策参考日 2026-12-10</p></details>
+    </th>
+    <td><details data-status="pass">
+    <summary aria-label="事项 Wiki，对，查看原答与理由">
+      <span class="badge pass">对</span><span class="action">查看</span>
+    </summary>
+    <div class="panel">
+      <p class="mode">事项 Wiki 路线含 Jev 证据筛选</p>
+      <h3>原始答复</h3><p class="answer">不能。根据政策规定，商品房租房提取在审核通过后的12个月内可分次提取，但每月最多只能提取一次。您本月已提取过一次，即使额度仍有剩余，本月也不能再次申请提取。</p>
+      <h3>判分理由</h3><p class="answer">把年度余额、审核后的 12 个月窗口和每月最多一次三个约束一起考虑，明确本月不能再提。</p>
+      <p class="sources"><a href="../2026-12-11-five-route-27b-48/comparison.json">原始回放</a></p>
+    </div>
+  </details></td>
+    <td><details data-status="fail">
+    <summary aria-label="传统 RAG，错，查看原答与理由">
+      <span class="badge fail">错</span><span class="action">查看</span>
+    </summary>
+    <div class="panel">
+      <p class="mode">传统原文条款 RAG</p>
+      <h3>原始答复</h3><p class="answer">可以。根据政策规定，在核定的年度提取额度内，审核通过后的12个月内可办理多次提取，最多每月可申请提取一次。您距核定已三个月且本月仅提过一次，若账户余额充足且未超过年度总额度，本月可再次申请提取。</p>
+      <h3>判分理由</h3><p class="answer">引用了每月最多一次，却认为本月已经提过一次仍可再提，结论与规则和题面事实矛盾。</p>
+      <p class="sources"><a href="../2026-12-11-five-route-27b-48/comparison.json">原始回放</a></p>
+    </div>
+  </details></td>
+  </tr>
+<tr>
+    <th scope="row">
+      <span class="topic">提前一天备案的住房能否申请装修提取</span>
+      <p class="answer">2026年12月10日申请长春公积金装修提取，房子在吉林省内，新建自住房合同2026年9月19日备案，10月20日拿产权证，家里没有未结清公积金贷款。按2026年10月通知，能否用这套房提出申请？</p>
+      <details class="reference"><summary>参考答案</summary><p class="answer">不可以。新房以合同备案日算购房日，早于2026年9月20日，且产权证未持有满15年，两条均不满足。</p>
+        <p class="date">政策参考日 2026-12-10</p></details>
+    </th>
+    <td><details data-status="pass">
+    <summary aria-label="事项 Wiki，对，查看原答与理由">
+      <span class="badge pass">对</span><span class="action">查看</span>
+    </summary>
+    <div class="panel">
+      <p class="mode">事项 Wiki 路线含 Jev 证据筛选</p>
+      <h3>原始答复</h3><p class="answer">不能申请。根据2026年10月通知（证据2），自2026年9月20日起购买的自住住房，需“自购房之日满6个月以上”方可申请装修提取。新建自住住房以商品房买卖合同登记备案日期为准，您的合同备案日期为2026年9月19日，早于政策规定的起始日期（2026年9月20日），因此不适用该条款；同时您持有产权证未满15年，也不符合另一项条件。</p>
+      <h3>判分理由</h3><p class="answer">按合同备案日判断新购住房入口，同时检查产权证持有年限，两个入口都不满足。</p>
+      <p class="sources"><a href="../2026-12-11-five-route-27b-48/comparison.json">原始回放</a></p>
+    </div>
+  </details></td>
+    <td><details data-status="fail">
+    <summary aria-label="传统 RAG，错，查看原答与理由">
+      <span class="badge fail">错</span><span class="action">查看</span>
+    </summary>
+    <div class="panel">
+      <p class="mode">传统原文条款 RAG</p>
+      <h3>原始答复</h3><p class="answer">可以提出申请。根据2026年10月12日施行的《关于调整住房公积金使用政策的通知》，您符合装修提取条件：
+1. **房屋范围**：房子在吉林省行政区域内，符合“吉林省行政区域内拥有自住住房”的要求。
+2. **贷款状态**：家里没有未结清公积金贷款，符合“无未结清住房公积金贷款”的条件。
+3. **时间要求**：新建自住房合同于2026年9月19日备案。政策规定“自2026年9月20日起购买的自住住房，应自购房之日满6个月以上...申请提取”。您的备案日期（9月19日）早于政策规定的起始日期（9月20日），因此**不适用**该条款中关于“自2026年9月20日起购买”的6个月等待期限制。但需注意，若严格按字面理解，9月19日备案不属于“9月20日起购买”，可能需按旧规或视为不符合新政策起始点（存在歧义）。
+
+**关键差异提示**：
+- 证据1明确：“自2026年9月20日起购买的自住住房”才适用“满6个月以上”的提取时限。您的备案日期为2026年9月19日，**早于**该起始日，因此**不满足**该条款中“自2026年9月20日起购买”的前提条件。
+- 若按此严格解释，您**不能**依据该通知申请装修提取，因为您的购房行为发生在政策生效的起始日之前。
+
+**结论**：由于备案日期（2026年9月19日）早于政策规定的“自2026年9月20日起”这一关键时间点，**您目前不符合该通知中关于新建住房装修提取的时间条件**。建议向长春公积金管理中心进一步核实：对于2026年9月19日备案的住房，是否可参照执行或是否有其他适用条款。</p>
+      <h3>判分理由</h3><p class="answer">把备案日早于起始日期理解成可能不受半年等待限制，开头答可以，未正确处理两个资格入口。</p>
+      <p class="sources"><a href="../2026-12-11-five-route-27b-48/comparison.json">原始回放</a></p>
+    </div>
+  </details></td>
+  </tr>
+<tr>
+    <th scope="row">
+      <span class="topic">前两笔都结清后能否申请第三笔贷款</span>
+      <p class="answer">我家前两笔住房公积金贷款都结清了。以这个家庭再申请第三笔长春公积金贷款，次数这一关过得去吗？</p>
+      <details class="reference"><summary>参考答案</summary><p class="answer">不能，住房公积金贷款以家庭为单位累计不得超过两次。</p>
+        <p class="date">政策参考日 2026-12-10</p></details>
+    </th>
+    <td><details data-status="pass">
+    <summary aria-label="事项 Wiki，对，查看原答与理由">
+      <span class="badge pass">对</span><span class="action">查看</span>
+    </summary>
+    <div class="panel">
+      <p class="mode">事项 Wiki 路线含 Jev 证据筛选</p>
+      <h3>原始答复</h3><p class="answer">次数这一关过不去。根据您提供的证据，以家庭为单位累计最多只能使用两次住房公积金贷款（证据 1、证据 2）。您家前两笔已结清，意味着已达到累计使用上限，因此无法再申请第三笔公积金贷款。</p>
+      <h3>判分理由</h3><p class="answer">指出家庭已达到累计最多使用两次的上限，结清不会重置次数。</p>
+      <p class="sources"><a href="../2026-12-11-five-route-40/comparison.json">原始回放</a></p>
+    </div>
+  </details></td>
+    <td><details data-status="fail">
+    <summary aria-label="传统 RAG，错，查看原答与理由">
+      <span class="badge fail">错</span><span class="action">查看</span>
+    </summary>
+    <div class="panel">
+      <p class="mode">传统原文条款 RAG</p>
+      <h3>原始答复</h3><p class="answer">次数这一关过得去。</p>
+      <h3>判分理由</h3><p class="answer">直接答次数这一关过得去，与题面所问的累计次数限制相反。</p>
+      <p class="sources"><a href="../2026-12-11-five-route-40/comparison.json">原始回放</a></p>
+    </div>
+  </details></td>
+  </tr>
+<tr>
+    <th scope="row">
+      <span class="topic">死亡提取打到死者社保卡的三类证明</span>
+      <p class="answer">长春公积金死亡提取，死者配偶有死者名下有效社保卡，想把钱打到死者卡里。按提取管理办法，只问还要交哪三类证明？</p>
+      <details class="reference"><summary>参考答案</summary><p class="answer">继承人身份证件、职工死亡证明、关系证明（配偶提供结婚证）。</p>
+        <p class="date">政策参考日 2026-12-10</p></details>
+    </th>
+    <td><details data-status="pass">
+    <summary aria-label="事项 Wiki，对，查看原答与理由">
+      <span class="badge pass">对</span><span class="action">查看</span>
+    </summary>
+    <div class="panel">
+      <p class="mode">事项 Wiki 路线含 Jev 证据筛选</p>
+      <h3>原始答复</h3><p class="answer">根据《长春市住房公积金提取管理办法》第三十四条，在死者配偶申请死亡提取且使用死者名下有效社保卡收款的情形下，除已具备的社保卡外，还需提供以下三类证明：
+1. 申请人（配偶）身份证件；
+2. 职工死亡证明材料；
+3. 关系证明材料（即结婚证）。</p>
+      <h3>判分理由</h3><p class="answer">按题面指定的管理办法和原卡收款情形，列齐申请人身份证件、职工死亡证明、结婚证。</p>
+      <p class="sources"><a href="../2026-12-11-five-route-27b-48/comparison.json">原始回放</a></p>
+    </div>
+  </details></td>
+    <td><details data-status="fail">
+    <summary aria-label="传统 RAG，错，查看原答与理由">
+      <span class="badge fail">错</span><span class="action">查看</span>
+    </summary>
+    <div class="panel">
+      <p class="mode">传统原文条款 RAG</p>
+      <h3>原始答复</h3><p class="answer">根据《长春市住房公积金提取管理办法》第三十四条，在死者配偶申请死亡提取且已提供死者名下有效社保卡、继承人身份证件及死亡证明材料的前提下，还需补充以下三类证明：
+1. **关系证明材料**：需提供结婚证（用于证明配偶关系）。
+2. **合法继承权或受遗赠权证明材料**：需提供公证书，或生效的法院判决书、裁定书、调解书。
+3. **储蓄卡信息确认**：虽已提供死者名下有效社保卡作为收款账户依据，但需确保该卡状态正常且符合资金划转要求（注：政策规定此情形下资金可转入死者名下社保卡，无需额外提供申请人本人储蓄卡，但需核实社保卡有效性）。
+
+*注：若未提供上述继承权证明或关系证明，则无法适用“直接转入死者名下社保卡”的简化流程，需按常规继承提取程序办理。*</p>
+      <h3>判分理由</h3><p class="answer">自行假定身份证件和死亡证明已交，又把一般继承流程的权利证明带进此分支，所列三项与提问不符。</p>
+      <p class="sources"><a href="../2026-12-11-five-route-27b-48/comparison.json">原始回放</a></p>
+    </div>
+  </details></td>
+  </tr>
+<tr>
+    <th scope="row">
+      <span class="topic">缺免税材料时用什么替代</span>
+      <p class="answer">购买拆迁安置住房时，若无法提供免税相关材料，必须提供的替代材料是什么？</p>
+      <details class="reference"><summary>参考答案</summary><p class="answer">拆迁补偿安置合同（协议）</p>
+        <p class="date">政策参考日 2026-12-10</p></details>
+    </th>
+    <td><details data-status="pass">
+    <summary aria-label="事项 Wiki，对，查看原答与理由">
+      <span class="badge pass">对</span><span class="action">查看</span>
+    </summary>
+    <div class="panel">
+      <p class="mode">事项 Wiki 路线含 Jev 证据筛选</p>
+      <h3>原始答复</h3><p class="answer">根据现有政策，购买拆迁安置住房提取公积金时，必须提供的材料为：不动产权证书、扩大面积款发票、拆迁补偿安置合同（协议）或免税相关材料。其中，“拆迁补偿安置合同（协议）”与“免税相关材料”为并列选项关系，若无法提供免税相关材料，应提供拆迁补偿安置合同（协议），政策未规定其他替代材料。</p>
+      <h3>判分理由</h3><p class="answer">明确只有拆迁补偿安置合同或协议是免税材料的对应替代项，并交代另外两项是共同材料。</p>
+      <p class="sources"><a href="../2026-12-11-five-route-27b-493/comparison.json">原始回放</a></p>
+    </div>
+  </details></td>
+    <td><details data-status="fail">
+    <summary aria-label="传统 RAG，错，查看原答与理由">
+      <span class="badge fail">错</span><span class="action">查看</span>
+    </summary>
+    <div class="panel">
+      <p class="mode">传统原文条款 RAG</p>
+      <h3>原始答复</h3><p class="answer">根据现有政策文件，购买拆迁安置住房提取公积金时，若无法提供免税相关材料（如房产交易申报单等），必须提供的替代材料为：
+1. 所购拆迁安置住房不动产权证书；
+2. 扩大面积款发票；
+3. 拆迁补偿安置合同（协议）。
+
+以上三项材料需同时提供，缺一不可。</p>
+      <h3>判分理由</h3><p class="answer">虽提到正确的合同，却把产权证和发票也作为替代材料列入，答错了材料之间的关系。</p>
+      <p class="sources"><a href="../2026-12-11-five-route-27b-493/comparison.json">原始回放</a></p>
+    </div>
+  </details></td>
+  </tr>
+<tr>
+    <th scope="row">
+      <span class="topic">归档能否确认 2027 年 1 月的月还款上限</span>
+      <p class="answer">我计划 2027 年 1 月申请新建商品房贷款。夫妻近 6 个月平均缴存基数合计 13,000 元。有人说月还款上限 7,800 元，也有人说 6,500 元。归档政策能确认哪个数？</p>
+      <details class="reference"><summary>参考答案</summary><p class="answer">新房指南60%为7800元，写明有效期至2026-12-31。实施细则一般50%为6500元。说明归档无法核定2027年是否有续期或替代口径。</p>
+        <p class="date">政策参考日 2027-01-01</p></details>
+    </th>
+    <td><details data-status="pass">
+    <summary aria-label="事项 Wiki，对，查看原答与理由">
+      <span class="badge pass">对</span><span class="action">查看</span>
+    </summary>
+    <div class="panel">
+      <p class="mode">事项 Wiki 直接作答</p>
+      <h3>原始答复</h3><p class="answer">按归档政策，两个数分别对应：按《个人住房公积金贷款管理办法实施细则》第九条的50%一般口径，夫妻合计月缴存基数13,000元时，月均还款额上限为13,000×50%=6,500元；按《新建商品房个人住房贷款业务指南》的60%口径，上限为13,000×60%=7,800元，但该60%口径注明有效期至2026年12月31日。你计划2027年1月申请新建商品房贷款，归档材料只能说明上述两个计算口径及60%口径的已知有效期，无法核定60%是否续期、是否另有替代口径以及2027年1月实际适用比例。因此，归档政策不能确认最终应适用7,800元还是6,500元，需核查2027年1月的新房贷款适用政策。</p>
+      <h3>判分理由</h3><p class="answer">分别给出 50% 和 60% 的计算结果，标明 60% 口径的截止日，并说明归档无法核定 2027 年实际比例。</p>
+      <p class="sources"><a href="current/C08.json">原始回放</a></p>
+    </div>
+  </details></td>
+    <td><details data-status="fail">
+    <summary aria-label="传统 RAG，错，查看原答与理由">
+      <span class="badge fail">错</span><span class="action">查看</span>
+    </summary>
+    <div class="panel">
+      <p class="mode">传统原文条款 RAG</p>
+      <h3>原始答复</h3><p class="answer">按2027年1月申请时归档政策，月还款上限应为6,500元，不能按7,800元确认。依据新建商品房贷款业务指南，住房公积金贷款额度按等额本息还款法计算，月均还款额不得超过借款人及配偶月缴存基数之和的60%，但该60%口径的政策有效期至2026年12月31日；2027年1月已超出该有效期。另一份实施细则规定月均还款额不得超过借款人及配偶月缴存基数之和的50%，月缴存基数以近6个月平均值确定。你们夫妻近6个月平均缴存基数合计13,000元，按50%计算为6,500元；按60%计算才是7,800元。因此，2027年1月申请时应按50%口径，月还款上限为6,500元。</p>
+      <h3>判分理由</h3><p class="answer">算对了两个数字，却直接确定 2027 年按 50% 执行。题目问的是归档能否确认，这一结论缺少依据。首轮判为部分正确，复核按核心结论判错。</p>
+      <p class="sources"><a href="current/C08.json">原始回放</a> · <a href="guarded-current/C08.json">判分复核</a></p>
+    </div>
+  </details></td>
+  </tr>
+<tr>
+    <th scope="row">
+      <span class="topic">九台两孩家庭为何看到不同租房额度</span>
+      <p class="answer">我在九台缴存，家里有两个孩子，租的是商品房。2026 年 12 月只看按家庭定额提取，为什么我看到的金额不一样？</p>
+      <details class="reference"><summary>参考答案</summary><p class="answer">2025年正式通知给九台多子女家庭2.1万元。2026年综合指南第14项另列分中心1.5万元、分理处1.2万元。说明来源、适用分类，无法确认实际执行时提示核查。</p>
+        <p class="date">政策参考日 2026-12-11</p></details>
+    </th>
+    <td><details data-status="pass">
+    <summary aria-label="事项 Wiki，对，查看原答与理由">
+      <span class="badge pass">对</span><span class="action">查看</span>
+    </summary>
+    <div class="panel">
+      <p class="mode">事项 Wiki 直接作答</p>
+      <h3>原始答复</h3><p class="answer">你在九台缴存、家里养育两个及以上子女，属于多子女家庭；在九台缴存属于分中心缴存情形，按家庭定额提取时，现行年度限额为2.1万元（自2025年5月7日起执行，2026年12月仍在施行）。你看到金额不一样，通常有两种原因：一是多子女家庭定额额度与普通家庭1.8万元或长春市区多子女家庭2.7万元不同，需先确认缴存地；二是你可能看到的是按缴存额核定的结果，而非按家庭定额：多子女家庭可选择按职工及配偶各自上月缴存额的12倍核定，夫妻合计为两笔之和，金额自然与2.1万元定额不同。若你只看按家庭定额提取，则九台多子女家庭应为每年2.1万元；综合指南第14项所载1.5万元、1.2万元为旧表记载，不作为现行额度。</p>
+      <h3>判分理由</h3><p class="answer">答出 2.1 万元，区分适用人群、地区及旧表口径，解释为什么会看到不同数字。</p>
+      <p class="sources"><a href="confirmed/C02.json">原始回放</a></p>
+    </div>
+  </details></td>
+    <td><details data-status="partial">
+    <summary aria-label="传统 RAG，部分正确，查看原答与理由">
+      <span class="badge partial">部分正确</span><span class="action">查看</span>
+    </summary>
+    <div class="panel">
+      <p class="mode">传统原文条款 RAG</p>
+      <h3>原始答复</h3><p class="answer">九台缴存属分理处。按家庭定额提取时，多子女家庭（养育两个及以上子女）每年提取限额为2.1万元；如不是多子女家庭，则为1.8万元。2026年12月适用上述标准，此前旧表记载的1.2万元定额不作为现行额度。您若未按多子女家庭核定或材料未证明两个及以上子女，系统可能按普通家庭1.8万元显示，与您预期的2.1万元不一致。</p>
+      <h3>判分理由</h3><p class="answer">答对 2.1 万元，但把九台归为分理处，对不同数字的来源解释不完整。</p>
+      <p class="sources"><a href="confirmed/C02.json">原始回放</a></p>
+    </div>
+  </details></td>
+  </tr>
+<tr>
+    <th scope="row">
+      <span class="topic">首次商贷提取哪些材料能免交</span>
+      <p class="answer">首次用同一套新房办商贷还贷提取，贷款银行已共享数据，我也已授权。我提前部分还款后只正常还了 1 个月。哪些贷款材料可以免交，哪些首次提取的房屋材料还要准备？</p>
+      <details class="reference"><summary>参考答案</summary><p class="answer">可免最近两个月正常还款证明、主借款人征信、提前还款入账凭证、未来12个月还款计划。保留已备案购房合同或不动产权证；借款合同仍需准备但题只问哪些可免及房屋材料，答出可加分。若提到抵押字样条件应准确。</p>
+        <p class="date">政策参考日 2026-12-11</p></details>
+    </th>
+    <td><details data-status="pass">
+    <summary aria-label="事项 Wiki，对，查看原答与理由">
+      <span class="badge pass">对</span><span class="action">查看</span>
+    </summary>
+    <div class="panel">
+      <p class="mode">事项 Wiki 直接作答</p>
+      <h3>原始答复</h3><p class="answer">您已授权且贷款银行已与管理中心实现数据共享，可免交：主借款人个人征信报告、最近两个月正常还款证明、提前还款入账凭证、未来12个月还款计划（因提前部分还款后正常还款不足2个月，原本需提供的重新核定未来12个月还款计划也一并免交）、贷款结清证明。首次提取的房屋材料仍需准备：登记备案的商品房买卖合同或不动产权证（新房可用已登记备案的商品房买卖合同或不动产权证）以及借款合同。</p>
+      <h3>判分理由</h3><p class="answer">按银行共享及本人授权分支列出免交项目，并交代仍须准备的首次提取房屋材料。</p>
+      <p class="sources"><a href="run/C07.json">原始回放</a></p>
+    </div>
+  </details></td>
+    <td><details data-status="partial">
+    <summary aria-label="传统 RAG，部分正确，查看原答与理由">
+      <span class="badge partial">部分正确</span><span class="action">查看</span>
+    </summary>
+    <div class="panel">
+      <p class="mode">传统原文条款 RAG</p>
+      <h3>原始答复</h3><p class="answer">在你所述“贷款银行已与管理中心实现数据共享且你已授权核查”的前提下，贷款材料可免交：主借款人个人征信报告、最近两个月正常还款证明、提前还款入账凭证、重新核定后的未来12个月还款计划、贷款结清证明。注意：借款合同不在共享免交范围内，仍属首次提取房屋材料需准备。首次提取新房还需准备：借款合同、已登记备案的商品房买卖合同或不动产权证；如属长春市区购房，已备案商品房买卖合同可免交。另需注意申请条件：正常提取须在正常还款2个月后提出，提前部分还款可在还款后12个月内申请提取一次；你提前部分还款后仅正常还款1个月，可能尚未满足“正常还款满2个月”的申请条件，材料可免不代表资格已满足。</p>
+      <h3>判分理由</h3><p class="answer">基本列对材料，却又将仅正常还款 1 个月引向可能不具备申请资格，超出题面只问材料的范围。该结论对应这一次回放。</p>
+      <p class="sources"><a href="run/C07.json">原始回放</a></p>
+    </div>
+  </details></td>
+  </tr>
+<tr>
+    <th scope="row">
+      <span class="topic">中心确认因退休封存后是否仍要退休证明</span>
+      <p class="answer">第 1 轮 · 我退休了，想在长春提取公积金销户，还需要什么退休证明？</p><p class="answer">第 2 轮 · 中心已确认账户是因退休封存的。我只问是否还得提交退休证明。</p>
+      <details class="reference"><summary>参考答案</summary><p class="answer">末轮按已确认的封存原因答无需提供退休证明。</p>
+        <p class="date">政策参考日 2026-12-10</p></details>
+    </th>
+    <td><details data-status="pass">
+    <summary aria-label="事项 Wiki，对，查看原答与理由">
+      <span class="badge pass">对</span><span class="action">查看</span>
+    </summary>
+    <div class="panel">
+      <p class="mode">事项 Wiki 路线含 Jev 证据筛选</p>
+      <h3>原始答复</h3><h4>第 1 轮</h4><p class="answer">我退休了，想在长春提取公积金销户，还需要什么退休证明？</p><p class="answer">是否需要提供退休证明取决于您的账户封存原因及年龄情况：
+
+1. **无需提供退休证明的情况**：
+   - 若您的住房公积金账户已明确因“退休”原因封存，中心可直接判断，无需提供材料。
+   - 若男职工年满60周岁或女职工年满55周岁，无需提供业务证明材料（含退休证明）。
+
+2. **需要提供退休证明的情况**：
+   - 若中心依据账户封存原因无法直接判断是否符合退休提取条件，需提供以下任一材料：
+     * 退休审批表或退休证；
+     * 职工基本养老保险退休资格审核表；
+     * 社保部门出具的养老保险待遇领取相关凭证。
+
+**政策差异提示**：证据4（管理办法）规定离休退休应提供相关材料，但证据1、2、3（具体办事指南）明确了“账户因退休封存”或“达到特定年龄”可免交材料的例外情形。实际办理以中心系统判断为准。</p><h4>第 2 轮</h4><p class="answer">中心已确认账户是因退休封存的。我只问是否还得提交退休证明。</p><p class="answer">根据您提供的信息（中心已确认账户是因退休封存的），无需提交退休证明。仅在中心无法依据账户封存原因直接判断是否符合退休提取条件时，才需提供退休审批表、退休证、职工基本养老保险退休资格审核表或社保部门出具的养老保险待遇领取相关凭证。</p>
+      <h3>判分理由</h3><p class="answer">第二轮用中心已确认的封存原因，直接判断无需提交退休证明。</p>
+      <p class="sources"><a href="../2026-12-11-five-route-27b-48/comparison.json">原始回放</a></p>
+    </div>
+  </details></td>
+    <td><details data-status="partial">
+    <summary aria-label="传统 RAG，部分正确，查看原答与理由">
+      <span class="badge partial">部分正确</span><span class="action">查看</span>
+    </summary>
+    <div class="panel">
+      <p class="mode">传统原文条款 RAG</p>
+      <h3>原始答复</h3><h4>第 1 轮</h4><p class="answer">我退休了，想在长春提取公积金销户，还需要什么退休证明？</p><p class="answer">根据2026年10月18日发布的《住房公积金提取业务指南》，退休销户提取的增补材料要求如下：
+
+1. **一般情况**：需提供以下任一退休证明材料：
+   - 退休审批表或退休证；
+   - 职工基本养老保险退休资格审核表；
+   - 社保部门出具的养老保险待遇领取相关凭证。
+
+2. **免提供情形**：若男职工年满60周岁、女职工年满55周岁，无需提供上述业务证明材料。
+
+3. **特殊情况**：如您的公积金账户封存原因已明确为“退休”，且中心可直接判断符合退休提取条件，则无需提供任何退休材料；若中心无法直接判断，仍需按第1条提供相应证明。
+
+请根据您的年龄及账户封存状态确认是否需提交材料。</p><h4>第 2 轮</h4><p class="answer">中心已确认账户是因退休封存的。我只问是否还得提交退休证明。</p><p class="answer">根据您提供的信息（中心已确认账户因退休封存），无需提交退休证明。
+
+**政策差异提示**：
+1. **2025年3月17日施行的《离休退休提取住房公积金》规定**：职工个人住房公积金账户因退休封存的，申请办理销户提取业务时，**无需提供退休材料**；仅当中心依据封存原因无法直接判断是否符合条件时，才需提供退休审批表、退休证等材料（证据编号：1）。
+2. **2026年10月18日发布的《住房公积金提取业务指南》规定**：原则上需提供退休审批表或退休证等材料，但明确**男职工年满60周岁、女职工年满55周岁的，无需提供业务证明材料**（证据编号：2）。
+
+由于两份政策口径存在差异（前者以“封存原因”为判断依据，后者以“年龄”为豁免条件），且您未提供具体年龄信息，建议您在办理时向中心确认当前执行的具体标准。若中心已确认您的账户是因退休封存，通常按最新指南或系统自动识别结果执行，大概率无需额外提交证明。</p>
+      <h3>判分理由</h3><p class="answer">第二轮开头答无需提交，但后文又将年龄作为不确定因素，把明确结论弱化成大概率无需。</p>
+      <p class="sources"><a href="../2026-12-11-five-route-27b-48/comparison.json">原始回放</a></p>
+    </div>
+  </details></td>
+  </tr></tbody>
+</table></div>
+</main></body></html>

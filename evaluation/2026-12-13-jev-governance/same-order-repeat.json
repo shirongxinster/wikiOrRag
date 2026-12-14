@@ -1,0 +1,136 @@
+{
+  "grades": {
+    "E2054": {
+      "1": "direct",
+      "2": "support",
+      "3": "discard",
+      "4": "discard",
+      "5": "discard",
+      "6": "discard",
+      "7": "discard",
+      "8": "discard",
+      "9": "discard",
+      "10": "discard"
+    },
+    "E2394": {
+      "1": "direct",
+      "2": "discard",
+      "3": "support",
+      "4": "discard",
+      "5": "discard",
+      "6": "discard",
+      "7": "discard",
+      "8": "discard",
+      "9": "discard",
+      "10": "discard"
+    },
+    "E2402": {
+      "1": "direct",
+      "2": "discard",
+      "3": "discard",
+      "4": "discard",
+      "5": "discard",
+      "6": "discard",
+      "7": "discard",
+      "8": "discard",
+      "9": "discard",
+      "10": "discard"
+    },
+    "E1921": {
+      "1": "support",
+      "2": "direct",
+      "3": "support",
+      "4": "support",
+      "5": "support",
+      "6": "discard",
+      "7": "support",
+      "8": "discard",
+      "9": "discard",
+      "10": "discard"
+    },
+    "E1956": {
+      "1": "direct",
+      "2": "direct",
+      "3": "support",
+      "4": "discard",
+      "5": "direct",
+      "6": "discard",
+      "7": "support",
+      "8": "discard",
+      "9": "discard",
+      "10": "discard"
+    },
+    "E2413": {
+      "1": "direct",
+      "2": "direct",
+      "3": "direct",
+      "4": "discard",
+      "5": "support",
+      "6": "support",
+      "7": "discard",
+      "8": "discard",
+      "9": "discard",
+      "10": "discard"
+    },
+    "E2334": {
+      "1": "support",
+      "2": "support",
+      "3": "support",
+      "4": "discard",
+      "5": "support",
+      "6": "discard",
+      "7": "discard",
+      "8": "discard",
+      "9": "discard",
+      "10": "discard"
+    },
+    "E2449": {
+      "1": "direct",
+      "2": "direct",
+      "3": "support",
+      "4": "direct",
+      "5": "direct",
+      "6": "direct",
+      "7": "direct",
+      "8": "support",
+      "9": "support",
+      "10": "discard"
+    },
+    "E2237": {
+      "1": "direct",
+      "2": "direct",
+      "3": "direct",
+      "4": "support",
+      "5": "support",
+      "6": "direct",
+      "7": "support",
+      "8": "support",
+      "9": "support",
+      "10": "direct"
+    },
+    "case06-0013": {
+      "1": "direct",
+      "2": "discard",
+      "3": "discard",
+      "4": "support",
+      "5": "discard",
+      "6": "support",
+      "7": "support",
+      "8": "support",
+      "9": "discard",
+      "10": "support"
+    }
+  },
+  "changed_labels": {
+    "E2054": 0,
+    "E2394": 0,
+    "E2402": 1,
+    "E1921": 0,
+    "E1956": 0,
+    "E2413": 0,
+    "E2334": 1,
+    "E2449": 1,
+    "E2237": 0,
+    "case06-0013": 0
+  }
+}

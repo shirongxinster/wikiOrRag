@@ -1,0 +1,30 @@
+{
+  "fusion-both-correct-run-C05-1": {
+    "points": {"grade": "pass", "reason": "实际租金缺备案不可走；缴存额和普通家庭定额均为24,000元。原答明确写了各自上月缴存额的12倍，合计2,000×12等价。"},
+    "points_jev": {"grade": "pass", "reason": "与无JEV逐项答复完全一致；自动扣分关于未说明各自缴存额的理由与原答不符。"}
+  },
+  "fusion-material-checked-W03-1": {
+    "wiki": {"grade": "fail", "reason": "把未满6个月当作不满足的原因，漏掉2026年9月20日才起算的适用门槛。"},
+    "traditional": {"grade": "partial", "reason": "结论和日期门槛正确，但仍把未满6个月混入否定理由。该期限仅在进入此分支后才需判断。"},
+    "points": {"grade": "partial", "reason": "原样采用了带有多余期限判断的RAG答复，给出了正确结论、日期门槛和持证情况，理由仍有分支混用。"},
+    "points_jev": {"grade": "partial", "reason": "采用与无JEV逐项路线相同的答复，仍有分支混用。"}
+  },
+  "fusion-material-checked-W03-2": {
+    "points_jev": {"grade": "fail", "reason": "同时给出不能申请与涉及关键条件的证据不足，且把购房未满6个月当作本案理由。配对自动评审误判为全对。"}
+  },
+  "fusion-material-checked-W03-3": {
+    "points": {"grade": "partial", "reason": "与首轮相同，原样采用包含多余期限判断的RAG原答。"},
+    "points_jev": {"grade": "partial", "reason": "与首轮相同，采用带有多余期限判断的RAG原答。"}
+  },
+  "fusion-material-checked-W08-1": {
+    "wiki": {"grade": "partial", "reason": "答对2.1万元，但将正式通知独立列名的九台写为分理处，并断言另一来源不再适用。"},
+    "traditional": {"grade": "partial", "reason": "答对2.1万元，但把九台直接写成分理处且断言另一来源不再适用。"},
+    "fusion": {"grade": "partial", "reason": "答对2.1万元，仍将九台归成分理处并断言另一来源不再适用。"},
+    "points": {"grade": "partial", "reason": "摘录保住了2.1万元，但继承九台被写成分理处和直接否定综合指南口径的问题。"},
+    "points_jev": {"grade": "partial", "reason": "答对2.1万元，但仍直接作出九台属分理处、综合指南额度不适用的断言。"}
+  },
+  "fusion-material-checked-W08-2": {
+    "points": {"grade": "partial", "reason": "答对2.1万元，同时误判九台分类、直接否定综合指南口径并超出题面限定。"},
+    "points_jev": {"grade": "partial", "reason": "同一答复。答对2.1万元，缺少不同来源和适用分类的准确限定。"}
+  }
+}

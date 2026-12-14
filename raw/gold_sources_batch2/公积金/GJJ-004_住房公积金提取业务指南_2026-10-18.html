@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+	<link rel="stylesheet" type="text/css" href="/r/cms/www/cc/ui/ui.base.css">	 <link rel="stylesheet" type="text/css" href="/r/cms/www/cc/ui/ui.web.page.css"> <link rel="stylesheet" type="text/css" href="/r/cms/www/cc/ui/ui.web.template.css"> <link rel="stylesheet" type="text/css" href="/r/cms/www/cc/ui/ztree.css"> <script type="text/javascript" src="/r/cms/www/cc/js/grayscale.js"></script> <script type="text/javascript" src="/r/cms/www/cc/js/jquery-1.7.2.min.js"></script>	 <script type="text/javascript" src="/r/cms/www/cc/js/wfl.base.js"></script>	 <script type="text/javascript" src="/r/cms/www/cc/js/wfl.custom.js"></script>	 <script type="text/javascript" src="/r/cms/www/cc/js/wfl.jquery.ui.js"></script>	 <script type="text/javascript" src="/r/cms/www/cc/js/jquery.validate.js"></script> <script type="text/javascript" src="/r/cms/www/cc/js/wfl.cc.js"></script> <script type="text/javascript" src="/r/cms/www/cc/js/jquery.easyui.min.js"></script> <script type="text/javascript" src="/r/cms/www/cc/js/jquery.ztree.all-3.5.min.js"></script> <script type="text/javascript" src="/r/cms/front.js"></script> <script type="text/javascript" src="/r/cms/www/cc/js/jquery.luara.0.0.1.min.js"></script>	<title>提取业务-长春市住房公积金管理中心</title>
+	
+	<script type="text/javascript">	
+	$(function(){
+		$("#menu").wflInfiniteMenu({initIndex: 2});
+	});
+	
+	</script>	 
+</head>
+<body onload="">	
+
+<!-- 顶部开始 -->
+<script type="text/javascript">
+	$(function(){
+		$("#dateEle").text(wfl.date.format(new Date(), "yyyy年MM月dd日 星期W"));
+		//访问量统计
+		//Cms.siteFlow("", location.href, document.referrer);
+		//漂浮广告
+		/**var href = window.location.href || "";
+		if(href != ""){
+			if(wfl.string.intag(href, "ccweb/index.jhtml") > 0){
+				$("#floatingAd").wflFloating({x: 100, y: 100, delay: 20, closeButton: 'i'});
+			}
+		}**/
+		
+	});
+</script>
+<!-- 头部开始 -->
+
+<div class="topFrame">
+	<div class="top">
+		<ul>
+			<li class="fl"><span class="t">今天是：</span><span id="dateEle"></span></li>
+<!--			
+			<li class="fr"><a href="javascript:void(0)" onclick="wfl.setHomepage('http://www.cczfgjj.gov.cn/')">设为首页</a> | <a href="javascript:void(0)" onclick="wfl.addFavorite('http://www.cczfgjj.gov.cn/','长春市住房公积金网')">加入收藏</a> | <a href="/lxwm.jhtml">联系我们</a></li>
+-->			
+		</ul>
+	</div>
+</div>
+<div class="bannerFrame">
+	<div class="banner">
+		<div class="bannerTextSWF"><!--<script type="text/javascript">document.write(wfl.getSWF('/r/cms/www/cc/swf/banner.swf', 430, 100));</script>--></div>
+	</div>
+</div>
+<div class="menuFrame">
+	<div class="menu">
+		<ul id="menu">			
+			<li><a href="http://zfgjj.changchun.gov.cn/" class="menuTopNode">网站首页</a></li>
+			<li class="line"><span></span></li>
+						<li><a href="/lyb.jhtml" class="menuTopNode">互动交流</a>
+							<ul>
+							</ul>
+						</li>
+								<li class="line"><span></span></li>
+						<li><a href="/grquery.jhtml" class="menuTopNode">公积金查询</a>
+							<ul>
+							</ul>
+						</li>
+			
+		</ul>
+<!--	去掉模糊查询搜索框	
+		<div class="menuSearch">
+			<form id="topform" action="/search.jspx" onsubmit="return sub();">
+			<select name="querytype" id="querytype">
+				<option value="1">标题</option>
+				<option value="2">内容</option>
+			</select>
+			<input name="q" value="请输入关键字" type="text" id="searchText"  maxlength="15" autocomplete="off">
+			<button type="submit"></button>
+			</form>
+		</div>
+-->		
+	</div>
+	
+</div>
+<!-- 头部结束 --><!-- 顶部结束 -->
+
+<div class="mainFrame">
+	<div class="cjfwper">
+	<div class="cjfwposition">您的位置：<a href="http://zfgjj.changchun.gov.cn/">首页</a> > <a href="/wszb/index.jhtml">网上服务</a> > <a href="http://bsfw.zfgjj.changchun.gov.cn:80/cjfw1/index.jhtml">场景式服务</a> > <a href="http://bsfw.zfgjj.changchun.gov.cn:80/gryw1/index.jhtml">个人业务</a> > <a href="http://bsfw.zfgjj.changchun.gov.cn:80/grgjjtq1/index.jhtml">提取业务</a></div>
+		<div class="cjfwright">
+			<span class="cjfwtoptxt">业务说明</span>
+			<div class="nr">
+				<table><tr><td>
+			<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;"><b><span style="font-family: 宋体;">一、办理机构：</span></b><span class="font21">长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理，铁路分中心及各分理处缴存职工应在缴存机构柜面办理；部分提取业务可通过长春公积金<span lang="EN-US">APP</span>线上申请办理（<span lang="EN-US">APP</span>下载链接详见长春市住房公积金管理中心官方网站首页右侧二维码，网址：</span><font color="#0000ee"><u><a href="http://zfgjj.changchun.gov.cn/" style="text-decoration-line: none; color: rgb(51, 51, 51);">http://zfgjj.changchun.gov.cn/</a></u></font></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;"><span class="font11">二、办理时限：管理中心各分支机构自受理提取申请之日起<span lang="EN-US">3</span>个工作日内，根据不同情形做出以下处理：<span lang="EN-US"><o:p></o:p></span></span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;"><span class="font11">（一）</span><span class="font21">申请事项符合规定条件，提供材料真实、完整的，做出准予提取的决定，即时办结；<span lang="EN-US"><o:p></o:p></span></span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;"><span class="font11">（二）</span><span class="font21">申请事项不符合规定条件，或者向相关部门、单位发起的实时联网核查未通过的，做出不准予提取的决定，明确告知职工不予提取的理由；<span lang="EN-US"><o:p></o:p></span></span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;"><span class="font11">（三）</span><span class="font21">申请材料提供不完整或不正确的，给予必要的业务指导，明确告知职工应补正的全部材料，职工补正材料的时间不计入受理时限；<span lang="EN-US"><o:p></o:p></span></span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;"><span class="font11">（四）</span><span class="font21">根据已有材料不能做出审批结论，需向相关部门调查核实的，可延长审核时限，调查核实时间不计入受理时限。<span lang="EN-US"><o:p></o:p></span></span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;"><span class="font11">三、提取业务材料：</span><span class="font21">职工提取住房公积金应满足提取条件，并按规定提供提取材料，提取材料应为原件。提取材料分为</span><span class="font11">基本材料</span><span class="font21">、</span><span class="font11">婚姻或户籍证明材料</span><span class="font21">、</span><span class="font11">业务证明材料</span><span class="font21">。其中，</span><span class="font11">各项提取情形均须提供基本材料</span><span class="font21">；涉及配偶提取或以职工家庭（指职工及其配偶）为单位提取时，应提供婚姻证明材料；涉及异地（指长春市区及榆树、农安、德惠、九台、双阳、公主岭以外地区，且为本人或配偶户籍地）住房时，应提供户籍证明材料。<span lang="EN-US"><o:p></o:p></span></span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;"><span class="font11">（一）基本材料（必须提供）<span lang="EN-US"><o:p></o:p></span></span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;"><span class="font11"><span lang="EN-US">1</span></span><span class="font11">、</span><span class="font21">申请人本人办理提取业务应提供：<span lang="EN-US"><o:p></o:p></span></span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;"><span class="font21"><span lang="EN-US">①</span></span><span class="font21">身份材料：应为申请人本人身份证，包括二代居民身份证、临时居民身份证；申请人为港澳台或外籍职工的，应为港澳居民来往内地通行证、台湾居民来往大陆通行证、外国人永久居留证等。证件到期的视为无效证件。<span lang="EN-US"><o:p></o:p></span></span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;"><span class="font21"><span lang="EN-US">②</span></span><span class="font21">储蓄卡：应为申请人本人名下储蓄卡（工商银行、建设银行），提取金额大于一万元时须为<span lang="EN-US">Ⅰ</span>类账户。<span lang="EN-US"><o:p></o:p></span></span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;"><span class="font21"><span lang="EN-US">2、</span></span><span class="font21">委托代办提取业务，受托人除提供申请人本人身份材料和储蓄卡外，还应提供以下材料：<span lang="EN-US"><o:p></o:p></span></span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;"><span class="font21"><span lang="EN-US">①</span></span><span class="font21">受托人为配偶的，提供受托人身份证、结婚证；<span lang="EN-US"><o:p></o:p></span></span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;"><span class="font21"><span lang="EN-US">②</span></span><span class="font21">受托人为同一户籍父母、子女的，提供受托人身份证、户口簿；<span lang="EN-US"><o:p></o:p></span></span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;"><span class="font21"><span lang="EN-US">③</span></span><span class="font21">受托人为他人的，提供受托人身份证、经公证的由申请人本人签署的授权委托书；<span lang="EN-US"><o:p></o:p></span></span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;"><span class="font21"><span lang="EN-US" style="color: windowtext;">④</span></span><span class="font21"><span style="color: windowtext;">受托人为单位经办人的，提供单位经办人身份证、加盖单位公章及法人代表章的《缴存单位集中代办职工住房公积金提取业务承诺书》。<span lang="EN-US"><o:p></o:p></span></span></span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;"><span class="font21"><span lang="EN-US">（二）</span></span><span class="font01">婚姻证明材料（涉及配偶提取或以职工家庭为单位提取时提供）、户籍证明材料（涉及异地住房时提供）</span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;"><span class="font11"><span lang="EN-US">1</span></span><span class="font11">、</span><span class="font21">婚姻证明材料：包括结婚证；离婚证、生效的法院判决书或民事调解书；申请人签署的无配偶声明。</span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;"><span class="font11"><span lang="EN-US">2</span></span><span class="font11">、</span><span class="font21">户籍证明材料：包括职工或其配偶的户口簿、集体户口。其中，集体户口职工应提供常住人口登记表或集体户口的首页及本人页。</span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;"><span class="font11">（三）业务证明材料（必须提供，特殊情况除外）</span><span class="font21">职工应根据不同的提取业务办理规定，提供必要的业务证明材料。</span><span class="font11">（具体材料参考见下表）</span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;">&nbsp;</p>
+<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;"><span class="font11">注：</span><span class="font21">翻建住房是指将旧房屋拆除，重建新房；大修住房是指加固或修缮治理房屋安全性鉴定为<span lang="EN-US">C</span>级或<span lang="EN-US">D</span>级的房屋。<span lang="EN-US"><o:p></o:p></span></span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;"><span class="font11">长春市住房公积金管理中心客服热线：<span lang="EN-US">0431-12329</span></span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;"><span class="font11">下载表格：</span><span class="font21">《缴存单位集中代办职工住房公积金提取业务承诺书》</span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); vertical-align: middle;"><span class="font11">下载地址：</span><span class="font21">长春市住房公积金管理中心官方网站（网址：<span lang="EN-US"><a href="http://www.cczfgjj.gov.cn/bgtq/index.jhtml" style="text-decoration-line: none; color: rgb(51, 51, 51);">http://www.cczfgjj.gov.cn/<span lang="EN-US"><span lang="EN-US">）网站首页</span></span>-<span lang="EN-US"><span lang="EN-US">网上服务</span></span>-<span lang="EN-US"><span lang="EN-US">表格下载</span></span>-<span lang="EN-US"><span lang="EN-US">提取</span></span></a></span>）<span lang="EN-US"><o:p></o:p></span></span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px 21pt; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); line-height: 15pt; vertical-align: middle;"><span class="font21"><span lang="EN-US">&nbsp;</span></span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px 21pt; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); line-height: 15pt; vertical-align: middle;"><span class="font21"><span lang="EN-US">&nbsp;</span></span></p>
+<p class="MsoNormal" style="margin: 0px 0px 10px 21pt; padding: 0px; text-indent: 2em; font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243); line-height: 12pt; vertical-align: middle;"><span class="font21"><span lang="EN-US">&nbsp;</span></span></p>
+<table class="MsoNormalTable" border="0" cellspacing="0" cellpadding="0" style="border-collapse: collapse; border-spacing: 0px; color: rgb(0, 0, 0); font-family: &quot;Microsoft YaHei&quot;, SimSun, arial, sans-serif; font-size: 14px; background-color: rgb(243, 243, 243);">
+    <tbody>
+        <tr style="height: 42pt;">
+            <td width="100%" colspan="6" style="margin: 0px; padding: 0cm 5.4pt; width: 883.625px; border-width: 1pt; border-style: solid; border-color: black; height: 42pt;">
+            <p class="MsoNormal" align="center" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; text-align: center; vertical-align: middle;"><b><span style="font-size: 16pt; font-family: 宋体;">提取业务证明材料列表</span></b><b><span lang="EN-US" style="font-size: 16pt; font-family: 宋体;"><o:p></o:p></span></b></p>
+            </td>
+        </tr>
+        <tr style="height: 14.25pt;">
+            <td width="3%" nowrap="" style="margin: 0px; padding: 0cm 5.4pt; width: 62.625px; border-right: 1pt solid black; border-bottom: 1pt solid black; border-left: 1pt solid black; border-top: none; height: 14.25pt;">
+            <p class="MsoNormal" align="center" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; text-align: center; vertical-align: middle;"><b><span style="font-size: 12pt; font-family: 宋体;">序号</span></b><b><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></b></p>
+            </td>
+            <td width="8%" style="margin: 0px; padding: 0cm 5.4pt; width: 59.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 14.25pt;">
+            <p class="MsoNormal" align="center" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; text-align: center; vertical-align: middle;"><b><span style="font-size: 12pt; font-family: 宋体;">情形</span></b><b><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></b></p>
+            </td>
+            <td width="9%" style="margin: 0px; padding: 0cm 5.4pt; width: 66.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 14.25pt;">
+            <p class="MsoNormal" align="center" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; text-align: center; vertical-align: middle;"><b><span style="font-size: 12pt; font-family: 宋体;">分类</span></b><b><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></b></p>
+            </td>
+            <td width="19%" style="margin: 0px; padding: 0cm 5.4pt; width: 148.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 14.25pt;">
+            <p class="MsoNormal" align="center" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; text-align: center; vertical-align: middle;"><b><span style="font-size: 12pt; font-family: 宋体;">提取时限</span></b><b><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></b></p>
+            </td>
+            <td width="17%" style="margin: 0px; padding: 0cm 5.4pt; width: 132.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 14.25pt;">
+            <p class="MsoNormal" align="center" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; text-align: center; vertical-align: middle;"><b><span style="font-size: 12pt; font-family: 宋体;">提取额度</span></b><b><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></b></p>
+            </td>
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 14.25pt;">
+            <p class="MsoNormal" align="center" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; text-align: center; vertical-align: middle;"><b><span style="font-size: 12pt; font-family: 宋体;">业务证明材料</span></b><b><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></b></p>
+            </td>
+        </tr>
+        <tr style="height: 42.65pt;">
+            <td width="3%" rowspan="2" style="margin: 0px; padding: 0cm 5.4pt; width: 62.625px; border-right: 1pt solid black; border-bottom: 1pt solid black; border-left: 1pt solid black; border-top: none; height: 42.65pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">1</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="8%" rowspan="11" style="margin: 0px; padding: 0cm 5.4pt; width: 59.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 42.65pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">购买、<span lang="EN-US"><o:p></o:p></span></span></p>
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">建造、<span lang="EN-US"><o:p></o:p></span></span></p>
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">翻建、<span lang="EN-US"><o:p></o:p></span></span></p>
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">大修自住住房的</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="9%" rowspan="2" style="margin: 0px; padding: 0cm 5.4pt; width: 66.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 42.65pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">购买新建自住住房</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="19%" rowspan="2" style="margin: 0px; padding: 0cm 5.4pt; width: 148.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 42.65pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">应自商品房买卖合同登记备案之日或不动产权证首次登记之日起<span lang="EN-US">24</span>个月内申请一次性提取。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="17%" rowspan="2" style="margin: 0px; padding: 0cm 5.4pt; width: 132.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 42.65pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">提取总额不应超过实际支付的购房款。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 42.65pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">①未取得不动产权证的，提供经房地产管理部门登记备案的商品房买卖合同</span><span class="font61"><span style="font-size: 12pt; font-family: 宋体;">、增值税发票。</span></span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr style="height: 44.25pt;">
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 44.25pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">②已取得不动产权证的，提供不动产权证、契税完税证明、增量房申报表或增值税发票。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr style="height: 62.3pt;">
+            <td width="3%" style="margin: 0px; padding: 0cm 5.4pt; width: 62.625px; border-right: 1pt solid black; border-bottom: 1pt solid black; border-left: 1pt solid black; border-top: none; height: 62.3pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">2</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="9%" style="margin: 0px; padding: 0cm 5.4pt; width: 66.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 62.3pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">购买再交易自住住房</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="19%" style="margin: 0px; padding: 0cm 5.4pt; width: 148.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 62.3pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">应自不动产权证首次登记之日起<span lang="EN-US">24</span>个月内申请一次性提取。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="17%" style="margin: 0px; padding: 0cm 5.4pt; width: 132.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 62.3pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">提取总额不应超过交易时产生的契税计税金额</span><span class="font61"><span style="font-size: 12pt; font-family: 宋体;">。</span></span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 62.3pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">不动产权证、契税完税证明、房产交易申报单，缴存地尚未实现数据共享的还需提供增值税发票等相关证明材料。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr style="height: 54.1pt;">
+            <td width="3%" style="margin: 0px; padding: 0cm 5.4pt; width: 62.625px; border-right: 1pt solid black; border-bottom: 1pt solid black; border-left: 1pt solid black; border-top: none; height: 54.1pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">3</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="9%" style="margin: 0px; padding: 0cm 5.4pt; width: 66.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 54.1pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">购买公有住房</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="19%" style="margin: 0px; padding: 0cm 5.4pt; width: 148.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 54.1pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">应自不动产权证首次登记之日起<span lang="EN-US">24</span>个月内申请一次性提取。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="17%" style="margin: 0px; padding: 0cm 5.4pt; width: 132.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 54.1pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">提取总额不应超过实际支付的购房款。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 54.1pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">不动产权证、国有住房出售统一专用票据等相关证明材料。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr style="height: 65pt;">
+            <td width="3%" style="margin: 0px; padding: 0cm 5.4pt; width: 62.625px; border-right: 1pt solid black; border-bottom: 1pt solid black; border-left: 1pt solid black; border-top: none; height: 65pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">4</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="9%" style="margin: 0px; padding: 0cm 5.4pt; width: 66.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 65pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">购买拆迁安置住房</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="19%" style="margin: 0px; padding: 0cm 5.4pt; width: 148.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 65pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">应自不动产权证首次登记之日起<span lang="EN-US">24</span>个月内申请一次性提取。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="17%" style="margin: 0px; padding: 0cm 5.4pt; width: 132.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 65pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">提取总额不应超过实际支付的购房款。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 65pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">不动产权证、扩大面积款发票或免税相关证明（房产交易申报单等）。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr style="height: 50pt;">
+            <td width="3%" rowspan="2" style="margin: 0px; padding: 0cm 5.4pt; width: 62.625px; border-right: 1pt solid black; border-bottom: 1pt solid black; border-left: 1pt solid black; border-top: none; height: 50pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">5</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="9%" rowspan="2" style="margin: 0px; padding: 0cm 5.4pt; width: 66.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 50pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">购买保障性住房</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="19%" rowspan="2" style="margin: 0px; padding: 0cm 5.4pt; width: 148.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 50pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">应自具备提取条件之日起<span lang="EN-US">24</span>个月内申请一次性提取。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="17%" rowspan="2" style="margin: 0px; padding: 0cm 5.4pt; width: 132.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 50pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">提取总额不应超过实际支付的购房款。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 50pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">①</span><span class="font51"><span style="font-size: 12pt; font-family: 宋体;">购买廉价房的，提供：保障房协议书、入住通知书及收款收据（须房地产开发商盖章）。</span></span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr style="height: 42.75pt;">
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 42.75pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">②购买解困房的，提供：长春市住房制度改革公有住房出售表、不动产权证、公有住房个人出资认定表或增值税发票。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr style="height: 45pt;">
+            <td width="3%" rowspan="3" style="margin: 0px; padding: 0cm 5.4pt; width: 62.625px; border-right: 1pt solid black; border-bottom: 1pt solid black; border-left: 1pt solid black; border-top: none; height: 45pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">6</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="9%" rowspan="3" style="margin: 0px; padding: 0cm 5.4pt; width: 66.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 45pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">建造、翻建、大修自住住房</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="19%" rowspan="3" style="margin: 0px; padding: 0cm 5.4pt; width: 148.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 45pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">应自具备提取条件之日起<span lang="EN-US">24</span>个月内申请一次性提取。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="17%" rowspan="3" style="margin: 0px; padding: 0cm 5.4pt; width: 132.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 45pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">提取总额不应超过实际支付的建造、翻建、大修自住住房费用。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 45pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">①建造自住住房的，提供国有土地使用证或集体土地使用证等相关证明材料、建房款发票。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr style="height: 47pt;">
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 47pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">②翻建自住住房的，提供国有土地使用证或集体土地使用证、原房屋的房屋所有权证、旧房翻建许可证明材料、翻建费用发票。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr style="height: 37.3pt;">
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 37.3pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">③大修自住住房的，应提供房屋所有权证或不动产权证、房屋安全鉴定报告、大修费用发票。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr style="height: 99.75pt;">
+            <td width="3%" style="margin: 0px; padding: 0cm 5.4pt; width: 62.625px; border-right: 1pt solid black; border-bottom: 1pt solid black; border-left: 1pt solid black; border-top: none; height: 99.75pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">7</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="9%" style="margin: 0px; padding: 0cm 5.4pt; width: 66.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 99.75pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">购买、建造、翻建、大修异地自住住房</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="19%" style="margin: 0px; padding: 0cm 5.4pt; width: 148.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 99.75pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">应自具备提取条件之日起</span><span class="font51"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">24</span></span><span class="font51"><span style="font-size: 12pt; font-family: 宋体;">个月内申请一次性提取。</span></span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="17%" style="margin: 0px; padding: 0cm 5.4pt; width: 132.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 99.75pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">异地住房参照本指南<span lang="EN-US">1-6</span>项执行。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 99.75pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">除根据住房类型参照本指南<span lang="EN-US">1-6</span>项提供材料外，还应提供增值税发票、本人或配偶的户籍证明材料（身份证、户籍地、住房所在地地址应一致，明确到县一级）。异地住房所取得的材料与本市不一致的，管理中心可要求职工提供补充证明材料或以信息产生地公积金管理中心核查回复为准。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr style="height: 111pt;">
+            <td width="3%" rowspan="3" style="margin: 0px; padding: 0cm 5.4pt; width: 62.625px; border-right: 1pt solid black; border-bottom: 1pt solid black; border-left: 1pt solid black; border-top: none; height: 111pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">8</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="8%" rowspan="7" style="margin: 0px; padding: 0cm 5.4pt; width: 59.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 111pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">偿还购房贷款本息的</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="9%" rowspan="6" style="margin: 0px; padding: 0cm 5.4pt; width: 66.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 111pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">商业银行个人住房贷款（非长春市住房公积金个人住房贷款参照执行）</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="19%" rowspan="6" style="margin: 0px; padding: 0cm 5.4pt; width: 148.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 111pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">职工须在正常还款<span lang="EN-US">2</span>个月后提出申请，每年可提取一次，两次提取时间间隔不少于<span lang="EN-US">12</span>个月。发生提前部分还款的，可在还款后的<span lang="EN-US">12</span>个月内申请提取一次；发生（提前）结清的，可在结清后的<span lang="EN-US">12</span>个月内申请提取一次，且不受两次提取时间间隔<span lang="EN-US">12</span>个月的限制。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="17%" rowspan="3" style="margin: 0px; padding: 0cm 5.4pt; width: 132.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 111pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">累计提取总额不应超过偿还贷款本息总额（不含因逾期产生的罚息），贷款期间历年未足额提取部分及间隔未提取部分的金额不予累计提取。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 111pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">①贷款购买新建自住住房的，应提供借款合同、已登记备案的商品房买卖合同或不动产权证（不动产权证如无&ldquo;已抵押&rdquo;字样，还应提供反担保合同、他项权利证明等证明材料，或以信息产生地公积金管理中心核查回复为准，下同）、最近两个月正常还款证明、中国人民银行出具的主借款人个人征信报告。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr style="height: 57pt;">
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 57pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">②贷款购买再交易自住住房的，应提供借款合同、有&ldquo;已抵押&rdquo;字样的不动产权证、最近两个月正常还款证明、中国人民银行出具的主借款人个人征信报告。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr style="height: 57pt;">
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 57pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">③贷款购买经济适用住房的，应提供长春市经济适用住房购买合同、借款合同、最近两个月正常还款证明，中国人民银行出具的主借款人个人征信报告。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr style="height: 114pt;">
+            <td width="3%" style="margin: 0px; padding: 0cm 5.4pt; width: 62.625px; border-right: 1pt solid black; border-bottom: 1pt solid black; border-left: 1pt solid black; border-top: none; height: 114pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">9</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="17%" style="margin: 0px; padding: 0cm 5.4pt; width: 132.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 114pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">提前部分还款的，提取总额不应超过提前部分还款的金额及重新核定后未来<span lang="EN-US">12</span>个月的应还本息额之和。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 114pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">贷款期间发生提前部分还款的，除本条第<span lang="EN-US">8</span>项要求的证明材料外，应同时提供提前还款入账凭证；提前部分还款后尚未正常还款满<span lang="EN-US">2</span>个月的，还应提供重新核定后未来<span lang="EN-US">12</span>个月的还款计划。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr style="height: 114pt;">
+            <td width="3%" style="margin: 0px; padding: 0cm 5.4pt; width: 62.625px; border-right: 1pt solid black; border-bottom: 1pt solid black; border-left: 1pt solid black; border-top: none; height: 114pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">10</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="17%" style="margin: 0px; padding: 0cm 5.4pt; width: 132.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 114pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">贷款（提前）结清的，提取总额不应超过自上次提取至结清时的实际还款额扣除<span lang="EN-US">12</span>个月还本付息额后的差额。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 114pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">贷款自然结清的，除本条第<span lang="EN-US">8</span>项要求的证明材料外，应同时提供贷款结清证明；贷款提前结清的，除本条第<span lang="EN-US">8</span>项要求的证明材料外，应同时提供提前还款入账凭证、贷款结清证明。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr style="height: 99.75pt;">
+            <td width="3%" style="margin: 0px; padding: 0cm 5.4pt; width: 62.625px; border-right: 1pt solid black; border-bottom: 1pt solid black; border-left: 1pt solid black; border-top: none; height: 99.75pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">11</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="17%" style="margin: 0px; padding: 0cm 5.4pt; width: 132.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 99.75pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">贷款购买异地住房参照本指南第<span lang="EN-US">8-10</span>项执行。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 99.75pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">贷款购买异地住房的，除本指南第<span lang="EN-US">8-10</span>项要求的证明材料外，应同时提供本人或配偶户籍证明材料（身份证、户籍地、购房地地址应一致，明确到县一级）。异地购房所取得的材料与本市不一致的，管理中心可要求职工提供增值税发票等补充证明材料或以信息产生地公积金管理中心核查回复为准。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr style="height: 4.5pt;">
+            <td width="3%" style="margin: 0px; padding: 0cm 5.4pt; width: 62.625px; border-right: 1pt solid black; border-bottom: 1pt solid black; border-left: 1pt solid black; border-top: none; height: 4.5pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">12</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="9%" style="margin: 0px; padding: 0cm 5.4pt; width: 66.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 4.5pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">长春市住房公积金个人住房贷款</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="19%" style="margin: 0px; padding: 0cm 5.4pt; width: 148.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 4.5pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">职工应根据管理中心相关规定签订冲还贷协议。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="17%" style="margin: 0px; padding: 0cm 5.4pt; width: 132.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 4.5pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">使用现金（提前）结清的，可在（提前）结清后的<span lang="EN-US">12</span>个月内申请提取一次，提取总额不超过现金（提前）结清的金额。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 4.5pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">无需提供。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr style="height: 58pt;">
+            <td width="3%" style="margin: 0px; padding: 0cm 5.4pt; width: 62.625px; border-right: 1pt solid black; border-bottom: 1pt solid black; border-left: 1pt solid black; border-top: none; height: 58pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">13</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="8%" rowspan="2" style="margin: 0px; padding: 0cm 5.4pt; width: 59.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 58pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">无房职工租房自住的</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="9%" style="margin: 0px; padding: 0cm 5.4pt; width: 66.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 58pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">租住公租房的</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="19%" rowspan="2" style="margin: 0px; padding: 0cm 5.4pt; width: 148.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 58pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">职工应在连续足额缴存住房公积金满<span lang="EN-US">3</span>个月后提出申请，每年可提取一次。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="17%" style="margin: 0px; padding: 0cm 5.4pt; width: 132.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 58pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">职工家庭提取总额不超过每年实际租金费用支出。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 58pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">租赁合同。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr style="height: 4.5pt;">
+            <td width="3%" style="margin: 0px; padding: 0cm 5.4pt; width: 62.625px; border-right: 1pt solid black; border-bottom: 1pt solid black; border-left: 1pt solid black; border-top: none; height: 4.5pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">14</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="9%" style="margin: 0px; padding: 0cm 5.4pt; width: 66.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 4.5pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">租住商品房的</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="17%" style="margin: 0px; padding: 0cm 5.4pt; width: 132.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 4.5pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">分中心缴存的的，职工家庭每年提取总额不超过<span lang="EN-US">1.5</span>万元；分理处缴存的，职工家庭每年提取总额不超过<span lang="EN-US">1.2</span>万元。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 4.5pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">缴存地房产管理部门出具的职工（及其配偶）的无房证明（缴存地已实现数据共享且职工授权管理中心核查的无需提供）。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr style="height: 81.75pt;">
+            <td width="3%" style="margin: 0px; padding: 0cm 5.4pt; width: 62.625px; border-right: 1pt solid black; border-bottom: 1pt solid black; border-left: 1pt solid black; border-top: none; height: 81.75pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">15</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="8%" style="margin: 0px; padding: 0cm 5.4pt; width: 59.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 81.75pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">离休、<span lang="EN-US"><o:p></o:p></span></span></p>
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">退休的<span lang="EN-US"><o:p></o:p></span></span></p>
+            </td>
+            <td width="9%" style="margin: 0px; padding: 0cm 5.4pt; width: 66.625px; border-top: none; border-bottom: none; border-left: none; border-right: 1pt solid black; height: 81.75pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">&nbsp;</span></p>
+            </td>
+            <td width="19%" style="margin: 0px; padding: 0cm 5.4pt; width: 148.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 81.75pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">职工已取得相关材料且账户办理封存手续后。<span lang="EN-US"><o:p></o:p></span></span></p>
+            </td>
+            <td width="17%" style="margin: 0px; padding: 0cm 5.4pt; width: 132.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 81.75pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">可提取职工住房公积金账户全部余额，并注销个人住房公积金账户。<span lang="EN-US"><o:p></o:p></span></span></p>
+            </td>
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 81.75pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">提供退休审批表或退休证、职工基本养老保险退休资格审核表、社保部门出具的养老保险待遇领取相关凭证；<span lang="EN-US"><o:p></o:p></span></span></p>
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">男职工年满<span lang="EN-US">60</span>周岁，女职工年满<span lang="EN-US">55</span>周岁的，无需提供业务证明材料。<span lang="EN-US"><o:p></o:p></span></span></p>
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">&nbsp;</span></p>
+            </td>
+        </tr>
+        <tr style="height: 4.5pt;">
+            <td width="3%" style="margin: 0px; padding: 0cm 5.4pt; width: 62.625px; border-right: 1pt solid black; border-bottom: 1pt solid black; border-left: 1pt solid black; border-top: none; height: 4.5pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">16</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="8%" style="margin: 0px; padding: 0cm 5.4pt; width: 59.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 4.5pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">完全丧失劳动能力并与单位终止劳动关系的</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="9%" style="margin: 0px; padding: 0cm 5.4pt; width: 66.625px; border-top: 1pt solid black; border-right: 1pt solid black; border-bottom: 1pt solid black; border-left: none; height: 4.5pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">&nbsp;</span></p>
+            </td>
+            <td width="19%" style="margin: 0px; padding: 0cm 5.4pt; width: 148.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 4.5pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">职工已取得相关材料且账户办理封存手续后。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="17%" style="margin: 0px; padding: 0cm 5.4pt; width: 132.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 4.5pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">可提取职工住房公积金账户全部余额，并注销个人住房公积金账户。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 4.5pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">劳动能力鉴定委员会出具的完全丧失劳动能力鉴定结论证明、与单位终止<span lang="EN-US">/</span>解除劳动关系证明。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr style="height: 42.75pt;">
+            <td width="3%" style="margin: 0px; padding: 0cm 5.4pt; width: 62.625px; border-right: 1pt solid black; border-bottom: 1pt solid black; border-left: 1pt solid black; border-top: none; height: 42.75pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">17</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="8%" style="margin: 0px; padding: 0cm 5.4pt; width: 59.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 42.75pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">出境定居的</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="9%" style="margin: 0px; padding: 0cm 5.4pt; width: 66.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 42.75pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">&nbsp;</span></p>
+            </td>
+            <td width="19%" style="margin: 0px; padding: 0cm 5.4pt; width: 148.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 42.75pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">职工已取得相关材料且账户封存满半年后。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="17%" style="margin: 0px; padding: 0cm 5.4pt; width: 132.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 42.75pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">可提取职工住房公积金账户全部余额，并注销个人住房公积金账户。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 42.75pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">外国护照或户籍注销证明等。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr style="height: 87.9pt;">
+            <td width="3%" style="margin: 0px; padding: 0cm 5.4pt; width: 62.625px; border-right: 1pt solid black; border-bottom: 1pt solid black; border-left: 1pt solid black; border-top: none; height: 87.9pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">18</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="8%" style="margin: 0px; padding: 0cm 5.4pt; width: 59.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 87.9pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">职工死亡或者被宣告死亡的</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="9%" style="margin: 0px; padding: 0cm 5.4pt; width: 66.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 87.9pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">&nbsp;</span></p>
+            </td>
+            <td width="19%" style="margin: 0px; padding: 0cm 5.4pt; width: 148.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 87.9pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">死亡职工的继承人、受遗赠人或权益代理人取得相关材料，且账户办理封存手续后。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="17%" style="margin: 0px; padding: 0cm 5.4pt; width: 132.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 87.9pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">可提取职工住房公积金账户全部余额，并注销个人住房公积金账户。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 87.9pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">①</span><span class="font61"><span style="font-size: 12pt; font-family: 宋体;">死亡证明材料：包括</span></span><span class="font51"><span style="font-size: 12pt; font-family: 宋体;">但不限于医学死亡证明、非正常死亡证明、丧葬火化证、死亡的户口注销证明，或人民法院做出的生效的宣告死亡判决。<span lang="EN-US"><br />
+            </span>②合法继承权或受遗赠权证明材料：公证书、生效的法院判决书或调解书。</span></span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr style="height: 107.85pt;">
+            <td width="3%" style="margin: 0px; padding: 0cm 5.4pt; width: 62.625px; border-right: 1pt solid black; border-bottom: 1pt solid black; border-left: 1pt solid black; border-top: none; height: 107.85pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">19</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="8%" style="margin: 0px; padding: 0cm 5.4pt; width: 59.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 107.85pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">支付既有住</span><span class="font61"><span style="font-size: 12pt; font-family: 宋体;">宅加装电</span></span><span class="font51"><span style="font-size: 12pt; font-family: 宋体;">梯费用的</span></span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="9%" style="margin: 0px; padding: 0cm 5.4pt; width: 66.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 107.85pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em;"><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;">&nbsp;</span></p>
+            </td>
+            <td width="19%" style="margin: 0px; padding: 0cm 5.4pt; width: 148.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 107.85pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">加装电梯的特种设备使用登记证下发之日起<span lang="EN-US">24</span>个月内申请一次性提取。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="17%" style="margin: 0px; padding: 0cm 5.4pt; width: 132.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 107.85pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">提取总额不超过每户分摊电梯建设费用的实际出资额。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span></p>
+            </td>
+            <td width="42%" style="margin: 0px; padding: 0cm 5.4pt; width: 336.625px; border-top: none; border-left: none; border-bottom: 1pt solid black; border-right: 1pt solid black; height: 107.85pt;">
+            <p class="MsoNormal" style="margin: 0px 0px 10px; padding: 0px; text-indent: 2em; vertical-align: middle;"><span style="font-size: 12pt; font-family: 宋体;">①街道办事处公示备案文件（含施工费用分摊方案及出资人名单）、特种设备使用登记证、房屋所有权证或不动产权证、加装电梯个人实际出资凭证。<span lang="EN-US"><br />
+            </span>②同一加装电梯项目中有职工提取过的，其它职工可不再提供同一项目中的共性材料，仅需提供房屋所有权证或不动产权证、加装电梯个人实际出资凭证。</span><span lang="EN-US" style="font-size: 12pt; font-family: 宋体;"><o:p></o:p></span><span style="font-size: 12pt; font-family: 宋体;"><br />
+            </span></p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+		</td></tr></table>
+			</div>
+		</div>
+		<ul class="cjfwrightbutton">
+				<li><a href="javascript:history.go(-1)">&nbsp;上一步</a></li>
+				<li><a href="/cjfw/index.jhtml">返回首页</a></li>
+		</ul>
+	</div>
+</div>
+
+<!-- 底部开始 -->
+<script type="text/javascript">
+	/**$(function(){
+		$.post("/siteViewCount.do",{},function(result){
+			$("#siteFlowId").html(result);
+		});
+	});**/
+</script>
+<!-- 底部开始 -->
+<div class="footFrame">
+	<div class="foot">
+		<!--
+		<span style="position:absolute;top:18px;left:20px;"><script id="_jiucuo_" sitecode='2201000015' integrity="sha384-oqVuAfXRKap7fdgcCY5uykM6+R9GqQ8K/uxy9rx7HNQlGYl1kPzQho1wx4JwY8wC" crossorigin="anonymous" src='http://pucha.kaipuyun.cn/exposure/jiucuo.js'></script></span>
+		-->
+		<span class="logo">
+			<script type="text/javascript">document.write(unescape("%3Cspan id='_ideConac' %3E%3C/span%3E%3Cscript src='https://dcs.conac.cn/js/09/151/0000/60056829/CA091510000600568290001.js' type='text/javascript'%3E%3C/script%3E"));</script>
+		</span>
+		<ul>
+			<!--<li class="link"><a href="/lxwm.jhtml">联系我们</a> | <a href="javascript:void(0)" onclick="wfl.setHomepage('http://www.cczfgjj.gov.cn/')">设为首页</a> | <a href="javascript:void(0)" onclick="wfl.addFavorite('http://www.cczfgjj.gov.cn/','长春市住房公积金网')">加入收藏</a> | <a href="http://mail.changchun.gov.cn/" target="_blank">公务邮箱登陆</a> | <a href="/map.jhtml" target="_blank" >网站地图</a> | <a href="/wztg.jhtml" target="_blank" >网站通告</a></li> 
+			<li><span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Copyright @ 主办单位：长春市住房公积金管理中心  联系电话：0431-12329，传真:0431-89216913 .</span> 
+			<!-- <span>您是第 <span class="red bold" id="siteFlowId"></span> 位访客</span>-->  <!-- </li>  
+			<li>
+			<span><a href="http://www.beian.miit.gov.cn/" target="_blank">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;备案号：吉ICP备11002904号</a></span>
+			<span><a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=22010202000507 " style="display:inline-block;text-decoration:none;height:20px;line-height:20px;" target="_blank"><img src="http://www.cczfgjj.gov.cn/r/cms/www/cc/ui/images/beian.png" style="float:left;"/>吉公网安备 22010202000507号</a></span>
+			<span><a>政府网站标识码：2201000015</a></span>
+			</li>
+			<li><script type="text/javascript">document.write(unescape("%3Cspan id='_ideConac' %3E%3C/span%3E%3Cscript src='http://dcs.conac.cn/js/09/151/0000/60056829/CA091510000600568290001.js' type='text/javascript'%3E%3C/script%3E"));</script>
+			
+			</li>  -->
+			<li><span>主办单位：长春市住房公积金管理中心</span><span>电话：0431-12329  传真：0431-89216913</span></li>
+			<li><span>地址：长春市芳草街1177号</span><span>邮编：130022</span></li>
+			<li>
+				<span>网站标识码：2201000015</span><span><a href="https://beian.miit.gov.cn/#/Integrated/index">吉ICP备 11002904号</a></span><span><img src="/r/cms/www/cc/ui/images/foot_jgwab.png" align="middle"> <a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=22010202000737" >吉公网安备 22010202000737号</a></img></span>
+				<script>
+					var _hmt = _hmt || [];
+					(function() {
+					  var hm = document.createElement("script");
+					  hm.src = "//hm.baidu.com/hm.js?3e0945a8455cf9782f6a920c6de0a589";
+					  var s = document.getElementsByTagName("script")[0]; 
+					  s.parentNode.insertBefore(hm, s);
+					})();
+				</script>
+			</li>
+			<li><span><a href="http://zfgjj.changchun.gov.cn/shouye/gywm/">关于我们</a> | <a href="http://zfgjj.changchun.gov.cn/shouye/wzdt/" target="_blank" rel="noopener noreferrer">网站地图</a> | <a href="http://zfgjj.changchun.gov.cn/shouye/wztg/" target="_blank" rel="noopener noreferrer" >网站通告</a></span></li>
+		</ul>
+		<div style="float: right;width: 106px;margin-top: -50px;">
+   <script id="_jiucuo_" sitecode="2201000015" src="/r/cms/www/cc/js/jiucuo.js"></script>
+   
+	</div>	
+	</div>
+</div>
+<!-- 底部结束 --><!-- 底部结束 -->
+</body>
+</html>
+

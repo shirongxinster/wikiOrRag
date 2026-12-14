@@ -1,0 +1,128 @@
+{
+  "questions": 3,
+  "initial_vs_fusion10": {
+    "fusion": {
+      "grades": {
+        "pass": 2,
+        "partial": 1
+      },
+      "gained": [],
+      "lost": [],
+      "new_errors": [],
+      "changed_final_membership": 0,
+      "cited_new_evidence": [],
+      "mean_jev_seconds": 0,
+      "jev_cost_usd": 0,
+      "cost_coverage": 0
+    },
+    "fusion_jev": {
+      "grades": {
+        "pass": 3
+      },
+      "gained": [
+        "cases-05-0047"
+      ],
+      "lost": [],
+      "new_errors": [],
+      "changed_final_membership": 3,
+      "cited_new_evidence": [
+        "cases-03-0011",
+        "cases-05-0047"
+      ],
+      "mean_jev_seconds": 0.7394111000000217,
+      "jev_cost_usd": 0.001418004,
+      "cost_coverage": 3
+    },
+    "union_jev": {
+      "grades": {
+        "pass": 3
+      },
+      "gained": [
+        "cases-05-0047"
+      ],
+      "lost": [],
+      "new_errors": [],
+      "changed_final_membership": 3,
+      "cited_new_evidence": [
+        "cases-03-0011",
+        "cases-05-0047"
+      ],
+      "mean_jev_seconds": 0.7285014666667848,
+      "jev_cost_usd": 0.001405992,
+      "cost_coverage": 3
+    }
+  },
+  "reviewed": [],
+  "vs_fusion10": {
+    "fusion": {
+      "grades": {
+        "pass": 2,
+        "partial": 1
+      },
+      "gained": [],
+      "lost": [],
+      "new_errors": [],
+      "changed_final_membership": 0,
+      "cited_new_evidence": [],
+      "mean_jev_seconds": 0,
+      "jev_cost_usd": 0,
+      "cost_coverage": 0
+    },
+    "fusion_jev": {
+      "grades": {
+        "pass": 3
+      },
+      "gained": [
+        "cases-05-0047"
+      ],
+      "lost": [],
+      "new_errors": [],
+      "changed_final_membership": 3,
+      "cited_new_evidence": [
+        "cases-03-0011",
+        "cases-05-0047"
+      ],
+      "mean_jev_seconds": 0.7394111000000217,
+      "jev_cost_usd": 0.001418004,
+      "cost_coverage": 3
+    },
+    "union_jev": {
+      "grades": {
+        "pass": 3
+      },
+      "gained": [
+        "cases-05-0047"
+      ],
+      "lost": [],
+      "new_errors": [],
+      "changed_final_membership": 3,
+      "cited_new_evidence": [
+        "cases-03-0011",
+        "cases-05-0047"
+      ],
+      "mean_jev_seconds": 0.7285014666667848,
+      "jev_cost_usd": 0.001405992,
+      "cost_coverage": 3
+    }
+  },
+  "union_vs_fusion20": {
+    "grades": {
+      "pass": 3
+    },
+    "gained": [],
+    "lost": [],
+    "new_errors": [],
+    "changed_final_membership": 3,
+    "cited_new_evidence": [],
+    "mean_jev_seconds": 0.7285014666667848,
+    "jev_cost_usd": 0.001405992,
+    "cost_coverage": 3
+  },
+  "union_new_pool_count": {
+    "cases-03-0011": 7,
+    "cases-05-0047": 4,
+    "cases-10-0020": 6
+  },
+  "cited_outside_fusion_pool": [],
+  "identical_answers": 0
+}

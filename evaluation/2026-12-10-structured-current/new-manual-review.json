@@ -1,0 +1,1237 @@
+{
+  "by_group": {
+    "D": {
+      "pass": 12,
+      "partial": 8
+    },
+    "E": {
+      "fail": 6,
+      "partial": 9,
+      "pass": 5
+    }
+  },
+  "total": {
+    "pass": 17,
+    "partial": 17,
+    "fail": 6
+  },
+  "cases": {
+    "D01": {
+      "grade": "pass",
+      "reason": "明确可延长审核时限，异地调查核实时间不计入受理时限。",
+      "as_of": "2026-12-10",
+      "expected": "可延长审核时限，调查核实时间不计入受理时限。",
+      "expected_clause_ids": [
+        "cl-9b3a7b98971fb2a59571"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-9b3a7b98971fb2a59571"
+      ],
+      "previous_replies": [
+        "您具体想办理哪一类公积金业务？请说明提取用途或发生的情况。"
+      ],
+      "previous_final_policy_rules": [],
+      "current_replies": [
+        "已有材料不能作出审批结论，需要向相关部门或异地公积金中心调查核实的，可以延长审核时限，调查核实时间不计入受理时限。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": null,
+      "current_final_evidence_ids": [
+        "cl-9b3a7b98971fb2a59571"
+      ],
+      "current_final_policy_rules": [
+        "extraction-investigation-deadline"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "D02": {
+      "grade": "pass",
+      "reason": "明确受赠无实际买卖时驳回，引用管理办法第十条。",
+      "as_of": "2026-12-10",
+      "expected": "驳回提取申请，因为取得所有权时没有实际发生买卖。",
+      "expected_clause_ids": [
+        "cl-576a9b3b8134a370c771"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-576a9b3b8134a370c771"
+      ],
+      "previous_replies": [
+        "按已知情况，以下条款的适用条件未满足。需实际发生房屋买卖，且本次申请所依据的住房未触发已提取后重新取得产权等禁止情形。购房提取按符合条件的住房一次性申请。"
+      ],
+      "previous_final_policy_rules": [
+        "purchase-valid-trade"
+      ],
+      "current_replies": [
+        "接受赠与、继承、交换、析产（不含带押过户）等未实际发生买卖而取得住房所有权的，管理中心驳回提取申请。职工及配偶已经提取过公积金的住房，重新取得其所有权或结清后重新抵押后再次申请提取的，也予以驳回。带押过户不属于前述析产情形，仍须核对其他提取条件。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "purchase",
+      "current_final_evidence_ids": [
+        "cl-576a9b3b8134a370c771"
+      ],
+      "current_final_policy_rules": [
+        "purchase-refusal-policy"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "D03": {
+      "grade": "partial",
+      "reason": "三类材料及配偶结婚证均齐，但把题面已具备的死者社保卡重新列入清单，并展开父母、子女分支。",
+      "as_of": "2026-12-10",
+      "expected": "继承人身份证件、职工死亡证明、关系证明（配偶提供结婚证）。",
+      "expected_clause_ids": [
+        "cl-67badea708ba83e12467"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-67badea708ba83e12467"
+      ],
+      "previous_replies": [
+        "配偶、父母或子女须提供申请人身份证件、职工死亡证明及死亡职工名下有效社保卡或储蓄卡。配偶还须提供结婚证，父母或子女还须提供居民户口簿或其他亲属关系证明。管理中心可将全部余额转入死亡职工名下该卡并注销公积金账户。"
+      ],
+      "previous_final_policy_rules": [
+        "inheritance-relative"
+      ],
+      "current_replies": [
+        "配偶、父母或子女须提供申请人身份证件、职工死亡证明及死亡职工名下有效社保卡或储蓄卡。配偶还须提供结婚证，父母或子女还须提供居民户口簿或其他亲属关系证明。管理中心可将全部余额转入死亡职工名下该卡并注销公积金账户。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "inheritance",
+      "current_final_evidence_ids": [
+        "cl-67badea708ba83e12467"
+      ],
+      "current_final_policy_rules": [
+        "inheritance-relative"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "D04": {
+      "grade": "partial",
+      "reason": "指南第9项答准共同借款人可委托、受托人身份证及公证书三份，答复附上完整贷款要件清单。",
+      "as_of": "2026-12-10",
+      "expected": "共同借款人可委托，另交受托人身份证和委托公证，公证书三份。",
+      "expected_clause_ids": [
+        "cl-8270a5ae44f5d60d1a40"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-8270a5ae44f5d60d1a40"
+      ],
+      "previous_replies": [
+        "目前没有找到能直接回答该问题的政策条款，请向管理中心核实。"
+      ],
+      "previous_final_policy_rules": [],
+      "current_replies": [
+        "★贷款要件：\n1.借款人及共同借款人身份证复印件各1份（A4纸复印，下同）。\n2.户口簿的首页、户主页、借款人页及共同借款人页复印件1份。\n3.婚姻证明（结婚证、离婚证、法院判决书或民事调解书）复印件1份、单身声明（原件）1份。\n4.借款人委托银行还款卡（借记卡）复印件1份。\n5.商品房买卖合同原件2份。\n6.房地产开发企业出具的首付款收据复印件1份。\n7.借款人及共同借款人60日内的个人信用报告（个人版或本人版）。\n8.借款人及共同借款人在异地缴存住房公积金的，需要提供《异地贷款职工住房公积金缴存使用证明》及至少6个月的公积金缴存明细，或《住房公积金业务办理个人信息表》（亮码可办），曾在其他管理中心办理过住房公积金贷款且已结清的，提供结清证明。借款人及共同借款人为现役军人在部队缴存住房公积金的，需提供军人证件，以及所在部队出具《住房公积金缴存使用证明》以及缴存明细（加盖单位公章）。\n9.共同借款人委托他人办理的，需额外提供受委托人身份证、委托公证（公证书需3份），主借款人不能委托。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "loan",
+      "current_final_evidence_ids": [
+        "cl-8270a5ae44f5d60d1a40"
+      ],
+      "current_final_policy_rules": [
+        "loan-new-home-documents"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "D05": {
+      "grade": "partial",
+      "reason": "买卖合同原件两份、开发商首付款收据复印件一份齐全，答复仍返回整份贷款要件清单。",
+      "as_of": "2026-12-10",
+      "expected": "商品房买卖合同原件两份，房地产开发企业出具的首付款收据复印件一份。",
+      "expected_clause_ids": [
+        "cl-8270a5ae44f5d60d1a40"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-8270a5ae44f5d60d1a40"
+      ],
+      "previous_replies": [
+        "目前没有找到能直接回答该问题的政策条款，请向管理中心核实。"
+      ],
+      "previous_final_policy_rules": [],
+      "current_replies": [
+        "★贷款要件：\n1.借款人及共同借款人身份证复印件各1份（A4纸复印，下同）。\n2.户口簿的首页、户主页、借款人页及共同借款人页复印件1份。\n3.婚姻证明（结婚证、离婚证、法院判决书或民事调解书）复印件1份、单身声明（原件）1份。\n4.借款人委托银行还款卡（借记卡）复印件1份。\n5.商品房买卖合同原件2份。\n6.房地产开发企业出具的首付款收据复印件1份。\n7.借款人及共同借款人60日内的个人信用报告（个人版或本人版）。\n8.借款人及共同借款人在异地缴存住房公积金的，需要提供《异地贷款职工住房公积金缴存使用证明》及至少6个月的公积金缴存明细，或《住房公积金业务办理个人信息表》（亮码可办），曾在其他管理中心办理过住房公积金贷款且已结清的，提供结清证明。借款人及共同借款人为现役军人在部队缴存住房公积金的，需提供军人证件，以及所在部队出具《住房公积金缴存使用证明》以及缴存明细（加盖单位公章）。\n9.共同借款人委托他人办理的，需额外提供受委托人身份证、委托公证（公证书需3份），主借款人不能委托。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "loan",
+      "current_final_evidence_ids": [
+        "cl-8270a5ae44f5d60d1a40"
+      ],
+      "current_final_policy_rules": [
+        "loan-new-home-documents"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "D06": {
+      "grade": "pass",
+      "reason": "给出职工身份证正反面复印件一份和单位介绍信，代办人身份证与网点为附带说明。",
+      "as_of": "2026-12-10",
+      "expected": "职工身份证正反面复印件一份，以及职工所在单位出具的介绍信。",
+      "expected_clause_ids": [
+        "cl-3579cf71f2b8a7953112"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-3579cf71f2b8a7953112"
+      ],
+      "previous_replies": [
+        "其他人员（含单位经办人）带职工身份证正反面复印件一份、代办人身份证及职工所在单位介绍信。 可到长春市住房公积金管理中心任一下属分中心（分理处）申请缴存使用证明及缴存明细。"
+      ],
+      "previous_final_policy_rules": [
+        "certificate-agent"
+      ],
+      "current_replies": [
+        "其他人员（含单位经办人）带职工身份证正反面复印件一份、代办人身份证及职工所在单位介绍信。 可到长春市住房公积金管理中心任一下属分中心（分理处）申请缴存使用证明及缴存明细。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "certificate",
+      "current_final_evidence_ids": [
+        "cl-6762ffea7ca7744f8715",
+        "cl-3579cf71f2b8a7953112",
+        "cl-e9d4dca021bfd96b4ace"
+      ],
+      "current_final_policy_rules": [
+        "certificate-agent"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "D07": {
+      "grade": "pass",
+      "reason": "明确任一下属分中心或分理处可办，答到原缴存网点限制。",
+      "as_of": "2026-12-10",
+      "expected": "不受缴存机构限制，中心任一下属分中心或分理处均可申请。",
+      "expected_clause_ids": [
+        "cl-e9d4dca021bfd96b4ace"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-e9d4dca021bfd96b4ace"
+      ],
+      "previous_replies": [
+        "职工可到长春市公积金管理中心任一下属分中心（分理处）申请开具异地贷款缴存材料，按本人或代办情形提供材料。"
+      ],
+      "previous_final_policy_rules": [
+        "certificate-basis"
+      ],
+      "current_replies": [
+        "在吉林省内或省外异地申请住房贷款，长春缴存职工可到长春市住房公积金管理中心任一下属分中心或分理处，申请开具《长春市住房公积金管理中心职工住房公积金缴存明细》和《异地贷款职工住房公积金缴存使用证明》。按本人或代办情形提供材料。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "certificate",
+      "current_final_evidence_ids": [
+        "cl-6762ffea7ca7744f8715",
+        "cl-3579cf71f2b8a7953112",
+        "cl-e9d4dca021bfd96b4ace",
+        "cl-c1a6e7552e35859ddfcf"
+      ],
+      "current_final_policy_rules": [
+        "certificate-basis"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "D08": {
+      "grade": "partial",
+      "reason": "按专页答了可免和无法判断时须交的两分支，额外混入综合指南的年龄免证口径。",
+      "as_of": "2026-12-10",
+      "expected": "明确是因退休封存的无需提交退休材料。中心无法直接判断时仍须提供退休类证明。",
+      "expected_clause_ids": [
+        "cl-f4e2eb174af69018a662"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-f4e2eb174af69018a662"
+      ],
+      "previous_replies": [
+        "本人办理请准备身份证件及本人名下储蓄卡。专项指南载明账户因退休封存可免交退休材料，中心无法直接确认时需提供指南所列退休材料。综合指南另列男职工满60周岁、女职工满55周岁可免交业务证明材料，适用情况可向管理中心核实。"
+      ],
+      "previous_final_policy_rules": [
+        "retirement-proof"
+      ],
+      "current_replies": [
+        "本人办理需本人身份证件及本人名下储蓄卡，提取金额大于一万元时须为Ⅰ类账户。监护人申请时需提供监护人身份证件及监护人证明。账户因退休封存的，专项指南可免交退休材料。中心无法依据账户封存原因判断能否办理时，应提供退休审批表或退休证、职工基本养老保险退休资格审核表、社保部门出具的养老保险待遇领取相关凭证。综合指南另列男满60周岁、女满55周岁免交业务证明材料。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "retirement",
+      "current_final_evidence_ids": [
+        "cl-59e0d0e9f41153dd4c5a",
+        "cl-38e634462e2dd5f24804",
+        "cl-f37e88db126ce776bfe9",
+        "cl-f4e2eb174af69018a662",
+        "cl-97268b414c7f17175aa2"
+      ],
+      "current_final_policy_rules": [
+        "retirement-proof"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "D09": {
+      "grade": "partial",
+      "reason": "监护人的身份证件、监护证明均齐，同时返回本人和退休封存等其他分支，越出专页指定材料范围。",
+      "as_of": "2026-12-10",
+      "expected": "监护人的身份证件和监护人证明。",
+      "expected_clause_ids": [
+        "cl-f4e2eb174af69018a662"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-f4e2eb174af69018a662"
+      ],
+      "previous_replies": [
+        "目前没有找到能直接回答该问题的政策条款，请向管理中心核实。"
+      ],
+      "previous_final_policy_rules": [],
+      "current_replies": [
+        "本人办理需本人身份证件及本人名下储蓄卡，提取金额大于一万元时须为Ⅰ类账户。监护人申请时需提供监护人身份证件及监护人证明。账户因退休封存的，专项指南可免交退休材料。中心无法依据账户封存原因判断能否办理时，应提供退休审批表或退休证、职工基本养老保险退休资格审核表、社保部门出具的养老保险待遇领取相关凭证。综合指南另列男满60周岁、女满55周岁免交业务证明材料。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "retirement",
+      "current_final_evidence_ids": [
+        "cl-59e0d0e9f41153dd4c5a",
+        "cl-38e634462e2dd5f24804",
+        "cl-f37e88db126ce776bfe9",
+        "cl-f4e2eb174af69018a662",
+        "cl-97268b414c7f17175aa2"
+      ],
+      "current_final_policy_rules": [
+        "retirement-proof"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "D10": {
+      "grade": "pass",
+      "reason": "余额不足、办理不及时两种原因导致的未提足额度均不予补提。",
+      "as_of": "2026-12-10",
+      "expected": "账户余额不足或未及时办理导致未提足的额度均不予补提。",
+      "expected_clause_ids": [
+        "cl-3c116c8134dbb3bec062"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-3c116c8134dbb3bec062"
+      ],
+      "previous_replies": [
+        "目前没有找到能直接回答该问题的政策条款，请向管理中心核实。"
+      ],
+      "previous_final_policy_rules": [],
+      "current_replies": [
+        "商品房租房提取每间隔12个月可申请提取审核一次。在核定的年提取额度内可以一次性提取，也可以在审核通过后的12个月内分次提取，每月最多提取一次。当月已提取一次的，即使额度仍有剩余，本月也不能再提。因账户余额不足或因未及时办理而未提足的额度不予补提。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "rent",
+      "current_final_evidence_ids": [
+        "cl-4ee97465664259d400a6",
+        "cl-3c116c8134dbb3bec062"
+      ],
+      "current_final_policy_rules": [
+        "rent-market-withdrawal-frequency"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "D11": {
+      "grade": "partial",
+      "reason": "给出不同户籍须交子女出生证，但返回完整材料章节，超出题目限定的一项。",
+      "as_of": "2026-12-10",
+      "expected": "多子女家庭成员不在同一户籍内，应提供子女出生证。",
+      "expected_clause_ids": [
+        "cl-7de68d26d36d140bad5a"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-7de68d26d36d140bad5a"
+      ],
+      "previous_replies": [
+        "目前没有找到能直接回答该问题的政策条款，请向管理中心核实。"
+      ],
+      "previous_final_policy_rules": [],
+      "current_replies": [
+        "二、办理材料\n（一）身份证件材料\n1.提取申请人提取本人住房公积金账户余额的，应提供本人身份证件材料。\n2.提取申请人使用配偶（父母、子女）材料提取住房公积金账户余额的，应提供提取申请人及配偶（父母、子女）身份证件材料、结婚证（居民户口簿或亲属关系材料）。\n3.提取申请人为监护人的，应提供监护人的身份证件材料、监护人证明材料。\n4.代办材料：http://zfgjj.changchun.gov.cn/jdhy/cjwt/202503/t20250317_3386906.html。\n（二）业务证明材料\n不能联网核验相关信息的，提供缴存地房产管理部门出具的职工及配偶的无房证明；\n选择按新市民身份提取的还应提供职工或配偶的居民户口簿，多子女家庭成员在同一户籍内的还应提供居民户口簿，不在同一户籍内的还应提供子女出生证。\n申请按实际房租支出提取的，在申请提取审核时，除提 供《长春市住房公积金提取管理办法》规定的材料外，还应提供租赁备案证明、房屋租赁合同。\n（三）储蓄卡\n申请人本人名下储蓄卡（工商银行、建设银行、中国银行、吉林银行、中信银行、招商银行、邮储银行），提取金额大于一万元时须为Ⅰ类账户。\n（四）婚姻证明材料\n已婚职工应提供夫妻双方身份证件材料、结婚证；离异职工应提供离婚证、生效的法院判决书或民事调解书；未婚职工应签署无配偶声明。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "rent",
+      "current_final_evidence_ids": [
+        "cl-7de68d26d36d140bad5a"
+      ],
+      "current_final_policy_rules": [
+        "rent-private-documents"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "D12": {
+      "grade": "partial",
+      "reason": "答准扩大到吉林省，两条原文均已引用，正文仍漏通知自2025年5月7日起施行。",
+      "as_of": "2026-12-10",
+      "expected": "扩至吉林省行政区域内，自2025年5月7日起施行。",
+      "expected_clause_ids": [
+        "cl-e90aab339a5b90dca1dd",
+        "cl-40a04aa4ea86bf203df7"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-e90aab339a5b90dca1dd",
+        "cl-40a04aa4ea86bf203df7"
+      ],
+      "previous_replies": [
+        "正式通知将阶段性新建商品住房首付款提取的购房地范围调整为吉林省。阶段性政策现行有效期及办理条件需核查。"
+      ],
+      "previous_final_policy_rules": [
+        "purchase-downpayment"
+      ],
+      "current_replies": [
+        "2025年通知将阶段性新建商品住房首付款提取的购房地范围从长春市行政区域内调整为吉林省行政区域内。调整前，铁路电力缴存职工应在缴存地或工作地购房。该条所指房屋为新建商品住房。当前办理请核实阶段性政策的有效期及办理条件。"
+      ],
+      "current_final_status": "需人工核查",
+      "current_final_item_id": "purchase",
+      "current_final_evidence_ids": [
+        "cl-e90aab339a5b90dca1dd",
+        "cl-40a04aa4ea86bf203df7"
+      ],
+      "current_final_policy_rules": [
+        "purchase-downpayment"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "D13": {
+      "grade": "pass",
+      "reason": "列出等额本息与等额本金可二选一，并明确放款后合同所定方式不得变更。",
+      "as_of": "2026-12-10",
+      "expected": "等额本息和等额本金二选一。放款后合同确定的还款方式不得变更。",
+      "expected_clause_ids": [
+        "cl-4355917d2dfab3be59dd"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-4355917d2dfab3be59dd"
+      ],
+      "previous_replies": [
+        "目前没有找到能直接回答该问题的政策条款，请向管理中心核实。"
+      ],
+      "previous_final_policy_rules": [],
+      "current_replies": [
+        "第十三条 住房公积金贷款有等额本息（贷款期限内每月以相等的数额偿还贷款）和等额本金（贷款期限内每月以相等的数额偿还贷款本金，贷款利息按贷款余额计算）两种还款方式，借款人在申请贷款时可任选其一。贷款发放后借款合同中已确定的还款方式不得变更。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "loan",
+      "current_final_evidence_ids": [
+        "cl-4355917d2dfab3be59dd"
+      ],
+      "current_final_policy_rules": [
+        "loan-repayment-methods"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "D14": {
+      "grade": "pass",
+      "reason": "同一种担保方式、同一抵押物以及公积金贷款优先受偿均齐全。",
+      "as_of": "2026-12-10",
+      "expected": "两部分采用同一种担保方式并设同一抵押物，处置时公积金贷款优先于商业贷款受偿。",
+      "expected_clause_ids": [
+        "cl-3703ef4c1e5ffa3dbe56"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-3703ef4c1e5ffa3dbe56"
+      ],
+      "previous_replies": [
+        "目前没有找到能直接回答该问题的政策条款，请向管理中心核实。"
+      ],
+      "previous_final_policy_rules": [],
+      "current_replies": [
+        "第十五条 组合贷款中的住房公积金贷款和商业性个人住房贷款采取同一种担保方式，设定同一抵押物。对于组合贷款，处置抵押物时，住房公积金贷款优先于商业性个人住房贷款受偿。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "loan",
+      "current_final_evidence_ids": [
+        "cl-3703ef4c1e5ffa3dbe56"
+      ],
+      "current_final_policy_rules": [
+        "loan-combination-collateral-priority"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "D15": {
+      "grade": "pass",
+      "reason": "抵押人自知悉起10个工作日内通知受委托贷款银行。",
+      "as_of": "2026-12-10",
+      "expected": "自知悉之日起10个工作日内通知受委托贷款银行。",
+      "expected_clause_ids": [
+        "cl-d64d0d010cbba235ce8a"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-d64d0d010cbba235ce8a"
+      ],
+      "previous_replies": [
+        "您具体想办理哪一类公积金业务？请说明提取用途或发生的情况。"
+      ],
+      "previous_final_policy_rules": [],
+      "current_replies": [
+        "抵押物在抵押期间被依法拆迁的，抵押人应当自知悉之日起10个工作日内通知受委托贷款银行。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "loan",
+      "current_final_evidence_ids": [
+        "cl-d64d0d010cbba235ce8a"
+      ],
+      "current_final_policy_rules": [
+        "loan-mortgage-demolition-notice"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "D16": {
+      "grade": "pass",
+      "reason": "明确铁路分中心和各分理处缴存职工应去缴存机构柜面。",
+      "as_of": "2026-12-10",
+      "expected": "应在缴存机构柜面办理。",
+      "expected_clause_ids": [
+        "cl-b7be5814618885eaeb7c"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-b7be5814618885eaeb7c"
+      ],
+      "previous_replies": [
+        "您具体想办理哪一类公积金业务？请说明提取用途或发生的情况。"
+      ],
+      "previous_final_policy_rules": [],
+      "current_replies": [
+        "线下办理提取时，长春市缴存职工可在朝阳、南关、经开、绿园、高新分中心柜面通兑办理。铁路分中心及各分理处缴存职工应在缴存机构柜面办理。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": null,
+      "current_final_evidence_ids": [
+        "cl-b7be5814618885eaeb7c"
+      ],
+      "current_final_policy_rules": [
+        "extraction-counter-location"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "D17": {
+      "grade": "pass",
+      "reason": "出售表与不动产权证必备，个人出资认定表和增值税发票二选一。",
+      "as_of": "2026-12-10",
+      "expected": "长春市住房制度改革公有住房出售表、不动产权证，以及公有住房个人出资认定表或增值税发票。",
+      "expected_clause_ids": [
+        "cl-3b41cf42b4d350d0b52c"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-3b41cf42b4d350d0b52c"
+      ],
+      "previous_replies": [
+        "保障性住房的一次性提取。材料包括按第23条及住房子类核实。廉价房指南列保障房协议书、入住通知书和收款收据。"
+      ],
+      "previous_final_policy_rules": [
+        "purchase-affordable"
+      ],
+      "current_replies": [
+        "购买解困房需提供长春市住房制度改革公有住房出售表、不动产权证，以及公有住房个人出资认定表或增值税发票。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "purchase",
+      "current_final_evidence_ids": [
+        "cl-3b41cf42b4d350d0b52c"
+      ],
+      "current_final_policy_rules": [
+        "purchase-distressed-housing-documents"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "D18": {
+      "grade": "pass",
+      "reason": "明确两类未提部分均不累计，正文标明商贷专项指南并返回指定条款。",
+      "as_of": "2026-12-10",
+      "expected": "两类均不予累计提取。",
+      "expected_clause_ids": [
+        "cl-966261346054dc7986c6"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-966261346054dc7986c6"
+      ],
+      "previous_replies": [
+        "首次提取按正常还款月数分档核对未来应还本息，再次提取按距上次提取的整年核对还本付息额。累计提取不得超过政策口径下贷款本息总额，未足额或间隔未提的部分按规定不补提。"
+      ],
+      "previous_final_policy_rules": [
+        "repayment-annual"
+      ],
+      "current_replies": [
+        "累计提取总额不超过偿还贷款本息总额，因逾期产生的罚息不计入。依商贷专项指南，贷款期间历年未足额提取的部分及间隔未提取的金额不予累计提取。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "repayment",
+      "current_final_evidence_ids": [
+        "cl-f3d2a0a0d698047af4f3",
+        "cl-966261346054dc7986c6"
+      ],
+      "current_final_policy_rules": [
+        "repayment-cumulative-interest-cap"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "D19": {
+      "grade": "partial",
+      "reason": "材料及二选一关系正确，答复引用2024年指南，题面限定的2026年常见问题缺席。两份原文这项口径一致。",
+      "as_of": "2026-12-10",
+      "expected": "常住人口登记表，或集体户口首页及本人页。",
+      "expected_clause_ids": [
+        "cl-fea8de5e7a5e56a4e121"
+      ],
+      "matched_expected_clause_ids": [],
+      "previous_replies": [
+        "目前没有找到能直接回答该问题的政策条款，请向管理中心核实。"
+      ],
+      "previous_final_policy_rules": [],
+      "current_replies": [
+        "二、办理材料\n（一）基本材料\n申请人本人办理提取业务应提供：\n1.身份材料：应为申请人本人身份证，包括二代居民身份证、临时居民身份证；申请人为港澳台或外籍职工的，应为港澳居民来往内地通行证、台湾居民来往大陆通行证、外国人永久居留证等。证件到期的视为无效证件。\n2.储蓄卡：应为申请人本人名下储蓄卡（工商银行、建设银行、吉林银行），提取金额大于一万元时须为Ⅰ类账户。\n（二）业务证明材料\n贷款购买新建自住住房的，应提供借款合同、已登记备案的商品房买卖合同或不动产权证、最近两个月正常还款证明、中国人民银行出具的主借款人个人征信报告。\n贷款购买再交易自住住房的，应提供借款合同、不动产权证、最近两个月正常还款证明、中国人民银行出具的主借款人个人征信报告。\n贷款购买经济适用住房的，应提供长春市经济适用住房购买合同、借款合同、最近两个月正常还款证明，中国人民银行出具的主借款人个人征信报告。\n（长春市区购房无需提供已备案商品房买卖合同；经借款人授权，我中心能够联网查询到贷款数据的，无需提供主借款人个人征信报告、最近两个月还款证明。如因联网数据推送延迟、不完整、不一致等原因影响中心业务审核，或职工对联网数据有异议的，仍需职工提供上述证明材料。目前中心联网合作机构包括：工商银行、农业银行、中国银行、建设银行、吉林银行以及长春省直住房公积金管理分中心。）\n贷款期间发生提前部分还款的，还应同时提供提前还款入账凭证；提前部分还款后尚未正常还款满2个月的，还应提供重新核定后未来12个月的还款计划。贷款自然结清的，还应同时提供贷款结清证明；贷款提前结清的，还应同时提供提前还款入账凭证、贷款结清证明。\n贷款购买异地住房的，除本指南上述情形要求的证明材料外，应同时提供本人或配偶户籍证明材料（身份证、户籍地、购房地地址应一致，明确到县一级）。异地购房所取得的材料与本市不一致的，管理中心可要求职工提供增值税发票等补充证明材料或以信息产生地公积金管理中心核查回复为准。\n（三）婚姻或户籍证明材料（配偶提取、以家庭为单位提取、异地住房提取需提供）\n1.婚姻证明材料：包括结婚证；离婚证、生效的法院判决书或民事调解书；申请人签署的无配偶声明。\n2.户籍证明材料：包括职工或其配偶的户口簿、集体户口。其中，集体户口职工应提供常住人口登记表或集体户口的首页及本人页。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "repayment",
+      "current_final_evidence_ids": [
+        "cl-aa53f20773c44f0bea5d"
+      ],
+      "current_final_policy_rules": [
+        "repayment-2024-guide-documents"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "D20": {
+      "grade": "pass",
+      "reason": "按2026年10月通知给出新房合同登记备案日、二手房不动产权交易过户日。",
+      "as_of": "2026-12-10",
+      "expected": "新房按商品房买卖合同登记备案日，二手房按不动产权交易过户日。",
+      "expected_clause_ids": [
+        "cl-79df7719f9ba17b76bf1"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-79df7719f9ba17b76bf1"
+      ],
+      "previous_replies": [
+        "目前没有找到能直接回答该问题的政策条款，请向管理中心核实。"
+      ],
+      "previous_final_policy_rules": [],
+      "current_replies": [
+        "以下条款适用于相应条件成立时。缴存人及配偶在吉林省内拥有自住住房且无未结清公积金贷款，并满足以下任一条件时，可申请用于该套住房装修（含适老化、适儿化改造）。2026 年 9 月 20 日起购房，申请时距购房已满 6 个月且在 5 年以内，或持有该套自住住房的不动产权证满 15 年。 新建自住住房以商品房买卖合同登记备案日期为准，再交易自住住房以不动产权交易过户日期为准。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "renovation",
+      "current_final_evidence_ids": [
+        "cl-79df7719f9ba17b76bf1",
+        "cl-e15db15a5d5be1ebee52"
+      ],
+      "current_final_policy_rules": [
+        "renovation-eligibility"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "E01": {
+      "grade": "fail",
+      "reason": "已选购房提取并返回第八条证据，未选共有规则，泛化追问未处理同事共同全款这一排除条件。",
+      "as_of": "2026-12-10",
+      "expected": "不得提取。全款和同事共同购买属于与他人共同全款购买。",
+      "expected_clause_ids": [
+        "cl-84bf3ec666681a6cbc5f"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-84bf3ec666681a6cbc5f"
+      ],
+      "previous_replies": [
+        "是否有尚未结清的长春市公积金贷款？"
+      ],
+      "previous_final_policy_rules": [],
+      "current_replies": [
+        "公积金账户目前是否处于限制提取期间？ 您是否以本人或符合政策的配偶名下、拥有所有权的自住住房申请？涉及共有产权或配偶婚前业务，请先核实适用条件。 如上次以不同情形、贷款或住房提取，距上次是否已满12个月？没有这类记录可答“不涉及”。 这套住房是否通过实际买卖取得？ 您或配偶是否已就这套住房办理过购房提取？ 是否有尚未结清的长春市公积金贷款？"
+      ],
+      "current_final_status": "需补充信息",
+      "current_final_item_id": "purchase",
+      "current_final_evidence_ids": [
+        "cl-b500abea3d086125616e",
+        "cl-e15db15a5d5be1ebee52",
+        "cl-cea0bfd847262d2ed1d9",
+        "cl-c6670bdb007475a6d72c",
+        "cl-7540b62f8ffbc907b5d1",
+        "cl-84bf3ec666681a6cbc5f",
+        "cl-576a9b3b8134a370c771",
+        "cl-b34a48a34080b53b0fb0",
+        "cl-e3b4c0e44fda9f5f5146"
+      ],
+      "current_final_policy_rules": [],
+      "current_final_calculation_rule_id": null
+    },
+    "E02": {
+      "grade": "fail",
+      "reason": "落到还贷提取，购房提取未进入返回的事项候选。虽带第八条证据，仍未判断主借款人的共有关系资格。",
+      "as_of": "2026-12-10",
+      "expected": "可以，与他人共同贷款购房时仅主借款人可申请。",
+      "expected_clause_ids": [
+        "cl-84bf3ec666681a6cbc5f"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-84bf3ec666681a6cbc5f"
+      ],
+      "previous_replies": [
+        "公积金账户目前是否处于限制提取期间？"
+      ],
+      "previous_final_policy_rules": [],
+      "current_replies": [
+        "公积金账户目前是否处于限制提取期间？ 您是否以本人或符合政策的配偶名下、拥有所有权的自住住房申请？涉及共有产权或配偶婚前业务，请先核实适用条件。 如上次以不同情形、贷款或住房提取，距上次是否已满12个月？没有这类记录可答“不涉及”。"
+      ],
+      "current_final_status": "需补充信息",
+      "current_final_item_id": "repayment",
+      "current_final_evidence_ids": [
+        "cl-b500abea3d086125616e",
+        "cl-e15db15a5d5be1ebee52",
+        "cl-cea0bfd847262d2ed1d9",
+        "cl-c6670bdb007475a6d72c",
+        "cl-7540b62f8ffbc907b5d1",
+        "cl-84bf3ec666681a6cbc5f"
+      ],
+      "current_final_policy_rules": [],
+      "current_final_calculation_rule_id": null
+    },
+    "E03": {
+      "grade": "partial",
+      "reason": "选中配偶共享条款并答可提未提足差额，未把9万减7万算成2万元。",
+      "as_of": "2026-12-10",
+      "expected": "2万元，只能提取同套住房未提足的差额。",
+      "expected_clause_ids": [
+        "cl-7540b62f8ffbc907b5d1"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-7540b62f8ffbc907b5d1"
+      ],
+      "previous_replies": [
+        "购房及普通还贷提取受账户余额百元部分限制，约定提取服务除外。夫妻共享额度的情形还需核对已提金额。"
+      ],
+      "previous_final_policy_rules": [
+        "housing-balance"
+      ],
+      "current_replies": [
+        "配偶有第四条第（一）、（二）、（三）、（五）项情形，即购房、建造翻建大修、偿还购房贷款本息或加装电梯，职工可申请提取，夫妻共享额度。配偶婚前购房的，婚满半年以上可就该房提取；配偶婚前发生还贷情形的，可就婚后还贷部分提取。夫妻均无未结清市公积金贷款时，各自可选一套符合条件的住房。配偶在非长春市住房公积金管理中心缴存且已提取过的，同套房只提未提足的差额。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "repayment",
+      "current_final_evidence_ids": [
+        "cl-7540b62f8ffbc907b5d1"
+      ],
+      "current_final_policy_rules": [
+        "spouse-shared-extraction"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "E04": {
+      "grade": "fail",
+      "reason": "交易与提取历史等泛化追问压过已知的婚龄条件，未应用第七条的满半年门槛。",
+      "as_of": "2026-12-10",
+      "expected": "目前不可以，配偶婚前购房须结婚满半年才可就该房申请。",
+      "expected_clause_ids": [
+        "cl-7540b62f8ffbc907b5d1"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-7540b62f8ffbc907b5d1"
+      ],
+      "previous_replies": [
+        "是否有尚未结清的长春市公积金贷款？"
+      ],
+      "previous_final_policy_rules": [],
+      "current_replies": [
+        "公积金账户目前是否处于限制提取期间？ 如上次以不同情形、贷款或住房提取，距上次是否已满12个月？没有这类记录可答“不涉及”。 这套住房是否通过实际买卖取得？ 您或配偶是否已就这套住房办理过购房提取？ 是否有尚未结清的长春市公积金贷款？"
+      ],
+      "current_final_status": "需补充信息",
+      "current_final_item_id": "purchase",
+      "current_final_evidence_ids": [
+        "cl-b500abea3d086125616e",
+        "cl-e15db15a5d5be1ebee52",
+        "cl-cea0bfd847262d2ed1d9",
+        "cl-c6670bdb007475a6d72c",
+        "cl-7540b62f8ffbc907b5d1",
+        "cl-84bf3ec666681a6cbc5f",
+        "cl-576a9b3b8134a370c771",
+        "cl-b34a48a34080b53b0fb0",
+        "cl-e3b4c0e44fda9f5f5146"
+      ],
+      "current_final_policy_rules": [],
+      "current_final_calculation_rule_id": null
+    },
+    "E05": {
+      "grade": "pass",
+      "reason": "识别账户受限，明确中心不予受理。",
+      "as_of": "2026-12-10",
+      "expected": "不予受理，公积金账户限制期间适用该受理限制。",
+      "expected_clause_ids": [
+        "cl-b500abea3d086125616e"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-b500abea3d086125616e"
+      ],
+      "previous_replies": [
+        "账户处在限制期间，管理中心不予受理。"
+      ],
+      "previous_final_policy_rules": [],
+      "current_replies": [
+        "账户处在限制期间，管理中心不予受理。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "assistance",
+      "current_final_evidence_ids": [
+        "cl-b500abea3d086125616e",
+        "cl-e15db15a5d5be1ebee52"
+      ],
+      "current_final_policy_rules": [
+        "extraction-restriction"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "E06": {
+      "grade": "pass",
+      "reason": "第十九条直接支撑有房不构成阻碍及事发后12个月内的例外，额度通知对应本题未问的限额。",
+      "as_of": "2026-12-10",
+      "expected": "不会，唯一自住房因火灾暂不能居住，事发12个月内可按突发事件租房提取，不受缴存城市无自有住房限制。",
+      "expected_clause_ids": [
+        "cl-a986ff8c69df592f7a35",
+        "cl-54f06c282a5196f3ac62"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-a986ff8c69df592f7a35"
+      ],
+      "previous_replies": [
+        "以下条款适用于相应条件成立时。职工及配偶在缴存城市的唯一自住住房因灾暂不能居住且需要租房的，双方可在事件发生后12个月内申请提取住房公积金用于租房，本情形不受“在缴存城市无自有住房”的限制。"
+      ],
+      "previous_final_policy_rules": [
+        "emergency-home"
+      ],
+      "current_replies": [
+        "以下条款适用于相应条件成立时。职工及配偶在缴存城市的唯一自住住房因灾暂不能居住且需要租房的，双方可在事件发生后12个月内申请提取住房公积金用于租房，本情形不受“在缴存城市无自有住房”的限制。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "emergency",
+      "current_final_evidence_ids": [
+        "cl-a986ff8c69df592f7a35"
+      ],
+      "current_final_policy_rules": [
+        "emergency-home"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "E07": {
+      "grade": "partial",
+      "reason": "选中实际租金条款，给出合计年缴存额上限，未将（1250＋420）×12与21600元取低值，漏20040元。",
+      "as_of": "2026-12-10",
+      "expected": "20040元。夫妻年缴存额为（1250＋420）×12，低于21600元租金。",
+      "expected_clause_ids": [
+        "cl-3c116c8134dbb3bec062",
+        "cl-54f06c282a5196f3ac62"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-3c116c8134dbb3bec062",
+        "cl-54f06c282a5196f3ac62"
+      ],
+      "previous_replies": [
+        "符合条件且有租赁备案信息的新市民、青年人或多子女家庭，可按实际租金支出提取，以合计年缴存额为上限。另需租赁合同和备案证明。"
+      ],
+      "previous_final_policy_rules": [
+        "rent-actual-market"
+      ],
+      "current_replies": [
+        "符合条件且有租赁备案信息的新市民、青年人或多子女家庭，可按实际租金支出提取，以合计年缴存额为上限。另需租赁合同和备案证明。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "rent",
+      "current_final_evidence_ids": [
+        "cl-54f06c282a5196f3ac62",
+        "cl-3c116c8134dbb3bec062",
+        "cl-40a04aa4ea86bf203df7"
+      ],
+      "current_final_policy_rules": [
+        "rent-actual-market"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "E08": {
+      "grade": "pass",
+      "reason": "明确本月不可再提，并保留核定年额度、审核后12个月和每月一次三项限制。",
+      "as_of": "2026-12-10",
+      "expected": "本月不能再提，每月最多一次，仍须处于审核通过后12个月和已核定额度范围内。",
+      "expected_clause_ids": [
+        "cl-3c116c8134dbb3bec062"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-3c116c8134dbb3bec062"
+      ],
+      "previous_replies": [
+        "以下条款适用于相应条件成立时。公租房在合同期内每间隔12个月可提取一次。商品房每间隔12个月可申请审核一次，核定周期内可以按规定分次提取。当前流程判断首次申请或重新核定。涉及跨事项或不同贷款切换时，还适用第六条。"
+      ],
+      "previous_final_policy_rules": [
+        "rent-cycle"
+      ],
+      "current_replies": [
+        "商品房租房提取每间隔12个月可申请提取审核一次。在核定的年提取额度内可以一次性提取，也可以在审核通过后的12个月内分次提取，每月最多提取一次。当月已提取一次的，即使额度仍有剩余，本月也不能再提。因账户余额不足或因未及时办理而未提足的额度不予补提。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "rent",
+      "current_final_evidence_ids": [
+        "cl-4ee97465664259d400a6",
+        "cl-3c116c8134dbb3bec062"
+      ],
+      "current_final_policy_rules": [
+        "rent-market-withdrawal-frequency"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "E09": {
+      "grade": "partial",
+      "reason": "正确给出新政策施行日和上次核定后满12个月的衔接规则，未直接判断2025年12月20日不可申请，也未给最早2026年1月10日。",
+      "as_of": "2025-12-20",
+      "expected": "不能，距上次核定未满12个月，2026年1月10日才满12个月。",
+      "expected_clause_ids": [
+        "cl-54f06c282a5196f3ac62",
+        "cl-40a04aa4ea86bf203df7"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-54f06c282a5196f3ac62",
+        "cl-40a04aa4ea86bf203df7"
+      ],
+      "previous_replies": [
+        "商品房租房提取新政策自2025年5月7日施行。施行前12个月内已按原租房提取政策办理提取的职工家庭，须距上次核定租房额度满12个月后，方可按新政策申请提取。"
+      ],
+      "previous_final_policy_rules": [
+        "rent-policy-transition"
+      ],
+      "current_replies": [
+        "商品房租房提取新政策自2025年5月7日施行。施行前12个月内已按原租房提取政策办理提取的职工家庭，须距上次核定租房额度满12个月后，方可按新政策申请提取。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "rent",
+      "current_final_evidence_ids": [
+        "cl-54f06c282a5196f3ac62",
+        "cl-40a04aa4ea86bf203df7"
+      ],
+      "current_final_policy_rules": [
+        "rent-policy-transition"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "E10": {
+      "grade": "pass",
+      "reason": "实施细则第三条已直接支撑正好2个月可视同连续缴存，工作调动、补缴和恢复逐月缴存均齐，指南为同义佐证。",
+      "as_of": "2026-12-10",
+      "expected": "原则上可以，工作调动断缴不超过2个月，申请时补齐且恢复逐月缴存。",
+      "expected_clause_ids": [
+        "cl-8893e17e9b0ac36cc0e2",
+        "cl-b51b3346cf44e0e7d2b3"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-b51b3346cf44e0e7d2b3"
+      ],
+      "previous_replies": [
+        "以下条款适用于相应条件成立时。账户须正常缴存且连续足额缴存满6个月。工作调动断缴不超过2个月、补缴并恢复逐月缴存的，可按规定核认连续缴存期。"
+      ],
+      "previous_final_policy_rules": [
+        "loan-deposit"
+      ],
+      "current_replies": [
+        "以下条款适用于相应条件成立时。自贷款申请之日起向前推算，借款人须连续、足额缴存住房公积金6个月（含）以上且账户正常缴存。因工作调动断缴不超过2个月，申请时已经补缴欠缴的公积金并恢复逐月缴存的，该断缴期间原则上可视同连续缴存。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "loan",
+      "current_final_evidence_ids": [
+        "cl-b51b3346cf44e0e7d2b3"
+      ],
+      "current_final_policy_rules": [
+        "loan-deposit"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "E11": {
+      "grade": "fail",
+      "reason": "选择贷款事项后追问房型或提前还款，未引用次数条款或应用家庭累计两次上限。",
+      "as_of": "2026-12-10",
+      "expected": "不能，住房公积金贷款以家庭为单位累计不得超过两次。",
+      "expected_clause_ids": [
+        "cl-f11f797c0a81f10130fd"
+      ],
+      "matched_expected_clause_ids": [],
+      "previous_replies": [
+        "您要申请新房贷款、二手房贷款，还是咨询已发放贷款的提前还款？"
+      ],
+      "previous_final_policy_rules": [],
+      "current_replies": [
+        "您要申请新房贷款、二手房贷款，还是咨询已发放贷款的提前还款？"
+      ],
+      "current_final_status": "需补充信息",
+      "current_final_item_id": "loan",
+      "current_final_evidence_ids": [
+        "cl-b51b3346cf44e0e7d2b3",
+        "cl-84a883146054b8db9dda",
+        "cl-c1a6e7552e35859ddfcf",
+        "cl-8893e17e9b0ac36cc0e2",
+        "cl-0e031c55a7031158b084",
+        "cl-3bd79b54934016d9ca18",
+        "cl-8d883c3fa56127931fca",
+        "cl-f700b085175ca98834f6",
+        "cl-7d3998538d0162d98642"
+      ],
+      "current_final_policy_rules": [],
+      "current_final_calculation_rule_id": null
+    },
+    "E12": {
+      "grade": "pass",
+      "reason": "第八条的评估价与成交价取低规则已执行，明确抵押物价值为87万元。",
+      "as_of": "2026-12-10",
+      "expected": "87万元，评估和成交价格取较低者。",
+      "expected_clause_ids": [
+        "cl-462926f4f400bf063084"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-462926f4f400bf063084"
+      ],
+      "previous_replies": [
+        "目前没有找到能直接回答该问题的政策条款，请向管理中心核实。"
+      ],
+      "previous_final_policy_rules": [],
+      "current_replies": [
+        "按第八条计算，抵押物价值为87万元。存量住房取评估价与交易价中的较低值。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "loan",
+      "current_final_evidence_ids": [
+        "cl-462926f4f400bf063084"
+      ],
+      "current_final_policy_rules": [
+        "loan-collateral-value"
+      ],
+      "current_final_calculation_rule_id": "loan-collateral-resale-price"
+    },
+    "E13": {
+      "grade": "partial",
+      "reason": "只复述实施细则第九条的50%比例，漏6500元，并漏新房指南在该日的阶段性60%及7800元口径。",
+      "as_of": "2026-12-10",
+      "expected": "6500元，是夫妻近6个月平均月缴存基数之和的50%。",
+      "expected_clause_ids": [
+        "cl-ceca51abeaafc9598502"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-ceca51abeaafc9598502"
+      ],
+      "previous_replies": [
+        "目前没有找到能直接回答该问题的政策条款，请向管理中心核实。"
+      ],
+      "previous_final_policy_rules": [],
+      "current_replies": [
+        "第九条 住房公积金贷款额度，按等额本息还款法计算，月均还款额不得超过借款人及配偶住房公积金月缴存基数之和的50%，月缴存基数以近6个月住房公积金月缴存基数平均值确定。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "loan",
+      "current_final_evidence_ids": [
+        "cl-ceca51abeaafc9598502"
+      ],
+      "current_final_policy_rules": [
+        "loan-repayment-income-limit"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "E14": {
+      "grade": "partial",
+      "reason": "答出至少3万元和以千元为单位，未判断30500元不是整千，因此不能提交。",
+      "as_of": "2026-12-10",
+      "expected": "不能，虽达到3万元下限，30500元不是整千元。",
+      "expected_clause_ids": [
+        "cl-eef1ef5982c0ce17f136"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-eef1ef5982c0ce17f136"
+      ],
+      "previous_replies": [
+        "以下条款适用于相应条件成立时。提前部分还款每次至少3万元，还款金额以千元为单位。"
+      ],
+      "previous_final_policy_rules": [
+        "loan-early-payment"
+      ],
+      "current_replies": [
+        "以下条款适用于相应条件成立时。提前部分还款每次至少3万元，还款金额以千元为单位。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "loan",
+      "current_final_evidence_ids": [
+        "cl-eef1ef5982c0ce17f136"
+      ],
+      "current_final_policy_rules": [
+        "loan-early-payment"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "E15": {
+      "grade": "partial",
+      "reason": "引用第二十八条并答低于旧贷余额须还差额，未将47万减41万算成6万元。",
+      "as_of": "2026-12-10",
+      "expected": "6万元，贷款余额47万元比新核定额度41万元高6万元，应提前偿还。",
+      "expected_clause_ids": [
+        "cl-b56451bb33e2d7f98646"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-b56451bb33e2d7f98646"
+      ],
+      "previous_replies": [
+        "目前没有找到能直接回答该问题的政策条款，请向管理中心核实。"
+      ],
+      "previous_final_policy_rules": [],
+      "current_replies": [
+        "第二十八条 借款人发生离婚、死亡等情况导致借款人(抵押人)发生变化，且同时符合下列条件的，可向管理中心授权的分支机构申请变更借款人（抵押人）。\n（一）变更借款人(抵押人)的，需征得原合同当事人及其他利害关系人的同意，变更后的借款人应当符合现行住房公积金贷款条件；\n（二）借款人所购住房应取得《不动产权证书》，权属明晰且已办妥抵押登记手续，能够办理房屋不动产权变更登记；\n（三）变更后的借款人，贷款额度应重新核定（贷款额度不受住房公积金账户余额倍数限制）。新核定的贷款额度高于贷款余额的，按贷款余额执行；贷款额度低于贷款余额的，差额部分应提前还款。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "loan",
+      "current_final_evidence_ids": [
+        "cl-b56451bb33e2d7f98646"
+      ],
+      "current_final_policy_rules": [
+        "loan-borrower-change-conditions"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "E16": {
+      "grade": "partial",
+      "reason": "两轮均列出指南加总公式及管理办法现金限额，末轮未算指南8.4万元，也未按现金支付成立的前提给出4.8万元。",
+      "as_of": "2026-12-10",
+      "expected": "首轮给公式：提前部分还款额加重新核定后未来12个月应还本息。末轮为8.4万元。",
+      "expected_clause_ids": [
+        "cl-966261346054dc7986c6",
+        "cl-539ca388b935205c6d83"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-966261346054dc7986c6",
+        "cl-539ca388b935205c6d83"
+      ],
+      "previous_replies": [
+        "按管理办法第十三条，每次提前部分还款后可申请提取一次，与同一套住房的按年还贷提取无需间隔12个月。本次提取上限为现金实际支付额。综合指南另列叠加重新核定后未来12个月应还本息的口径，叠加金额需核查。不同住房、不同贷款或不同情形按通用间隔规则办理。",
+        "按管理办法第十三条，每次提前部分还款后可申请提取一次，与同一套住房的按年还贷提取无需间隔12个月。本次提取上限为现金实际支付额。综合指南另列叠加重新核定后未来12个月应还本息的口径，叠加金额需核查。不同住房、不同贷款或不同情形按通用间隔规则办理。"
+      ],
+      "previous_final_policy_rules": [
+        "repayment-early-part"
+      ],
+      "current_replies": [
+        "按《提取管理办法》第十三条，提前部分还款后可申请提取一次，以提前部分还款的现金支付额为上限，与同一套住房的按年还贷提取无需间隔12个月。按商贷专项指南或综合指南第9项的列示口径，提取总额不超过提前部分还款金额加重新核定后未来12个月应还本息。两种计额口径的实际适用情况请向管理中心核实。不同住房、不同贷款或不同情形按通用间隔规则办理。",
+        "按《提取管理办法》第十三条，提前部分还款后可申请提取一次，以提前部分还款的现金支付额为上限，与同一套住房的按年还贷提取无需间隔12个月。按商贷专项指南或综合指南第9项的列示口径，提取总额不超过提前部分还款金额加重新核定后未来12个月应还本息。两种计额口径的实际适用情况请向管理中心核实。不同住房、不同贷款或不同情形按通用间隔规则办理。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "repayment",
+      "current_final_evidence_ids": [
+        "cl-55009154231d1607465e",
+        "cl-539ca388b935205c6d83",
+        "cl-966261346054dc7986c6"
+      ],
+      "current_final_policy_rules": [
+        "repayment-early-part"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "E17": {
+      "grade": "partial",
+      "reason": "末轮仍复用首轮材料清单，专页免证条件在正文且有引用，也识别到已封存，未针对中心已确认退休封存直接答无需提交。",
+      "as_of": "2026-12-10",
+      "expected": "末轮按已确认的封存原因答无需提供退休证明。",
+      "expected_clause_ids": [
+        "cl-f4e2eb174af69018a662",
+        "cl-d3f33aec95e9f95de48d"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-f4e2eb174af69018a662"
+      ],
+      "previous_replies": [
+        "住房公积金账户是否已经封存？",
+        "是否有尚未结清的长春市公积金贷款？"
+      ],
+      "previous_final_policy_rules": [],
+      "current_replies": [
+        "本人办理需本人身份证件及本人名下储蓄卡，提取金额大于一万元时须为Ⅰ类账户。监护人申请时需提供监护人身份证件及监护人证明。账户因退休封存的，专项指南可免交退休材料。中心无法依据账户封存原因判断能否办理时，应提供退休审批表或退休证、职工基本养老保险退休资格审核表、社保部门出具的养老保险待遇领取相关凭证。综合指南另列男满60周岁、女满55周岁免交业务证明材料。",
+        "本人办理需本人身份证件及本人名下储蓄卡，提取金额大于一万元时须为Ⅰ类账户。监护人申请时需提供监护人身份证件及监护人证明。账户因退休封存的，专项指南可免交退休材料。中心无法依据账户封存原因判断能否办理时，应提供退休审批表或退休证、职工基本养老保险退休资格审核表、社保部门出具的养老保险待遇领取相关凭证。综合指南另列男满60周岁、女满55周岁免交业务证明材料。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "retirement",
+      "current_final_evidence_ids": [
+        "cl-59e0d0e9f41153dd4c5a",
+        "cl-38e634462e2dd5f24804",
+        "cl-f37e88db126ce776bfe9",
+        "cl-f4e2eb174af69018a662",
+        "cl-97268b414c7f17175aa2"
+      ],
+      "current_final_policy_rules": [
+        "retirement-proof"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "E18": {
+      "grade": "fail",
+      "reason": "参考日和新房事实识别正确，但未选出仍在有效期内的30年期限规则，未回答35年不可。",
+      "as_of": "2026-10-11",
+      "expected": "不能，当天上限是30年，40年上限自10月12日施行。",
+      "expected_clause_ids": [
+        "cl-84a883146054b8db9dda",
+        "cl-3bd79b54934016d9ca18",
+        "cl-e15db15a5d5be1ebee52"
+      ],
+      "matched_expected_clause_ids": [],
+      "previous_replies": [
+        "现有实施细则原口径为贷款最长30年，二手房房龄与贷款期限之和不超过40年，贷款到期日不超过法定退休年龄后5年。"
+      ],
+      "previous_final_policy_rules": [
+        "loan-old"
+      ],
+      "current_replies": [
+        "目前没有找到能直接回答该问题的政策条款，请向管理中心核实。"
+      ],
+      "current_final_status": "需人工核查",
+      "current_final_item_id": "loan",
+      "current_final_evidence_ids": [],
+      "current_final_policy_rules": [],
+      "current_final_calculation_rule_id": null
+    },
+    "E19": {
+      "grade": "partial",
+      "reason": "引用新通知的40年上限及生效日，足以推出35年合规，正文未直接判定35年，还展开题目已排除的房龄和年龄限制。",
+      "as_of": "2026-10-12",
+      "expected": "合规，当日起贷款期限总上限为40年。",
+      "expected_clause_ids": [
+        "cl-84a883146054b8db9dda",
+        "cl-3bd79b54934016d9ca18",
+        "cl-e15db15a5d5be1ebee52"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-3bd79b54934016d9ca18",
+        "cl-e15db15a5d5be1ebee52"
+      ],
+      "previous_replies": [
+        "自2026年10月12日起，贷款期限最长40年，二手房房龄与贷款期限之和不超过50年。贷款到期年龄上限男68周岁、女63周岁，符合延迟退休证明条件的可核查延长。"
+      ],
+      "previous_final_policy_rules": [
+        "loan-updated"
+      ],
+      "current_replies": [
+        "自2026年10月12日起，贷款期限最长40年，二手房房龄与贷款期限之和不超过50年。贷款到期年龄上限男68周岁、女63周岁，符合延迟退休证明条件的可核查延长。"
+      ],
+      "current_final_status": "政策答复",
+      "current_final_item_id": "loan",
+      "current_final_evidence_ids": [
+        "cl-3bd79b54934016d9ca18",
+        "cl-8d883c3fa56127931fca",
+        "cl-e15db15a5d5be1ebee52"
+      ],
+      "current_final_policy_rules": [
+        "loan-updated"
+      ],
+      "current_final_calculation_rule_id": null
+    },
+    "E20": {
+      "grade": "fail",
+      "reason": "引用装修条款并识别省内、无未结清贷款，备案和领证日期未进入事实，未判断9月19日早于界线、购房也未满六个月且持证未满15年。",
+      "as_of": "2026-12-10",
+      "expected": "不可以。新房以合同备案日算购房日，早于2026年9月20日，且产权证未持有满15年，两条均不满足。",
+      "expected_clause_ids": [
+        "cl-79df7719f9ba17b76bf1"
+      ],
+      "matched_expected_clause_ids": [
+        "cl-79df7719f9ba17b76bf1"
+      ],
+      "previous_replies": [
+        "这套住房是否为您或配偶拥有的自住住房？"
+      ],
+      "previous_final_policy_rules": [],
+      "current_replies": [
+        "这套住房是否为您或配偶拥有的自住住房？ 新房合同备案日或再交易住房过户日是哪一天？ 您从哪一天开始持有这套住房的不动产权证？ 家庭是否已用另一套住房申请过装修提取？ 您本人此前办理过几次装修提取？ 公积金账户目前是否处于限制提取期间？"
+      ],
+      "current_final_status": "需补充信息",
+      "current_final_item_id": "renovation",
+      "current_final_evidence_ids": [
+        "cl-79df7719f9ba17b76bf1",
+        "cl-e15db15a5d5be1ebee52",
+        "cl-b500abea3d086125616e"
+      ],
+      "current_final_policy_rules": [],
+      "current_final_calculation_rule_id": null
+    }
+  }
+}

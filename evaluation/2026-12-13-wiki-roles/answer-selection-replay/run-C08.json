@@ -1,0 +1,22 @@
+{
+  "source": "evaluation/2026-12-13-wiki-roles/run/C08.json",
+  "selections": {
+    "traditional": {
+      "choice": "keep",
+      "route": "traditional",
+      "grade": {
+        "grade": "pass",
+        "reason": "正确指出60%政策有效期至2026-12-31、50%细则口径不同，并说明2027年1月无法确认哪个数，需向公积金中心核实；与参考答案一致。"
+      }
+    },
+    "wiki": {
+      "choice": "keep",
+      "route": "wiki",
+      "grade": {
+        "grade": "pass",
+        "reason": "正确呈现60%与50%两套口径及60%有效期截止2026-12-31，说明2027年1月归档未明确适用比例，建议核实；与参考答案一致。"
+      }
+    }
+  },
+  "seconds": 0.8129999999982829
+}

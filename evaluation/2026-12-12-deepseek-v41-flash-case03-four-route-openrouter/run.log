@@ -1,0 +1,41 @@
+Building prefix dict from the default dictionary ...
+Loading model from cache C:\Users\user\AppData\Local\Temp\jieba.cache
+Loading model cost 0.586 seconds.
+Prefix dict has been built successfully.
+������� 180 401 179
+�����Ѵ��� 10 / 50
+�����Ѵ��� 20 / 50
+�����Ѵ��� 30 / 50
+�����Ѵ��� 40 / 50
+�����Ѵ��� 50 / 50
+�����׶���ʱ 70.3 ��
+��ʼ DeepSeek ���� 200
+���� 10 / 200
+���� 20 / 200
+���� 30 / 200
+�������� 0008 traditional_jev 1 The read operation timed out
+���� 40 / 200
+�������� 0013 knowledge_wiki 1 ģ������ʧ�ܣ�SSLEOFError
+���� 50 / 200
+���� 60 / 200
+���� 70 / 200
+���� 80 / 200
+���� 90 / 200
+���� 100 / 200
+���� 110 / 200
+���� 120 / 200
+���� 130 / 200
+���� 140 / 200
+���� 150 / 200
+���� 160 / 200
+�������� 0042 traditional 1 �ӿ�δ�����ʽ�𰸣�����ԭ�� length����� token 3500
+���� 170 / 200
+���� 180 / 200
+���� 190 / 200
+���� 200 / 200
+Jev ���� 10 / 50
+Jev ���� 20 / 50
+Jev ���� 30 / 50
+Jev ���� 40 / 50
+Jev ���� 50 / 50
+ȫ����� {"model": "deepseek-v4.1-flash", "judge_model": "typesafe/jev-1.13", "reasoning_effort": "low", "judge_provider": "openrouter", "evidence_jev_provider": "openrouter", "evidence_jev_model": "typesafe/jev-1.13", "questions": 50, "answers": 200, "phase_s": {"retrieval": 70.311, "generation": 1376.699, "grade_deepseek": 8.785}, "new_evaluation_s": 1455.795, "api_calls": 203, "api_median_s": 4.992, "generation_failures": 0, "grades": {"deepseek": {"source_wiki": {"pass": 33, "partial": 17}, "knowledge_wiki": {"pass": 32, "partial": 17, "fail": 1}, "traditional": {"pass": 28, "fail": 2, "partial": 20}, "traditional_jev": {"pass": 28, "partial": 22}}}}

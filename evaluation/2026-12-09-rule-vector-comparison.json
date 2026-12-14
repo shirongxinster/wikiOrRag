@@ -1,0 +1,3966 @@
+{
+  "embedding_model": "qwen3-embedding:8b-2k",
+  "embedding_digest": "d55084f42fe9a57f930077ba3510faf70276b799347846a5cc2212264b113f01",
+  "jev_model": "tev1:4b",
+  "rule_count": 143,
+  "candidate_limit": 5,
+  "rule_vector_input": "rules.json result",
+  "combined_rule_weight_split": [
+    0.5,
+    0.5
+  ],
+  "cases": [
+    {
+      "id": "P01",
+      "group": "口语",
+      "question": "我已经从公司走了，外地也没有接着交，里面那笔钱能取出来吗？",
+      "expected": "departure",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "departure",
+            "retirement",
+            "emigration",
+            "purchase",
+            "construction"
+          ],
+          "jev": "departure"
+        },
+        "rule_vector": {
+          "candidates": [
+            "departure",
+            "retirement",
+            "emigration",
+            "disability",
+            "purchase"
+          ],
+          "jev": "departure"
+        },
+        "rule_combined": {
+          "candidates": [
+            "departure",
+            "retirement",
+            "emigration",
+            "purchase",
+            "disability"
+          ],
+          "jev": "departure"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.8417880105161023
+        },
+        "renovation": {
+          "id": "extraction-handling",
+          "score": 0.6841670901975808
+        },
+        "retirement": {
+          "id": "retirement-outcome",
+          "score": 0.8500859661789043
+        },
+        "rent": {
+          "id": "new-items-loan-priority",
+          "score": 0.6977161175476463
+        },
+        "purchase": {
+          "id": "policy-self-identity",
+          "score": 0.7268653752159704
+        },
+        "repayment": {
+          "id": "policy-repayment-before-offset",
+          "score": 0.7017802472526363
+        },
+        "disability": {
+          "id": "disability-outcome",
+          "score": 0.835830639960884
+        },
+        "emigration": {
+          "id": "policy-emigration",
+          "score": 0.8245596802493789
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6952699137898596
+        },
+        "inheritance": {
+          "id": "inheritance-basis",
+          "score": 0.7357505112197521
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.8017415932230492
+        },
+        "construction": {
+          "id": "policy-self-identity",
+          "score": 0.7268653752159704
+        },
+        "elevator": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6952699137898596
+        },
+        "emergency": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6952699137898596
+        },
+        "loan": {
+          "id": "loan-deposit",
+          "score": 0.6871594927437041
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.5890870904626059
+        }
+      }
+    },
+    {
+      "id": "P02",
+      "group": "口语",
+      "question": "老头子办了退休手续，以前单位给存下来的那笔钱想一次拿完，得咋办？",
+      "expected": "retirement",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "retirement",
+            "disability",
+            "departure",
+            "emigration",
+            "purchase"
+          ],
+          "jev": "retirement"
+        },
+        "rule_vector": {
+          "candidates": [
+            "retirement",
+            "disability",
+            "departure",
+            "emigration",
+            "purchase"
+          ],
+          "jev": "retirement"
+        },
+        "rule_combined": {
+          "candidates": [
+            "retirement",
+            "disability",
+            "departure",
+            "emigration",
+            "purchase"
+          ],
+          "jev": "retirement"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.8403318285127528
+        },
+        "renovation": {
+          "id": "extraction-handling",
+          "score": 0.6602986046517074
+        },
+        "retirement": {
+          "id": "retirement-outcome",
+          "score": 0.8452124745388292
+        },
+        "rent": {
+          "id": "extraction-handling",
+          "score": 0.6602986046517074
+        },
+        "purchase": {
+          "id": "policy-self-identity",
+          "score": 0.6809682792949114
+        },
+        "repayment": {
+          "id": "policy-repayment-before-offset",
+          "score": 0.7027611575994582
+        },
+        "disability": {
+          "id": "disability-outcome",
+          "score": 0.7465880689332232
+        },
+        "emigration": {
+          "id": "policy-emigration",
+          "score": 0.7584789075251571
+        },
+        "assistance": {
+          "id": "extraction-handling",
+          "score": 0.6602986046517074
+        },
+        "inheritance": {
+          "id": "inheritance-basis",
+          "score": 0.6726068272004173
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.7190479413248828
+        },
+        "construction": {
+          "id": "construction-outcome",
+          "score": 0.703966541004467
+        },
+        "elevator": {
+          "id": "extraction-handling",
+          "score": 0.6602986046517074
+        },
+        "emergency": {
+          "id": "extraction-handling",
+          "score": 0.6602986046517074
+        },
+        "loan": {
+          "id": "loan-deposit",
+          "score": 0.5752793094434638
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.5297489632102022
+        }
+      }
+    },
+    {
+      "id": "P03",
+      "group": "口语",
+      "question": "出了工伤，鉴定说以后彻底干不了活了，原来的单位也解除了合同，账里的钱能领不？",
+      "expected": "disability",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "disability",
+            "departure",
+            "retirement",
+            "emergency",
+            "emigration"
+          ],
+          "jev": "disability"
+        },
+        "rule_vector": {
+          "candidates": [
+            "disability",
+            "departure",
+            "retirement",
+            "inheritance",
+            "emigration"
+          ],
+          "jev": "disability"
+        },
+        "rule_combined": {
+          "candidates": [
+            "disability",
+            "departure",
+            "retirement",
+            "emergency",
+            "emigration"
+          ],
+          "jev": "disability"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-proof",
+          "score": 0.6521970179480939
+        },
+        "renovation": {
+          "id": "extraction-handling",
+          "score": 0.5509330863718354
+        },
+        "retirement": {
+          "id": "retirement-eligibility",
+          "score": 0.6509399883440649
+        },
+        "rent": {
+          "id": "extraction-handling",
+          "score": 0.5509330863718354
+        },
+        "purchase": {
+          "id": "policy-self-identity",
+          "score": 0.5640620536139599
+        },
+        "repayment": {
+          "id": "repayment-annual",
+          "score": 0.551006322070206
+        },
+        "disability": {
+          "id": "disability-basis",
+          "score": 0.809482598098781
+        },
+        "emigration": {
+          "id": "policy-emigration",
+          "score": 0.6334753346047434
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.5613587560460606
+        },
+        "inheritance": {
+          "id": "inheritance-basis",
+          "score": 0.6831190116967183
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.6098839481513537
+        },
+        "construction": {
+          "id": "construction-outcome",
+          "score": 0.5850075900078283
+        },
+        "elevator": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.5613587560460606
+        },
+        "emergency": {
+          "id": "emergency-home",
+          "score": 0.5779550186548416
+        },
+        "loan": {
+          "id": "loan-deposit",
+          "score": 0.5995820693710252
+        },
+        "certificate": {
+          "id": "certificate-agent",
+          "score": 0.46555692096572066
+        }
+      }
+    },
+    {
+      "id": "P04",
+      "group": "口语",
+      "question": "准备搬到国外长期落户，这边以前交的公积金还留在账上，能取干净吗？",
+      "expected": "emigration",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "departure",
+            "emigration",
+            "retirement",
+            "construction",
+            "purchase"
+          ],
+          "jev": "emigration"
+        },
+        "rule_vector": {
+          "candidates": [
+            "departure",
+            "emigration",
+            "retirement",
+            "construction",
+            "inheritance"
+          ],
+          "jev": "emigration"
+        },
+        "rule_combined": {
+          "candidates": [
+            "departure",
+            "emigration",
+            "retirement",
+            "construction",
+            "purchase"
+          ],
+          "jev": "emigration"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.848085471629507
+        },
+        "renovation": {
+          "id": "extraction-handling",
+          "score": 0.628596707866935
+        },
+        "retirement": {
+          "id": "retirement-outcome",
+          "score": 0.8546508740983536
+        },
+        "rent": {
+          "id": "new-items-loan-priority",
+          "score": 0.659011778650251
+        },
+        "purchase": {
+          "id": "policy-self-identity",
+          "score": 0.6525632697364996
+        },
+        "repayment": {
+          "id": "repayment-municipal-cash",
+          "score": 0.6881819357800725
+        },
+        "disability": {
+          "id": "disability-outcome",
+          "score": 0.7676124561397946
+        },
+        "emigration": {
+          "id": "emigration-outcome",
+          "score": 0.8551167763060711
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6792849660076792
+        },
+        "inheritance": {
+          "id": "inheritance-relative",
+          "score": 0.7014851957872268
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.7907991716964752
+        },
+        "construction": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6792849660076792
+        },
+        "elevator": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6792849660076792
+        },
+        "emergency": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6792849660076792
+        },
+        "loan": {
+          "id": "loan-early-active",
+          "score": 0.6109602459615648
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.5566885665443424
+        }
+      }
+    },
+    {
+      "id": "P05",
+      "group": "口语",
+      "question": "家里老人去世了，他原来单位给交进去的公积金，子女要怎么办才能领？",
+      "expected": "inheritance",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "disability",
+            "inheritance",
+            "departure",
+            "retirement",
+            "emigration"
+          ],
+          "jev": "inheritance"
+        },
+        "rule_vector": {
+          "candidates": [
+            "disability",
+            "inheritance",
+            "departure",
+            "retirement",
+            "emigration"
+          ],
+          "jev": "inheritance"
+        },
+        "rule_combined": {
+          "candidates": [
+            "disability",
+            "inheritance",
+            "departure",
+            "retirement",
+            "emigration"
+          ],
+          "jev": "inheritance"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.765095252828138
+        },
+        "renovation": {
+          "id": "extraction-handling",
+          "score": 0.6394186156791392
+        },
+        "retirement": {
+          "id": "retirement-outcome",
+          "score": 0.7836653126069801
+        },
+        "rent": {
+          "id": "new-items-loan-priority",
+          "score": 0.6434620227262615
+        },
+        "purchase": {
+          "id": "policy-agent-unit",
+          "score": 0.6832029463162611
+        },
+        "repayment": {
+          "id": "policy-repayment-before-offset",
+          "score": 0.6496054400723977
+        },
+        "disability": {
+          "id": "disability-outcome",
+          "score": 0.7283798218944709
+        },
+        "emigration": {
+          "id": "emigration-outcome",
+          "score": 0.7649431924595876
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6531109294422737
+        },
+        "inheritance": {
+          "id": "inheritance-relative",
+          "score": 0.8431905170372315
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.7298881185137622
+        },
+        "construction": {
+          "id": "policy-agent-unit",
+          "score": 0.6832029463162611
+        },
+        "elevator": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6531109294422737
+        },
+        "emergency": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6531109294422737
+        },
+        "loan": {
+          "id": "loan-early-active",
+          "score": 0.6141656419459932
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.6300499808591093
+        }
+      }
+    },
+    {
+      "id": "P06",
+      "group": "口语",
+      "question": "我是自己每个月往里存的自由职业者，现在不想继续存了，想把户关了把余额领走。",
+      "expected": "flexible",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "disability",
+            "retirement",
+            "departure",
+            "emigration",
+            "purchase"
+          ],
+          "jev": null
+        },
+        "rule_vector": {
+          "candidates": [
+            "retirement",
+            "departure",
+            "disability",
+            "emigration",
+            "flexible"
+          ],
+          "jev": "flexible"
+        },
+        "rule_combined": {
+          "candidates": [
+            "disability",
+            "retirement",
+            "departure",
+            "emigration",
+            "purchase"
+          ],
+          "jev": null
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.8468786535540062
+        },
+        "renovation": {
+          "id": "extraction-handling",
+          "score": 0.6542135969578418
+        },
+        "retirement": {
+          "id": "retirement-outcome",
+          "score": 0.8554090389976745
+        },
+        "rent": {
+          "id": "new-items-loan-priority",
+          "score": 0.670716990953562
+        },
+        "purchase": {
+          "id": "policy-self-identity",
+          "score": 0.7079627867557524
+        },
+        "repayment": {
+          "id": "repayment-event-once",
+          "score": 0.7012584193873068
+        },
+        "disability": {
+          "id": "disability-outcome",
+          "score": 0.8483062219120678
+        },
+        "emigration": {
+          "id": "policy-emigration",
+          "score": 0.8249334392613812
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6761388619059449
+        },
+        "inheritance": {
+          "id": "inheritance-basis",
+          "score": 0.76930625061776
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.8013530701122037
+        },
+        "construction": {
+          "id": "policy-self-identity",
+          "score": 0.7079627867557524
+        },
+        "elevator": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6761388619059449
+        },
+        "emergency": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6761388619059449
+        },
+        "loan": {
+          "id": "loan-deposit",
+          "score": 0.6546583239472332
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.5897367533578458
+        }
+      }
+    },
+    {
+      "id": "P07",
+      "group": "口语",
+      "question": "家里拿着最低生活保障的证，日常开销实在紧，自己的公积金能不能拿点出来？",
+      "expected": "assistance",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "assistance",
+            "emergency",
+            "departure",
+            "construction",
+            "rent"
+          ],
+          "jev": "assistance"
+        },
+        "rule_vector": {
+          "candidates": [
+            "assistance",
+            "departure",
+            "retirement",
+            "rent",
+            "emergency"
+          ],
+          "jev": "assistance"
+        },
+        "rule_combined": {
+          "candidates": [
+            "assistance",
+            "departure",
+            "emergency",
+            "construction",
+            "retirement"
+          ],
+          "jev": "assistance"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.7378061686216836
+        },
+        "renovation": {
+          "id": "extraction-handling",
+          "score": 0.6171482767301791
+        },
+        "retirement": {
+          "id": "retirement-outcome",
+          "score": 0.7496897612320986
+        },
+        "rent": {
+          "id": "rent-actual-market",
+          "score": 0.6970077515806485
+        },
+        "purchase": {
+          "id": "policy-agent-unit",
+          "score": 0.6737533774796384
+        },
+        "repayment": {
+          "id": "policy-repayment-before-offset",
+          "score": 0.6633537878086981
+        },
+        "disability": {
+          "id": "policy-disability-agent",
+          "score": 0.7368254330113299
+        },
+        "emigration": {
+          "id": "emigration-outcome",
+          "score": 0.6946357957335042
+        },
+        "assistance": {
+          "id": "assistance-basis",
+          "score": 0.7102431965883131
+        },
+        "inheritance": {
+          "id": "inheritance-relative",
+          "score": 0.6556505758087025
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.6882136017287515
+        },
+        "construction": {
+          "id": "policy-agent-unit",
+          "score": 0.6737533774796384
+        },
+        "elevator": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6555486101520036
+        },
+        "emergency": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6555486101520036
+        },
+        "loan": {
+          "id": "loan-deposit",
+          "score": 0.6320013668918747
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.5972447199970105
+        }
+      }
+    },
+    {
+      "id": "P08",
+      "group": "口语",
+      "question": "家里突然着火，房子烧坏了实在周转不开，能不能动账户里的公积金救急？",
+      "expected": "emergency",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "renovation",
+            "emergency",
+            "construction",
+            "departure",
+            "purchase"
+          ],
+          "jev": "emergency"
+        },
+        "rule_vector": {
+          "candidates": [
+            "renovation",
+            "emergency",
+            "departure",
+            "construction",
+            "retirement"
+          ],
+          "jev": "emergency"
+        },
+        "rule_combined": {
+          "candidates": [
+            "renovation",
+            "emergency",
+            "departure",
+            "construction",
+            "retirement"
+          ],
+          "jev": "emergency"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.6979318278511207
+        },
+        "renovation": {
+          "id": "extraction-handling",
+          "score": 0.5845498609098452
+        },
+        "retirement": {
+          "id": "retirement-outcome",
+          "score": 0.7031070753480829
+        },
+        "rent": {
+          "id": "rent-actual-market",
+          "score": 0.624025120563096
+        },
+        "purchase": {
+          "id": "purchase-valid-trade",
+          "score": 0.6220054190203792
+        },
+        "repayment": {
+          "id": "policy-repayment-before-offset",
+          "score": 0.653175485939272
+        },
+        "disability": {
+          "id": "policy-disability-agent",
+          "score": 0.6721392920937983
+        },
+        "emigration": {
+          "id": "emigration-outcome",
+          "score": 0.6698942344817647
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6484126023661374
+        },
+        "inheritance": {
+          "id": "inheritance-relative",
+          "score": 0.6563960348818486
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.6633713582391746
+        },
+        "construction": {
+          "id": "construction-outcome",
+          "score": 0.6624696016966013
+        },
+        "elevator": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6484126023661374
+        },
+        "emergency": {
+          "id": "emergency-home",
+          "score": 0.691571605628351
+        },
+        "loan": {
+          "id": "loan-early-active",
+          "score": 0.6276115471307966
+        },
+        "certificate": {
+          "id": "certificate-eligibility",
+          "score": 0.541136781162776
+        }
+      }
+    },
+    {
+      "id": "P09",
+      "group": "口语",
+      "question": "我和爱人在长春没有自己的房子，平时付房东的房费能用账户里的钱抵吗？",
+      "expected": "rent",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "renovation",
+            "rent",
+            "construction",
+            "purchase",
+            "certificate"
+          ],
+          "jev": "rent"
+        },
+        "rule_vector": {
+          "candidates": [
+            "renovation",
+            "rent",
+            "construction",
+            "loan",
+            "purchase"
+          ],
+          "jev": "rent"
+        },
+        "rule_combined": {
+          "candidates": [
+            "renovation",
+            "rent",
+            "construction",
+            "purchase",
+            "loan"
+          ],
+          "jev": "rent"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-priority",
+          "score": 0.6962480915270164
+        },
+        "renovation": {
+          "id": "renovation-eligibility",
+          "score": 0.6417645394325289
+        },
+        "retirement": {
+          "id": "retirement-outcome",
+          "score": 0.6420910156878511
+        },
+        "rent": {
+          "id": "rent-actual-market",
+          "score": 0.7147446412893238
+        },
+        "purchase": {
+          "id": "housing-loan-priority",
+          "score": 0.6571155738846424
+        },
+        "repayment": {
+          "id": "housing-loan-priority",
+          "score": 0.6571155738846424
+        },
+        "disability": {
+          "id": "disability-priority",
+          "score": 0.6407734934131922
+        },
+        "emigration": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7015771283558352
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7015771283558352
+        },
+        "inheritance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7015771283558352
+        },
+        "flexible": {
+          "id": "flexible-eligibility",
+          "score": 0.6656078447936609
+        },
+        "construction": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7015771283558352
+        },
+        "elevator": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7015771283558352
+        },
+        "emergency": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7015771283558352
+        },
+        "loan": {
+          "id": "loan-early-active",
+          "score": 0.7391758485018337
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.6803189473712705
+        }
+      }
+    },
+    {
+      "id": "P10",
+      "group": "口语",
+      "question": "老小区那栋楼原来只能爬楼梯，大家凑钱装了升降梯，我分摊的那份能从账里出吗？",
+      "expected": "elevator",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "elevator",
+            "construction",
+            "renovation",
+            "purchase",
+            "emergency"
+          ],
+          "jev": "elevator"
+        },
+        "rule_vector": {
+          "candidates": [
+            "elevator",
+            "construction",
+            "renovation",
+            "purchase",
+            "rent"
+          ],
+          "jev": "elevator"
+        },
+        "rule_combined": {
+          "candidates": [
+            "elevator",
+            "construction",
+            "renovation",
+            "purchase",
+            "emergency"
+          ],
+          "jev": "elevator"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.5589201004320995
+        },
+        "renovation": {
+          "id": "renovation-material-gap",
+          "score": 0.6665305877772247
+        },
+        "retirement": {
+          "id": "retirement-eligibility",
+          "score": 0.5746975567453069
+        },
+        "rent": {
+          "id": "rent-public",
+          "score": 0.6199737541034519
+        },
+        "purchase": {
+          "id": "purchase-public",
+          "score": 0.592201460066852
+        },
+        "repayment": {
+          "id": "policy-repayment-before-offset",
+          "score": 0.5614212780997343
+        },
+        "disability": {
+          "id": "policy-disability-agent",
+          "score": 0.5605366455022115
+        },
+        "emigration": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.5607405359858215
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.5607405359858215
+        },
+        "inheritance": {
+          "id": "inheritance-basis",
+          "score": 0.5614807019276267
+        },
+        "flexible": {
+          "id": "flexible-eligibility",
+          "score": 0.5574543461143237
+        },
+        "construction": {
+          "id": "construction-outcome",
+          "score": 0.6630487674651536
+        },
+        "elevator": {
+          "id": "elevator-outcome",
+          "score": 0.675848371736306
+        },
+        "emergency": {
+          "id": "emergency-rent",
+          "score": 0.56398427127762
+        },
+        "loan": {
+          "id": "loan-early-active",
+          "score": 0.5823378498081447
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.4824079245809499
+        }
+      }
+    },
+    {
+      "id": "P11",
+      "group": "口语",
+      "question": "在村里自己的地上起了个自住的房子，能把公积金取点出来补上建房花的钱吗？",
+      "expected": "construction",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "construction",
+            "renovation",
+            "departure",
+            "purchase",
+            "rent"
+          ],
+          "jev": "construction"
+        },
+        "rule_vector": {
+          "candidates": [
+            "construction",
+            "renovation",
+            "departure",
+            "retirement",
+            "purchase"
+          ],
+          "jev": "construction"
+        },
+        "rule_combined": {
+          "candidates": [
+            "construction",
+            "renovation",
+            "departure",
+            "purchase",
+            "retirement"
+          ],
+          "jev": "construction"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.74775419798057
+        },
+        "renovation": {
+          "id": "renovation-frequency",
+          "score": 0.6444049375972185
+        },
+        "retirement": {
+          "id": "retirement-outcome",
+          "score": 0.7585364329050366
+        },
+        "rent": {
+          "id": "rent-actual-market",
+          "score": 0.6651865196871375
+        },
+        "purchase": {
+          "id": "purchase-valid-trade",
+          "score": 0.6884530133643373
+        },
+        "repayment": {
+          "id": "policy-repayment-before-offset",
+          "score": 0.6664123848074798
+        },
+        "disability": {
+          "id": "policy-disability-agent",
+          "score": 0.6688259251894684
+        },
+        "emigration": {
+          "id": "emigration-outcome",
+          "score": 0.7081222295103672
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6659913178526793
+        },
+        "inheritance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6659913178526793
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.702094517513059
+        },
+        "construction": {
+          "id": "construction-outcome",
+          "score": 0.7459886435283588
+        },
+        "elevator": {
+          "id": "elevator-eligibility",
+          "score": 0.690920791274755
+        },
+        "emergency": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6659913178526793
+        },
+        "loan": {
+          "id": "loan-early-active",
+          "score": 0.641850290056338
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.5776751526609324
+        }
+      }
+    },
+    {
+      "id": "P12",
+      "group": "口语",
+      "question": "我在长春交的，在外地买房那边要一张证明我一直正常交着的纸，去哪开？",
+      "expected": "certificate",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "certificate",
+            "purchase",
+            "construction",
+            "rent",
+            "repayment"
+          ],
+          "jev": "certificate"
+        },
+        "rule_vector": {
+          "candidates": [
+            "certificate",
+            "purchase",
+            "construction",
+            "repayment",
+            "loan"
+          ],
+          "jev": "certificate"
+        },
+        "rule_combined": {
+          "candidates": [
+            "certificate",
+            "purchase",
+            "construction",
+            "repayment",
+            "rent"
+          ],
+          "jev": "certificate"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "policy-agent-unit",
+          "score": 0.6781835720307579
+        },
+        "renovation": {
+          "id": "extraction-handling",
+          "score": 0.5995885976948232
+        },
+        "retirement": {
+          "id": "retirement-proof",
+          "score": 0.6785299375737835
+        },
+        "rent": {
+          "id": "new-items-loan-priority",
+          "score": 0.6501865576424778
+        },
+        "purchase": {
+          "id": "purchase-local-review",
+          "score": 0.7034644803016348
+        },
+        "repayment": {
+          "id": "repayment-local-review",
+          "score": 0.7034644803016348
+        },
+        "disability": {
+          "id": "disability-outcome",
+          "score": 0.6810648430371805
+        },
+        "emigration": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.646008889994201
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.646008889994201
+        },
+        "inheritance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.646008889994201
+        },
+        "flexible": {
+          "id": "flexible-eligibility",
+          "score": 0.6259822813878717
+        },
+        "construction": {
+          "id": "policy-agent-unit",
+          "score": 0.6781835720307579
+        },
+        "elevator": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.646008889994201
+        },
+        "emergency": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.646008889994201
+        },
+        "loan": {
+          "id": "loan-early-active",
+          "score": 0.7215098777824259
+        },
+        "certificate": {
+          "id": "certificate-eligibility",
+          "score": 0.8578475807708454
+        }
+      }
+    },
+    {
+      "id": "C01",
+      "group": "易混",
+      "question": "刚买的房子还没装，刷墙铺地板那些花的钱可以用公积金出吗？",
+      "expected": "renovation",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "renovation",
+            "construction",
+            "purchase",
+            "loan",
+            "rent"
+          ],
+          "jev": "renovation"
+        },
+        "rule_vector": {
+          "candidates": [
+            "renovation",
+            "construction",
+            "purchase",
+            "elevator",
+            "loan"
+          ],
+          "jev": "renovation"
+        },
+        "rule_combined": {
+          "candidates": [
+            "renovation",
+            "construction",
+            "purchase",
+            "loan",
+            "elevator"
+          ],
+          "jev": "renovation"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.6333524150870361
+        },
+        "renovation": {
+          "id": "renovation-material-gap",
+          "score": 0.7389108951981268
+        },
+        "retirement": {
+          "id": "retirement-eligibility",
+          "score": 0.6348210797382896
+        },
+        "rent": {
+          "id": "rent-actual-market",
+          "score": 0.6204634679479141
+        },
+        "purchase": {
+          "id": "purchase-valid-trade",
+          "score": 0.6435266664579643
+        },
+        "repayment": {
+          "id": "repayment-offset",
+          "score": 0.6338331829510614
+        },
+        "disability": {
+          "id": "extraction-materials",
+          "score": 0.5991981938725058
+        },
+        "emigration": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6542147766806563
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6542147766806563
+        },
+        "inheritance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6542147766806563
+        },
+        "flexible": {
+          "id": "flexible-eligibility",
+          "score": 0.6098295576710353
+        },
+        "construction": {
+          "id": "construction-outcome",
+          "score": 0.6945288581906796
+        },
+        "elevator": {
+          "id": "elevator-eligibility",
+          "score": 0.6562663051034047
+        },
+        "emergency": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6542147766806563
+        },
+        "loan": {
+          "id": "loan-early-active",
+          "score": 0.6445635240142797
+        },
+        "certificate": {
+          "id": "certificate-eligibility",
+          "score": 0.5237591015585411
+        }
+      }
+    },
+    {
+      "id": "C02",
+      "group": "易混",
+      "question": "房梁坏了要做结构性大修，做过危房鉴定，这种工程能不能提公积金？",
+      "expected": "construction",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "construction",
+            "renovation",
+            "purchase",
+            "rent",
+            "elevator"
+          ],
+          "jev": "construction"
+        },
+        "rule_vector": {
+          "candidates": [
+            "construction",
+            "retirement",
+            "elevator",
+            "renovation",
+            "purchase"
+          ],
+          "jev": "construction"
+        },
+        "rule_combined": {
+          "candidates": [
+            "construction",
+            "renovation",
+            "elevator",
+            "purchase",
+            "retirement"
+          ],
+          "jev": "construction"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.6598640609215535
+        },
+        "renovation": {
+          "id": "renovation-material-gap",
+          "score": 0.6451048107773987
+        },
+        "retirement": {
+          "id": "retirement-eligibility",
+          "score": 0.691859759984466
+        },
+        "rent": {
+          "id": "rent-actual-market",
+          "score": 0.6437747199080953
+        },
+        "purchase": {
+          "id": "purchase-valid-trade",
+          "score": 0.640333498520268
+        },
+        "repayment": {
+          "id": "policy-repayment-before-offset",
+          "score": 0.641050869374153
+        },
+        "disability": {
+          "id": "policy-disability-agent",
+          "score": 0.6507754914071289
+        },
+        "emigration": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6614172045746771
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6614172045746771
+        },
+        "inheritance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6614172045746771
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.6528187375076943
+        },
+        "construction": {
+          "id": "construction-outcome",
+          "score": 0.7383860756178476
+        },
+        "elevator": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6614172045746771
+        },
+        "emergency": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6614172045746771
+        },
+        "loan": {
+          "id": "loan-early-active",
+          "score": 0.6696268661749529
+        },
+        "certificate": {
+          "id": "certificate-eligibility",
+          "score": 0.5482811670920895
+        }
+      }
+    },
+    {
+      "id": "C03",
+      "group": "易混",
+      "question": "户籍迁到外省生活，人不出国，原单位合同已经解除了，想取原来的账户余额。",
+      "expected": "departure",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "departure",
+            "disability",
+            "assistance",
+            "emigration",
+            "retirement"
+          ],
+          "jev": "departure"
+        },
+        "rule_vector": {
+          "candidates": [
+            "departure",
+            "disability",
+            "assistance",
+            "emigration",
+            "retirement"
+          ],
+          "jev": "departure"
+        },
+        "rule_combined": {
+          "candidates": [
+            "departure",
+            "disability",
+            "assistance",
+            "emigration",
+            "retirement"
+          ],
+          "jev": "departure"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.8497805996225025
+        },
+        "renovation": {
+          "id": "extraction-handling",
+          "score": 0.6804985247330714
+        },
+        "retirement": {
+          "id": "retirement-outcome",
+          "score": 0.8648160660967888
+        },
+        "rent": {
+          "id": "extraction-handling",
+          "score": 0.6804985247330714
+        },
+        "purchase": {
+          "id": "policy-self-identity",
+          "score": 0.7325894229300983
+        },
+        "repayment": {
+          "id": "repayment-event-once",
+          "score": 0.6850949992287013
+        },
+        "disability": {
+          "id": "disability-outcome",
+          "score": 0.8485907457588187
+        },
+        "emigration": {
+          "id": "policy-emigration",
+          "score": 0.8572111326871606
+        },
+        "assistance": {
+          "id": "extraction-handling",
+          "score": 0.6804985247330714
+        },
+        "inheritance": {
+          "id": "inheritance-basis",
+          "score": 0.7797122838232836
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.8060440214932725
+        },
+        "construction": {
+          "id": "policy-self-identity",
+          "score": 0.7325894229300983
+        },
+        "elevator": {
+          "id": "extraction-handling",
+          "score": 0.6804985247330714
+        },
+        "emergency": {
+          "id": "extraction-handling",
+          "score": 0.6804985247330714
+        },
+        "loan": {
+          "id": "loan-deposit",
+          "score": 0.6570318612388855
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.5907947283252013
+        }
+      }
+    },
+    {
+      "id": "C04",
+      "group": "易混",
+      "question": "我弟已经定居海外，但人还健在，国内公积金账户里的余额怎么取？",
+      "expected": "emigration",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "emigration",
+            "departure",
+            "retirement",
+            "inheritance",
+            "purchase"
+          ],
+          "jev": "emigration"
+        },
+        "rule_vector": {
+          "candidates": [
+            "emigration",
+            "departure",
+            "retirement",
+            "inheritance",
+            "purchase"
+          ],
+          "jev": "emigration"
+        },
+        "rule_combined": {
+          "candidates": [
+            "emigration",
+            "departure",
+            "retirement",
+            "inheritance",
+            "purchase"
+          ],
+          "jev": "emigration"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.7737108334397053
+        },
+        "renovation": {
+          "id": "extraction-handling",
+          "score": 0.6259584760027369
+        },
+        "retirement": {
+          "id": "retirement-outcome",
+          "score": 0.7883837954809523
+        },
+        "rent": {
+          "id": "extraction-handling",
+          "score": 0.6259584760027369
+        },
+        "purchase": {
+          "id": "policy-self-identity",
+          "score": 0.6647396004335363
+        },
+        "repayment": {
+          "id": "policy-repayment-before-offset",
+          "score": 0.6300699780424462
+        },
+        "disability": {
+          "id": "disability-outcome",
+          "score": 0.7202464457482662
+        },
+        "emigration": {
+          "id": "policy-emigration",
+          "score": 0.809825978190542
+        },
+        "assistance": {
+          "id": "extraction-handling",
+          "score": 0.6259584760027369
+        },
+        "inheritance": {
+          "id": "inheritance-relative",
+          "score": 0.7180789468090145
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.7124258638478802
+        },
+        "construction": {
+          "id": "policy-self-identity",
+          "score": 0.6647396004335363
+        },
+        "elevator": {
+          "id": "extraction-handling",
+          "score": 0.6259584760027369
+        },
+        "emergency": {
+          "id": "extraction-handling",
+          "score": 0.6259584760027369
+        },
+        "loan": {
+          "id": "loan-early-active",
+          "score": 0.5773033735472697
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.5621673815539066
+        }
+      }
+    },
+    {
+      "id": "C05",
+      "group": "易混",
+      "question": "还没退休，医院和鉴定机构已认定完全失去劳动能力，单位合同也结束了，能销户提取吗？",
+      "expected": "disability",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "disability",
+            "departure",
+            "retirement",
+            "emigration",
+            "flexible"
+          ],
+          "jev": "disability"
+        },
+        "rule_vector": {
+          "candidates": [
+            "disability",
+            "retirement",
+            "departure",
+            "emigration",
+            "flexible"
+          ],
+          "jev": "disability"
+        },
+        "rule_combined": {
+          "candidates": [
+            "disability",
+            "departure",
+            "retirement",
+            "emigration",
+            "flexible"
+          ],
+          "jev": "disability"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-eligibility",
+          "score": 0.7452999678408297
+        },
+        "renovation": {
+          "id": "extraction-handling",
+          "score": 0.6679755281238283
+        },
+        "retirement": {
+          "id": "retirement-eligibility",
+          "score": 0.7632715097977345
+        },
+        "rent": {
+          "id": "extraction-handling",
+          "score": 0.6679755281238283
+        },
+        "purchase": {
+          "id": "policy-self-identity",
+          "score": 0.7059541519861381
+        },
+        "repayment": {
+          "id": "extraction-handling",
+          "score": 0.6679755281238283
+        },
+        "disability": {
+          "id": "disability-basis",
+          "score": 0.8678045698972929
+        },
+        "emigration": {
+          "id": "policy-emigration",
+          "score": 0.764983423106013
+        },
+        "assistance": {
+          "id": "extraction-handling",
+          "score": 0.6679755281238283
+        },
+        "inheritance": {
+          "id": "inheritance-basis",
+          "score": 0.7376504778450653
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.7609759758397902
+        },
+        "construction": {
+          "id": "policy-self-identity",
+          "score": 0.7059541519861381
+        },
+        "elevator": {
+          "id": "extraction-handling",
+          "score": 0.6679755281238283
+        },
+        "emergency": {
+          "id": "extraction-handling",
+          "score": 0.6679755281238283
+        },
+        "loan": {
+          "id": "loan-deposit",
+          "score": 0.6474467241815135
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.5487559523795815
+        }
+      }
+    },
+    {
+      "id": "C06",
+      "group": "易混",
+      "question": "单位给我办的是正式退休，账户已经封存，能不能一次把余额提完？",
+      "expected": "retirement",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "retirement",
+            "disability",
+            "flexible",
+            "departure",
+            "emigration"
+          ],
+          "jev": "retirement"
+        },
+        "rule_vector": {
+          "candidates": [
+            "retirement",
+            "disability",
+            "flexible",
+            "departure",
+            "emigration"
+          ],
+          "jev": "retirement"
+        },
+        "rule_combined": {
+          "candidates": [
+            "retirement",
+            "disability",
+            "flexible",
+            "departure",
+            "emigration"
+          ],
+          "jev": "retirement"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.8987601016697528
+        },
+        "renovation": {
+          "id": "renovation-interval-review",
+          "score": 0.7008873629893102
+        },
+        "retirement": {
+          "id": "retirement-outcome",
+          "score": 0.8925427261241455
+        },
+        "rent": {
+          "id": "new-items-loan-priority",
+          "score": 0.7033074725151415
+        },
+        "purchase": {
+          "id": "housing-balance",
+          "score": 0.7437955082935238
+        },
+        "repayment": {
+          "id": "policy-repayment-before-offset",
+          "score": 0.7667490883402556
+        },
+        "disability": {
+          "id": "disability-outcome",
+          "score": 0.8040933867046657
+        },
+        "emigration": {
+          "id": "policy-emigration",
+          "score": 0.8354564987782716
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7205688790112464
+        },
+        "inheritance": {
+          "id": "inheritance-basis",
+          "score": 0.7481564822501331
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.7920504668411866
+        },
+        "construction": {
+          "id": "construction-outcome",
+          "score": 0.7709438976977232
+        },
+        "elevator": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7205688790112464
+        },
+        "emergency": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7205688790112464
+        },
+        "loan": {
+          "id": "loan-deposit",
+          "score": 0.6414052920273636
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.5485301747117824
+        }
+      }
+    },
+    {
+      "id": "C07",
+      "group": "易混",
+      "question": "商贷还在还，我想用公积金余额报销已经付给银行的月供。",
+      "expected": "repayment",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "repayment",
+            "purchase",
+            "loan",
+            "construction",
+            "rent"
+          ],
+          "jev": "repayment"
+        },
+        "rule_vector": {
+          "candidates": [
+            "repayment",
+            "purchase",
+            "construction",
+            "loan",
+            "elevator"
+          ],
+          "jev": "repayment"
+        },
+        "rule_combined": {
+          "candidates": [
+            "repayment",
+            "purchase",
+            "construction",
+            "loan",
+            "rent"
+          ],
+          "jev": "repayment"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.7252192673315784
+        },
+        "renovation": {
+          "id": "renovation-material-gap",
+          "score": 0.6315717853812445
+        },
+        "retirement": {
+          "id": "retirement-outcome",
+          "score": 0.7254682082326274
+        },
+        "rent": {
+          "id": "new-items-loan-priority",
+          "score": 0.6866804179960597
+        },
+        "purchase": {
+          "id": "housing-loan-priority",
+          "score": 0.744257614087177
+        },
+        "repayment": {
+          "id": "repayment-offset",
+          "score": 0.8560230785891073
+        },
+        "disability": {
+          "id": "disability-priority",
+          "score": 0.7267564298957302
+        },
+        "emigration": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7730869748090212
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7730869748090212
+        },
+        "inheritance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7730869748090212
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.6970592011764537
+        },
+        "construction": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7730869748090212
+        },
+        "elevator": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7730869748090212
+        },
+        "emergency": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7730869748090212
+        },
+        "loan": {
+          "id": "loan-early-active",
+          "score": 0.7700699929005589
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.6110917674987041
+        }
+      }
+    },
+    {
+      "id": "C08",
+      "group": "易混",
+      "question": "我准备申请第一笔公积金房贷，房贷还没办下来，想先问可贷多少。",
+      "expected": "loan",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "loan",
+            "repayment",
+            "emergency",
+            "purchase",
+            "construction"
+          ],
+          "jev": "loan"
+        },
+        "rule_vector": {
+          "candidates": [
+            "loan",
+            "repayment",
+            "emergency",
+            "purchase",
+            "construction"
+          ],
+          "jev": "loan"
+        },
+        "rule_combined": {
+          "candidates": [
+            "loan",
+            "repayment",
+            "emergency",
+            "purchase",
+            "construction"
+          ],
+          "jev": "loan"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.6588516078360094
+        },
+        "renovation": {
+          "id": "renovation-frequency",
+          "score": 0.6396981238925062
+        },
+        "retirement": {
+          "id": "retirement-outcome",
+          "score": 0.6491278697999565
+        },
+        "rent": {
+          "id": "rent-contribution",
+          "score": 0.7105190507600868
+        },
+        "purchase": {
+          "id": "housing-balance",
+          "score": 0.6897277289405784
+        },
+        "repayment": {
+          "id": "repayment-annual",
+          "score": 0.7042080777209768
+        },
+        "disability": {
+          "id": "disability-priority",
+          "score": 0.6276033213096542
+        },
+        "emigration": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6493192280436085
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6493192280436085
+        },
+        "inheritance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6493192280436085
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.6156777579406664
+        },
+        "construction": {
+          "id": "construction-eligibility",
+          "score": 0.6516955027737062
+        },
+        "elevator": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6493192280436085
+        },
+        "emergency": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6493192280436085
+        },
+        "loan": {
+          "id": "loan-history",
+          "score": 0.6963476797154633
+        },
+        "certificate": {
+          "id": "certificate-eligibility",
+          "score": 0.541543281092884
+        }
+      }
+    },
+    {
+      "id": "C09",
+      "group": "易混",
+      "question": "安置房已经付了购房差价，想提自己交的公积金用于购房款，和还银行贷款无关。",
+      "expected": "purchase",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "purchase",
+            "repayment",
+            "renovation",
+            "construction",
+            "rent"
+          ],
+          "jev": "purchase"
+        },
+        "rule_vector": {
+          "candidates": [
+            "purchase",
+            "repayment",
+            "construction",
+            "departure",
+            "retirement"
+          ],
+          "jev": "purchase"
+        },
+        "rule_combined": {
+          "candidates": [
+            "purchase",
+            "repayment",
+            "renovation",
+            "construction",
+            "departure"
+          ],
+          "jev": "purchase"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.7778206889057108
+        },
+        "renovation": {
+          "id": "renovation-frequency",
+          "score": 0.6834557502839401
+        },
+        "retirement": {
+          "id": "retirement-outcome",
+          "score": 0.7889692195497785
+        },
+        "rent": {
+          "id": "rent-actual-market",
+          "score": 0.7015816141536038
+        },
+        "purchase": {
+          "id": "purchase-valid-trade",
+          "score": 0.7517477103775745
+        },
+        "repayment": {
+          "id": "policy-repayment-before-offset",
+          "score": 0.7582462335790403
+        },
+        "disability": {
+          "id": "policy-agent-unit",
+          "score": 0.7064102685527311
+        },
+        "emigration": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7675543579106024
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7675543579106024
+        },
+        "inheritance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7675543579106024
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.7439281333717327
+        },
+        "construction": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7675543579106024
+        },
+        "elevator": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7675543579106024
+        },
+        "emergency": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7675543579106024
+        },
+        "loan": {
+          "id": "loan-early-active",
+          "score": 0.7350071904157055
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.6381965030027613
+        }
+      }
+    },
+    {
+      "id": "C10",
+      "group": "易混",
+      "question": "房产证已下来了，想拿公积金付装修队的钱，买房款早付完了。",
+      "expected": "renovation",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "purchase",
+            "renovation",
+            "construction",
+            "rent",
+            "loan"
+          ],
+          "jev": "renovation"
+        },
+        "rule_vector": {
+          "candidates": [
+            "renovation",
+            "purchase",
+            "construction",
+            "elevator",
+            "loan"
+          ],
+          "jev": "renovation"
+        },
+        "rule_combined": {
+          "candidates": [
+            "renovation",
+            "purchase",
+            "construction",
+            "elevator",
+            "rent"
+          ],
+          "jev": "renovation"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.7380103963306822
+        },
+        "renovation": {
+          "id": "renovation-material-gap",
+          "score": 0.779041917537295
+        },
+        "retirement": {
+          "id": "retirement-outcome",
+          "score": 0.7431852586744322
+        },
+        "rent": {
+          "id": "extraction-materials",
+          "score": 0.6765333268525938
+        },
+        "purchase": {
+          "id": "housing-loan-priority",
+          "score": 0.6844660386587966
+        },
+        "repayment": {
+          "id": "repayment-offset",
+          "score": 0.7269398730520401
+        },
+        "disability": {
+          "id": "extraction-materials",
+          "score": 0.6765333268525938
+        },
+        "emigration": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7455856882988664
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7455856882988664
+        },
+        "inheritance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7455856882988664
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.6865853018595316
+        },
+        "construction": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7455856882988664
+        },
+        "elevator": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7455856882988664
+        },
+        "emergency": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7455856882988664
+        },
+        "loan": {
+          "id": "loan-early-active",
+          "score": 0.7083603127862117
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.5935168098064807
+        }
+      }
+    },
+    {
+      "id": "C11",
+      "group": "易混",
+      "question": "没买房，租的是公租房，想把自己交的公积金提出来付租金。",
+      "expected": "rent",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "rent",
+            "purchase",
+            "departure",
+            "construction",
+            "retirement"
+          ],
+          "jev": "rent"
+        },
+        "rule_vector": {
+          "candidates": [
+            "rent",
+            "purchase",
+            "departure",
+            "retirement",
+            "construction"
+          ],
+          "jev": "rent"
+        },
+        "rule_combined": {
+          "candidates": [
+            "rent",
+            "purchase",
+            "departure",
+            "construction",
+            "retirement"
+          ],
+          "jev": "rent"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.7897884921676919
+        },
+        "renovation": {
+          "id": "extraction-handling",
+          "score": 0.6791806567041684
+        },
+        "retirement": {
+          "id": "retirement-outcome",
+          "score": 0.8012019386184831
+        },
+        "rent": {
+          "id": "rent-actual-market",
+          "score": 0.8421047404703396
+        },
+        "purchase": {
+          "id": "policy-agent-unit",
+          "score": 0.721166475492925
+        },
+        "repayment": {
+          "id": "policy-repayment-before-offset",
+          "score": 0.7099581355641331
+        },
+        "disability": {
+          "id": "policy-disability-agent",
+          "score": 0.725686935780812
+        },
+        "emigration": {
+          "id": "emigration-outcome",
+          "score": 0.7354897354485795
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7092064745928903
+        },
+        "inheritance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7092064745928903
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.76129682307355
+        },
+        "construction": {
+          "id": "policy-agent-unit",
+          "score": 0.721166475492925
+        },
+        "elevator": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7092064745928903
+        },
+        "emergency": {
+          "id": "emergency-rent",
+          "score": 0.7794683369720083
+        },
+        "loan": {
+          "id": "loan-deposit",
+          "score": 0.6901485411757797
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.6225729290821569
+        }
+      }
+    },
+    {
+      "id": "C12",
+      "group": "易混",
+      "question": "我做个体，公积金一直自己缴，营业不做了也没欠缴，想结束灵活缴存并提余额。",
+      "expected": "flexible",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "flexible",
+            "certificate",
+            "disability",
+            "departure",
+            "retirement"
+          ],
+          "jev": "flexible"
+        },
+        "rule_vector": {
+          "candidates": [
+            "flexible",
+            "certificate",
+            "departure",
+            "retirement",
+            "disability"
+          ],
+          "jev": "flexible"
+        },
+        "rule_combined": {
+          "candidates": [
+            "flexible",
+            "certificate",
+            "disability",
+            "departure",
+            "retirement"
+          ],
+          "jev": "flexible"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.8023848185435789
+        },
+        "renovation": {
+          "id": "extraction-handling",
+          "score": 0.6251211956712586
+        },
+        "retirement": {
+          "id": "retirement-outcome",
+          "score": 0.8157092701621105
+        },
+        "rent": {
+          "id": "new-items-loan-priority",
+          "score": 0.6429298913579123
+        },
+        "purchase": {
+          "id": "policy-self-identity",
+          "score": 0.6596089071446725
+        },
+        "repayment": {
+          "id": "repayment-municipal-cash",
+          "score": 0.6901345419316809
+        },
+        "disability": {
+          "id": "disability-outcome",
+          "score": 0.8262666947575285
+        },
+        "emigration": {
+          "id": "emigration-outcome",
+          "score": 0.8030070302901192
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6546679461019774
+        },
+        "inheritance": {
+          "id": "inheritance-basis",
+          "score": 0.7505516664322973
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.7954067383009882
+        },
+        "construction": {
+          "id": "policy-self-identity",
+          "score": 0.6596089071446725
+        },
+        "elevator": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6546679461019774
+        },
+        "emergency": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6546679461019774
+        },
+        "loan": {
+          "id": "loan-deposit",
+          "score": 0.655656935078302
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.6047016832450528
+        }
+      }
+    },
+    {
+      "id": "D01",
+      "group": "具体政策",
+      "question": "市公积金房贷这次拿现金一次还完，上次按年提取还不到一年，金额要怎样扣减？",
+      "expected": "repayment",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "repayment",
+            "construction",
+            "departure",
+            "purchase",
+            "retirement"
+          ],
+          "jev": "repayment"
+        },
+        "rule_vector": {
+          "candidates": [
+            "repayment",
+            "departure",
+            "retirement",
+            "construction",
+            "purchase"
+          ],
+          "jev": "repayment"
+        },
+        "rule_combined": {
+          "candidates": [
+            "repayment",
+            "construction",
+            "departure",
+            "retirement",
+            "purchase"
+          ],
+          "jev": "repayment"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.8156987716922155
+        },
+        "renovation": {
+          "id": "renovation-frequency",
+          "score": 0.6726489414471709
+        },
+        "retirement": {
+          "id": "retirement-outcome",
+          "score": 0.8102590287563397
+        },
+        "rent": {
+          "id": "new-items-loan-priority",
+          "score": 0.7087464737786988
+        },
+        "purchase": {
+          "id": "housing-balance",
+          "score": 0.7401029737994835
+        },
+        "repayment": {
+          "id": "repayment-municipal-cash",
+          "score": 0.8464180507716782
+        },
+        "disability": {
+          "id": "disability-priority",
+          "score": 0.7491427084121854
+        },
+        "emigration": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7804289564601296
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7804289564601296
+        },
+        "inheritance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7804289564601296
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.760103875594789
+        },
+        "construction": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7804289564601296
+        },
+        "elevator": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7804289564601296
+        },
+        "emergency": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7804289564601296
+        },
+        "loan": {
+          "id": "loan-early-active",
+          "score": 0.7095791742738441
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.5598579553739008
+        }
+      }
+    },
+    {
+      "id": "D02",
+      "group": "具体政策",
+      "question": "我没把商贷全还掉，只是额外提前还了十万。去提公积金需要带银行的哪份凭证？",
+      "expected": "repayment",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "repayment",
+            "loan",
+            "purchase",
+            "certificate",
+            "departure"
+          ],
+          "jev": "repayment"
+        },
+        "rule_vector": {
+          "candidates": [
+            "repayment",
+            "loan",
+            "departure",
+            "purchase",
+            "construction"
+          ],
+          "jev": "repayment"
+        },
+        "rule_combined": {
+          "candidates": [
+            "repayment",
+            "loan",
+            "purchase",
+            "departure",
+            "certificate"
+          ],
+          "jev": "repayment"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.7205430182646365
+        },
+        "renovation": {
+          "id": "extraction-handling",
+          "score": 0.6287048336633461
+        },
+        "retirement": {
+          "id": "retirement-outcome",
+          "score": 0.7270712617836771
+        },
+        "rent": {
+          "id": "new-items-loan-priority",
+          "score": 0.6805012642516227
+        },
+        "purchase": {
+          "id": "policy-agent-unit",
+          "score": 0.692836033930824
+        },
+        "repayment": {
+          "id": "repayment-settlement",
+          "score": 0.7967927733958614
+        },
+        "disability": {
+          "id": "policy-agent-unit",
+          "score": 0.692836033930824
+        },
+        "emigration": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7093373743128328
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7093373743128328
+        },
+        "inheritance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7093373743128328
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.6929497884922181
+        },
+        "construction": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7093373743128328
+        },
+        "elevator": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7093373743128328
+        },
+        "emergency": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.7093373743128328
+        },
+        "loan": {
+          "id": "loan-early-active",
+          "score": 0.6930081799810093
+        },
+        "certificate": {
+          "id": "certificate-self",
+          "score": 0.6911786039196112
+        }
+      }
+    },
+    {
+      "id": "D03",
+      "group": "具体政策",
+      "question": "新买的住房办了不动产权证，登记后才打算申请购房提取，办理窗口期怎么算？",
+      "expected": "purchase",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "purchase",
+            "repayment",
+            "loan",
+            "emergency",
+            "departure"
+          ],
+          "jev": "purchase"
+        },
+        "rule_vector": {
+          "candidates": [
+            "purchase",
+            "repayment",
+            "loan",
+            "emergency",
+            "departure"
+          ],
+          "jev": "purchase"
+        },
+        "rule_combined": {
+          "candidates": [
+            "purchase",
+            "repayment",
+            "loan",
+            "emergency",
+            "departure"
+          ],
+          "jev": "purchase"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "extraction-interval",
+          "score": 0.6661553030953289
+        },
+        "renovation": {
+          "id": "extraction-handling",
+          "score": 0.6642656516576823
+        },
+        "retirement": {
+          "id": "extraction-interval",
+          "score": 0.6661553030953289
+        },
+        "rent": {
+          "id": "rent-cycle",
+          "score": 0.7003778208973197
+        },
+        "purchase": {
+          "id": "purchase-valid-trade",
+          "score": 0.7602612753179145
+        },
+        "repayment": {
+          "id": "policy-repayment-first-cap",
+          "score": 0.6803754845262153
+        },
+        "disability": {
+          "id": "extraction-handling",
+          "score": 0.6642656516576823
+        },
+        "emigration": {
+          "id": "extraction-handling",
+          "score": 0.6642656516576823
+        },
+        "assistance": {
+          "id": "extraction-handling",
+          "score": 0.6642656516576823
+        },
+        "inheritance": {
+          "id": "extraction-handling",
+          "score": 0.6642656516576823
+        },
+        "flexible": {
+          "id": "flexible-eligibility",
+          "score": 0.66895066344098
+        },
+        "construction": {
+          "id": "extraction-interval",
+          "score": 0.6661553030953289
+        },
+        "elevator": {
+          "id": "elevator-eligibility",
+          "score": 0.7195363879353208
+        },
+        "emergency": {
+          "id": "extraction-handling",
+          "score": 0.6642656516576823
+        },
+        "loan": {
+          "id": "loan-deposit",
+          "score": 0.6959960512478445
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.5405472798275819
+        }
+      }
+    },
+    {
+      "id": "D04",
+      "group": "具体政策",
+      "question": "我有单位出具的解除劳动合同材料，户头停缴封存的时间从哪天开始算？",
+      "expected": "departure",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "departure",
+            "disability",
+            "flexible",
+            "certificate",
+            "retirement"
+          ],
+          "jev": "departure"
+        },
+        "rule_vector": {
+          "candidates": [
+            "departure",
+            "disability",
+            "flexible",
+            "certificate",
+            "emigration"
+          ],
+          "jev": null
+        },
+        "rule_combined": {
+          "candidates": [
+            "departure",
+            "disability",
+            "flexible",
+            "certificate",
+            "emigration"
+          ],
+          "jev": null
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-proof",
+          "score": 0.686177561285144
+        },
+        "renovation": {
+          "id": "extraction-handling",
+          "score": 0.5621716539056469
+        },
+        "retirement": {
+          "id": "retirement-eligibility",
+          "score": 0.6579486709497591
+        },
+        "rent": {
+          "id": "rent-cycle",
+          "score": 0.5890289934823927
+        },
+        "purchase": {
+          "id": "policy-agent-unit",
+          "score": 0.5999496367175122
+        },
+        "repayment": {
+          "id": "repayment-event-date",
+          "score": 0.6193898602460532
+        },
+        "disability": {
+          "id": "disability-outcome",
+          "score": 0.7745909468094564
+        },
+        "emigration": {
+          "id": "emigration-sealing-conflict",
+          "score": 0.716102552657297
+        },
+        "assistance": {
+          "id": "extraction-handling",
+          "score": 0.5621716539056469
+        },
+        "inheritance": {
+          "id": "inheritance-basis",
+          "score": 0.7283870600415641
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.6907803689163036
+        },
+        "construction": {
+          "id": "policy-agent-unit",
+          "score": 0.5999496367175122
+        },
+        "elevator": {
+          "id": "elevator-eligibility",
+          "score": 0.5856731158383517
+        },
+        "emergency": {
+          "id": "emergency-home",
+          "score": 0.5950126241728347
+        },
+        "loan": {
+          "id": "loan-deposit",
+          "score": 0.7117568681937172
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.5651440494005587
+        }
+      }
+    },
+    {
+      "id": "D05",
+      "group": "具体政策",
+      "question": "我在长春正常缴存，要给外市公积金贷款机构提交异地贷款职工缴存使用证明，怎么办？",
+      "expected": "certificate",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "certificate",
+            "loan",
+            "repayment",
+            "rent",
+            "inheritance"
+          ],
+          "jev": "certificate"
+        },
+        "rule_vector": {
+          "candidates": [
+            "certificate",
+            "loan",
+            "repayment",
+            "rent",
+            "emigration"
+          ],
+          "jev": "certificate"
+        },
+        "rule_combined": {
+          "candidates": [
+            "certificate",
+            "loan",
+            "repayment",
+            "rent",
+            "inheritance"
+          ],
+          "jev": "certificate"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "policy-agent-unit",
+          "score": 0.6917770967664074
+        },
+        "renovation": {
+          "id": "extraction-handling",
+          "score": 0.6094734526649394
+        },
+        "retirement": {
+          "id": "policy-agent-unit",
+          "score": 0.6917770967664074
+        },
+        "rent": {
+          "id": "new-items-loan-priority",
+          "score": 0.6302525600877169
+        },
+        "purchase": {
+          "id": "purchase-local-review",
+          "score": 0.694183357606762
+        },
+        "repayment": {
+          "id": "repayment-local-review",
+          "score": 0.694183357606762
+        },
+        "disability": {
+          "id": "policy-agent-unit",
+          "score": 0.6917770967664074
+        },
+        "emigration": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6450885558340081
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6450885558340081
+        },
+        "inheritance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6450885558340081
+        },
+        "flexible": {
+          "id": "flexible-eligibility",
+          "score": 0.6582321116757126
+        },
+        "construction": {
+          "id": "policy-agent-unit",
+          "score": 0.6917770967664074
+        },
+        "elevator": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6450885558340081
+        },
+        "emergency": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6450885558340081
+        },
+        "loan": {
+          "id": "loan-early-active",
+          "score": 0.7247067117137723
+        },
+        "certificate": {
+          "id": "certificate-basis",
+          "score": 0.870875492392534
+        }
+      }
+    },
+    {
+      "id": "D06",
+      "group": "具体政策",
+      "question": "我是加装电梯的出资业主，想提取公积金，自己实际承担的电梯费用会影响额度吗？",
+      "expected": "elevator",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "elevator",
+            "renovation",
+            "construction",
+            "emergency",
+            "repayment"
+          ],
+          "jev": "elevator"
+        },
+        "rule_vector": {
+          "candidates": [
+            "renovation",
+            "elevator",
+            "construction",
+            "rent",
+            "purchase"
+          ],
+          "jev": "elevator"
+        },
+        "rule_combined": {
+          "candidates": [
+            "elevator",
+            "renovation",
+            "construction",
+            "emergency",
+            "repayment"
+          ],
+          "jev": "elevator"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.6891930633153602
+        },
+        "renovation": {
+          "id": "renovation-cap",
+          "score": 0.6970641453063994
+        },
+        "retirement": {
+          "id": "retirement-outcome",
+          "score": 0.6919840768978306
+        },
+        "rent": {
+          "id": "rent-actual-market",
+          "score": 0.6963216394557589
+        },
+        "purchase": {
+          "id": "housing-balance",
+          "score": 0.6652280071463414
+        },
+        "repayment": {
+          "id": "housing-balance",
+          "score": 0.6652280071463414
+        },
+        "disability": {
+          "id": "policy-disability-agent",
+          "score": 0.6491678795894636
+        },
+        "emigration": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6533016674324332
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6533016674324332
+        },
+        "inheritance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6533016674324332
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.6614095271181633
+        },
+        "construction": {
+          "id": "construction-outcome",
+          "score": 0.693997413891507
+        },
+        "elevator": {
+          "id": "elevator-basis",
+          "score": 0.6549143949397576
+        },
+        "emergency": {
+          "id": "emergency-rent",
+          "score": 0.6854158388757352
+        },
+        "loan": {
+          "id": "loan-early-active",
+          "score": 0.6168808808238327
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.5330034832197409
+        }
+      }
+    },
+    {
+      "id": "D07",
+      "group": "具体政策",
+      "question": "家人过世了，公积金继承要核对亲属关系，有遗嘱的话该带哪些材料？",
+      "expected": "inheritance",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "inheritance",
+            "construction",
+            "purchase",
+            "retirement",
+            "departure"
+          ],
+          "jev": "inheritance"
+        },
+        "rule_vector": {
+          "candidates": [
+            "inheritance",
+            "construction",
+            "purchase",
+            "retirement",
+            "certificate"
+          ],
+          "jev": "inheritance"
+        },
+        "rule_combined": {
+          "candidates": [
+            "inheritance",
+            "construction",
+            "purchase",
+            "retirement",
+            "departure"
+          ],
+          "jev": "inheritance"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "policy-spouse-identity",
+          "score": 0.6549062964520185
+        },
+        "renovation": {
+          "id": "extraction-handling",
+          "score": 0.559501930396859
+        },
+        "retirement": {
+          "id": "policy-spouse-identity",
+          "score": 0.6549062964520185
+        },
+        "rent": {
+          "id": "rent-actual-market",
+          "score": 0.5840587952556117
+        },
+        "purchase": {
+          "id": "policy-spouse-identity",
+          "score": 0.6549062964520185
+        },
+        "repayment": {
+          "id": "repayment-contract-materials",
+          "score": 0.643989907590979
+        },
+        "disability": {
+          "id": "policy-spouse-identity",
+          "score": 0.6549062964520185
+        },
+        "emigration": {
+          "id": "emigration-outcome",
+          "score": 0.6396609199528523
+        },
+        "assistance": {
+          "id": "extraction-handling",
+          "score": 0.559501930396859
+        },
+        "inheritance": {
+          "id": "inheritance-relative",
+          "score": 0.6947829725225851
+        },
+        "flexible": {
+          "id": "flexible-eligibility",
+          "score": 0.5786605902067473
+        },
+        "construction": {
+          "id": "policy-spouse-identity",
+          "score": 0.6549062964520185
+        },
+        "elevator": {
+          "id": "elevator-eligibility",
+          "score": 0.565394602265109
+        },
+        "emergency": {
+          "id": "extraction-handling",
+          "score": 0.559501930396859
+        },
+        "loan": {
+          "id": "loan-early-active",
+          "score": 0.583210501474915
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.6365603212898527
+        }
+      }
+    },
+    {
+      "id": "D08",
+      "group": "具体政策",
+      "question": "没房的家庭租住商品房，配偶也缴公积金，两人各自每年能提多少租金？",
+      "expected": "rent",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "rent",
+            "emergency",
+            "repayment",
+            "loan",
+            "departure"
+          ],
+          "jev": "rent"
+        },
+        "rule_vector": {
+          "candidates": [
+            "rent",
+            "emergency",
+            "repayment",
+            "departure",
+            "construction"
+          ],
+          "jev": "rent"
+        },
+        "rule_combined": {
+          "candidates": [
+            "rent",
+            "emergency",
+            "repayment",
+            "loan",
+            "departure"
+          ],
+          "jev": "rent"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "policy-spouse-identity",
+          "score": 0.5819618053062908
+        },
+        "renovation": {
+          "id": "renovation-cap",
+          "score": 0.6459338494634406
+        },
+        "retirement": {
+          "id": "policy-spouse-identity",
+          "score": 0.5819618053062908
+        },
+        "rent": {
+          "id": "policy-rent-multi-calculation",
+          "score": 0.8125007315238092
+        },
+        "purchase": {
+          "id": "policy-spouse-identity",
+          "score": 0.5819618053062908
+        },
+        "repayment": {
+          "id": "policy-repayment-first-cap",
+          "score": 0.5676132270730536
+        },
+        "disability": {
+          "id": "policy-spouse-identity",
+          "score": 0.5819618053062908
+        },
+        "emigration": {
+          "id": "emigration-outcome",
+          "score": 0.5375603296058995
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.49281698360472076
+        },
+        "inheritance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.49281698360472076
+        },
+        "flexible": {
+          "id": "flexible-eligibility",
+          "score": 0.5546022819046192
+        },
+        "construction": {
+          "id": "policy-spouse-identity",
+          "score": 0.5819618053062908
+        },
+        "elevator": {
+          "id": "elevator-eligibility",
+          "score": 0.5889903939229301
+        },
+        "emergency": {
+          "id": "emergency-rent",
+          "score": 0.8032584879084163
+        },
+        "loan": {
+          "id": "loan-deposit",
+          "score": 0.5461219583221921
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.47113889117806645
+        }
+      }
+    },
+    {
+      "id": "D09",
+      "group": "具体政策",
+      "question": "职工申请新的个人住房公积金贷款，贷款到期的年龄上限怎么算？",
+      "expected": "loan",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "loan",
+            "repayment",
+            "certificate",
+            "rent",
+            "emergency"
+          ],
+          "jev": null
+        },
+        "rule_vector": {
+          "candidates": [
+            "loan",
+            "repayment",
+            "rent",
+            "retirement",
+            "certificate"
+          ],
+          "jev": null
+        },
+        "rule_combined": {
+          "candidates": [
+            "loan",
+            "repayment",
+            "certificate",
+            "rent",
+            "emergency"
+          ],
+          "jev": null
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-priority",
+          "score": 0.5921805267331871
+        },
+        "renovation": {
+          "id": "renovation-frequency",
+          "score": 0.6097692806073951
+        },
+        "retirement": {
+          "id": "retirement-eligibility",
+          "score": 0.6183910423607877
+        },
+        "rent": {
+          "id": "rent-contribution",
+          "score": 0.7045172075094905
+        },
+        "purchase": {
+          "id": "purchase-valid-trade",
+          "score": 0.5957326621607161
+        },
+        "repayment": {
+          "id": "policy-repayment-first-cap",
+          "score": 0.6424503279043539
+        },
+        "disability": {
+          "id": "policy-agent-unit",
+          "score": 0.5643695375340283
+        },
+        "emigration": {
+          "id": "emigration-outcome",
+          "score": 0.5622763342546104
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.5512714763006783
+        },
+        "inheritance": {
+          "id": "inheritance-basis",
+          "score": 0.5530514060407525
+        },
+        "flexible": {
+          "id": "flexible-eligibility",
+          "score": 0.660729314343345
+        },
+        "construction": {
+          "id": "construction-eligibility",
+          "score": 0.6258518872103848
+        },
+        "elevator": {
+          "id": "elevator-eligibility",
+          "score": 0.6588732682827997
+        },
+        "emergency": {
+          "id": "emergency-rent",
+          "score": 0.589534316073878
+        },
+        "loan": {
+          "id": "loan-updated",
+          "score": 0.7432543243330951
+        },
+        "certificate": {
+          "id": "certificate-eligibility",
+          "score": 0.4998519025206726
+        }
+      }
+    },
+    {
+      "id": "D10",
+      "group": "具体政策",
+      "question": "家里因为洪灾发生重大财产损失，有街道出具的情况说明，能按突发事件提取吗？",
+      "expected": "emergency",
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "emergency",
+            "certificate",
+            "construction",
+            "departure",
+            "assistance"
+          ],
+          "jev": "emergency"
+        },
+        "rule_vector": {
+          "candidates": [
+            "emergency",
+            "certificate",
+            "construction",
+            "departure",
+            "assistance"
+          ],
+          "jev": "emergency"
+        },
+        "rule_combined": {
+          "candidates": [
+            "emergency",
+            "certificate",
+            "construction",
+            "departure",
+            "assistance"
+          ],
+          "jev": "emergency"
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "extraction-handling",
+          "score": 0.6422348037467408
+        },
+        "renovation": {
+          "id": "extraction-handling",
+          "score": 0.6422348037467408
+        },
+        "retirement": {
+          "id": "extraction-handling",
+          "score": 0.6422348037467408
+        },
+        "rent": {
+          "id": "extraction-handling",
+          "score": 0.6422348037467408
+        },
+        "purchase": {
+          "id": "purchase-resettlement",
+          "score": 0.6592780998952755
+        },
+        "repayment": {
+          "id": "extraction-handling",
+          "score": 0.6422348037467408
+        },
+        "disability": {
+          "id": "policy-disability-agent",
+          "score": 0.6791028850127624
+        },
+        "emigration": {
+          "id": "extraction-handling",
+          "score": 0.6422348037467408
+        },
+        "assistance": {
+          "id": "extraction-handling",
+          "score": 0.6422348037467408
+        },
+        "inheritance": {
+          "id": "extraction-handling",
+          "score": 0.6422348037467408
+        },
+        "flexible": {
+          "id": "extraction-handling",
+          "score": 0.6422348037467408
+        },
+        "construction": {
+          "id": "extraction-handling",
+          "score": 0.6422348037467408
+        },
+        "elevator": {
+          "id": "extraction-handling",
+          "score": 0.6422348037467408
+        },
+        "emergency": {
+          "id": "emergency-home",
+          "score": 0.6974675252730552
+        },
+        "loan": {
+          "id": "loan-deposit",
+          "score": 0.5589392889852238
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.4806596238177724
+        }
+      }
+    },
+    {
+      "id": "N01",
+      "group": "超出范围",
+      "question": "单位打算调整全体员工下年度的公积金缴存基数，网上在哪里申报？",
+      "expected": null,
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "certificate",
+            "disability",
+            "construction",
+            "purchase",
+            "departure"
+          ],
+          "jev": null
+        },
+        "rule_vector": {
+          "candidates": [
+            "certificate",
+            "disability",
+            "loan",
+            "purchase",
+            "construction"
+          ],
+          "jev": null
+        },
+        "rule_combined": {
+          "candidates": [
+            "certificate",
+            "disability",
+            "construction",
+            "purchase",
+            "departure"
+          ],
+          "jev": null
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "policy-agent-unit",
+          "score": 0.5527239765176382
+        },
+        "renovation": {
+          "id": "extraction-handling",
+          "score": 0.5364533522744035
+        },
+        "retirement": {
+          "id": "retirement-proof",
+          "score": 0.6169729755956894
+        },
+        "rent": {
+          "id": "rent-contribution",
+          "score": 0.5830215396651472
+        },
+        "purchase": {
+          "id": "purchase-local-review",
+          "score": 0.5850756758016077
+        },
+        "repayment": {
+          "id": "repayment-local-review",
+          "score": 0.5850756758016077
+        },
+        "disability": {
+          "id": "policy-agent-unit",
+          "score": 0.5527239765176382
+        },
+        "emigration": {
+          "id": "extraction-handling",
+          "score": 0.5364533522744035
+        },
+        "assistance": {
+          "id": "extraction-handling",
+          "score": 0.5364533522744035
+        },
+        "inheritance": {
+          "id": "extraction-handling",
+          "score": 0.5364533522744035
+        },
+        "flexible": {
+          "id": "flexible-eligibility",
+          "score": 0.5945973994817444
+        },
+        "construction": {
+          "id": "policy-agent-unit",
+          "score": 0.5527239765176382
+        },
+        "elevator": {
+          "id": "elevator-eligibility",
+          "score": 0.541920603385335
+        },
+        "emergency": {
+          "id": "extraction-handling",
+          "score": 0.5364533522744035
+        },
+        "loan": {
+          "id": "loan-deposit",
+          "score": 0.6117860733958362
+        },
+        "certificate": {
+          "id": "certificate-agent",
+          "score": 0.5735048562976992
+        }
+      }
+    },
+    {
+      "id": "N02",
+      "group": "超出范围",
+      "question": "提取的钱还没到账，我怎么把收款银行卡换成另一张？",
+      "expected": null,
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "purchase",
+            "retirement",
+            "repayment",
+            "construction",
+            "departure"
+          ],
+          "jev": null
+        },
+        "rule_vector": {
+          "candidates": [
+            "retirement",
+            "purchase",
+            "repayment",
+            "departure",
+            "construction"
+          ],
+          "jev": null
+        },
+        "rule_combined": {
+          "candidates": [
+            "purchase",
+            "retirement",
+            "repayment",
+            "departure",
+            "construction"
+          ],
+          "jev": null
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "policy-departure-materials",
+          "score": 0.6771657350416519
+        },
+        "renovation": {
+          "id": "renovation-interval-review",
+          "score": 0.6367477165185289
+        },
+        "retirement": {
+          "id": "retirement-outcome",
+          "score": 0.6761547672831926
+        },
+        "rent": {
+          "id": "new-items-loan-priority",
+          "score": 0.6361659426761044
+        },
+        "purchase": {
+          "id": "purchase-local-review",
+          "score": 0.650994484448024
+        },
+        "repayment": {
+          "id": "repayment-offset",
+          "score": 0.6706460765926663
+        },
+        "disability": {
+          "id": "policy-self-identity",
+          "score": 0.6437093732614275
+        },
+        "emigration": {
+          "id": "policy-emigration",
+          "score": 0.6603131702440983
+        },
+        "assistance": {
+          "id": "policy-departure-materials",
+          "score": 0.6771657350416519
+        },
+        "inheritance": {
+          "id": "inheritance-proof",
+          "score": 0.7622387015565298
+        },
+        "flexible": {
+          "id": "extraction-restriction",
+          "score": 0.6272545499256483
+        },
+        "construction": {
+          "id": "policy-self-identity",
+          "score": 0.6437093732614275
+        },
+        "elevator": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6309857518393791
+        },
+        "emergency": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.6309857518393791
+        },
+        "loan": {
+          "id": "loan-early-active",
+          "score": 0.6507877776793248
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.5487224342613193
+        }
+      }
+    },
+    {
+      "id": "N03",
+      "group": "超出范围",
+      "question": "我的公积金 App 登录密码忘了，短信也收不到，该怎么找回？",
+      "expected": null,
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "purchase",
+            "loan",
+            "construction",
+            "retirement",
+            "departure"
+          ],
+          "jev": null
+        },
+        "rule_vector": {
+          "candidates": [
+            "purchase",
+            "retirement",
+            "loan",
+            "departure",
+            "construction"
+          ],
+          "jev": null
+        },
+        "rule_combined": {
+          "candidates": [
+            "purchase",
+            "loan",
+            "retirement",
+            "construction",
+            "departure"
+          ],
+          "jev": null
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.5845857346054969
+        },
+        "renovation": {
+          "id": "extraction-handling",
+          "score": 0.5467919825259433
+        },
+        "retirement": {
+          "id": "retirement-outcome",
+          "score": 0.5967624772481372
+        },
+        "rent": {
+          "id": "new-items-loan-priority",
+          "score": 0.5480991868345637
+        },
+        "purchase": {
+          "id": "purchase-local-review",
+          "score": 0.5688514922483031
+        },
+        "repayment": {
+          "id": "repayment-offset",
+          "score": 0.5948837248527741
+        },
+        "disability": {
+          "id": "disability-outcome",
+          "score": 0.5630525215647183
+        },
+        "emigration": {
+          "id": "emigration-outcome",
+          "score": 0.5652993101105994
+        },
+        "assistance": {
+          "id": "policy-departure-materials",
+          "score": 0.5705441439052594
+        },
+        "inheritance": {
+          "id": "inheritance-proof",
+          "score": 0.5692413190106493
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.5634497385334565
+        },
+        "construction": {
+          "id": "policy-self-identity",
+          "score": 0.5568767280608851
+        },
+        "elevator": {
+          "id": "extraction-handling",
+          "score": 0.5467919825259433
+        },
+        "emergency": {
+          "id": "extraction-handling",
+          "score": 0.5467919825259433
+        },
+        "loan": {
+          "id": "loan-early-active",
+          "score": 0.5636863008960887
+        },
+        "certificate": {
+          "id": "certificate-self",
+          "score": 0.5433202054362546
+        }
+      }
+    },
+    {
+      "id": "N04",
+      "group": "超出范围",
+      "question": "我在两个城市都开过公积金账户，只想把老账户余额转入新账户继续缴，不打算取现。",
+      "expected": null,
+      "results": {
+        "rule_terms": {
+          "candidates": [
+            "departure",
+            "retirement",
+            "purchase",
+            "rent",
+            "inheritance"
+          ],
+          "jev": null
+        },
+        "rule_vector": {
+          "candidates": [
+            "retirement",
+            "departure",
+            "certificate",
+            "emigration",
+            "purchase"
+          ],
+          "jev": null
+        },
+        "rule_combined": {
+          "candidates": [
+            "retirement",
+            "departure",
+            "purchase",
+            "emigration",
+            "inheritance"
+          ],
+          "jev": null
+        }
+      },
+      "best_rule_vector_hits": {
+        "departure": {
+          "id": "departure-outcome",
+          "score": 0.6264468719523755
+        },
+        "renovation": {
+          "id": "extraction-handling",
+          "score": 0.500671277363597
+        },
+        "retirement": {
+          "id": "retirement-outcome",
+          "score": 0.6405446558784744
+        },
+        "rent": {
+          "id": "rent-contribution",
+          "score": 0.5492538142933564
+        },
+        "purchase": {
+          "id": "housing-loan-priority",
+          "score": 0.5966893055507902
+        },
+        "repayment": {
+          "id": "repayment-offset",
+          "score": 0.6111473620763626
+        },
+        "disability": {
+          "id": "disability-outcome",
+          "score": 0.6350929508107195
+        },
+        "emigration": {
+          "id": "emigration-outcome",
+          "score": 0.642976915135825
+        },
+        "assistance": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.5734717289277831
+        },
+        "inheritance": {
+          "id": "inheritance-relative",
+          "score": 0.633992318864458
+        },
+        "flexible": {
+          "id": "flexible-basis",
+          "score": 0.6433113236516453
+        },
+        "construction": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.5734717289277831
+        },
+        "elevator": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.5734717289277831
+        },
+        "emergency": {
+          "id": "other-extraction-loan-priority",
+          "score": 0.5734717289277831
+        },
+        "loan": {
+          "id": "loan-deposit",
+          "score": 0.6225309037230379
+        },
+        "certificate": {
+          "id": "certificate-spouse",
+          "score": 0.5373989868960432
+        }
+      }
+    }
+  ]
+}

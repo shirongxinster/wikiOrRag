@@ -1,0 +1,13 @@
+{
+  "answer": "毕业未满5年。",
+  "citations": [
+    1,
+    3
+  ],
+  "generation_s": [
+    5.8902
+  ],
+  "api_attempts": 1,
+  "wall_s": 5.891,
+  "errors": []
+}

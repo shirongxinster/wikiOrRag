@@ -1,0 +1,81 @@
+Building prefix dict from the default dictionary ...
+Loading model from cache C:\Users\user\AppData\Local\Temp\jieba.cache
+Loading model cost 0.602 seconds.
+Prefix dict has been built successfully.
+完成索引 180 403 179
+检索已处理 10 / 50
+检索已处理 20 / 50
+检索已处理 30 / 50
+检索已处理 40 / 50
+检索已处理 50 / 50
+检索阶段用时 65.2 秒
+开始 DeepSeek 作答 200
+作答重试 0003 knowledge_wiki 1 Unterminated string starting at: line 1 column 11 (char 10)
+作答重试 0003 knowledge_wiki 2 生成答复为空或引用编号超出证据范围
+作答 10 / 200
+作答重试 0003 knowledge_wiki 3 接口未输出正式答案，结束原因 length
+作答 20 / 200
+作答 30 / 200
+作答重试 0010 knowledge_wiki 1 Unterminated string starting at: line 1 column 12 (char 11)
+作答 40 / 200
+作答 50 / 200
+作答 60 / 200
+作答 70 / 200
+作答 80 / 200
+作答 90 / 200
+作答 100 / 200
+作答 110 / 200
+作答 120 / 200
+作答 130 / 200
+作答 140 / 200
+作答 150 / 200
+作答 160 / 200
+作答 170 / 200
+作答重试 0045 traditional_jev 1 模型服务暂时失败，HTTP 502
+作答重试 0046 source_wiki 1 模型服务暂时失败，HTTP 502
+作答重试 0045 traditional_jev 2 模型服务暂时失败，HTTP 502
+作答 180 / 200
+作答重试 0046 traditional_jev 1 模型服务暂时失败，HTTP 502
+作答 190 / 200
+作答 200 / 200
+DeepSeek grading: 50
+DeepSeek grading: 5 / 50
+DeepSeek grading: 10 / 50
+DeepSeek grading: 15 / 50
+判分重试 0003 1 JSONDecodeError
+DeepSeek grading: 20 / 50
+DeepSeek grading: 25 / 50
+DeepSeek grading: 30 / 50
+判分重试 0003 2 KeyError
+DeepSeek grading: 35 / 50
+判分重试 0036 1 TypeError
+DeepSeek grading: 40 / 50
+DeepSeek grading: 45 / 50
+判分重试 0003 3 KeyError
+判分重试 0003 4 KeyError
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "K:\works\028.数产尖刀班\others\decisionRag20261208\evaluation\2026-12-12-deepseek-v41-flash-case07-four-route\run.py", line 339, in <module>
+    case_id, scores = job.result()
+                      ^^^^^^^^^^^^
+  File "D:\anaconda3\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda3\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "D:\anaconda3\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "K:\works\028.数产尖刀班\others\decisionRag20261208\evaluation\2026-12-12-deepseek-v41-flash-case07-four-route\run.py", line 322, in grade_case
+    scores: dict[str, Score] = judge(context, BASE_URL + "/chat/completions", api_key, MODEL, labels, set(OPTIONS), request_lock, judge_starts)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "K:\works\028.数产尖刀班\others\decisionRag20261208\evaluation\2026-12-12-deepseek-v41-flash-case07-four-route\run.py", line 299, in judge
+    scores: dict[str, Score] = json.loads(result["choices"][0]["message"]["content"])
+                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'content'
+检索阶段用时 65.2 秒
+开始 DeepSeek 作答 0
+DeepSeek grading: 1
+DeepSeek grading: 1 / 1
+全部完成 {"model": "deepseek-v4.1-flash", "judge_model": "deepseek-v4.1-flash", "reasoning_effort": "low", "judge_provider": "rayinai", "evidence_jev_provider": "openrouter", "evidence_jev_model": "typesafe/jev-1.13", "questions": 50, "answers": 200, "phase_s": {"retrieval": 65.202, "generation": 908.103, "grade_deepseek": 72.697}, "new_evaluation_s": 1046.001, "api_calls": 208, "api_median_s": 6.958, "generation_failures": 0, "grades": {"deepseek": {"source_wiki": {"pass": 48, "partial": 2}, "knowledge_wiki": {"pass": 47, "fail": 1, "partial": 2}, "traditional": {"pass": 47, "fail": 1, "partial": 2}, "traditional_jev": {"pass": 48, "fail": 1, "partial": 1}}}}

@@ -1,0 +1,216 @@
+{
+  "routes": {
+    "baseline": {
+      "grades": {
+        "partial": 14,
+        "pass": 23,
+        "fail": 11
+      },
+      "answered": 48,
+      "regained": [],
+      "lost": [],
+      "new_failures": [],
+      "paired_exact_p": 1.0,
+      "mean_online_seconds": 8.21064583333335,
+      "mean_deepseek_prompt_tokens": 3350.4583333333335,
+      "prompt_usage_coverage": 48,
+      "mean_deepseek_completion_tokens": 232.29166666666666,
+      "completion_usage_coverage": 48
+    },
+    "protected": {
+      "grades": {
+        "pass": 23,
+        "fail": 13,
+        "partial": 12
+      },
+      "answered": 48,
+      "regained": [
+        "E1921",
+        "E1956",
+        "E2168"
+      ],
+      "lost": [
+        "E2146",
+        "E2237",
+        "E2334"
+      ],
+      "new_failures": [
+        "E2146",
+        "E2237"
+      ],
+      "paired_exact_p": 1.0,
+      "mean_online_seconds": 7.858519279166728,
+      "mean_deepseek_prompt_tokens": 2496.8333333333335,
+      "prompt_usage_coverage": 48,
+      "mean_deepseek_completion_tokens": 311.6875,
+      "completion_usage_coverage": 48
+    },
+    "reranked": {
+      "grades": {
+        "pass": 24,
+        "fail": 11,
+        "partial": 13
+      },
+      "answered": 48,
+      "regained": [
+        "E1921",
+        "E1956",
+        "E2413"
+      ],
+      "lost": [
+        "E2334",
+        "E2449"
+      ],
+      "new_failures": [],
+      "paired_exact_p": 1.0,
+      "mean_online_seconds": 7.1446442791666795,
+      "mean_deepseek_prompt_tokens": 3351.8333333333335,
+      "prompt_usage_coverage": 48,
+      "mean_deepseek_completion_tokens": 180.70833333333334,
+      "completion_usage_coverage": 48
+    },
+    "selection": {
+      "grades": {
+        "partial": 15,
+        "pass": 22,
+        "fail": 11
+      },
+      "answered": 48,
+      "regained": [],
+      "lost": [
+        "E2449"
+      ],
+      "new_failures": [],
+      "paired_exact_p": 1.0,
+      "mean_online_seconds": 14.759915112500058,
+      "mean_deepseek_prompt_tokens": 6050.791666666667,
+      "prompt_usage_coverage": 48,
+      "mean_deepseek_completion_tokens": 377.5833333333333,
+      "completion_usage_coverage": 48
+    }
+  },
+  "initial_blind": {
+    "baseline": {
+      "grades": {
+        "partial": 12,
+        "pass": 21,
+        "fail": 13,
+        "review": 2
+      },
+      "answered": 48,
+      "regained": [],
+      "lost": [],
+      "new_failures": [],
+      "paired_exact_p": 1.0,
+      "mean_online_seconds": 8.21064583333335,
+      "mean_deepseek_prompt_tokens": 3350.4583333333335,
+      "prompt_usage_coverage": 48,
+      "mean_deepseek_completion_tokens": 232.29166666666666,
+      "completion_usage_coverage": 48
+    },
+    "protected": {
+      "grades": {
+        "partial": 14,
+        "pass": 19,
+        "fail": 14,
+        "review": 1
+      },
+      "answered": 48,
+      "regained": [
+        "E1956",
+        "E2201",
+        "E2413"
+      ],
+      "lost": [
+        "E2146",
+        "E2237",
+        "E2343",
+        "E2377",
+        "E2453"
+      ],
+      "new_failures": [
+        "E2237",
+        "E2439"
+      ],
+      "paired_exact_p": 0.7265625,
+      "mean_online_seconds": 7.858519279166728,
+      "mean_deepseek_prompt_tokens": 2496.8333333333335,
+      "prompt_usage_coverage": 48,
+      "mean_deepseek_completion_tokens": 311.6875,
+      "completion_usage_coverage": 48
+    },
+    "reranked": {
+      "grades": {
+        "pass": 21,
+        "partial": 13,
+        "fail": 11,
+        "review": 3
+      },
+      "answered": 48,
+      "regained": [
+        "E1921",
+        "E1956",
+        "E2201",
+        "E2413"
+      ],
+      "lost": [
+        "E1958",
+        "E2089",
+        "E2334",
+        "E2451"
+      ],
+      "new_failures": [],
+      "paired_exact_p": 1.0,
+      "mean_online_seconds": 7.1446442791666795,
+      "mean_deepseek_prompt_tokens": 3351.8333333333335,
+      "prompt_usage_coverage": 48,
+      "mean_deepseek_completion_tokens": 180.70833333333334,
+      "completion_usage_coverage": 48
+    },
+    "selection": {
+      "grades": {
+        "partial": 11,
+        "pass": 22,
+        "fail": 12,
+        "review": 3
+      },
+      "answered": 48,
+      "regained": [
+        "E2201"
+      ],
+      "lost": [],
+      "new_failures": [],
+      "paired_exact_p": 1.0,
+      "mean_online_seconds": 14.759915112500058,
+      "mean_deepseek_prompt_tokens": 6050.791666666667,
+      "prompt_usage_coverage": 48,
+      "mean_deepseek_completion_tokens": 377.5833333333333,
+      "completion_usage_coverage": 48
+    }
+  },
+  "source_reviewed": [
+    "E1921",
+    "E1956",
+    "E1958",
+    "E2089",
+    "E2103",
+    "E2146",
+    "E2168",
+    "E2201",
+    "E2237",
+    "E2334",
+    "E2343",
+    "E2377",
+    "E2407",
+    "E2411",
+    "E2413",
+    "E2439",
+    "E2449",
+    "E2451",
+    "E2453"
+  ],
+  "jev_fallbacks": {
+    "成功并保留直接依据": 35,
+    "Jev 未标出直接依据": 13
+  }
+}

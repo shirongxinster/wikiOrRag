@@ -1,0 +1,177 @@
+{
+  "questions": 48,
+  "routes": {
+    "fusion": {
+      "grades": {
+        "pass": 28,
+        "partial": 13,
+        "fail": 6,
+        "review": 1
+      },
+      "gained": [],
+      "lost": [],
+      "new_fail": [],
+      "paired_p": 1.0,
+      "jev_total_cost_usd": 0,
+      "cost_coverage": 0,
+      "jev_mean_seconds": 0.0,
+      "different_first": 0,
+      "different_order": 0
+    },
+    "ordinal": {
+      "grades": {
+        "pass": 29,
+        "partial": 13,
+        "fail": 5,
+        "review": 1
+      },
+      "gained": [
+        "E2162",
+        "E2150",
+        "E2201"
+      ],
+      "lost": [
+        "E2377",
+        "E2146"
+      ],
+      "new_fail": [],
+      "paired_p": 1.0,
+      "jev_total_cost_usd": 0.018076758,
+      "cost_coverage": 48,
+      "jev_mean_seconds": 1.1900732291665765,
+      "different_first": 22,
+      "different_order": 40
+    },
+    "continuous": {
+      "grades": {
+        "pass": 27,
+        "partial": 15,
+        "fail": 5,
+        "review": 1
+      },
+      "gained": [],
+      "lost": [
+        "E2442"
+      ],
+      "new_fail": [],
+      "paired_p": 1.0,
+      "jev_total_cost_usd": 0.012129558,
+      "cost_coverage": 48,
+      "jev_mean_seconds": 1.0864794083332754,
+      "different_first": 35,
+      "different_order": 48
+    }
+  },
+  "initial_blind": {
+    "fusion": {
+      "grades": {
+        "pass": 25,
+        "partial": 14,
+        "review": 1,
+        "fail": 8
+      },
+      "gained": [],
+      "lost": [],
+      "new_fail": [],
+      "paired_p": 1.0,
+      "jev_total_cost_usd": 0,
+      "cost_coverage": 0,
+      "jev_mean_seconds": 0.0,
+      "different_first": 0,
+      "different_order": 0
+    },
+    "ordinal": {
+      "grades": {
+        "pass": 26,
+        "partial": 16,
+        "review": 1,
+        "fail": 5
+      },
+      "gained": [
+        "E2343",
+        "E2394",
+        "E2366",
+        "E2150",
+        "E2168",
+        "E2201"
+      ],
+      "lost": [
+        "E1946",
+        "E2377",
+        "E2162",
+        "E2449",
+        "E2146"
+      ],
+      "new_fail": [],
+      "paired_p": 1.0,
+      "jev_total_cost_usd": 0.018076758,
+      "cost_coverage": 48,
+      "jev_mean_seconds": 1.1900732291665765,
+      "different_first": 22,
+      "different_order": 40
+    },
+    "continuous": {
+      "grades": {
+        "pass": 24,
+        "fail": 8,
+        "partial": 15,
+        "review": 1
+      },
+      "gained": [
+        "E2343",
+        "E2262",
+        "E2394",
+        "E2366",
+        "E2168"
+      ],
+      "lost": [
+        "E1956",
+        "E2402",
+        "E1946",
+        "E2162",
+        "E2449",
+        "E2442"
+      ],
+      "new_fail": [
+        "E1956",
+        "E1946",
+        "E2024"
+      ],
+      "paired_p": 1.0,
+      "jev_total_cost_usd": 0.012129558,
+      "cost_coverage": 48,
+      "jev_mean_seconds": 1.0864794083332754,
+      "different_first": 35,
+      "different_order": 48
+    }
+  },
+  "reviewed_ids": [
+    "E1956",
+    "E2402",
+    "E2343",
+    "E1946",
+    "E2411",
+    "E2262",
+    "E2377",
+    "E2394",
+    "E2162",
+    "E2103",
+    "E2449",
+    "E2389",
+    "E2366",
+    "E2150",
+    "E2024",
+    "E2168",
+    "E2146",
+    "E2442",
+    "E2201"
+  ],
+  "ordinal_vs_continuous": {
+    "pass/pass": 25,
+    "partial/partial": 11,
+    "partial/pass": 2,
+    "pass/partial": 4,
+    "fail/fail": 5,
+    "review/review": 1
+  }
+}

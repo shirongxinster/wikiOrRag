@@ -1,0 +1,49 @@
+Building prefix dict from the default dictionary ...
+Loading model from cache C:\Users\user\AppData\Local\Temp\jieba.cache
+Loading model cost 0.629 seconds.
+Prefix dict has been built successfully.
+完成索引 180 401 179
+检索已处理 10 / 50
+检索已处理 20 / 50
+检索已处理 30 / 50
+检索已处理 40 / 50
+检索已处理 50 / 50
+开始作答 source_wiki,knowledge_wiki,traditional,traditional_jev 待运行 200
+作答已处理 10 / 200
+作答已处理 20 / 200
+作答已处理 30 / 200
+作答已处理 40 / 200
+作答已处理 50 / 200
+作答已处理 60 / 200
+作答已处理 70 / 200
+作答已处理 80 / 200
+作答已处理 90 / 200
+作答已处理 100 / 200
+作答已处理 110 / 200
+作答已处理 120 / 200
+作答已处理 130 / 200
+作答已处理 140 / 200
+作答已处理 150 / 200
+作答已处理 160 / 200
+作答已处理 170 / 200
+作答已处理 180 / 200
+作答已处理 190 / 200
+作答已处理 200 / 200
+开始作答 structured 待运行 50
+作答已处理 10 / 50
+作答已处理 20 / 50
+作答已处理 30 / 50
+作答已处理 40 / 50
+作答已处理 50 / 50
+开始 27B 盲评 50 题
+已评分 5 / 50
+已评分 10 / 50
+已评分 15 / 50
+已评分 20 / 50
+已评分 25 / 50
+已评分 30 / 50
+已评分 35 / 50
+已评分 40 / 50
+已评分 45 / 50
+已评分 50 / 50
+全部完成 {"source_wiki": {"partial": 15, "pass": 33, "fail": 2}, "knowledge_wiki": {"pass": 37, "partial": 11, "fail": 2}, "structured": {"pass": 36, "partial": 8, "fail": 6}, "traditional": {"partial": 7, "pass": 41, "fail": 2}, "traditional_jev": {"partial": 10, "pass": 38, "fail": 2}}

@@ -1,0 +1,22 @@
+{
+  "source": "evaluation/2026-12-13-wiki-roles/fusion-material-checked/R02.json",
+  "selections": {
+    "traditional": {
+      "choice": "keep",
+      "route": "traditional",
+      "grade": {
+        "grade": "pass",
+        "reason": "索引号与参考答案完全一致，文件名称及文号准确。"
+      }
+    },
+    "wiki": {
+      "choice": "replace",
+      "route": "traditional",
+      "grade": {
+        "grade": "pass",
+        "reason": "索引号与参考答案完全一致，文件名称及文号准确。"
+      }
+    }
+  },
+  "seconds": 0.7030000000013388
+}

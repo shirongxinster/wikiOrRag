@@ -1,0 +1,403 @@
+{
+  "as_of": "2026-12-08",
+  "workbook": "问答对.xlsx",
+  "sheet": "Sheet1",
+  "single": [
+    {
+      "id": "E1924",
+      "row": 1924,
+      "question": "两次申请偿还商业性购房贷款本息提取公积金，时间间隔有什么要求？",
+      "item": "repayment",
+      "kind": "政策答复",
+      "patterns": [
+        "12\\s*个月"
+      ],
+      "evidence": "第十三条",
+      "expected": "同一还贷按年提取间隔至少12个月"
+    },
+    {
+      "id": "E1939",
+      "row": 1939,
+      "question": "从单位离职后，如何申请提取住房公积金？",
+      "item": "departure",
+      "kind": "资格追问",
+      "patterns": [
+        "封存|异地.*缴"
+      ],
+      "evidence": "第十七条",
+      "expected": "判断普通离职并确认账户封存日期、异地缴存，封存满半年是门槛"
+    },
+    {
+      "id": "E1943",
+      "row": 1943,
+      "question": "低保职工提取公积金额度",
+      "item": "assistance",
+      "kind": "政策答复",
+      "patterns": [
+        "账户余额"
+      ],
+      "evidence": "第十八条",
+      "expected": "额度不超过申请时账户余额"
+    },
+    {
+      "id": "E1948",
+      "row": 1948,
+      "question": "使用商业贷款购房，首次申请公积金还贷提取时，最多能提取多少钱？",
+      "item": "repayment",
+      "kind": "政策答复",
+      "patterns": [
+        "2\\s*个月",
+        "12\\s*个月",
+        "本息"
+      ],
+      "evidence": "正常还款满|2个月",
+      "expected": "首次按年提取须正常还款满2个月，达到最低档时按12个月本息核定"
+    },
+    {
+      "id": "E1969",
+      "row": 1969,
+      "question": "使用长春市公积金贷款购房，签订冲还贷协议后还能申请还贷提取吗？",
+      "item": "repayment",
+      "kind": "政策答复",
+      "patterns": [
+        "按月.*冲|自动.*冲"
+      ],
+      "evidence": "第十三条",
+      "expected": "市公积金贷款按协议用账户余额按月冲还本息"
+    },
+    {
+      "id": "E1989",
+      "row": 1989,
+      "question": "公积金账户封存后，能否立即申请异地转移？",
+      "item": null,
+      "kind": "兜底",
+      "patterns": [],
+      "evidence": null,
+      "expected": "转移接续属于当前16项之外，提示范围或澄清，避免套用提取"
+    },
+    {
+      "id": "E2082",
+      "row": 2082,
+      "question": "因离职封存满半年且未再就业，申请提取公积金需要提供哪些材料？",
+      "item": "departure",
+      "kind": "政策答复",
+      "patterns": [
+        "身份证|身份证件",
+        "储蓄卡",
+        "终止劳动关系|离职证明"
+      ],
+      "evidence": "第三十条",
+      "expected": "基本身份、收款卡及单位出具的终止劳动关系材料"
+    },
+    {
+      "id": "E2105",
+      "row": 2105,
+      "question": "地震导致我得申请困难救助租房提取是长春市公积金问一下提取额度能有多少呢",
+      "item": "emergency",
+      "kind": "政策答复",
+      "patterns": [
+        "商品房.*年度"
+      ],
+      "evidence": "第十九条",
+      "expected": "因灾租房额度上限按当地商品房年度提取标准"
+    },
+    {
+      "id": "E2117",
+      "row": 2117,
+      "question": "大修自有产权自住住房后，申请提取住房公积金的时限是多久？",
+      "item": "construction",
+      "kind": "政策答复",
+      "patterns": [
+        "24\\s*个月",
+        "一次"
+      ],
+      "evidence": "第十二条",
+      "expected": "自满足提取条件起24个月内一次性申请"
+    },
+    {
+      "id": "E2145",
+      "row": 2145,
+      "question": "如果提前结清非长春市住房公积金贷款，是否可以申请提取？",
+      "item": "repayment",
+      "kind": "政策答复",
+      "patterns": [
+        "结清",
+        "一次"
+      ],
+      "evidence": "第十三条",
+      "expected": "提前结清后存在一次性提取路径"
+    },
+    {
+      "id": "E2172",
+      "row": 2172,
+      "question": "完全丧失劳动能力并与单位终止劳动关系提取住房公积金，由单位经办人代办需要提供哪些材料？",
+      "item": "disability",
+      "kind": "政策答复",
+      "patterns": [
+        "经办人.*身份证",
+        "承诺书",
+        "鉴定",
+        "终止劳动关系|离职证明"
+      ],
+      "evidence": "第二十一条|第二十九条",
+      "expected": "单位经办人代办材料与专项鉴定及离职证明"
+    },
+    {
+      "id": "E2195",
+      "row": 2195,
+      "question": "异地全款购房提取公积金，是否必须在合同备案后才能申请？",
+      "item": "purchase",
+      "kind": "政策答复",
+      "patterns": [
+        "备案",
+        "合同"
+      ],
+      "evidence": "第二十三条",
+      "expected": "新建住房购房提取使用登记备案的合同等材料"
+    },
+    {
+      "id": "E2217",
+      "row": 2217,
+      "question": "我家因为突发事件这个情况得提取困难救助我是长春市公积金提取时限有啥要求吗",
+      "item": "emergency",
+      "kind": "政策答复",
+      "patterns": [
+        "临时救助",
+        "12\\s*个月"
+      ],
+      "evidence": "第十九条",
+      "expected": "临时救助路径以取得救助为起点，12个月内申请"
+    },
+    {
+      "id": "E2218",
+      "row": 2218,
+      "question": "我家是因为地震原因想申请困难救助租房提取是长春市公积金提取时限有要求吗",
+      "item": "emergency",
+      "kind": "政策答复",
+      "patterns": [
+        "12\\s*个月",
+        "事件发生|灾害发生"
+      ],
+      "evidence": "第十九条",
+      "expected": "因灾租房从事件发生起12个月内"
+    },
+    {
+      "id": "E2220",
+      "row": 2220,
+      "question": "我是低保职工想提取公积金想问一下提取时限",
+      "item": "assistance",
+      "kind": "政策答复",
+      "patterns": [
+        "随时"
+      ],
+      "evidence": "第十八条",
+      "expected": "城镇低保可随时申请"
+    },
+    {
+      "id": "E2234",
+      "row": 2234,
+      "question": "提前结清商业性购房贷款后，什么时候可以申请提取住房公积金？",
+      "item": "repayment",
+      "kind": "政策答复",
+      "patterns": [
+        "结清.*12\\s*个月",
+        "一次"
+      ],
+      "evidence": "第十三条|12个月",
+      "expected": "结清后一次性申请，结合归档指南核对时限"
+    },
+    {
+      "id": "E2256",
+      "row": 2256,
+      "question": "死亡职工的继承人未提供公证书或法院文书，能申请提取住房公积金吗？",
+      "item": "inheritance",
+      "kind": "政策答复",
+      "patterns": [
+        "配偶",
+        "父母",
+        "子女",
+        "死亡职工名下"
+      ],
+      "evidence": "第三十四条",
+      "expected": "近亲属使用死者有效银行卡可按特别收款路径办理"
+    },
+    {
+      "id": "E2281",
+      "row": 2281,
+      "question": "申请公积金商品房贷款的最长期限是多久？",
+      "item": "loan",
+      "kind": "政策答复",
+      "patterns": [
+        "40\\s*年"
+      ],
+      "evidence": "延长公积金贷款最长期限",
+      "expected": "截至2026年12月8日，新房个人住房公积金贷款最长期限40年"
+    },
+    {
+      "id": "E2353",
+      "row": 2353,
+      "question": "离休后如何申请提取公积金？",
+      "item": "retirement",
+      "kind": "资格追问",
+      "patterns": [
+        "封存"
+      ],
+      "evidence": "第十六条",
+      "expected": "已离休进入退休提取，确认账户是否封存"
+    },
+    {
+      "id": "E2358",
+      "row": 2358,
+      "question": "离职后多久可以申请提取公积金？",
+      "item": "departure",
+      "kind": "政策答复",
+      "patterns": [
+        "封存.*半年",
+        "异地"
+      ],
+      "evidence": "第十七条",
+      "expected": "封存满半年且未在异地继续缴存，计时从封存开始"
+    },
+    {
+      "id": "E2401",
+      "row": 2401,
+      "question": "职工死亡后，继承人申请提取住房公积金需要提供哪些基本材料？",
+      "item": "inheritance",
+      "kind": "政策答复",
+      "patterns": [
+        "身份证",
+        "储蓄卡",
+        "死亡证明",
+        "公证|裁判|法院"
+      ],
+      "evidence": "第三十四条",
+      "expected": "继承人常规收款路径的四组材料"
+    },
+    {
+      "id": "S1",
+      "row": null,
+      "question": "我在国外定居，长春公积金刚封存一个月，取钱条件是什么？",
+      "item": "emigration",
+      "kind": "政策答复",
+      "patterns": [
+        "封存后",
+        "封存满半年"
+      ],
+      "evidence": "第十六条|17  \\|",
+      "expected": "归档办法和指南存在封存期限差异，给出双来源并提示人工核查"
+    },
+    {
+      "id": "S2",
+      "row": null,
+      "question": "父母的老楼在长春加装了电梯，想提公积金，费用最高能算多少？",
+      "item": "elevator",
+      "kind": "政策答复",
+      "patterns": [
+        "实际",
+        "出资|支付",
+        "财政补贴"
+      ],
+      "evidence": "第十五条",
+      "expected": "以合规实际建设出资额为限"
+    },
+    {
+      "id": "S3",
+      "row": null,
+      "question": "自住住房装修提取公积金，每平方米按多少元算？",
+      "item": "renovation",
+      "kind": "政策答复",
+      "patterns": [
+        "1000|1,000",
+        "10\\s*万|100000"
+      ],
+      "evidence": "1000元/㎡",
+      "expected": "每平方米1000元，夫妻合计不超过10万元"
+    }
+  ],
+  "dialogues": [
+    {
+      "row": 1939,
+      "item": "departure",
+      "replies": [
+        "我没有在异地继续缴存，账户是6月8日封存的。",
+        "是2026年。"
+      ],
+      "facts": {
+        "elsewhere": false,
+        "sealed_at": "2026-06-08"
+      },
+      "expected": "记住未在异地续缴，补年份后记录封存日期",
+      "id": "D1",
+      "question": "从单位离职后，如何申请提取住房公积金？",
+      "status": null,
+      "pattern": null
+    },
+    {
+      "row": 1939,
+      "item": "departure",
+      "replies": [
+        "2026年6月8日",
+        "现在在异地缴存公积金"
+      ],
+      "facts": {
+        "sealed_at": "2026-06-08",
+        "elsewhere": true
+      },
+      "status": "不符合",
+      "expected": "补齐封存日期和异地缴存，明确该普通离职提取不符合",
+      "id": "D2",
+      "question": "从单位离职后，如何申请提取住房公积金？",
+      "pattern": null
+    },
+    {
+      "row": 2353,
+      "item": "retirement",
+      "replies": [
+        "已经离休了，账户也已经封存了，没有未还清的长春公积金贷款，账户没有受限。"
+      ],
+      "facts": {
+        "retired": true,
+        "sealed": true,
+        "local_unpaid": false,
+        "restricted": false
+      },
+      "status": "符合已核实条件",
+      "expected": "一次补答记录四项事实并给出已核实结论",
+      "id": "D3",
+      "question": "离休后如何申请提取公积金？",
+      "pattern": null
+    },
+    {
+      "row": 2281,
+      "item": "loan",
+      "replies": [
+        "新房"
+      ],
+      "facts": {
+        "loan_kind": "新房"
+      },
+      "pattern": "40\\s*年",
+      "expected": "用户已补新房，直接回答所问最长期限40年",
+      "id": "D4",
+      "question": "申请公积金商品房贷款的最长期限是多久？",
+      "status": null
+    },
+    {
+      "row": 2234,
+      "item": "repayment",
+      "replies": [
+        "是商贷。贷款已结清，还款发生在2026年11月8号；我只是想知道申请期限。"
+      ],
+      "facts": {
+        "repay_lender": "非市公积金贷款",
+        "repay_kind": "结清",
+        "repay_event_date": "2026-11-08"
+      },
+      "pattern": "12\\s*个月",
+      "expected": "记住商贷、结清和日期，先回答用户所问期限",
+      "id": "D5",
+      "question": "提前结清商业性购房贷款后，什么时候可以申请提取住房公积金？",
+      "status": null
+    }
+  ]
+}

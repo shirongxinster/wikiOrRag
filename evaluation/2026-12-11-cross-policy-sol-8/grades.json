@@ -1,0 +1,252 @@
+{
+  "source_wiki": {
+    "C01": {
+      "answer": "fail",
+      "input": "partial",
+      "citations": "partial",
+      "evidence_count": 1
+    },
+    "C02": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 5
+    },
+    "C03": {
+      "answer": "fail",
+      "input": "full",
+      "citations": "partial",
+      "evidence_count": 8
+    },
+    "C04": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 8
+    },
+    "C05": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "partial",
+      "evidence_count": 7
+    },
+    "C06": {
+      "answer": "pass",
+      "input": "partial",
+      "citations": "partial",
+      "evidence_count": 2
+    },
+    "C07": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 9
+    },
+    "C08": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 2
+    }
+  },
+  "knowledge_wiki": {
+    "C01": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 4
+    },
+    "C02": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 8
+    },
+    "C03": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 8
+    },
+    "C04": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 7
+    },
+    "C05": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 7
+    },
+    "C06": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 4
+    },
+    "C07": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 8
+    },
+    "C08": {
+      "answer": "partial",
+      "input": "full",
+      "citations": "partial",
+      "evidence_count": 3
+    }
+  },
+  "structured": {
+    "C01": {
+      "answer": "pass",
+      "input": "partial",
+      "citations": "partial",
+      "evidence_count": 5
+    },
+    "C02": {
+      "answer": "partial",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 15
+    },
+    "C03": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 15
+    },
+    "C04": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 15
+    },
+    "C05": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 12
+    },
+    "C06": {
+      "answer": "partial",
+      "input": "partial",
+      "citations": "partial",
+      "evidence_count": 4
+    },
+    "C07": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 13
+    },
+    "C08": {
+      "answer": "partial",
+      "input": "partial",
+      "citations": "partial",
+      "evidence_count": 10
+    }
+  },
+  "traditional": {
+    "C01": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 10
+    },
+    "C02": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 10
+    },
+    "C03": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 10
+    },
+    "C04": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 10
+    },
+    "C05": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 10
+    },
+    "C06": {
+      "answer": "pass",
+      "input": "partial",
+      "citations": "partial",
+      "evidence_count": 10
+    },
+    "C07": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 10
+    },
+    "C08": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 10
+    }
+  },
+  "traditional_jev": {
+    "C01": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 3
+    },
+    "C02": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 5
+    },
+    "C03": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 5
+    },
+    "C04": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 9
+    },
+    "C05": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 6
+    },
+    "C06": {
+      "answer": "pass",
+      "input": "partial",
+      "citations": "partial",
+      "evidence_count": 2
+    },
+    "C07": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "full",
+      "evidence_count": 8
+    },
+    "C08": {
+      "answer": "pass",
+      "input": "full",
+      "citations": "partial",
+      "evidence_count": 2
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "traditional": {
+    "sol": {
+      "all": {
+        "pass": 34,
+        "partial": 6
+      },
+      "D": {
+        "pass": 17,
+        "partial": 3
+      },
+      "E": {
+        "pass": 17,
+        "partial": 3
+      }
+    },
+    "27b": {
+      "all": {
+        "pass": 28,
+        "fail": 5,
+        "partial": 7
+      },
+      "D": {
+        "pass": 16,
+        "fail": 1,
+        "partial": 3
+      },
+      "E": {
+        "pass": 12,
+        "partial": 4,
+        "fail": 4
+      }
+    },
+    "new_pass": [
+      "D03",
+      "D04",
+      "D08",
+      "D12",
+      "E06",
+      "E07",
+      "E08",
+      "E18",
+      "E20"
+    ],
+    "lost_pass": [
+      "D10",
+      "D19",
+      "D20"
+    ]
+  },
+  "traditional_jev": {
+    "sol": {
+      "all": {
+        "pass": 36,
+        "partial": 4
+      },
+      "D": {
+        "pass": 19,
+        "partial": 1
+      },
+      "E": {
+        "pass": 17,
+        "partial": 3
+      }
+    },
+    "27b": {
+      "all": {
+        "pass": 33,
+        "partial": 4,
+        "fail": 3
+      },
+      "D": {
+        "pass": 19,
+        "partial": 1
+      },
+      "E": {
+        "pass": 14,
+        "fail": 3,
+        "partial": 3
+      }
+    },
+    "new_pass": [
+      "D08",
+      "E07",
+      "E08",
+      "E20"
+    ],
+    "lost_pass": [
+      "D19"
+    ]
+  }
+}

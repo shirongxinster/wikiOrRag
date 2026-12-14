@@ -1,0 +1,172 @@
+{
+  "source_wiki": {
+    "all": {
+      "partial": 7,
+      "pass": 34,
+      "fail": 7
+    },
+    "DE": {
+      "partial": 6,
+      "pass": 32,
+      "fail": 2
+    },
+    "D": {
+      "partial": 2,
+      "pass": 18
+    },
+    "E": {
+      "pass": 14,
+      "partial": 4,
+      "fail": 2
+    },
+    "C": {
+      "fail": 5,
+      "partial": 1,
+      "pass": 2
+    }
+  },
+  "knowledge_wiki": {
+    "all": {
+      "pass": 38,
+      "partial": 8,
+      "fail": 2
+    },
+    "DE": {
+      "pass": 33,
+      "partial": 5,
+      "fail": 2
+    },
+    "D": {
+      "pass": 18,
+      "partial": 2
+    },
+    "E": {
+      "pass": 15,
+      "partial": 3,
+      "fail": 2
+    },
+    "C": {
+      "pass": 5,
+      "partial": 3
+    }
+  },
+  "structured": {
+    "all": {
+      "pass": 30,
+      "fail": 4,
+      "partial": 14
+    },
+    "DE": {
+      "pass": 26,
+      "fail": 3,
+      "partial": 11
+    },
+    "D": {
+      "pass": 16,
+      "fail": 1,
+      "partial": 3
+    },
+    "E": {
+      "pass": 10,
+      "partial": 8,
+      "fail": 2
+    },
+    "C": {
+      "pass": 4,
+      "partial": 3,
+      "fail": 1
+    }
+  },
+  "traditional": {
+    "all": {
+      "pass": 33,
+      "fail": 6,
+      "partial": 9
+    },
+    "DE": {
+      "pass": 29,
+      "fail": 4,
+      "partial": 7
+    },
+    "D": {
+      "pass": 15,
+      "fail": 1,
+      "partial": 4
+    },
+    "E": {
+      "pass": 14,
+      "fail": 3,
+      "partial": 3
+    },
+    "C": {
+      "pass": 4,
+      "fail": 2,
+      "partial": 2
+    }
+  },
+  "traditional_jev": {
+    "all": {
+      "pass": 40,
+      "partial": 6,
+      "fail": 2
+    },
+    "DE": {
+      "pass": 34,
+      "partial": 4,
+      "fail": 2
+    },
+    "D": {
+      "pass": 18,
+      "partial": 2
+    },
+    "E": {
+      "pass": 16,
+      "fail": 2,
+      "partial": 2
+    },
+    "C": {
+      "pass": 6,
+      "partial": 2
+    }
+  },
+  "paired": {
+    "traditional_jev": {
+      "new_pass": [
+        "D03",
+        "D04",
+        "D12",
+        "E07",
+        "E16",
+        "C02",
+        "C03",
+        "C08"
+      ],
+      "lost_pass": [
+        "C05"
+      ]
+    },
+    "source_wiki": {
+      "new_pass": [
+        "D04",
+        "D20",
+        "E03",
+        "E15",
+        "E16"
+      ],
+      "lost_pass": [
+        "D01",
+        "D08",
+        "E08",
+        "E17",
+        "E18",
+        "E20",
+        "C01",
+        "C05",
+        "C08"
+      ]
+    }
+  },
+  "no_pass": [
+    "E13"
+  ]
+}

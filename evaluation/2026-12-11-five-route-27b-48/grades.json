@@ -1,0 +1,338 @@
+{
+  "D02": {
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass"
+  },
+  "D03": {
+    "structured": "pass",
+    "traditional": "fail",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass"
+  },
+  "D04": {
+    "traditional": "partial",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "partial",
+    "structured": "pass"
+  },
+  "D01": {
+    "source_wiki": "partial",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass"
+  },
+  "D05": {
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass"
+  },
+  "D06": {
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass"
+  },
+  "D07": {
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass"
+  },
+  "D08": {
+    "structured": "pass",
+    "traditional": "partial",
+    "traditional_jev": "partial",
+    "source_wiki": "partial",
+    "knowledge_wiki": "pass"
+  },
+  "D09": {
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass"
+  },
+  "D10": {
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass"
+  },
+  "D11": {
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "partial",
+    "traditional_jev": "partial"
+  },
+  "D12": {
+    "knowledge_wiki": "pass",
+    "structured": "fail",
+    "traditional": "partial",
+    "traditional_jev": "pass",
+    "source_wiki": "pass"
+  },
+  "D13": {
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass"
+  },
+  "D15": {
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass"
+  },
+  "D14": {
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass"
+  },
+  "D16": {
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass"
+  },
+  "D17": {
+    "knowledge_wiki": "pass",
+    "structured": "partial",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass"
+  },
+  "D20": {
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "partial",
+    "structured": "partial",
+    "traditional": "pass"
+  },
+  "D18": {
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass"
+  },
+  "D19": {
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "partial"
+  },
+  "E01": {
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass"
+  },
+  "E04": {
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass"
+  },
+  "E03": {
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "partial"
+  },
+  "E02": {
+    "knowledge_wiki": "pass",
+    "structured": "partial",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass"
+  },
+  "E05": {
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "partial",
+    "traditional": "pass"
+  },
+  "E06": {
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass"
+  },
+  "E08": {
+    "structured": "pass",
+    "traditional": "fail",
+    "traditional_jev": "fail",
+    "source_wiki": "fail",
+    "knowledge_wiki": "pass"
+  },
+  "E07": {
+    "knowledge_wiki": "fail",
+    "structured": "fail",
+    "traditional": "fail",
+    "traditional_jev": "pass",
+    "source_wiki": "partial"
+  },
+  "E09": {
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "fail"
+  },
+  "E10": {
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass"
+  },
+  "E11": {
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass"
+  },
+  "E12": {
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass"
+  },
+  "E13": {
+    "structured": "partial",
+    "traditional": "partial",
+    "traditional_jev": "partial",
+    "source_wiki": "partial",
+    "knowledge_wiki": "partial"
+  },
+  "E14": {
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "partial"
+  },
+  "E15": {
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "partial",
+    "structured": "pass",
+    "traditional": "pass"
+  },
+  "E16": {
+    "source_wiki": "pass",
+    "knowledge_wiki": "fail",
+    "structured": "partial",
+    "traditional": "partial",
+    "traditional_jev": "pass"
+  },
+  "E17": {
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "partial",
+    "traditional_jev": "partial",
+    "source_wiki": "partial"
+  },
+  "E18": {
+    "structured": "partial",
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "fail",
+    "knowledge_wiki": "pass"
+  },
+  "E19": {
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "partial"
+  },
+  "E20": {
+    "traditional_jev": "fail",
+    "source_wiki": "partial",
+    "knowledge_wiki": "pass",
+    "structured": "partial",
+    "traditional": "fail"
+  },
+  "C01": {
+    "source_wiki": "fail",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass",
+    "traditional_jev": "pass"
+  },
+  "C02": {
+    "knowledge_wiki": "partial",
+    "structured": "partial",
+    "traditional": "fail",
+    "traditional_jev": "pass",
+    "source_wiki": "partial"
+  },
+  "C03": {
+    "structured": "partial",
+    "traditional": "partial",
+    "traditional_jev": "pass",
+    "source_wiki": "fail",
+    "knowledge_wiki": "partial"
+  },
+  "C05": {
+    "traditional_jev": "partial",
+    "source_wiki": "fail",
+    "knowledge_wiki": "pass",
+    "structured": "pass",
+    "traditional": "pass"
+  },
+  "C04": {
+    "traditional": "pass",
+    "traditional_jev": "pass",
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "pass"
+  },
+  "C06": {
+    "source_wiki": "pass",
+    "knowledge_wiki": "pass",
+    "structured": "partial",
+    "traditional": "pass",
+    "traditional_jev": "pass"
+  },
+  "C07": {
+    "knowledge_wiki": "partial",
+    "structured": "pass",
+    "traditional": "partial",
+    "traditional_jev": "partial",
+    "source_wiki": "fail"
+  },
+  "C08": {
+    "structured": "fail",
+    "traditional": "fail",
+    "traditional_jev": "pass",
+    "source_wiki": "fail",
+    "knowledge_wiki": "pass"
+  }
+}

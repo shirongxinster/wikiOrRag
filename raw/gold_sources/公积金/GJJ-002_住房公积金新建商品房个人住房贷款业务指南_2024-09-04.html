@@ -1,0 +1,436 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+
+<title>长春市住房公积金管理中心</title>
+<link href="../../../../images/glogbal.css" rel="stylesheet" type="text/css" />
+<link href="../../../../images/public.css" rel="stylesheet" type="text/css" />
+
+<script src="../../../../images/jquery-1.8.3.min.js" type="text/javascript"></script>
+<script type="text/javascript" src="../../../../images/jquery.jqprint-0.3.js"></script>
+<script src="../../../../images/fontsize.js" type="text/javascript"></script>
+<script type="text/javascript" src="../../../../images/jquery-migrate-1.1.0.js"></script>
+<script type="text/javascript">
+function a(){
+	$("#ddd").jqprint();
+}
+</script>
+
+<link href="http://www.changchun.gov.cn/images/favicon.ico" rel="shortcut icon" type="image/x-icon">
+<style>
+a:focus {outline-style:none; -moz-outline-style: none;}
+</style>
+</head>
+
+<body style="position:relative; overflow-x:hidden;">
+
+<script src="../../../../images/jquery-1.8.3.min.js" type="text/javascript"></script>
+<script> var gl = jQuery.noConflict(true); </script>
+<script type="text/javascript">
+    gl(document).ready(function(){
+        var  urlStr ='首页|网上服务|业务指南|贷款';
+
+        var  urlStrs = urlStr.split('|');
+        if(urlStrs.length > 1)
+        {
+
+            var doc = urlStrs[1];
+            if(
+                doc == '信息发布' ||
+                doc == '解读回应' ||
+                doc == '互动交流' ||
+                doc == '公积金查询' ||
+                doc == '')
+            {
+                gl("#"+doc).addClass("now");
+		gl("#"+"首页").removeClass("now");
+                var doc1 = urlStrs[urlStrs.length-1];
+				
+                if(doc1 == '贷款'){
+				gl("#"+doc1).addClass("now");
+                }
+				
+                if("回复查看1"=="贷款"){
+                 gl("#"+"留言问答").addClass("now");
+                }
+                if("回复查看2"=="贷款"){
+                 gl("#"+"投诉建议").addClass("now");
+                }
+        }
+      }
+    });
+
+
+
+	gl(document).ready(function() {
+		var urlStr = '首页>网上服务>业务指南>贷款';
+
+		var urlStrs = urlStr.split('>');
+		var length = urlStrs.length - 2;
+		if(length > 1) {
+			var doc = urlStrs[length];
+
+			gl('.yiji .inactive:contains(' + doc + ')').addClass("inactives");
+			gl('.yiji .inactive:contains(' + doc + ')').next().css('display', 'block');
+
+		}
+
+	});
+
+
+
+
+</script>
+<div class="dhy_top">
+   
+    <div class="top_nav">
+        <div class="time"><span>
+	 <div class="txt_l" id="time"></div>
+		<script>
+		var date = new Date();
+        var m=date.getMonth() + 1;
+        var day= new Array("星期日", "星期一", "星期二","星期三","星期四", "星期五","星期六");
+        var time=date.getFullYear()+"年"+m+"月"+date.getDate()+"日"+"  "+day[date.getDay()];
+        var div=document.getElementById("time");
+        div.innerHTML=time;
+		</script>
+</span></div>
+<script type="text/javascript" src="../../../../images/07030userInfo_4.js"></script>
+<ul class="jb_top_left" style="margin-right: 60px;float: right;">
+ <li><a href="javascript:void(0);"  id="loginBtn">登录</a> </li>
+ <li><a href="javascript:void(0);"  id="tcBtn" style="display: none;" >退出</a> </li>
+ <li><a href="javascript:void(0);"  id="zcBtn" >注册</a> </li>
+</ul>
+<div style="display: none;">
+<iframe src="https://user.jl.gov.cn/v1/apigw/none/user/authentication/checklogin?appId=575ecd1d2d70450ea4c5a6b468c50c7f&amp;version=1.0.0&amp;format=json&amp;charset=utf-8&amp;timestamp=2019-08-10%2016:46:13&amp;backUrl=http://zfgjj.changchun.gov.cn/user/login/"  id="gjdl"></iframe> 
+</div>
+<style>
+.jb_top_left{
+
+  text-align: right;
+  overflow: hidden;}
+.jb_top_left li{display: inline-block;margin-left: 5px;}
+</style>
+    </div>
+    <script type="text/javascript">
+        function checkIP(){
+            var text=document.getElementById("text").value;
+            if(text=="" || text=="请输入搜索内容"){
+                alert("请输入检索词！");
+                return false;
+            }
+            return true;
+        }
+    </script>
+    <div class="dhy_topli">
+        <div class="dhy_toplil"><img src="../../../../images/dhy-logo.png" /></div>
+        <div class="dhy_toplir">
+            <div class="jb_sousuo">
+                <form id="form_cds" name="form_cds" action="http://intellsearch.changchun.gov.cn/was5/web/search" target="_blank" onsubmit="return checkIP();">
+                    <input name="channelid" id="channelid" type="hidden" value="274733" />
+                    <input id="text" class="jb-sstext" type="text" name="searchword" value="请输入搜索内容" onfocus="if(this.value=='请输入搜索内容'){this.value='';}" onblur="if(this.value==''){this.value='请输入搜索内容';}" />
+                    <input type="submit" class="jb-ssbutton" value="" />
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="dhy_banner">
+    <div class="dhy_daohang">
+        <div class="dhy_daohang1">
+            <ul>
+                <li class="home1 now" id="首页"><a href="../../../../" target="_blank">首 页  </a></li>
+                <li id="信息发布"><a href="../../../../xxfb/jggk/zxjj/" target="_blank">信息发布 </a></li>
+                <li id="解读回应"><a href="../../../../jdhy/zcjd/" target="_blank">解读回应</a></li>
+                <li id="办事服务"><a href="http://zwfw.jl.gov.cn/jlszwfw/cksx/?deptId=122201004232017602&area=220100" target="_blank">政务服务</a></li>
+
+                <li id="互动交流"><a href="../../../../hdjl/lywd/" target="_blank">互动交流</a></li>
+                <li id="公积金查询"><a href="http://bsfw.zfgjj.changchun.gov.cn/grlogin.jhtml" target="_blank">公积金查询</a></li>
+                <li id="网上服务"><a href="../../../" target="_blank">网上服务</a></li>  
+              
+            </ul>
+        </div>
+    </div>
+    
+</div>
+
+  <div class="x_lj">
+    <h1>贷款</h1>
+    <h2>
+	<a href="../../../../" target="_blank" >首页</a>
+	>
+	<a href="../../../" target="_blank" >网上服务</a>
+	>
+	<a href="../" target="_blank" >贷款</a>
+	</h2>
+  </div>
+  <div class="x_ejbox">
+    <div class="x_box_l">      
+      <ul class="x_box_lnav">
+		<script type="text/javascript">
+$(document).ready(function(){
+ var  urlStr = '首页>网上服务>业务指南>贷款';
+
+  var  urlStrs = urlStr.split('>');
+  var  length = urlStrs.length-2;
+if(length > 1)
+{
+  var doc = urlStrs[length];
+
+  $('.yiji .inactive:contains('+doc+')').addClass("inactives");
+  $('.yiji .inactive:contains('+doc+')').next().css('display','block');
+
+}
+	
+});
+</script>
+<div class="list">
+    <ul class="yiji">
+        
+	<li id="网上直播" Y=60192 class="changeStyle">
+            <a href="../../../wszb/"  >网上直播</a>
+        </li>	
+		<li id="业务指南" Y=60193 class="changeStyle"><a class="inactive">业务指南</a>
+            	<ul style="display: none">
+                       
+                       
+                       <li  Y=60194 class="changeStyle" id="归集"><a href="../../gj/">归集</a></li> 
+	               
+                       <li  Y=60195 class="changeStyle" id="提取"><a href="../../tq/">提取</a></li> 
+	               
+                       <li  Y=60196 class="changeStyle" id="贷款"><a href="../">贷款</a></li> 
+	               
+                       <li  Y=60197 class="changeStyle" id="其他"><a href="../../qt/">其他</a></li> 
+	               
+                       <li  Y=60198 class="changeStyle" id="网厅业务操作图解"><a href="../../wtywcztj/">网厅业务操作图解</a></li> 
+	                 					 
+		</ul>
+        </li>
+		
+		<li id="表格下载1" Y=60199 class="changeStyle">
+            <a href="../../../bgxz_60199/"  >表格下载</a>
+        </li>
+		
+	<li id="业务办理时间" Y=60204 class="changeStyle">
+            <a href="../../../ywblsj/"  >业务办理时间</a>
+        </li>
+        <li id="贷款利率" Y=60205 class="changeStyle">
+            <a href="../../../dkll/" >贷款利率</a>
+        </li>
+		
+    </ul>
+</div>
+<script>
+$(function(){
+       changeLiStyle();
+});
+function changeLiStyle(){
+   var $lis = $(".changeStyle");
+   var xstr = `60196`;
+   for(var i=0;i<$lis.length;i++){
+	$li = $lis.eq(i);
+	if($li.attr('Y')==xstr){
+		$li.addClass("now");
+	}
+  }
+}
+</script>
+<script type="text/javascript">
+	$(document).ready(function() {
+		$('.inactive').click(function(){
+			if($(this).siblings('ul').css('display')=='none'){
+				$(this).parent('li').siblings('li').removeClass('inactives');
+				$(this).addClass('inactives');
+				
+				//修正开始
+				$(this).parents('li').siblings('li').children('ul').slideUp(100);
+				$(this).siblings('ul').children('li').children('ul').slideUp(100);
+				$(this).parents('li').siblings('li').children('a').removeClass('inactives');			
+				$(this).siblings('ul').children('li').children('a').removeClass('inactives');			
+				//展开当前菜单
+				$(this).siblings('ul').slideDown(100).children('li');
+				//end修正结束
+				if($(this).parents('li').siblings('li').children('ul').css('display')=='block'){
+					$(this).parents('li').siblings('li').children('ul').parent('li').children('a').removeClass('inactives');
+					$(this).parents('li').siblings('li').children('ul').slideUp(100);
+				}
+			}else{
+				//控制自身变成+号
+				$(this).removeClass('inactives');
+				//控制自身菜单下子菜单隐藏
+				$(this).siblings('ul').slideUp(100);
+				//控制自身子菜单变成+号
+				$(this).siblings('ul').children('li').children('ul').parent('li').children('a').addClass('inactives');
+				//控制自身菜单下子菜单隐藏
+				$(this).siblings('ul').children('li').children('ul').slideUp(100);
+	
+				//控制同级菜单只保持一个是展开的（-号显示）
+				$(this).siblings('ul').children('li').children('a').removeClass('inactives');
+			}
+		})
+	});
+	</script>
+      </ul>
+      <br class="clear">
+
+
+         <div class="xly_box_lnav_xia xly_bg1"> <a href="http://bsfw.zfgjj.changchun.gov.cn/lyb.jhtml" target="_blank" >留言问答</a> </div>
+          <div class="xly_box_lnav_xia xly_bg2"> <a href="http://bsfw.zfgjj.changchun.gov.cn/tsjb.jhtml" target="_blank" >投诉建议</a> </div>
+    </div>
+    
+    <div class="x_box_r">
+      <div class="x_box_rcon">
+      	<div class="c_box_r2">
+      		<h2 >住房公积金新建商品房个人住房贷款业务指南</h2>
+				<div class="new_add">
+					<div class="t_left">
+						<span>时间：2026-10-12 15:30</span>
+						<span>来源：长春市住房公积金管理中心</span>
+					</div>
+					<div class="t_right">
+						<span class="font index_switchsize">
+							【字体：
+							<a class="bigger">大</a> 
+							<a class="medium">中</a> 
+							<a class="smaller">小</a>
+							】
+						</span>
+						<span class="print_del" onclick=" a()">打印</span> 
+						<span>
+							<div class="bshare-custom">
+							<a title="分享到QQ好友" class="bshare-qqim"></a>
+							<a title="分享到微信" class="bshare-weixin"></a>
+							<a title="分享到新浪微博" class="bshare-sinaminiblog"></a>
+							
+							</div>
+							
+
+						</span> 
+					</div>
+				</div>
+        </div>
+      	<div class="c_box_bg"></div>
+            <div class="c_box_r4" id="ddd">
+                <div>
+				<div class=TRS_Editor><p style="text-align: justify;"><b>　　★贷款申请条件：</b></p>
+<p style="text-align: justify;">　　1.应是具有完全民事行为能力的自然人。</p>
+<p style="text-align: justify;">　　2.对所购自住住房具有完全产权。</p>
+<p style="text-align: justify;">　　3.自申请之日起向前推算，连续、足额缴存住房公积金6个月（含）以上，且住房公积金账户处于正常缴存状态（借款人因工作调动断缴未超过2个月（含），申请时已补缴欠缴的住房公积金并恢复逐月缴存的，该断缴期间原则上可视同连续缴存）。</p>
+<p style="text-align: justify;">　　4.有稳定收入，信用良好，有偿还住房公积金贷款本息的能力。</p>
+<p style="text-align: justify;">　　5.有不少于规定比例的购建或大修自住住房的自筹资金。</p>
+<p style="text-align: justify;">　　6.借款人的配偶为共同借款人，承担偿还住房公积金贷款的连带责任。</p>
+<p style="text-align: justify;">　　7.在其他住房公积金管理中心缴存住房公积金的职工或在部队缴存住房公积金的现役军人，在长春市住房公积金管理中心管辖行政区域内购买自住住房的，可申请住房公积金贷款。</p>
+<p style="text-align: justify;"><b>　　★借款人及配偶申请公积金贷款时有下列情形之一的，不予贷款：</b></p>
+<p style="text-align: justify;">　　1.个人信用报告中存在贷款近2年内有连续超过3期、多账户累计有超过6期的逾期记录或者贷款被划分为次级、可疑、损失类情形的。</p>
+<p style="text-align: justify;">　　2.个人信用报告中存在信用卡近2年内有连续超过3期、多账户累计有超过6期的逾期记录或者信用卡账户状态显示为“止付”“冻结”“呆账”等非正常状态情形的。</p>
+<p style="text-align: justify;">　　3.被人民法院列入失信被执行人名单的（以中国执行信息公开网查询结果为准）。</p>
+<p style="text-align: justify;">　　4.住房公积金账户被人民法院冻结的。</p>
+<p style="text-align: justify;">　　5.因违规提取住房公积金被管理中心纳入失信行为登记且在限制贷款期限内的。</p>
+<p style="text-align: justify;">　<b>　★贷款要件：</b></p>
+<p style="text-align: justify;">　　1.借款人及共同借款人身份证复印件各1份（A4纸复印，下同）。</p>
+<p style="text-align: justify;">　　2.户口簿的首页、户主页、借款人页及共同借款人页复印件1份。</p>
+<p style="text-align: justify;">　　3.婚姻证明（结婚证、离婚证、法院判决书或民事调解书）复印件1份、单身声明（原件）1份。</p>
+<p style="text-align: justify;">　　4.借款人委托银行还款卡（借记卡）复印件1份。</p>
+<p style="text-align: justify;">　　5.商品房买卖合同原件2份。</p>
+<p style="text-align: justify;">　　6.房地产开发企业出具的首付款收据复印件1份。</p>
+<p style="text-align: justify;">　　7.借款人及共同借款人60日内的个人信用报告（个人版或本人版）。</p>
+<p style="text-align: justify;">　　8.借款人及共同借款人在异地缴存住房公积金的，需要提供《异地贷款职工住房公积金缴存使用证明》及至少6个月的公积金缴存明细，或《住房公积金业务办理个人信息表》（亮码可办），曾在其他管理中心办理过住房公积金贷款且已结清的，提供结清证明。借款人及共同借款人为现役军人在部队缴存住房公积金的，需提供军人证件，以及所在部队出具《住房公积金缴存使用证明》以及缴存明细（加盖单位公章）。</p>
+<p style="text-align: justify;">　　9.共同借款人委托他人办理的，需额外提供受委托人身份证、委托公证（公证书需3份），主借款人不能委托。</p>
+<p style="text-align: justify;">　<b>　★贷款额度、比例、期限及利率：</b></p>
+<p style="text-align: justify;"><b>　　（一）额度</b></p>
+<p style="text-align: justify;">　　1.购房所在地在长春市主城区及开发区（不含双阳区、九台区），有共同借款人的单笔贷款最高额度为100万元，无共同借款人的单笔贷款最高额度为80万元。缴存人及配偶双方均缴存住房公积金的家庭（双缴存人家庭）申请住房公积金贷款的，单笔贷款额度提高至150万元（政策有效期至2026年12月31日）。</p>
+<p style="text-align: justify;">　　2.购房所在地在长春市双阳区、公主岭市，有共同借款人的单笔贷款最高额度为65万元；无共同借款人的单笔贷款最高额度为50万元。</p>
+<p style="text-align: justify;">　　3.购房所在地在九台区、德惠市、榆树市、农安县，有共同借款人的单笔贷款最高额度为45万元；无共同借款人的单笔贷款最高额度为30万元。</p>
+<p style="text-align: justify;">　　4.在铁路电力分中心及所辖分理处缴存住房公积金的缴存人，在长春市行政区域外购买自住住房的，单笔贷款最高额度按购房所在地管理中心贷款政策标准执行。</p>
+<p style="text-align: justify;">　　5.购买新建商品房（限毛坯房）的，单笔住房公积金贷款最高额度可上浮10%（可叠加其他上浮政策）。</p>
+<p style="text-align: justify;">　　6.购买取得一星级及以上绿色建筑标识的绿色住宅或通过“好房子”评定的住房的职工家庭，住房公积金贷款单笔最高额度可上浮30%（与“多子女家庭”上浮政策互不叠加）。</p>
+<p style="text-align: justify;">　　7.生育抚养二孩及以上的多子女家庭单笔贷款最高额度可上浮40%（与“绿色住宅或好房子”上浮政策互不叠加）。</p>
+<p style="text-align: justify;">　　8.新市民、青年人、现役军人及经认定的高层次人才申请公积金贷款的，单笔贷款最高额度可上浮10%（可叠加其他上浮政策）。</p>
+<p style="text-align: justify;">　　9.毕业未满5年的普通高校、职业院校毕业生，以及在省内拟购房所在地落户未满5年的缴存人申请公积金贷款的，单笔贷款最高额度可上浮10%。（同时符合8、9两条的缴存人可按“就高”原则选择适用，可叠加其他上浮政策，但不再重复叠加个人身份属性类额度上浮政策。）</p>
+<p style="text-align: justify;">　　10.单位缴存职工申请公积金贷款时，贷款额度不与职工住房公积金账户余额倍数挂钩（政策有效期至2026年12月31日）。灵活就业人员贷款额度不得超过单笔贷款最高额度，且不得超过借款人及配偶申请住房公积金贷款时住房公积金账户余额之和的30倍。</p>
+<p style="text-align: justify;">　　11.住房公积金贷款额度，按等额本息还款法计算，月均还款额不得超过借款人及配偶住房公积金月缴存基数之和的60%（政策有效期至2026年12月31日），月缴存基数以近6个月住房公积金月缴存基数平均值确定。</p>
+<p style="text-align: justify;">　　12.住房公积金贷款额度不能满足其贷款需求时，可向受委托贷款银行申请商业性个人住房贷款，办理“公积金+商贷”组合贷款。</p>
+<p style="text-align: justify;">　　<b>（二）比例</b></p>
+<p style="text-align: justify;">　　首付款比例不低于20%【注：首次使用住房公积金贷款购买位于长春市主城区及开发区（不含双阳区、九台区）的新建商品住房，贷款首付款比例为不低于15%。铁路电力分中心下辖分理处发放的新建商品房贷款，可按分理处所在地城市公积金中心规定的首付款比例政策执行，但不得低于15%。】。</p>
+<p style="text-align: justify;">　<b>　（三）期限</b></p>
+<p style="text-align: justify;">　　1.贷款期限最短为1年，最长为40年。</p>
+<p style="text-align: justify;">　　2.住房公积金个人住房贷款到期日对应的借款人最高年龄为男性68周岁、女性63周岁。按国家有关规定，借款人实际退休年龄晚于法定退休年龄的，申请贷款时可凭相关证明材料相应延长贷款期限。</p>
+<p style="text-align: justify;">　　<b>（四）利率</b></p>
+<p style="text-align: justify;">　　1.贷款利率按照放款当日中国人民银行公布的住房公积金个人住房贷款利率执行。还款期内，如遇法定利率调整，于次年1月1日开始，按相应利率档次执行新的贷款利率。</p>
+<p style="text-align: justify;">　　2.2026年3月1日起，按第二套住房公积金贷款利率政策新发放的住房公积金个人住房贷款，如借款人在贷款发放之日起一年内，其贷款所抵押的住房被确认为家庭名下当地唯一住房的，可申请将贷款利率调整为首套住房公积金贷款利率。</p>
+<p style="text-align: justify;"><b>　　★贷款办理程序：</b></p>
+<p style="text-align: justify;">　　1.申请：借款人向售（建）房单位提出购房贷款申请，签订购房合同、交首付款。</p>
+<p style="text-align: justify;">　　2.审核：售（建）房单位代借款人提交贷款申请材料，公积金中心进行三级审批。</p>
+<p style="text-align: justify;">　　3.签约、抵押：审批通过后，受托银行组织借款人签订《住房公积金借款合同》，办理房屋不动产（预）抵押登记。</p>
+<p style="text-align: justify;">　　4.放款：完成房屋抵押登记后，受托银行组织放款并通知借款人，借款人按时偿还贷款本息。</p>
+<p style="text-align: justify;">　　</p>
+<p style="text-align: justify;">　　<b>设定依据：</b></p>
+<p style="text-align: justify;">　　<a href="http://zfgjj.changchun.gov.cn/xxfb/zcfg/zcwj/202212/t20221231_3101214.html">《长春市住房公积金个人住房贷款管理办法》（长住金管规字〔2022〕7号）</a>、<a href="http://zfgjj.changchun.gov.cn/xxfb/zcfg/zcwj/202309/t20230915_3227435.html">《长春市住房公积金个人住房贷款管理办法实施细则》（长住金管规字〔2023〕2号））</a>、<a href="http://zfgjj.changchun.gov.cn/xxfb/zcfg/zcwj/202309/t20230915_3227426.html">《关于调整长春市住房公积金个人住房贷款政策的通知》（长住金管规字〔2023〕3号）</a>、<a href="http://zfgjj.changchun.gov.cn/xxfb/zcfg/zcwj/202402/t20240227_3284307.html">《关于调整长春市住房公积金个人住房贷款政策的通知》（长住金管规字〔2024〕1号）</a>、<a href="http://zfgjj.changchun.gov.cn/xxfb/zcfg/zcwj/202407/t20240725_3328331.html">《关于调整长春市住房公积金个人住房贷款政策的通知》（长住金管规字〔2024〕3号）</a>、<a href="http://zfgjj.changchun.gov.cn/xxfb/zcfg/zcwj/202509/t20250928_3430867.html">《关于调整住房公积金个人住房贷款政策的通知》（长住金管规字〔2025〕6号）</a>、<a href="http://zfgjj.changchun.gov.cn/xxfb/zcfg/zcwj/202512/t20251217_3448064.html">关于延长阶段性住房公积金使用政策期限的通知（长住金管规字〔2025〕7号）</a>、<a href="http://zfgjj.changchun.gov.cn/xxfb/zcfg/zcwj/202606/t20260605_3491734.html">《关于优化调整住房公积金使用政策的通知》（长住金管规字〔2026〕2号）</a>、<a href="http://zfgjj.changchun.gov.cn/xxfb/zcfg/zcwj/202610/t20261012_3518116.html">《关于调整住房公积金使用政策的通知》（长住金管规字〔2026〕3号）</a>。</p>
+<p style="text-align: justify;">　　<b>申请条件</b>：符合指南中贷款申请条件。</p>
+<p style="text-align: justify;">　　<b>办理流程：</b></p>
+<p style="text-align: justify;">　　<a href="http://zfgjj.changchun.gov.cn/xxfb/zwgk/gzlc/202405/t20240515_3308213.html">http://zfgjj.changchun.gov.cn/xxfb/zwgk/gzlc/202405/t20240515_3308213.html</a></p>
+<p style="text-align: justify;">　　<b>办理地址：</b>长春市住房公积金管理中心贷款经办中心商品房一科（长春市区）、长春外县区分理处（所管理地区）、铁路电力分中心及铁路电力沿线分理处（所管理地区）办理。</p>
+<p style="text-align: justify;">　　<b>办理时间：</b>贷款业务办理时间为工作日，夏季工作日 9:00-16:30；冬季工作日 9:00-16:00（各分理处为工作日上午8:30-16:00）。</p>
+<p style="text-align: justify;">　　<b>咨询电话：</b>0431-12329。</p>
+<p style="text-align: justify;">　　<b>业务指南提及的相关表格</b>可在<a href="http://zfgjj.changchun.gov.cn/wsfw/bgxz_60199/">http://zfgjj.changchun.gov.cn/wsfw/bgxz_60199/</a>下载。</p>
+<p style="text-align: right;">　　初审：宋方国</p>
+<p style="text-align: right;">　　复审：孙明星</p>
+<p style="text-align: right;">　　终审：朱艳艳</p></div>
+<video id="video"  loop="1" menu="1" src=""  autoplay="autoplay" controls="controls"></video>
+									</br>
+									
+				</div>
+<style>
+.TRS_Editor embed{width: 640px; height: 320px; margin: 0 auto;display: block;}
+#video{ display: none;width: 640px;margin: 0 auto;display: none;height:480px;}
+.show_1{ display: block!important}
+</style>
+				
+<script language="javascript">	 
+  var embedElem = $("embed");  
+    if (embedElem.length > 0) {   
+        var videoSrc = embedElem.attr("src");  
+        var videoExtension = videoSrc.split('.').pop().toLowerCase();  
+        if (videoExtension === "mp4") {  
+              
+            embedElem.remove();  
+            $("#video").addClass("show_1");  
+            $("#video").attr("src", videoSrc);  
+
+        } else {  
+            $("#video").remove();  
+        }  
+    } 
+
+</script> 
+			</div>
+          </div>
+      </div>
+     </div>
+   </div>
+   
+
+<div id="footer"> 
+
+<div class="footer_box">
+      <div class="footers">
+        <div class="footer_img"><script src="../../../../images/CA091510000600568290001.js" type="text/javascript"></script></div>
+        <div class="footer_text">
+         	<p><span>主办单位：长春市住房公积金管理中心</span><span>电话：0431-12329   传真：0431-89216913</span> </p>
+            <p><span>地址：长春市芳草街1177号</span> <span>邮编：130022</span></p>
+            <p><span>网站标识码：2201000015</span><span><a href="https://beian.miit.gov.cn/" target="_blank">吉ICP备 11002904号</a></span><span class="footer_ico"><a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=22010202000737" target="_blank">吉公网安备 22010202000737号</a></span></p>
+<p><a href="../../../../shouye/gywm/" target="_blank" style="color:#fff;">关于我们</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="../../../../shouye/wzdt/" target="_blank" style="color:#fff;">网站地图</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="../../../../shouye/wztg/" target="_blank" style="color:#fff;">网站通告</a></p>
+        </div>
+        <div class="footer_jc">
+          <script id="_jiucuo_" sitecode="2201000015" src="../../../../images/jiucuo.js"></script>
+        </div>
+      </div>
+    </div>
+
+</div>
+
+
+</body>
+</html>

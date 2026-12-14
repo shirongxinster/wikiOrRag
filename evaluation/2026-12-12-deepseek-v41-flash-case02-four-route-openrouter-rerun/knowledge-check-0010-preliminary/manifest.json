@@ -1,0 +1,43 @@
+{
+  "source": "evaluation/2026-12-10-rule-coverage/splits-10/cases-02.json",
+  "source_sha256": "b7e6b15be86a80412e0fe64c69598d17ebeed29b6397ac7d7740dbce27bb2b19",
+  "cases": {
+    "cl-3c116c8134dbb3bec062/2": {
+      "question": "分中心缴存的职工家庭（非多子女）每年定额提取限额是多少万元？",
+      "as_of": "2026-12-10",
+      "gold": "2.4",
+      "target": "cl-3c116c8134dbb3bec062"
+    }
+  },
+  "files": {
+    "cl-3c116c8134dbb3bec062/2": "0010"
+  },
+  "model": "deepseek-v4.1-flash",
+  "judge_model": "typesafe/jev-1.13",
+  "judge_provider": "openrouter",
+  "evidence_jev_provider": "openrouter",
+  "evidence_jev_model": "typesafe/jev-1.13",
+  "answer_grading_rubric": {
+    "prompt": "只按题目所问范围独立评判匿名回答 {label}。允许等价表达和有依据的补充。精确区分范围、例外、数值、时点与分支。",
+    "options": {
+      "pass": "正确回答题目要求的全部要点。准确且不误导的补充不扣分，即使它不属于题目所问、也不在简短标准答案中。",
+      "partial": "核心答案正确，但漏答题目明确要求的重要要点、缺少必要限定或未完成题目要求的计算。不能仅因回答比标准答案长或包含正确额外说明而扣分。",
+      "fail": "答错题目核心结论，拒答可答问题，或增加会误导办理的错误要求。"
+    }
+  },
+  "answer_template_sha256": "3fc1c8f60819578f5ca3b84e09a46eb6c8747d14911aa5a3671692970d989739",
+  "evidence_jev_routes": [
+    "source_wiki",
+    "knowledge_wiki",
+    "traditional_jev"
+  ],
+  "base_url": "https://www.rayinai.com/v1",
+  "reasoning_effort": "low",
+  "routes": [
+    "source_wiki",
+    "knowledge_wiki",
+    "traditional",
+    "traditional_jev"
+  ],
+  "generation_workers": 2
+}

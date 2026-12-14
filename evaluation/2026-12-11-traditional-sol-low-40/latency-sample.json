@@ -1,0 +1,34 @@
+{
+  "D09": {
+    "medium": {
+      "elapsed_seconds": 73.669
+    },
+    "low": {
+      "elapsed_seconds": 59.933
+    }
+  },
+  "E07": {
+    "low": {
+      "elapsed_seconds": 66.302
+    },
+    "medium": {
+      "error": "URLError"
+    }
+  },
+  "E18": {
+    "medium": {
+      "elapsed_seconds": 3.814
+    },
+    "low": {
+      "elapsed_seconds": 3.847
+    }
+  },
+  "E20": {
+    "low": {
+      "error": "TimeoutError"
+    },
+    "medium": {
+      "elapsed_seconds": 13.306
+    }
+  }
+}
